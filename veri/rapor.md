@@ -1,6 +1,6 @@
 # Abonelik kampanyaları (89 etkin)
 
-Toplama: 2026-12-03T02:14:24 · biten: 9 · elenen (abonelikle ilgisiz): 152
+Toplama: 2026-12-03T02:16:21 · biten: 9 · elenen (abonelikle ilgisiz): 152
 
 ### Bankkart · Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira
 - **Servisler:** YouTube Premium, Amazon Prime, Disney+, Netflix, Spotify, Exxen, Gain
