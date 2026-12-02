@@ -1,6 +1,6 @@
-# Abonelik kampanyaları (88 etkin)
+# Abonelik kampanyaları (89 etkin)
 
-Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
+Toplama: 2026-12-03T02:14:24 · biten: 9 · elenen (abonelikle ilgisiz): 152
 
 ### Bankkart · Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira
 - **Servisler:** YouTube Premium, Amazon Prime, Disney+, Netflix, Spotify, Exxen, Gain
@@ -109,7 +109,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 
 ### Maximum · İş Bankası Visa Logolu Kartlarınız ile Hepsiburada Premium Üyelerine Özel 50 TL İndirim Fırsatı!
 - **Servisler:** Hepsiburada
-- **Ödül:** PUAN 50 TL (Maxipuan) · en az 45.000 TL
+- **Ödül:** PUAN 50 TL (Maxipuan) · en az 45.000 TL; kişi başı bir kez
 - **Dönem:** ? → ? · **İade:** hemen
 - **Kanal:** web/uygulama, Google Play, App Store
 - **Kart:** Maximum Genç Kart
@@ -163,7 +163,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 
 ### N Kolay · N Kolay FX ile kıymetli maden ve döviz işlemlerin TOD Süper Lig paketi kazandırıyor!
 - **Servisler:** Apple TV+, TOD
-- **Ödül:** NAKIT ? · sınır yok/okunamadı
+- **Ödül:** NAKIT ? · kişi başı bir kez
 - **Dönem:** ? → ? · **İade:** ?
 - **Kanal:** web/uygulama, Google Play, App Store
 - **Şartlar:** yeni müşteri, önce katıl
@@ -224,7 +224,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 
 ### N Kolay · “tabii” Premium Üyeliğin N Kolay Extra’dan!
 - **Servisler:** tabii
-- **Ödül:** NAKIT ? · sınır yok/okunamadı
+- **Ödül:** NAKIT ? · kişi başı bir kez
 - **Dönem:** ? → ? · **İade:** ?
 - **Kanal:** web/uygulama, Google Play, App Store
 - **Şartlar:** önce katıl
@@ -480,6 +480,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 - **Ödül:** NAKIT %10 · toplam en çok 100 TL · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** ?
 - **Kanal:** App Store
+- **Şartlar:** önce katıl
 - ⚠️ **Kontrol:** iade zamanı
 - [Kaynak](https://www.peple.com.tr/kampanya/app-store-ve-play-store-harcamalarinda-nakit-iade-pepten/)
 
@@ -488,6 +489,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 - **Ödül:** NAKIT %10 · toplam en çok 150 TL · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** ?
 - **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.peple.com.tr/kampanya/chatgpt-uyeliginin-u-pepten/)
 
@@ -496,6 +498,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 - **Ödül:** NAKIT %50 · toplam en çok 85 TL · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** ?
 - **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.peple.com.tr/kampanya/disney-uyeliginin-psi-pepten/)
 
@@ -504,6 +507,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 - **Ödül:** NAKIT %50 · toplam en çok 110 TL · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** ?
 - **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.peple.com.tr/kampanya/exxen-uyeliginin-psi-pepten/)
 
@@ -512,6 +516,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 - **Ödül:** NAKIT %50 · toplam en çok 50 TL · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** ?
 - **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.peple.com.tr/kampanya/blutv-uyeliginin-psi-pepten/)
 
@@ -520,6 +525,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 - **Ödül:** NAKIT %50 · toplam en çok 75 TL · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** ?
 - **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.peple.com.tr/kampanya/netflix-uyeliginin-psi-pepten/)
 
@@ -528,6 +534,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 - **Ödül:** NAKIT %10 · toplam en çok 100 TL · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** ?
 - **Kanal:** Google Play
+- **Şartlar:** önce katıl
 - ⚠️ **Kontrol:** iade zamanı
 - [Kaynak](https://www.peple.com.tr/kampanya/play-store-harcamalarina-nakit-iade-pepten/)
 
@@ -536,6 +543,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 - **Ödül:** NAKIT %20 · toplam en çok 75 TL · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** ?
 - **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.peple.com.tr/kampanya/playstation-harcamalarina-nakit-iade-pepten/)
 
@@ -544,6 +552,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 - **Ödül:** NAKIT %50 · toplam en çok 30 TL · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** ?
 - **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.peple.com.tr/kampanya/spotify-uyeliginin-psi-pepten/)
 
@@ -552,6 +561,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 - **Ödül:** NAKIT %20 · toplam en çok 75 TL · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** ?
 - **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.peple.com.tr/kampanya/steam-harcamalarina-nakit-iade-pepten/)
 
@@ -560,6 +570,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 - **Ödül:** NAKIT %50 · toplam en çok 30 TL · yenilenme: aylik
 - **Dönem:** ? → ? · **İade:** ?
 - **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl
 - ⚠️ **Kontrol:** bitiş tarihi, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.peple.com.tr/kampanya/youtube-uyeliginin-psi-pepten/)
 
@@ -773,6 +784,14 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.vakifkart.com.tr/kampanyalar/dijital-platformlarda-200-tl-worldpuan-41292)
 
+### Vodafone Pay · Yılbaşı Alışverişlerinize Özel 500 TL’ye Varan İndirim!
+- **Servisler:** Netflix, Spotify
+- **Ödül:** NAKIT 500 TL · toplam en çok 500 TL; kişi başı bir kez
+- **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** hemen
+- **Kanal:** web/uygulama, Google Play, App Store — Anlaşmalı markalarda Faturana Yansıt ile ödeme (servisin kendisi ya da mağaza)
+- **Şartlar:** önce katıl, ödeme: Faturana Yansıt (Vodafone Pay), Vodafone müşterisi
+- [Kaynak](https://www.vodafonepay.com.tr/kampanyalar/yilbasi-alisverislerinize-ozel-500-tlye-varan-indirim)
+
 
 ## Elenenler
 
@@ -797,7 +816,7 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 - Paycell · PUBG Mobile’da Yıldız Harekatçı Seti fırsatı! (servis yok)
 - Paycell · Sigortamnet’te İndirim! (başlık ilgisiz)
 - Paycell · MLBB’de hediye paketi fırsatı! (servis yok)
-- Paycell · Paycell ile internetin bitmez! (servis yalnız anılmış)
+- Paycell · Paycell ile internetin bitmez! (başlık ilgisiz)
 - Paycell · Paycell’den her ihtiyaca 250 TL Nakit İade! (servis yok)
 - Paycell · PUBG Mobile’da 50 TL hediye para! (servis yok)
 - Paycell · PUBG Mobile UC alımına %20 nakit iade! (servis yok)
@@ -915,3 +934,16 @@ Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 - N Kolay · N Kolay kartınla ara tatile özel eğlence harcamana %10 iade! (servis yok)
 - N Kolay · N Kolay kartınla ara tatile özel eğlence harcamana %10 hediye! (servis yok)
 - N Kolay · N Kolay sanal kart ile ara tatile özel eğlence harcamana %10 hediye! (servis yok)
+- Vodafone Pay · FreeZone'lulara Özel Yemeksepeti'nde 200TL Nakit İade! (servis yok)
+- Vodafone Pay · %20 İndirim! (servis yok)
+- Vodafone Pay · 5 GB Hediye! (başlık ilgisiz)
+- Vodafone Pay · Red'lilere Özel Akaryakıt Harcamana 200TL Nakit İade! (başlık ilgisiz)
+- Vodafone Pay · FreeZone'lulara Özel Coffy'de 200TL Nakit İade! (servis yok)
+- Vodafone Pay · FreeZone'lulara Özel Online Alışverişte 200TL Nakit İade! (servis yok)
+- Vodafone Pay · Red'lilere Özel Kozmetik Harcamana 100TL Nakit İade! (başlık ilgisiz)
+- Vodafone Pay · Pazarama’da 150 TL İndirim! (servis yok)
+- Vodafone Pay · Her Faturada Nakit İade Kazan! (servis yok)
+- Vodafone Pay · Red'lilere Özel Seçili Online Alışverişe 200TL Nakit İade! (servis yok)
+- Vodafone Pay · Vodafone Pay ile yapacağın Kolay Paket yüklemelerine %20 nakit iade! (servis yok)
+- Vodafone Pay · Vodafone Pay ile yapacağın Elektrik, Su ve Doğalgaz fatura ödemelerine %10 nakit iade! (servis yok)
+- Vodafone Pay · Vodafone Pay’de Telefonu Çevir Puanları Topla (servis yok)

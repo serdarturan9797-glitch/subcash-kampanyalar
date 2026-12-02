@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-02T23:36:42",
+ "uretim": "2026-12-03T02:14:24",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -4188,7 +4188,7 @@
     "en_az_harcama": 45000.0,
     "tek_islemde": false,
     "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": false,
+    "musteri_basina_bir_kez": true,
     "ilk_harcama": false,
     "yenilenme": null
    },
@@ -5120,7 +5120,7 @@
     "servise_yeni": false,
     "odeme_yolu": null,
     "operator": null,
-    "katilim_gerekli": false,
+    "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "on_kosul": null,
     "kart_notu": null,
@@ -5202,7 +5202,7 @@
     "servise_yeni": false,
     "odeme_yolu": null,
     "operator": null,
-    "katilim_gerekli": false,
+    "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "on_kosul": null,
     "kart_notu": null,
@@ -5284,7 +5284,7 @@
     "servise_yeni": false,
     "odeme_yolu": null,
     "operator": null,
-    "katilim_gerekli": false,
+    "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "on_kosul": null,
     "kart_notu": null,
@@ -5366,7 +5366,7 @@
     "servise_yeni": false,
     "odeme_yolu": null,
     "operator": null,
-    "katilim_gerekli": false,
+    "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "on_kosul": null,
     "kart_notu": null,
@@ -5448,7 +5448,7 @@
     "servise_yeni": false,
     "odeme_yolu": null,
     "operator": null,
-    "katilim_gerekli": false,
+    "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "on_kosul": null,
     "kart_notu": null,
@@ -5530,7 +5530,7 @@
     "servise_yeni": false,
     "odeme_yolu": null,
     "operator": null,
-    "katilim_gerekli": false,
+    "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "on_kosul": null,
     "kart_notu": null,
@@ -5612,7 +5612,7 @@
     "servise_yeni": false,
     "odeme_yolu": null,
     "operator": null,
-    "katilim_gerekli": false,
+    "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "on_kosul": null,
     "kart_notu": null,
@@ -5692,7 +5692,7 @@
     "servise_yeni": false,
     "odeme_yolu": null,
     "operator": null,
-    "katilim_gerekli": false,
+    "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "on_kosul": null,
     "kart_notu": null,
@@ -5773,7 +5773,7 @@
     "servise_yeni": false,
     "odeme_yolu": null,
     "operator": null,
-    "katilim_gerekli": false,
+    "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "on_kosul": null,
     "kart_notu": null,
@@ -5856,7 +5856,7 @@
     "servise_yeni": false,
     "odeme_yolu": null,
     "operator": null,
-    "katilim_gerekli": false,
+    "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "on_kosul": null,
     "kart_notu": null,
@@ -5936,7 +5936,7 @@
     "servise_yeni": false,
     "odeme_yolu": null,
     "operator": null,
-    "katilim_gerekli": false,
+    "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "on_kosul": null,
     "kart_notu": null,
@@ -6674,7 +6674,7 @@
     "en_az_harcama": null,
     "tek_islemde": false,
     "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": false,
+    "musteri_basina_bir_kez": true,
     "ilk_harcama": false,
     "yenilenme": null
    },
@@ -7293,7 +7293,7 @@
     "en_az_harcama": null,
     "tek_islemde": false,
     "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": false,
+    "musteri_basina_bir_kez": true,
     "ilk_harcama": false,
     "yenilenme": null
    },
@@ -7357,6 +7357,93 @@
    ],
    "bitti": false,
    "ilgi": "servis"
+  },
+  {
+   "id": "vodafone pay:yilbasi-alisverislerinize-ozel-500-tlye-varan-indirim",
+   "kurum": "Vodafone Pay",
+   "baslik": "Yılbaşı Alışverişlerinize Özel 500 TL’ye Varan İndirim!",
+   "kaynak": "https://www.vodafonepay.com.tr/kampanyalar/yilbasi-alisverislerinize-ozel-500-tlye-varan-indirim",
+   "servisler": [
+    "Netflix",
+    "Spotify"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 500.0
+   },
+   "limitler": {
+    "toplam_tavan": 500.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": "Anlaşmalı markalarda Faturana Yansıt ile ödeme (servisin kendisi ya da mağaza)"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": "Faturana Yansıt (Vodafone Pay)",
+    "operator": "Vodafone",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Google Play, App Store, Spotify, Tıkla Gelsin, Netflix, Kitapyurdu, Starbucks, Hayat Su, Enuygun, Biletinial gibi anlaşmalı markalarda ödemeni Faturana Yansıt ile yap, indirim kazan!",
+    "Faturana Yansıt ile ilk harcamasını yapanlara özel 500 TL’ye varan indirim ,",
+    "Faturana Yansıt ile daha önce harcama yapanlara özel 250 TL’ye varan indirim fırsatı seni bekliyor!",
+    "Kampanyadan faydalanmak için harcama öncesi Yanımda uygulamasında bulunan Happy kampanya detay sayfasından \"Kampanyaya Katıl\" butonuna tıklamayı unutma!",
+    "Kampanya Tarihi: 01.12.2026 - 31.12.2026",
+    "Kampanya Koşulları",
+    "· Kampanya, 31.12.2026 tarihine kadar geçerlidir.",
+    "· İlk kez Faturana Yansıt ile harcama yapacak kullanıcılar, 500 TL’ye kadar yapacağı harcamada, yaptığı harcama tutarı kadar indirim kazanır. 500 TL ve üzeri alışverişlerinde ise en fazla 500 TL indirim kazanabilir.",
+    "· Daha önce Faturana Yansıt ile harcama yapmış kullanıcılar, 250 TL’ye kadar yapacağı harcamada, yaptığı harcama tutarı kadar indirim kazanır. 250 TL ve üzeri alışverişlerinde ise en fazla 250 TL indirim kazanabilir.",
+    "· Kullanıcı kampanyadan yalnızca 1 kere yararlanabilir.",
+    "· Kampanya ödüllendirmesinden faydalanmak için harcama öncesinde Yanımda‘da yer alan Happy kampanya detay sayfasından “ kampanyaya katıl” butonuna tıklanması gerekmektedir. Butona tıklamadan önce yapılan harcamalar ödüllendirilmeyecektir.",
+    "· Kampanyaya katılım gerekliliğini yerine getirmeyen kullanıcılar kampanyadan yararlanamaz.",
+    "· Kampanyadan sadece Vodafone hat sahibi kullanıcılar yararlanabilir.",
+    "· Kampanya Google Play Store , App Store , Spotify , Biletinial , Tıkla Gelsin, Enuygun, Hayat Su, Netflix , Kitapyurdu ve Starbucks , Hızlı Çiçek, MetropolCard, Minted, EspressoLab, Playsel, biletimGo, Dijipin, Onsrashop gibi anlaşmalı markalarda Vodafone faturasına yansıtarak yapılan harcamalarda geçerlidir, diğer ödeme yöntemlerini kapsamaz.",
+    "· Tramer sorguları kampanyaya dahil değildir.",
+    "· Kazanılan indirimler aynı gün içerisinde kullanıcıların faturalarına iade edilecektir. Kullanıcının faturası ayın ilk on günü içerisinde kesildiyse indirim bir sonraki faturaya yansıtılabilir.",
+    "· Kullanıcıların işlemleri takip edilecek olup, kampanyayı suiistimal ettiği ve/veya yasadışı işlemler gerçekleştirmek amacıyla kullandığı, gerçek olmayan ancak gerçek alışveriş izlenimi yaratan işlemler, aynı işyerinden şüpheli sürede veya sıra dışı adette yapılan işlemler, bölünerek gerçekleştirilen işlemler vb. tespit edilen kullanıcılara nakit iade yüklemesi yapılmayacak, nakit iade yüklemesi yapılan kullanıcılardan bu tutarlar geri alınacaktır.",
+    "· Faturana Yansıt kullanımlarında hizmet bedeli aylık 31,90 TL olarak tahsil edilir.",
+    "· İlgili ayda Faturana Yansıt işlemi yapılmaması durumunda hizmet bedeli alınmayacaktır.",
+    "· Kampanya dönemi içerisinde yapılan harcamalarda herhangi bir değişiklik (sipariş iptali, geri gönderim, vb.) olması durumunda kullanıcı kampanya indirimlerinden yararlanamayacaktır.",
+    "· Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır.",
+    "· Vodafone Elektronik Para ve Ödeme Hizmetleri A.Ş. kampanyayı durdurma ve/veya değişiklik yapma hakkını saklı tutmaktadır."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "giriş"
   }
  ],
  "bitenler": [
@@ -7479,7 +7566,7 @@
   {
    "kurum": "Paycell",
    "baslik": "Paycell ile internetin bitmez!",
-   "neden": "servis yalnız anılmış"
+   "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Paycell",
@@ -8064,6 +8151,71 @@
   {
    "kurum": "N Kolay",
    "baslik": "N Kolay sanal kart ile ara tatile özel eğlence harcamana %10 hediye!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "FreeZone'lulara Özel Yemeksepeti'nde 200TL Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "%20 İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "5 GB Hediye!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "Red'lilere Özel Akaryakıt Harcamana 200TL Nakit İade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "FreeZone'lulara Özel Coffy'de 200TL Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "FreeZone'lulara Özel Online Alışverişte 200TL Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "Red'lilere Özel Kozmetik Harcamana 100TL Nakit İade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "Pazarama’da 150 TL İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "Her Faturada Nakit İade Kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "Red'lilere Özel Seçili Online Alışverişe 200TL Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "Vodafone Pay ile yapacağın Kolay Paket yüklemelerine %20 nakit iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "Vodafone Pay ile yapacağın Elektrik, Su ve Doğalgaz fatura ödemelerine %10 nakit iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "Vodafone Pay’de Telefonu Çevir Puanları Topla",
    "neden": "servis yok"
   }
  ],

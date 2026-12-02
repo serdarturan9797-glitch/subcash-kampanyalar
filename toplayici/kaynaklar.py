@@ -317,6 +317,27 @@ class Enpara(Banka):
     desen = r"/?kampanyalar/[a-z0-9-]+"
 
 
+class VodafonePay(Banka):
+    # cüzdan: kampanya sayısı az, hepsi açılır (abonelik seçimini ayırıcı yapar)
+    son = ['\nTemsilciliklerimiz\n', '\nSite Haritası\n']
+    kurum = "Vodafone Pay"
+    kok = "https://www.vodafonepay.com.tr"
+    liste_adresi = "https://www.vodafonepay.com.tr/kampanyalar"
+    kategori_deseni = r"/kampanyalar\?kategori=[a-z0-9-]+"
+    desen = r"(?:https://www\.vodafonepay\.com\.tr)?/?kampanyalar/[a-z0-9-]+"
+    on_suzgec = False
+
+    def oku(self, url: str, tarayici: Tarayici) -> dict:
+        k = super().oku(url, tarayici)
+        m = k["metin"]
+        # "Kampanya Detay" bloğu girişin aynısı (açılır kutu); "Devamını Oku" düğme yazısı
+        m = re.sub(r"\nKampanya Detay\n.*?\nDevamını Oku(?=\n)", "", m, count=1, flags=re.S)
+        m = re.sub(r"\nDevamını Oku(?=\n|$)", "", m)
+        m = re.sub(r"\nKampanya Tarihi\n(\S+)\n-\n(\S+)", r"\nKampanya Tarihi: \1 - \2", m)
+        k["metin"] = m.strip()
+        return k
+
+
 class KuveytTurk(Banka):
     kurum = "Kuveyt Türk"
     kok = "https://www.kuveytturk.com.tr"
@@ -444,4 +465,4 @@ class Nkolay(Banka):
 # Kuveyt Türk, Fibabanka, Paraf sınıfları duruyor ama listede değil.
 BANKALAR = [Bonus(), Maximum(), World(), Axess(), Qnb(), VakifBank(), Enpara(), Bankkart(),
             Pep(), OnDijital(), Iyzico(), Pokus(), HayatFinans(), CepteTeb(), Teb(), Nkolay()]
-KAYNAKLAR = [Papara(), Paycell(), Tami(), Uption(), Tkpay()] + BANKALAR
+KAYNAKLAR = [Papara(), Paycell(), Tami(), Uption(), Tkpay(), VodafonePay()] + BANKALAR

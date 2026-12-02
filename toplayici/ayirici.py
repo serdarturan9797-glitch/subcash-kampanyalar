@@ -54,7 +54,7 @@ ABONELIK_DEGIL = {"PUBG Mobile", "Riot Games"}
 # servis bulunamayan kampanyada bunlar varsa abonelikle ilgisizdir
 ILGISIZ = ["market", "akaryakıt", "kahve", "restoran", "giyim", "kozmetik", "elektronik", "beyaz eşya", "mobilya", "otel",
            "uçuş", "bilet", "taksit", "altın", "kıymetli maden", "eft", "havale", "para transfer", "para gönder", "harç",
-           "sigorta", "karekod", "qr", "yurt dışı harcama", "yurt içi harcama", "davet", "arkadaşını", "kart ücreti"]
+           "sigorta", "karekod", "qr", "yurt dışı harcama", "yurt içi harcama", "davet", "arkadaşını", "kart ücreti", "gb hediye", "internetin", "internet paketi"]
 
 
 def kucuk(s: str) -> str:
@@ -122,6 +122,13 @@ def ilgili(baslik: str, t: str) -> tuple[bool, str]:
         return True, "genel"
     if any(k in t for k in GUCLU) and (st or "abonelik" in t or "üyelik" in t):
         return True, "metin"
+    # kampanyanın giriş paragrafı (koşullardan önce) birden çok abonelik servisi / mağaza sayıyorsa
+    # ("Google Play, App Store, Spotify, Netflix… ödemeni Faturana Yansıt ile yap"): servisler kampanyanın konusudur
+    giris = re.split(r"\n(?:kampanya tarihi|kampanya koşulları|kampanya detay)\b", t, maxsplit=1)[0][:600]
+    # (yalnız mağaza adı yetmez: oyun içi paket kampanyaları da "Google Play / App Store" yazar)
+    sg = [x for x in servisler(giris) if x not in ABONELIK_DEGIL]
+    if len(sg) >= 2 or (sg and magazalar(giris)):
+        return True, "giriş"
     return False, "servis yok" if not st else "servis yalnız anılmış"
 
 
@@ -188,7 +195,8 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         lim["harcama_tabani"] = sayi(m_taban.group(1))
         if odul["oran"] is None:
             odul["deger_tipi"], odul["oran"] = "YUZDE", sayi(m_taban.group(2))
-    m_ay = re.search(r"(?:aylık|her ay)(?: en fazla| maksimum| toplam)?\s+" + SAYI + r"\s*tl", t) \
+    # "hizmet bedeli aylık 31,90 TL" (Faturana Yansıt ücreti) tavan değildir
+    m_ay = re.search(r"(?<!bedeli )(?:aylık|her ay)(?: en fazla| maksimum| toplam)?\s+" + SAYI + r"\s*tl", t) \
         or re.search(r"her ay(?: [a-zçğıöşü]+){0,4} maksimum " + SAYI + r"\s*tl", t) \
         or re.search(r"aylık\s+" + SAYI + r"\s*tl'?(?:ye|ya)? (?:kadar|varan)", t)
     if m_ay:
@@ -203,13 +211,15 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         lim["toplam_tavan"] = max(tavanlar)
     if lim["harcama_tabani"] and odul["oran"] and not lim["toplam_tavan"] and not lim["aylik_tavan"]:
         lim["toplam_tavan"] = round(lim["harcama_tabani"] * odul["oran"] / 100, 2)
-    m_min = re.search(r"(tek seferde|tek işlemde|tek seferlik)?\s*(?:yapılacak\s+)?" + SAYI + r"\s*tl ve üzeri", t)
+    # "500 TL ve üzeri alışverişlerinde ise en fazla 500 TL" alt sınır değil, tavanın anlatımıdır
+    m_min = re.search(r"(tek seferde|tek işlemde|tek seferlik)?\s*(?:yapılacak\s+)?" + SAYI + r"\s*tl ve üzeri(?! [a-zçğıöşü]+ ise en fazla)", t)
     if m_min:
         lim["en_az_harcama"], lim["tek_islemde"] = sayi(m_min.group(2)), bool(m_min.group(1))
     m_sayi = re.search(r"her ay (?:sadece|yalnızca)\s+(\d+)\s+işlem", t)
     if m_sayi:
         lim["aylik_islem_siniri"] = int(m_sayi.group(1))
-    lim["musteri_basina_bir_kez"] = bool(re.search(r"(yalnızca|sadece|tek) bir kez|1 kez faydalan", t))
+    lim["musteri_basina_bir_kez"] = bool(re.search(r"(yalnızca|sadece|tek) (?:bir|1) ke[zr]e?|1 kez faydalan", t)) \
+        and not re.search(r"ay içerisinde (?:yalnızca|sadece) (?:bir|1) ke", t)  # "aynı ay içerisinde yalnızca 1 kez": aylık
     lim["ilk_harcama"] = bool(re.search(r"ilk harcama dikkate", t))
     if re.search(r"her ay|aylık olarak yenilen|aylık (?:en fazla|maksimum)|ayda en fazla", t):
         lim["yenilenme"] = "AYLIK"
@@ -255,6 +265,10 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         kanal["not"] = "Yalnız servisin web sitesinden ödemeler sayılır"
     if k["magaza_kampanyasi"]:
         kanal["kanallar"] = k["magaza_kampanyasi"]
+    elif kanal["kanallar"] is None and "anlaşmalı marka" in t and "faturana yansıt" in t:
+        # "Google Play, App Store, Spotify, Netflix… gibi anlaşmalı markalarda Faturana Yansıt ile": mağazalar da servisin kendisi de
+        kanal["kanallar"] = ["direct", "google_play", "app_store"]
+        kanal["not"] = "Anlaşmalı markalarda Faturana Yansıt ile ödeme (servisin kendisi ya da mağaza)"
     elif kanal["kanallar"] is None and m:
         # ödeme bir mağaza üzerinden tarif ediliyor ("App Store üzerinden Faturana Yansıt ile ilk üyelik ödemesi")
         kanal["kanallar"], kanal["not"] = m, "Ödeme " + " / ".join({"app_store": "App Store", "google_play": "Google Play"}[x] for x in m) + " üzerinden"
@@ -267,9 +281,12 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     uy = {"yeni_musteri": bool(re.search(r"ilk kez [a-zçğıöşü ]*(?:kart|müşteri)|yeni müşterilere|yeni üyelere|son 30 gün içerisinde üye", t)),
           # servise ilk kez abone olanlar ("daha önce … abonesi olmamış", "ilk … üyeliği ödemesinde")
           "servise_yeni": bool(re.search(r"abonesi olmayan|abonesi olmamış|daha önce [a-zçğıöşü ]*abone|ilk [a-zçğıöşü+ ]*üyeliği ödeme|ilk kez abone", t)),
-          "odeme_yolu": "Faturana Yansıt (Turkcell hattı)" if "faturana yansıt" in t else None,
-          "operator": next((o for o in ["Turkcell", "Vodafone", "Türk Telekom"] if kucuk(o) + " müşteri" in t), None),
-          "katilim_gerekli": bool(re.search(r"hemen katıl|katılmanız gerek|katılım sağlanması gerek|kampanyaya katıl(?:ıp|arak|man)|sms", t))
+          # Faturana Yansıt hangi cüzdanın: Paycell → Turkcell hattı, Vodafone Pay → kart adı "Vodafone Pay"
+          "odeme_yolu": ({"Paycell": "Faturana Yansıt (Turkcell hattı)", "Vodafone Pay": "Faturana Yansıt (Vodafone Pay)"}
+                         .get(ham["kurum"], "Faturana Yansıt") if "faturana yansıt" in t else None),
+          "operator": next((o for o in ["Turkcell", "Vodafone", "Türk Telekom"] if re.search(kucuk(o) + r" (?:müşteri|hat sahibi)", t)), None),
+          "katilim_gerekli": bool(re.search(r"hemen katıl|katılmanız gerek|katılım sağlanması gerek|kampanyaya katıl(?:ıp|arak|man)"
+                                            r"|kampanyaya katıl\W{0,3}\s*buton|sms", t))
                              and not re.search(r"katılım koşulu bulunmamaktadır", t),
           "kimlik_dogrulama": "kimlik doğrula" in t,
           "on_kosul": None, "kart_notu": None, "birlesmez": "birleştirilemez" in t}
@@ -295,7 +312,7 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     elif mg:
         g = mg.group(1) or mg.group(3)
         od["tip"], od["gun"], od["is_gunu"] = "HARCAMADAN_SONRA", int(g), bool(mg.group(2) or mg.group(4))
-    elif re.search(r"anında|dakika içinde|işlem sonrası", ty or t):
+    elif re.search(r"anında|dakika içinde|işlem sonrası|aynı gün içerisinde", ty or t):
         od["tip"] = "HEMEN"
     else:
         kontrol.append("iade zamanı")

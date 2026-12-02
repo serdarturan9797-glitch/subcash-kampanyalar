@@ -6,18 +6,18 @@ Başka bir derleme sitesine bağlı değildir; yapay zekâ kullanmaz, emin olama
 
 ## Kaynaklar
 
-- **Cüzdan / ödeme:** Papara, Paycell, Tami, Uption, TKPAY, Pep, iyzico, Pokus
+- **Cüzdan / ödeme:** Papara, Paycell, Tami, Uption, TKPAY, Vodafone Pay, Pep, iyzico, Pokus
 - **Banka / kart programı:** Bonus (Garanti BBVA), Maximum (İş Bankası), World (Yapı Kredi), Axess (Akbank), VakıfBank,
   Bankkart (Ziraat), Enpara, QNB, ON Dijital (Burgan), Hayat Finans, TEB (+ CEPTETEB), N Kolay
 - Bankaların yüzlerce kampanyası var; listede adresinde/yazısında abonelik izi olanlar açılır (`aday()` ön süzgeci).
-- Eklenmeyen: **Vodafone Pay** (bilgisayardaki güvenlik yazılımı siteyi "kimlik avı" diye engelliyor).
+- Vodafone Pay'in "Faturana Yansıt" kampanyaları kart adı **Vodafone Pay** ile kaydedilir (`odeme_yolu`: "Faturana Yansıt (Vodafone Pay)").
 
 ## Çalıştırma
 
 ```
 python -m pip install playwright   # bir kez (bilgisayardaki Chrome kullanılır, ayrı tarayıcı indirmez)
 python -m toplayici.calistir        # hepsini oku ve yaz
-python -m toplayici.calistir tami   # yalnız bir kurumu yeniden oku
+python -m toplayici.calistir tami   # yalnız bir kurumu yeniden oku (boşluklu adlar bitişik de yazılır: vodafonepay)
 python -m toplayici.yaz             # siteleri okumadan, son ham veriden yeniden ayır
 ```
 
