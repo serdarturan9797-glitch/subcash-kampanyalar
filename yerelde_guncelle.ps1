@@ -1,7 +1,7 @@
-﻿# GitHub sunucularını engelleyen kurumları (şu an Papara) bu bilgisayardan okuyup GitHub'a gönderir.
-# Kullanım:  .\yerelde_guncelle.ps1            (Papara)
-#            .\yerelde_guncelle.ps1 papara tami (birden çok kurum)
-param([string[]]$Kurumlar = @("papara"))
+﻿# GitHub sunucularını engelleyen kurumları (şu an Papara, Pep, Axess) bu bilgisayardan okuyup GitHub'a gönderir.
+# Kullanım:  .\yerelde_guncelle.ps1            (Papara, Pep, Axess)
+#            .\yerelde_guncelle.ps1 tami tkpay (başka kurumlar)
+param([string[]]$Kurumlar = @("papara", "pep", "axess"))
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 

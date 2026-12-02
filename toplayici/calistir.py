@@ -29,6 +29,17 @@ def main():
                 print(f"  {kurum}: önceki toplamanın {len(onceki['kampanyalar'])} kampanyası korundu")
         else:
             k.pop("eski_veri", None)
+            # bazı sayfalar okunamadıysa (bot engeli, bağlantı kesildi) o sayfaların önceki kaydı korunur
+            onceki = {c["url"]: c for c in (eski["kaynaklar"].get(kurum) or {}).get("kampanyalar", [])}
+            okunan = {c["url"] for c in k["kampanyalar"]}
+            for h in k["hatalar"]:
+                u = h.split(": ", 1)[0]
+                if u in onceki and u not in okunan:
+                    k["kampanyalar"].append(onceki[u])
+                    okunan.add(u)
+                    k.setdefault("eski_sayfalar", []).append(u)
+            if k.get("eski_sayfalar"):
+                print(f"  {kurum}: okunamayan {len(k['eski_sayfalar'])} sayfanın önceki kaydı korundu")
     if secim:
         eski["kaynaklar"].update(veri["kaynaklar"])
         eski["tarih"] = veri["tarih"]

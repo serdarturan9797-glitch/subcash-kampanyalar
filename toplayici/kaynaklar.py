@@ -177,6 +177,7 @@ class Banka(Kaynak):
     on_suzgec = True
     haric = ""                        # desene uyan ama kampanya olmayan (kategori) sayfalar
     baslik_sekmeden = False           # h1 kampanya adı değil de kategori adıysa sekme adından al
+    tiklama_bekleme = 1800            # "Daha Fazla" tıklamasından sonra bekleme (ms); yavaş sitelerde uzun
     liste_basligi = ""                # biten kampanya liste sayfasına yönleniyorsa o sayfanın başlığı: atlanır
 
     def liste_html(self, url: str, tarayici: Tarayici) -> str:
@@ -193,14 +194,14 @@ class Banka(Kaynak):
                 if not gorunen:
                     # düğme yükleme sırasında bir süre gizlenebiliyor: iki kez daha bekle
                     bos += 1
-                    if bos > 2:
+                    if bos > 3:
                         break
-                    s.wait_for_timeout(2500)
+                    s.wait_for_timeout(self.tiklama_bekleme + 1500)
                     continue
                 bos = 0
                 # çerez bandına tıklamamak için düğmenin kendisine doğrudan tıklanır
                 d.nth(gorunen[0]).evaluate("e => e.click()")
-                s.wait_for_timeout(1800)
+                s.wait_for_timeout(self.tiklama_bekleme)
             return s.content()
         finally:
             s.close()
@@ -276,6 +277,7 @@ class World(Banka):
     desen = r"(?:https://www\.worldcard\.com\.tr)?/kampanyalar/[a-z0-9-]+"
     liste_tarayiciyla = True
     daha_fazla = r"^\s*Daha Fazla Göster\s*$"
+    tiklama_bekleme = 4000  # GitHub sunucusunda liste geç doluyor
 
 
 class Axess(Banka):
@@ -395,6 +397,7 @@ class Pokus(Banka):
         hepsi = {self.kok + "/" + u: re.sub(r"<[^>]+>", " ", t) for u, t in
                  re.findall(r'<a href="([a-z0-9-]+)" class="comp-micro-layout-20[^"]*">(.*?)</a>', h, re.S)}
         secilen = [u for u, t in hepsi.items() if aday(u.rsplit("/", 1)[-1] + " " + _html.unescape(t))]
+        self.listede = len(hepsi)
         print(f"  {self.kurum}: listede {len(hepsi)} kampanya, ön süzgeçten {len(secilen)} geçti", flush=True)
         return secilen
 
