@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-02T21:22:08",
+ "uretim": "2026-12-02T21:31:43",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -4269,5 +4269,6 @@
    "baslik": "Birebir İngilizce'de %30 Nakit İade!",
    "neden": "servis yok"
   }
- ]
+ ],
+ "eski_veri": []
 }
