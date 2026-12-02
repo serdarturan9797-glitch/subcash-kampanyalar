@@ -2809,7 +2809,7 @@
    "baslik": "Gain'de 50 TL Nakit İade",
    "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/gain",
    "servisler": [
-    "Gain"
+    "GAİN"
    ],
    "magaza_kampanyasi": [],
    "odul": {
@@ -4379,7 +4379,7 @@
     "tabii",
     "Exxen",
     "Fizy",
-    "Gain"
+    "GAİN"
    ],
    "magaza_kampanyasi": [],
    "odul": {
@@ -4975,7 +4975,7 @@
     "Netflix",
     "Spotify",
     "Exxen",
-    "Gain"
+    "GAİN"
    ],
    "magaza_kampanyasi": [],
    "odul": {
@@ -6177,7 +6177,7 @@
     "BluTV",
     "Fizy",
     "MUBI",
-    "Gain",
+    "GAİN",
     "Xbox Game Pass"
    ],
    "magaza_kampanyasi": [],
@@ -7444,6 +7444,96 @@
    "kontrol": [],
    "bitti": false,
    "ilgi": "giriş"
+  },
+  {
+   "id": "vodafone pay:her-faturada-nakit-iade-kazan",
+   "kurum": "Vodafone Pay",
+   "baslik": "Her Faturada Nakit İade Kazan!",
+   "kaynak": "https://www.vodafonepay.com.tr/kampanyalar/her-faturada-nakit-iade-kazan",
+   "servisler": [
+    "Turkcell",
+    "Vodafone",
+    "Türk Telekom"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 500.0,
+    "islem_tavani": 100.0,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması üzerinden kampanya döneminde harcama yapan ve Hesap Doğrulama işlemini başarılı bir şekilde tamamlamış kullanıcılar y",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Telefon faturası, ev interneti faturası, kurum faturası, kolay paket yükleme ve İstanbulkart bakiye yükleme işlemlerinin her birinde %10, toplamda 500 TL nakit iade kazan!",
+    "Kampanya Tarihi: 01.12.2026 - 31.12.2026",
+    "Kampanya Koşulları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir. Kampanya bitiş tarihinden sonra yapılan harcamalar için nakit iade yüklemesi yapılmayacaktır.",
+    "Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması üzerinden kampanya döneminde harcama yapan ve Hesap Doğrulama işlemini başarılı bir şekilde tamamlamış kullanıcılar yararlanabilir.",
+    "Kampanya kapsamında bir kullanıcı her fatura ödeme veya bakiye yüklemede işlem başına en fazla 100 TL olmak üzere yapılan fatura ödeme veya bakiye yüklemenin %10’u kadar nakit iade kazanabilecektir ve.bir takvim ayı içerisinde en fazla 500 TL nakit iade yüklemesi yapılacaktır.",
+    "Vodafone Pay uygulaması üzerinden yapılan fatura ödemelerinde; kampanya kapsamında en fazla 5 fatura ödemesi için nakit iade kazanılabilecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce Vodafone Pay Uygulaması içerisindeki Kampanyalar alanında bulunan “Her Fatura Ödemende Kazan Kampanyası”nda yer alan “Kampanyaya Katıl” butonuna tıklanarak kampanyaya katılım talebinin iletilmiş olması gerekmektedir. Buton tıklandığında talebiniz otomatik olarak alınacaktır. Talep iletilmeden önce yapılan harcamalar için kampanya kapsamında nakit iade yüklemesi yapılmayacaktır.",
+    "Kullanıcılar kampanya kapsamında hak kazandıkları nakit iade tutarını herhangi üye işyeri/işyeri/mağaza ve/veya ATM aracılığı ile nakde (banknot ve/veya madeni paraya) dönüştüremez.",
+    "6211, 5542, 5094, 5944, 4816, 8999, 5993, 8398, 8641, 5972, 6051, 7273, 7277, 9223, 4829 MCC kodlarına denk gelen, kolayca nakite dönüştürülebilir harcamalar (Borsa İşlemleri, Kıymetli Saatler, Kuyumculuk, Sigara Dükkanları, Pul ve Madeni Para dükkanları, danışmanlık hizmetleri) kampanya kapsamına dahil değildir ve nakit iadesi yapılmayacaktır.",
+    "Kullanıcıların işlemleri takip edilecek olup, kampanyayı suiistimal ettiği ve/veya yasadışı işlemler gerçekleştirmek amacıyla kullandığı, gerçek olmayan ancak gerçek alışveriş izlenimi yaratan işlemler, aynı işyerinden şüpheli sürede veya sıra dışı adette yapılan işlemler, bölünerek gerçekleştirilen işlemler vb.tespit edilen kullanıcılara nakit iade yüklemesi yapılmayacak, nakit iade yüklemesi yapılan kullanıcılardan bu tutarlar geri alınacaktır.",
+    "Nakit iade tutarı, kampanya koşullarına uygun harcama gerçekleştiren kullanıcıların Vodafone Pay Hesap’larına yatacaktır. Nakit iade yüklendiğinde kullanıcıların cep telefonu numaralarına SMS ile bilgilendirme sağlanacaktır. Ayrıca nakit iade tutarı Vodafone Pay Uygulaması’nda Bakiye Detayları üzerinden görüntülenebilecektir.",
+    "Kampanya dönemi içerisinde gerçekleştirilen ödemelerin veya bakiye yüklemelerin iptal veya iade edilmesi halinde kampanya hakkı geçersiz sayılacaktır ve kampanyadan kazanılan nakit iade geri alınacaktır. Kampanya kapsamında kazanılan ödülün kullanılmış olması durumunda, ilgili tutar hesabınızdan tahsil edilecektir.",
+    "Kazanılan nakit iade, Vodafone Pay Fiziksel Kart, Sanal Kart ve/veya Vodafone Pay uygulaması üzerinden TR Karekod (QR) ile işlem yapılabilen her yerde kullanılabilir.",
+    "Nakit iadenin yükleneceği anda, kullanıcının hesabında en az 1 adet Vodafone Pay Kart'ının aktif olması gerekir. Hesabında aktif Vodafone Pay Kart bulunmayan kullanıcılara nakit iade yüklemesi yapılamayacaktır.",
+    "Vodafone Pay Kart sahibi olmak için;",
+    "Uygulama mağazalarından Vodafone Pay uygulamasını indirerek anında ücretsiz sanal kart oluşturabilir,",
+    "Vodafone Mağazaları’ndan Vodafone Pay Fiziksel Kart satın alabilirsiniz.",
+    "Kampanyalar hakkında detaylı bilgi almak için 0212 942 21 21 telefon numarası üzerinden Vodafone Pay Müşteri Hizmetleri’ne ulaşarak destek alabilirsiniz.",
+    "Vodafone Elektronik Para ve Ödeme Hizmetleri A.Ş herhangi bir zamanda kampanya değiştirme ve kampanyayı gerekçe belirtmeksizin iptal etme, durdurma, uzatma ya da sona erdirme hak ve yetkisine sahiptir.",
+    "Kampanyanın süresi içerisinde herhangi bir değişiklik yapılması halinde, bu durum katılımcılara açık ve net bir şekilde duyurulacaktır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "giriş"
   }
  ],
  "bitenler": [
@@ -8195,11 +8285,6 @@
   },
   {
    "kurum": "Vodafone Pay",
-   "baslik": "Her Faturada Nakit İade Kazan!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Vodafone Pay",
    "baslik": "Red'lilere Özel Seçili Online Alışverişe 200TL Nakit İade!",
    "neden": "servis yok"
   },
@@ -8211,7 +8296,7 @@
   {
    "kurum": "Vodafone Pay",
    "baslik": "Vodafone Pay ile yapacağın Elektrik, Su ve Doğalgaz fatura ödemelerine %10 nakit iade!",
-   "neden": "servis yok"
+   "neden": "servis yalnız anılmış"
   },
   {
    "kurum": "Vodafone Pay",

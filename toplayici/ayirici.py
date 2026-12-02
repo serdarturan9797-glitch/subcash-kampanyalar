@@ -24,12 +24,14 @@ TAKMA = {
     "Max": ["hbo max", "hbomax"],  # yalın "Max" aşağıda: yalnız "Max üyeliği / aboneliği / paketi" gibi ("iPhone Pro Max" değil)
     "TV+": ["tv+", "tv plus", "tvplus"],
     "tabii": ["tabii"], "TOD": ["tod tv", "tod"], "Exxen": ["exxen"], "MUBI": ["mubi"], "S Sport+": ["s sport"],
-    "Gain": ["gain"], "BluTV": ["blutv"], "Shahid": ["shahid"],
-    "D-Smart": ["d-smart", "dsmart"],
+    "GAİN": ["gain"], "BluTV": ["blutv"], "Shahid": ["shahid"], "Muud": ["muud"],
+    "D-Smart": ["d-smart go", "dsmart go", "d smart go", "d-smart", "dsmart", "d smart"],
+    "Tivibu": ["tivibu go", "tivibu"],
     "beIN CONNECT": ["bein connect", "beinconnect"], "Digiturk": ["digiturk"], "Theatre Clix": ["theatre clix"],
     "Apple TV+": ["apple tv"],
     "ChatGPT": ["chatgpt", "openai"],
     "Claude": ["claude"], "Gemini": ["gemini"], "Google One": ["google one"], "Perplexity": ["perplexity"],
+    "Google Workspace": ["google workspace"], "Google Drive": ["google drive"],
     "Midjourney": ["midjourney"], "Canva": ["canva"], "CapCut": ["capcut"], "Runway": ["runway"], "VEED": ["veed"],
     "GitHub Copilot": ["github copilot"], "Microsoft Copilot": ["microsoft copilot", "copilot"],
     "Suno": ["suno"], "ElevenLabs": ["elevenlabs"], "Cursor": ["cursor"], "Higgsfield": ["higgsfield"], "Manus": ["manus"],
@@ -98,6 +100,14 @@ def servisler(t: str) -> list[str]:
             if sid not in bulunan:
                 bulunan.append(sid)
             maske = d.sub(" ", maske)  # "youtube premium" bulununca "youtube" ikinci kez sayılmasın
+    # telefon faturası (operatör aboneliği): "Turkcell faturanı öde", "Vodafone fatura ödemesi"; operatör adı yalnız
+    # geçerse sayılmaz (Paycell / Vodafone Pay sayfalarının hepsinde "Turkcell / Vodafone faturana yansıt" yazar)
+    for sid, ad in (("Turkcell", "turkcell"), ("Vodafone", "vodafone"), ("Türk Telekom", "türk telekom")):
+        if sid not in bulunan and re.search(ad + r"(?: [a-zçğöşü]+)? fatura(?:si|ni|nizi|larini|larinizi)?\s+(?:öde|odeme)", maske):
+            bulunan.append(sid)
+    # operatör adı olmadan "telefon faturası": üç operatörün aboneliği de
+    if re.search(r"(?:telefon|cep telefonu|gsm|mobil hat) faturas", maske):
+        bulunan += [x for x in ("Turkcell", "Vodafone", "Türk Telekom") if x not in bulunan]
     return bulunan
 
 
@@ -198,7 +208,8 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     # "hizmet bedeli aylık 31,90 TL" (Faturana Yansıt ücreti) tavan değildir
     m_ay = re.search(r"(?<!bedeli )(?:aylık|her ay)(?: en fazla| maksimum| toplam)?\s+" + SAYI + r"\s*tl", t) \
         or re.search(r"her ay(?: [a-zçğıöşü]+){0,4} maksimum " + SAYI + r"\s*tl", t) \
-        or re.search(r"aylık\s+" + SAYI + r"\s*tl'?(?:ye|ya)? (?:kadar|varan)", t)
+        or re.search(r"aylık\s+" + SAYI + r"\s*tl'?(?:ye|ya)? (?:kadar|varan)", t) \
+        or re.search(r"(?:bir )?takvim ayı içerisinde (?:en fazla|maksimum|toplam) " + SAYI + r"\s*tl", t)
     if m_ay:
         lim["aylik_tavan"] = sayi(m_ay.group(1))
     m_islem = re.search(r"işlem başına (?:en fazla |maksimum )?" + SAYI + r"\s*tl", t)
@@ -221,7 +232,7 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     lim["musteri_basina_bir_kez"] = bool(re.search(r"(yalnızca|sadece|tek) (?:bir|1) ke[zr]e?|1 kez faydalan", t)) \
         and not re.search(r"ay içerisinde (?:yalnızca|sadece) (?:bir|1) ke", t)  # "aynı ay içerisinde yalnızca 1 kez": aylık
     lim["ilk_harcama"] = bool(re.search(r"ilk harcama dikkate", t))
-    if re.search(r"her ay|aylık olarak yenilen|aylık (?:en fazla|maksimum)|ayda en fazla", t):
+    if re.search(r"her ay|aylık olarak yenilen|aylık (?:en fazla|maksimum)|ayda en fazla|takvim ayı içerisinde", t):
         lim["yenilenme"] = "AYLIK"
     elif re.search(r"kampanya (?:süresince|boyunca|dönemi boyunca)|kampanya döneminde|müşteri bazında", t):
         lim["yenilenme"] = "KAMPANYA"

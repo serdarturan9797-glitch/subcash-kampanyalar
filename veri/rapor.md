@@ -1,9 +1,9 @@
-# Abonelik kampanyaları (89 etkin)
+# Abonelik kampanyaları (90 etkin)
 
-Toplama: 2026-12-03T02:16:21 · biten: 9 · elenen (abonelikle ilgisiz): 152
+Toplama: 2026-12-03T02:16:21 · biten: 9 · elenen (abonelikle ilgisiz): 151
 
 ### Bankkart · Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira
-- **Servisler:** YouTube Premium, Amazon Prime, Disney+, Netflix, Spotify, Exxen, Gain
+- **Servisler:** YouTube Premium, Amazon Prime, Disney+, Netflix, Spotify, Exxen, GAİN
 - **Ödül:** PUAN %50 (Jest Lira) · toplam en çok 500 TL; en az 30 TL · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** 2027-01-07 tarihinde
 - **Kanal:** web/uygulama, Google Play, App Store
@@ -584,7 +584,7 @@ Toplama: 2026-12-03T02:16:21 · biten: 9 · elenen (abonelikle ilgisiz): 152
 - [Kaynak](https://www.qnbcard.com.tr/kampanyalar/secili-yapay-zeka-platformlarinda-300-tlye-varan-parapuan-43765)
 
 ### TEB · Dijital Platformlarda %50 Bonus Fırsatı!
-- **Servisler:** YouTube Premium, Amazon Prime, beIN CONNECT, Apple Music, Netflix, Spotify, TV+, S Sport+, ChatGPT, Deezer, Exxen, BluTV, Fizy, MUBI, Gain, Xbox Game Pass
+- **Servisler:** YouTube Premium, Amazon Prime, beIN CONNECT, Apple Music, Netflix, Spotify, TV+, S Sport+, ChatGPT, Deezer, Exxen, BluTV, Fizy, MUBI, GAİN, Xbox Game Pass
 - **Ödül:** PUAN %10 (Bonus) · ayda en çok 300 TL; toplam en çok 3.600 TL · yenilenme: aylik
 - **Dönem:** ? → ? · **İade:** ?
 - **Kanal:** App Store, Google Play — Ödeme App Store / Google Play üzerinden
@@ -706,7 +706,7 @@ Toplama: 2026-12-03T02:16:21 · biten: 9 · elenen (abonelikle ilgisiz): 152
 - [Kaynak](https://www.uption.com.tr/en-son-kampanyalar/disney)
 
 ### Uption · Gain'de 50 TL Nakit İade
-- **Servisler:** Gain
+- **Servisler:** GAİN
 - **Ödül:** NAKIT 50 TL · ayda en çok 50 TL · yenilenme: aylik
 - **Dönem:** 2026-07-01 → 2026-12-31 · **İade:** harcamadan 10 iş gün sonra
 - **Kanal:** web/uygulama, Google Play, App Store
@@ -775,7 +775,7 @@ Toplama: 2026-12-03T02:16:21 · biten: 9 · elenen (abonelikle ilgisiz): 152
 - [Kaynak](https://www.uption.com.tr/en-son-kampanyalar/youtube)
 
 ### VakıfBank · Dijital platformlarda 200 TL Worldpuan!
-- **Servisler:** Amazon Prime, YouTube Premium, beIN CONNECT, Apple TV+, Netflix, Spotify, Max, tabii, Exxen, Fizy, Gain
+- **Servisler:** Amazon Prime, YouTube Premium, beIN CONNECT, Apple TV+, Netflix, Spotify, Max, tabii, Exxen, Fizy, GAİN
 - **Ödül:** PUAN %25 (Worldpuan) · toplam en çok 200 TL · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** web/uygulama, Google Play, App Store
@@ -783,6 +783,16 @@ Toplama: 2026-12-03T02:16:21 · biten: 9 · elenen (abonelikle ilgisiz): 152
 - **Kart:** Kampanyaya Like Card, Kampüs kredi kartları ve bağlı sanal kart işlemleri, Ticari Kartlar, Bankomat Kartlar, iade ve puan kullanımı işlemleri dahil değildir.
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.vakifkart.com.tr/kampanyalar/dijital-platformlarda-200-tl-worldpuan-41292)
+
+### Vodafone Pay · Her Faturada Nakit İade Kazan!
+- **Servisler:** Turkcell, Vodafone, Türk Telekom
+- **Ödül:** NAKIT %10 · ayda en çok 500 TL; işlem başı en çok 100 TL · yenilenme: aylik
+- **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl
+- **Kart:** Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması üzerinden kampanya döneminde harcama yapan ve Hesap Doğrulama işlemini başarılı bir şekilde tamamlamış kullanıcılar y
+- ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.vodafonepay.com.tr/kampanyalar/her-faturada-nakit-iade-kazan)
 
 ### Vodafone Pay · Yılbaşı Alışverişlerinize Özel 500 TL’ye Varan İndirim!
 - **Servisler:** Netflix, Spotify
@@ -942,8 +952,7 @@ Toplama: 2026-12-03T02:16:21 · biten: 9 · elenen (abonelikle ilgisiz): 152
 - Vodafone Pay · FreeZone'lulara Özel Online Alışverişte 200TL Nakit İade! (servis yok)
 - Vodafone Pay · Red'lilere Özel Kozmetik Harcamana 100TL Nakit İade! (başlık ilgisiz)
 - Vodafone Pay · Pazarama’da 150 TL İndirim! (servis yok)
-- Vodafone Pay · Her Faturada Nakit İade Kazan! (servis yok)
 - Vodafone Pay · Red'lilere Özel Seçili Online Alışverişe 200TL Nakit İade! (servis yok)
 - Vodafone Pay · Vodafone Pay ile yapacağın Kolay Paket yüklemelerine %20 nakit iade! (servis yok)
-- Vodafone Pay · Vodafone Pay ile yapacağın Elektrik, Su ve Doğalgaz fatura ödemelerine %10 nakit iade! (servis yok)
+- Vodafone Pay · Vodafone Pay ile yapacağın Elektrik, Su ve Doğalgaz fatura ödemelerine %10 nakit iade! (servis yalnız anılmış)
 - Vodafone Pay · Vodafone Pay’de Telefonu Çevir Puanları Topla (servis yok)
