@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-02T21:31:43",
+ "tarih": "2026-12-02T21:33:43",
  "kaynaklar": {
   "Papara": {
    "adresler": 14,
@@ -89,7 +89,8 @@
      "metin": "Elektrik Faturası\nElektrik Faturası\nFatura\nHer ay 50 TL anında nakit kazan\n1 Aralık - 31 Aralık\nPapara ödemeler menüsünden yapacağın toplam 500 TL’ye kadar olan fatura ödemelerinin %10 ’u hesabına anında nakit olarak geçer.\nKazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
     }
    ],
-   "hatalar": []
+   "hatalar": [],
+   "eski_veri": true
   },
   "Paycell": {
    "adresler": 56,

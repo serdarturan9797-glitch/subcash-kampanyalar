@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-02T21:31:43",
+ "uretim": "2026-12-02T21:33:43",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -4270,5 +4270,7 @@
    "neden": "servis yok"
   }
  ],
- "eski_veri": []
+ "eski_veri": [
+  "Papara"
+ ]
 }
