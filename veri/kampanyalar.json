@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-02T23:06:32",
+ "uretim": "2026-12-02T23:29:03",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -5157,6 +5157,821 @@
    "ilgi": "servis"
   },
   {
+   "id": "pep:blutv-uyeliginin-psi-pepten",
+   "kurum": "Pep",
+   "baslik": "Max üyeliğinin %50’si PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/blutv-uyeliginin-psi-pepten/",
+   "servisler": [
+    "Max"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 50.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart’la yapılan Max üyelik harcamalarının %50’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 50 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarını harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişte kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal / iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:disney-uyeliginin-psi-pepten",
+   "kurum": "Pep",
+   "baslik": "Disney + üyeliğinin %50’si PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/disney-uyeliginin-psi-pepten/",
+   "servisler": [
+    "Disney+"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 85.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart’la yapılan Disney + üyelik harcamalarının %50’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 85 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarını harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişte kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal / iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:steam-harcamalarina-nakit-iade-pepten",
+   "kurum": "Pep",
+   "baslik": "Steam harcamalarına %20 nakit iade PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/steam-harcamalarina-nakit-iade-pepten/",
+   "servisler": [
+    "Steam"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 20.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 75.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart’la yapılan Steam harcamalarının %20’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 75 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarını harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişte kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal / iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:playstation-harcamalarina-nakit-iade-pepten",
+   "kurum": "Pep",
+   "baslik": "PlayStation harcamalarına %20 nakit iade PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/playstation-harcamalarina-nakit-iade-pepten/",
+   "servisler": [
+    "PlayStation"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 20.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 75.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart’la yapılan PlayStation harcamalarının %20’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 75 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarını harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişte kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal / iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:chatgpt-uyeliginin-u-pepten",
+   "kurum": "Pep",
+   "baslik": "ChatGPT üyeliğinin %10’u PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/chatgpt-uyeliginin-u-pepten/",
+   "servisler": [
+    "ChatGPT"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 150.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart ile yapılan CHATGPT harcamalarının %10’u iade edilecektir.",
+    "Kampanyadan ayda en fazla 150 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarını harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişte kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal / iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:netflix-uyeliginin-psi-pepten",
+   "kurum": "Pep",
+   "baslik": "Netflix üyeliğinin %50’si PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/netflix-uyeliginin-psi-pepten/",
+   "servisler": [
+    "Netflix"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 75.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart ile yapılan Netflix üyelik harcamalarının %50’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 75 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 2.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarını harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişte kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal / iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kampanya kapsamında kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:app-store-ve-play-store-harcamalarinda-nakit-iade-pepten",
+   "kurum": "Pep",
+   "baslik": "App Store harcamalarına %10 nakit iade PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/app-store-ve-play-store-harcamalarinda-nakit-iade-pepten/",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "app_store"
+   ],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 100.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya süresince, PeP Kart’la yapılan App Store harcamalarının %10’u iade edilecektir.",
+    "Kampanyadan ayda en fazla 100 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.500 kişi ile sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarının harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişlerde kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal/iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kampanya kapsamında kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP Mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "mağaza"
+  },
+  {
+   "id": "pep:youtube-uyeliginin-psi-pepten",
+   "kurum": "Pep",
+   "baslik": "Youtube üyeliğinin %50’si PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/youtube-uyeliginin-psi-pepten/",
+   "servisler": [
+    "YouTube Premium"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 30.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihleri arasında geçerlidir.",
+    "Kampanya boyunca PeP Kart ile yapılan YouTube üyelik harcamalarının %50’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 30 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 2.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarının harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişlerde kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişinin iptal / iadesi durumunda hediye tutar geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kampanya kapsamında kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP Mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:spotify-uyeliginin-psi-pepten",
+   "kurum": "Pep",
+   "baslik": "Spotify üyeliğinin %50’si PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/spotify-uyeliginin-psi-pepten/",
+   "servisler": [
+    "Spotify"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 30.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart ile yapılan Spotify üyelik harcamalarının %50’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 30 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 2.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarının harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart ile yapılacak alışverişlerde kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişinin iptal / iadesi durumunda hediye tutar geri alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kampanya kapsamında kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP Mobil üzerinden ‘’KAMPANYAYA KATIL’’ butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:play-store-harcamalarina-nakit-iade-pepten",
+   "kurum": "Pep",
+   "baslik": "Play Store harcamalarına %10 nakit iade PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/play-store-harcamalarina-nakit-iade-pepten/",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "google_play"
+   ],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 100.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya süresince, PeP Kart’la yapılan Play Store harcamalarının %10’u iade edilecektir.",
+    "Kampanyadan ayda en fazla 100 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.500 kişi ile sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarının harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişlerde kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal/iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kampanya kapsamında kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP Mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "mağaza"
+  },
+  {
    "id": "on dijital:on-kredi-karti-chatgpt-kampanyasi",
    "kurum": "ON Dijital",
    "baslik": "ON Kredi Kartı ChatGPT Kampanyası",
@@ -7168,11 +7983,6 @@
   },
   {
    "kurum": "Axess",
-   "baslik": "Axess’e özel Pomellato’da 3 aya varan taksit!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Axess",
    "baslik": "Kampanyalar",
    "neden": "servis yok"
   },
@@ -7252,8 +8062,5 @@
    "neden": "servis yok"
   }
  ],
- "eski_veri": [
-  "Axess",
-  "Papara"
- ]
+ "eski_veri": []
 }
