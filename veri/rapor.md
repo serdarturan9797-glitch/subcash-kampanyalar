@@ -1,6 +1,6 @@
 # Abonelik kampanyaları (90 etkin)
 
-Toplama: 2026-12-03T02:16:21 · biten: 9 · elenen (abonelikle ilgisiz): 151
+Toplama: 2026-12-03T02:23:33 · ⚠️ okunamadı, önceki veri: Papara · biten: 9 · elenen (abonelikle ilgisiz): 151
 
 ### Bankkart · Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira
 - **Servisler:** YouTube Premium, Amazon Prime, Disney+, Netflix, Spotify, Exxen, GAİN
@@ -233,7 +233,7 @@ Toplama: 2026-12-03T02:16:21 · biten: 9 · elenen (abonelikle ilgisiz): 151
 
 ### ON Dijital · ON Kredi Kartı ChatGPT Kampanyası
 - **Servisler:** ChatGPT
-- **Ödül:** NAKIT %0 · toplam en çok 250 TL; en az 500 TL
+- **Ödül:** NAKIT %0 · toplam en çok 250 TL
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** App Store, Google Play — Ödeme App Store / Google Play üzerinden
 - **Şartlar:** önce katıl
@@ -917,6 +917,18 @@ Toplama: 2026-12-03T02:16:21 · biten: 9 · elenen (abonelikle ilgisiz): 151
 - TKPAY · Emaar Akvaryum'da %10 Nakit İade! (servis yok)
 - TKPAY · AVVA'da 500 TL Nakit İade! (servis yok)
 - TKPAY · Birebir İngilizce'de %30 Nakit İade! (servis yok)
+- Vodafone Pay · FreeZone'lulara Özel Yemeksepeti'nde 200TL Nakit İade! (servis yok)
+- Vodafone Pay · %20 İndirim! (servis yok)
+- Vodafone Pay · 5 GB Hediye! (başlık ilgisiz)
+- Vodafone Pay · Red'lilere Özel Akaryakıt Harcamana 200TL Nakit İade! (başlık ilgisiz)
+- Vodafone Pay · FreeZone'lulara Özel Coffy'de 200TL Nakit İade! (servis yok)
+- Vodafone Pay · FreeZone'lulara Özel Online Alışverişte 200TL Nakit İade! (servis yok)
+- Vodafone Pay · Red'lilere Özel Kozmetik Harcamana 100TL Nakit İade! (başlık ilgisiz)
+- Vodafone Pay · Pazarama’da 150 TL İndirim! (servis yok)
+- Vodafone Pay · Red'lilere Özel Seçili Online Alışverişe 200TL Nakit İade! (servis yok)
+- Vodafone Pay · Vodafone Pay ile yapacağın Kolay Paket yüklemelerine %20 nakit iade! (servis yok)
+- Vodafone Pay · Vodafone Pay ile yapacağın Elektrik, Su ve Doğalgaz fatura ödemelerine %10 nakit iade! (servis yalnız anılmış)
+- Vodafone Pay · Vodafone Pay’de Telefonu Çevir Puanları Topla (servis yok)
 - Bonus · 2.000 TL - 1.000.000 TL arası dıjıtal.gıb.gov.tr'den yapılan Gelir Vergisi ödemelerinize 3 taksit! (başlık ilgisiz)
 - Bonus · 1.000.000 TL - 5.000.000 TL arası dıjıtal.gıb.gov.tr'den yapılan Gelir Vergisi ödemelerinize ücretsiz 2 taksit! (başlık ilgisiz)
 - Bonus · Bonus Parkorman'da %10 bonus! (servis yok)
@@ -944,15 +956,3 @@ Toplama: 2026-12-03T02:16:21 · biten: 9 · elenen (abonelikle ilgisiz): 151
 - N Kolay · N Kolay kartınla ara tatile özel eğlence harcamana %10 iade! (servis yok)
 - N Kolay · N Kolay kartınla ara tatile özel eğlence harcamana %10 hediye! (servis yok)
 - N Kolay · N Kolay sanal kart ile ara tatile özel eğlence harcamana %10 hediye! (servis yok)
-- Vodafone Pay · FreeZone'lulara Özel Yemeksepeti'nde 200TL Nakit İade! (servis yok)
-- Vodafone Pay · %20 İndirim! (servis yok)
-- Vodafone Pay · 5 GB Hediye! (başlık ilgisiz)
-- Vodafone Pay · Red'lilere Özel Akaryakıt Harcamana 200TL Nakit İade! (başlık ilgisiz)
-- Vodafone Pay · FreeZone'lulara Özel Coffy'de 200TL Nakit İade! (servis yok)
-- Vodafone Pay · FreeZone'lulara Özel Online Alışverişte 200TL Nakit İade! (servis yok)
-- Vodafone Pay · Red'lilere Özel Kozmetik Harcamana 100TL Nakit İade! (başlık ilgisiz)
-- Vodafone Pay · Pazarama’da 150 TL İndirim! (servis yok)
-- Vodafone Pay · Red'lilere Özel Seçili Online Alışverişe 200TL Nakit İade! (servis yok)
-- Vodafone Pay · Vodafone Pay ile yapacağın Kolay Paket yüklemelerine %20 nakit iade! (servis yok)
-- Vodafone Pay · Vodafone Pay ile yapacağın Elektrik, Su ve Doğalgaz fatura ödemelerine %10 nakit iade! (servis yalnız anılmış)
-- Vodafone Pay · Vodafone Pay’de Telefonu Çevir Puanları Topla (servis yok)
