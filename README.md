@@ -55,4 +55,6 @@ Liste sayfası tıklamayla açılıyorsa `adresler()`, ayrıntı JavaScript ile 
 - Uygulamanın indireceği adres: `https://raw.githubusercontent.com/serdarturan9797-glitch/subcash-kampanyalar/main/veri/kampanyalar.json`
 - Bir kurum okunamazsa (site değişti ya da erişimi engelledi) o kurumun **son başarılı verisi korunur** ve `kampanyalar.json` → `eski_veri` listesinde adı yazar.
   Güvenlik kontrolü / bot engeli sayfaları kampanya sayılmaz ve **aşılmaya çalışılmaz**.
-- **Papara** GitHub sunucularını engelliyor (403). Papara'yı bu bilgisayardan güncellemek için: `.\yerelde_guncelle.ps1`
+  Yalnız bazı sayfalar okunamazsa o sayfaların önceki kaydı korunur.
+- **Papara, Pep, Axess** GitHub sunucularını engelliyor (403 / bot kontrolü / bağlantı kesme).
+  Bunları bu bilgisayardan güncellemek için: `.\yerelde_guncelle.ps1`
