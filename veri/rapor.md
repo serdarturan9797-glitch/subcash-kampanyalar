@@ -1,6 +1,6 @@
 # Abonelik kampanyaları (47 etkin)
 
-Toplama: 2026-12-02T17:45:36 · biten: 1 · elenen (abonelikle ilgisiz): 112
+Toplama: 2026-12-02T21:22:08 · biten: 1 · elenen (abonelikle ilgisiz): 112
 
 ### Papara · App Store
 - **Servisler:** — · mağaza: App Store
