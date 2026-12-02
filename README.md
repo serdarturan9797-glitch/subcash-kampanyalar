@@ -4,6 +4,14 @@ Bankaların ve cüzdanların **kendi** kampanya sayfalarını okur, yalnız **ab
 (dijital platform, müzik, yapay zekâ, oyun üyeliği, App Store / Google Play) ve koşullarını alanlara ayırır.
 Başka bir derleme sitesine bağlı değildir; yapay zekâ kullanmaz, emin olamadığı alanı "kontrol" diye işaretler.
 
+## Kaynaklar
+
+- **Cüzdan / ödeme:** Papara, Paycell, Tami, Uption, TKPAY, Pep, iyzico, Pokus
+- **Banka / kart programı:** Bonus (Garanti BBVA), Maximum (İş Bankası), World (Yapı Kredi), Axess (Akbank), VakıfBank,
+  Bankkart (Ziraat), Enpara, QNB, ON Dijital (Burgan), Hayat Finans, TEB (+ CEPTETEB), N Kolay
+- Bankaların yüzlerce kampanyası var; listede adresinde/yazısında abonelik izi olanlar açılır (`aday()` ön süzgeci).
+- Eklenmeyen: **Vodafone Pay** (bilgisayardaki güvenlik yazılımı siteyi "kimlik avı" diye engelliyor).
+
 ## Çalıştırma
 
 ```

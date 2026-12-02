@@ -18,7 +18,9 @@ def main():
     # bir kaynaktan hiç kampanya gelmediyse site değişmiş ya da erişimi engellemiş olabilir:
     # uyar ve o kurumun son başarılı verisini koru (kampanyaları bir anda silinmesin)
     for kurum, k in veri["kaynaklar"].items():
-        if not k["kampanyalar"]:
+        # listede kampanya var ama hiçbiri abonelikle ilgili değilse sorun yok (ör. Pokus'ta yalnız alışveriş)
+        bos_ama_saglam = k.get("listede") and not k["hatalar"]
+        if not k["kampanyalar"] and not bos_ama_saglam:
             print(f"UYARI: {kurum} kaynağından hiç kampanya okunamadı (site değişmiş olabilir). Hatalar: {k['hatalar'][:2]}")
             onceki = eski["kaynaklar"].get(kurum)
             if onceki and onceki["kampanyalar"]:

@@ -25,9 +25,12 @@ def topla(yalniz: set[str] | None = None) -> dict:
             try:
                 adresler = k.adresler(tarayici)
                 kayit["adresler"] = len(adresler)
+                kayit["listede"] = getattr(k, "listede", None)  # bankalarda: ön süzgeçten önceki kampanya sayısı
                 for u in adresler:
                     try:
                         d = k.oku(u, tarayici)
+                        if d is None:  # sayfa artık kampanya göstermiyor
+                            continue
                         if any(e in d["metin"][:600] or e in d["baslik"] for e in ENGEL):
                             raise RuntimeError("site güvenlik kontrolü gösterdi (bot engeli)")
                         kayit["kampanyalar"].append(d)
@@ -36,7 +39,13 @@ def topla(yalniz: set[str] | None = None) -> dict:
             except Exception:
                 kayit["hatalar"].append(traceback.format_exc(limit=2))
             print(f"{k.kurum}: {kayit['adresler']} adres, {len(kayit['kampanyalar'])} okundu, {len(kayit['hatalar'])} hata", flush=True)
-            sonuc["kaynaklar"][k.kurum] = kayit
+            onceki = sonuc["kaynaklar"].get(k.kurum)  # aynı kurumun birden çok sitesi olabilir (TEB, CEPTETEB)
+            if onceki:
+                for alan in ("adresler", "kampanyalar", "hatalar"):
+                    onceki[alan] += kayit[alan]
+                onceki["listede"] = (onceki.get("listede") or 0) + (kayit.get("listede") or 0)
+            else:
+                sonuc["kaynaklar"][k.kurum] = kayit
     finally:
         tarayici.kapat()
     return sonuc

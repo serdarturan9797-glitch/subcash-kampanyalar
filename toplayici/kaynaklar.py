@@ -3,15 +3,21 @@ Yeni kurum eklemek: aynı kalıpta bir sınıf yazıp KAYNAKLAR listesine koymak
 import html as _html
 import re
 
-from .ortak import Tarayici, arasi, getir, linkler, metne
+from .ayirici import MAGAZALAR, TAKMA, _latin, kucuk
+from .ortak import Tarayici, arasi, baglantilar, getir, linkler, metne
 
 
-def _baslik(html: str) -> str:
-    m = re.search(r"<h1\b[^>]*>(.*?)</h1>", html, re.S | re.I) or re.search(r"<title>(.*?)</title>", html, re.S | re.I)
-    t = re.sub(r"<[^>]+>", " ", m.group(1)) if m else ""
-    t = _html.unescape(t)
-    t = re.split(r"\s+[|–-]\s+(?:Paycell|Tami|TKPAY|UPTION|Papara)\b", t)[0]
-    return re.sub(r"\s+", " ", t).strip()
+def _baslik(html: str, sekmeden: bool = False) -> str:
+    t = ""
+    sira = [r"<h1\b[^>]*>(.*?)</h1>", r"<title>(.*?)</title>"]
+    for d in (sira[::-1] if sekmeden else sira):  # h1 boşsa sekme adı
+        m = re.search(d, html, re.S | re.I)
+        t = re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", m.group(1)))).strip() if m else ""
+        if t:
+            break
+    t = t.split(" | ")[0]  # "Kampanya | Kategori | Banka"
+    t = re.split(r"\s+[–-]\s+(?:Paycell|Tami|TKPAY|UPTION|Papara)\b", t)[0]
+    return t.strip()
 
 
 class Kaynak:
@@ -144,4 +150,295 @@ class Tkpay(Kaynak):
             sayfa.close()
 
 
-KAYNAKLAR = [Papara(), Paycell(), Tami(), Uption(), Tkpay()]
+# ---------------------------------------------------------------- bankalar
+# Bankaların yüzlerce kampanyası var (çoğu market, giyim, taksit). Hepsini açmamak için ön süzgeç:
+# listede bağlantının adresinde ya da yazısında abonelik izi olanlar açılır; asıl karar yine ayırıcıda.
+ON_SOZ = sorted({_latin(a) for al in TAKMA.values() for a in al} | {m for ml in MAGAZALAR.values() for m in ml}
+                | {"dijital", "platform", "abonelik", "uyelik", "üyelik", "muzik", "müzik", "oyun", "film", "dizi",
+                   "yapay zeka", "yapay zekâ", "video", "eglence", "eğlence", "icerik", "içerik", "yayin", "yayın"})
+
+
+# kısa sözcükler (tod, psn, oyun…) başka sözcüklerin içinde geçmesin ("oyuncak") diye iki yandan,
+# uzunlar yalnız baştan sınırlı (Türkçe ek alabilir: "netflixte", "spotify'da")
+_HARF = "a-z0-9çğıöşü"
+_ON_DESEN = [re.compile(rf"(?<![{_HARF}]){re.escape(x)}" + (rf"(?![{_HARF}])" if len(x) <= 4 else "")) for x in ON_SOZ]
+
+
+def aday(metin: str) -> bool:
+    t = _latin(kucuk(re.sub(r"[-_/.]", " ", metin)))
+    return any(d.search(t) for d in _ON_DESEN) or bool(re.search(r"(?<![a-z])max\s+(?:üyeli|uyeli|aboneli)", t))
+
+
+class Banka(Kaynak):
+    liste_adresleri: list[str] = []   # birden çok liste sayfası (boşsa liste_adresi)
+    kategori_deseni = ""              # ilk liste sayfasındaki kategori / sayfa bağlantıları da gezilir
+    liste_tarayiciyla = False         # liste JavaScript ile doluyorsa
+    daha_fazla = ""                   # "Daha Fazla Göster" düğmesinin yazısı (düzenli ifade)
+    on_suzgec = True
+    haric = ""                        # desene uyan ama kampanya olmayan (kategori) sayfalar
+    baslik_sekmeden = False           # h1 kampanya adı değil de kategori adıysa sekme adından al
+    liste_basligi = ""                # biten kampanya liste sayfasına yönleniyorsa o sayfanın başlığı: atlanır
+
+    def liste_html(self, url: str, tarayici: Tarayici) -> str:
+        if not self.liste_tarayiciyla:
+            return getir(url)
+        s = tarayici.sayfa()
+        try:
+            s.goto(url, wait_until="domcontentloaded", timeout=60000)
+            s.wait_for_timeout(4000)
+            bos = 0
+            for _ in range(80 if self.daha_fazla else 0):
+                d = s.get_by_text(re.compile(self.daha_fazla))
+                gorunen = [i for i in range(min(d.count(), 6)) if d.nth(i).is_visible()]
+                if not gorunen:
+                    # düğme yükleme sırasında bir süre gizlenebiliyor: iki kez daha bekle
+                    bos += 1
+                    if bos > 2:
+                        break
+                    s.wait_for_timeout(2500)
+                    continue
+                bos = 0
+                # çerez bandına tıklamamak için düğmenin kendisine doğrudan tıklanır
+                d.nth(gorunen[0]).evaluate("e => e.click()")
+                s.wait_for_timeout(1800)
+            return s.content()
+        finally:
+            s.close()
+
+    def adresler(self, tarayici: Tarayici) -> list[str]:
+        listeler = list(self.liste_adresleri or [self.liste_adresi])
+        hepsi: dict[str, str] = {}
+        i = 0
+        while i < len(listeler):
+            h = self.liste_html(listeler[i], tarayici)
+            if self.kategori_deseni and i == 0:
+                listeler += [u for u in linkler(h, self.kategori_deseni, self.kok) if u not in listeler]
+            for u, t in baglantilar(h, self.desen, self.kok).items():
+                hepsi[u] = (hepsi.get(u, "") + " " + t).strip()
+            i += 1
+        if self.haric:
+            hepsi = {u: t for u, t in hepsi.items() if not re.search(self.haric, u)}
+        secilen = [u for u, t in hepsi.items() if not self.on_suzgec or aday(u.rstrip("/").rsplit("/", 1)[-1] + " " + t)]
+        self.listede = len(hepsi)
+        print(f"  {self.kurum}: listede {len(hepsi)} kampanya, ön süzgeçten {len(secilen)} geçti", flush=True)
+        return secilen
+
+    def oku(self, url: str, tarayici: Tarayici) -> dict:
+        h = self.html(url, tarayici)
+        b = _baslik(h, self.baslik_sekmeden)
+        if self.liste_basligi and re.fullmatch(self.liste_basligi, b):
+            return None  # kampanya kalkmış, site liste sayfasını gösteriyor
+        m = metne(h)
+        metin = ""
+        if self.bas:
+            metin = arasi(m, self.bas, self.son)
+        elif b:
+            # Başlık sayfada birkaç kez geçer (sekme adı, menü, asıl içerik, "benzer kampanyalar").
+            # Asıl içerik: ardından bir bitiş işareti gelen en son geçiş.
+            anahtar = b[:30]
+            i = m.rfind(anahtar)
+            while i >= 0 and not metin:
+                j = min([k for k in (m.find(x, i + len(anahtar)) for x in self.son) if k >= 0], default=-1)
+                if j - i > 150:
+                    metin = m[i:j].strip()
+                i = m.rfind(anahtar, 0, i)
+        if not metin:
+            metin = arasi(m, None, self.son)
+        if b and not metin.startswith(b[:30]):
+            metin = (b + "\n" + metin).strip()
+        return {"kurum": self.kurum, "url": url, "baslik": b, "metin": metin}
+
+
+class Bonus(Banka):
+    son = ['İLGİNİZİ ÇEKEBİLECEK DİĞER KAMPANYALAR', 'YENİLENEN BONUSFLAŞ']
+    kurum = "Bonus"
+    kok = "https://www.bonus.com.tr"
+    liste_adresi = "https://www.bonus.com.tr/kampanyalar"
+    desen = r"/kampanyalar/[a-z0-9-]+"
+
+
+class Maximum(Banka):
+    son = ['Maximum Özellikler\n']
+    kurum = "Maximum"
+    kok = "https://www.maximum.com.tr"
+    liste_adresi = "https://www.maximum.com.tr/kampanyalar"
+    haric = r"kampanyalari$"  # "Spor Kampanyaları" gibi kategori sayfaları
+    baslik_sekmeden = True     # h1 çoğu zaman kategori adı
+    liste_basligi = r".*Kampanyaları"  # "Bireysel Kart Kampanyaları": kalkmış kampanyanın yönlendiği liste
+    desen = r"(?:https://www\.maximum\.com\.tr)?/kampanyalar/[a-z0-9-]+"
+
+
+class World(Banka):
+    son = ['Öne Çıkan Kampanyalar', '\nTüm Kampanyalar\n', 'WORLD DÜNYASI']
+    kurum = "World"
+    kok = "https://www.worldcard.com.tr"
+    liste_adresi = "https://www.worldcard.com.tr/kampanyalar"
+    desen = r"(?:https://www\.worldcard\.com\.tr)?/kampanyalar/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    daha_fazla = r"^\s*Daha Fazla Göster\s*$"
+
+
+class Axess(Banka):
+    son = ['Limit artırım talebinizi', 'Detaylı Bilgi İçin Tıklayın']
+    kurum = "Axess"
+    kok = "https://www.axess.com.tr"
+    liste_adresi = "https://www.axess.com.tr/axess/kampanyalar"
+    desen = r"/axess/kampanyalar/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    daha_fazla = r"^\s*Daha Fazlasını Göster\s*$"
+
+
+class Qnb(Banka):
+    son = ['Önceki Kampanya\n', 'Tüm Kampanyalar\nSonraki', 'Ürün ve Hizmet Ücretleri']
+    kurum = "QNB"
+    kok = "https://www.qnbcard.com.tr"
+    liste_adresi = "https://www.qnbcard.com.tr/kampanyalar"
+    desen = r"/kampanyalar/[a-z0-9-]+-\d+"
+    liste_tarayiciyla = True
+    daha_fazla = r"^\s*Daha Fazla Göster\s*$"
+
+
+class VakifBank(Banka):
+    son = ['İlginizi Çekebilecek Kampanyalar', 'VakıfBank Web Siteleri']
+    kurum = "VakıfBank"
+    kok = "https://www.vakifkart.com.tr"
+    liste_adresi = "https://www.vakifkart.com.tr/kampanyalar"
+    kategori_deseni = r"/kampanyalar/sayfa/\d+"
+    desen = r"/kampanyalar/[a-z0-9-]+-\d+"
+
+
+class Enpara(Banka):
+    son = ['Hakkımızda Enparalılar', 'Kişisel Verilerin Korunması Güvenlik']
+    kurum = "Enpara"
+    kok = "https://www.enpara.com"
+    liste_adresi = "https://www.enpara.com/kampanyalar"
+    desen = r"/?kampanyalar/[a-z0-9-]+"
+
+
+class KuveytTurk(Banka):
+    kurum = "Kuveyt Türk"
+    kok = "https://www.kuveytturk.com.tr"
+    liste_adresi = "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari"
+    desen = r"/kampanyalar/kendim-icin/kart-kampanyalari/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    daha_fazla = r"^\s*Daha Fazla Yükle\s*$"
+
+
+class Fibabanka(Banka):
+    kurum = "Fibabanka"
+    kok = "https://www.fibabanka.com.tr"
+    liste_adresi = "https://www.fibabanka.com.tr/kampanyalar"
+    desen = r"/kampanyalar/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    daha_fazla = r"^\s*Daha Fazla Göster\s*$"
+
+
+class Bankkart(Banka):
+    son = ['Bankkart Mobil uygulaması iOS', 'Bankkart ile ilgili merak ettiğiniz']
+    kurum = "Bankkart"
+    kok = "https://www.bankkart.com.tr"
+    liste_adresi = "https://www.bankkart.com.tr/kampanyalar"
+    kategori_deseni = r"/kampanyalar/[a-z0-9-]+"
+    desen = r"/kampanyalar/[a-z0-9-]+/[a-z0-9-]+"
+
+
+class Paraf(Banka):
+    kurum = "Paraf"
+    kok = "https://www.paraf.com.tr"
+    liste_adresi = "https://www.paraf.com.tr/tr/kampanyalar.html"
+    kategori_deseni = r"https://www\.paraf\.com\.tr/tr/kampanyalar/[a-z0-9-]+\.html"
+    desen = r"(?:https://www\.paraf\.com\.tr)?/tr/kampanyalar/[a-z0-9-]+/[a-z0-9-]+\.html"
+
+
+class Pep(Banka):
+    son = ['\nPaylaş\n', 'Diğer Aktif Kampanyalar']
+    kurum = "Pep"
+    kok = "https://www.peple.com.tr"
+    liste_adresi = "https://www.peple.com.tr/kampanyalar/"
+    kategori_deseni = r"https://www\.peple\.com\.tr/kampanya-kategorisi/[a-z0-9-]+/"
+    desen = r"https://www\.peple\.com\.tr/kampanya/[a-z0-9-]+/?"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+
+class OnDijital(Banka):
+    son = ['\nDetaylı Bilgi\n', 'ON İletişim Merkezi']
+    kurum = "ON Dijital"
+    kok = "https://on.com.tr"
+    liste_adresi = "https://on.com.tr/kampanyalar"
+    desen = r"/kampanyalar/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+
+class Iyzico(Banka):
+    son = ['Benzer Kampanyalar', 'Diğer Kampanyalar']
+    kurum = "iyzico"
+    kok = "https://www.iyzico.com"
+    liste_adresi = "https://www.iyzico.com/kendim-icin-kampanyalar"
+    desen = r"/?kendim-icin-kampanyalar/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+
+class Pokus(Banka):
+    son = ['Diğer Kampanyalar', 'Hakkımızda\n']
+    kurum = "Pokus"
+    kok = "https://pokus.com.tr"
+    liste_adresi = "https://pokus.com.tr/tum-kampanyalar"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+    def adresler(self, tarayici: Tarayici) -> list[str]:
+        # kartlar kök dizine göre göreli bağlantı (href="kampanya-adi"); yazısı kartın içinde
+        h = self.liste_html(self.liste_adresi, tarayici)
+        hepsi = {self.kok + "/" + u: re.sub(r"<[^>]+>", " ", t) for u, t in
+                 re.findall(r'<a href="([a-z0-9-]+)" class="comp-micro-layout-20[^"]*">(.*?)</a>', h, re.S)}
+        secilen = [u for u, t in hepsi.items() if aday(u.rsplit("/", 1)[-1] + " " + _html.unescape(t))]
+        print(f"  {self.kurum}: listede {len(hepsi)} kampanya, ön süzgeçten {len(secilen)} geçti", flush=True)
+        return secilen
+
+
+class HayatFinans(Banka):
+    son = ['Biz Kart ile Banka Sizsiniz', 'Size Nasıl Yardımcı Olabiliriz']
+    kurum = "Hayat Finans"
+    kok = "https://hayatfinans.com.tr"
+    liste_adresi = "https://hayatfinans.com.tr/kampanyalar"
+    desen = r"(?:https://(?:www\.)?hayatfinans\.com\.tr)?/kampanyalar/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+
+class CepteTeb(Banka):
+    son = ['Diğer Kampanyalar', 'Benzer Kampanyalar']
+    kurum = "TEB"
+    kok = "https://www.cepteteb.com.tr"
+    liste_adresi = "https://www.cepteteb.com.tr/kampanyalar"
+    desen = r"/kampanyalar/cepteteb-kampanyalari/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+
+class Teb(Banka):
+    son = ['Diğer Kampanyalar', 'Benzer Kampanyalar']
+    kurum = "TEB"
+    kok = "https://www.teb.com.tr"
+    liste_adresi = "https://www.teb.com.tr/sizin-icin/kampanyalar/"
+    desen = r"/sizin-icin/[a-z0-9-]+-kampanyasi/?"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+
+class Nkolay(Banka):
+    kurum = "N Kolay"
+    son = ["© 20"]
+    kok = "https://www.nkolay.com"
+    liste_adresi = "https://www.nkolay.com/kampanyalar"
+    desen = r"(?:https://www\.nkolay\.com)?/kampanyalar/[a-z0-9-]+"
+
+
+# sahibinin istediği kurumlar (Vodafone Pay: bilgisayardaki güvenlik yazılımı siteyi "kimlik avı" diye engelliyor, eklenmedi).
+# Kuveyt Türk, Fibabanka, Paraf sınıfları duruyor ama listede değil.
+BANKALAR = [Bonus(), Maximum(), World(), Axess(), Qnb(), VakifBank(), Enpara(), Bankkart(),
+            Pep(), OnDijital(), Iyzico(), Pokus(), HayatFinans(), CepteTeb(), Teb(), Nkolay()]
+KAYNAKLAR = [Papara(), Paycell(), Tami(), Uption(), Tkpay()] + BANKALAR

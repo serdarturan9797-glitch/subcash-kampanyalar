@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-02T21:33:43",
+ "uretim": "2026-12-02T23:04:29",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -3703,10 +3703,3672 @@
    "kontrol": [],
    "bitti": false,
    "ilgi": "genel"
+  },
+  {
+   "id": "bonus:bonus-genc-steam-kampanyalari",
+   "kurum": "Bonus",
+   "baslik": "Bonus Genç'le, oyun harcamalarından toplam 500 TL bonus kazan!",
+   "kaynak": "https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanyalari",
+   "servisler": [
+    "Steam"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Bonus",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 500.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 300.0,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Bonus Genç'le, oyun harcamalarından toplam 500 TL bonus kazan!",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Sektör: Dijital Platformlar / Marka: Bonus Genç Steam",
+    "KATILMAK İÇİN",
+    "Kampanyaya katılmak için BonusFlaş'tan HEMEN KATIL'ın tıklanması gerekmektedir. Kampanyaya bir kere katılmak yeterlidir.",
+    "Steam, iTunes ve GeForce NOW Game+'dan yapacağın 300 TL ve üzeri her harcamana 100 TL, toplam 500 TL bonus verilecektir.",
+    "DİĞER BİLGİLER:",
+    "Kampanyaya Dahil Kartlar:",
+    "Kampanyaya Bonus Genç kart ve Bonus Genç Paracard dahildir.",
+    "Diğer Bilgiler:",
+    "Kampanya müşteri bazındadır, bir müşteri en fazla 500 TL bonus kazanabilir.",
+    "Kullanılmayan bonuslar 4 Şubat 2027 tarihinde geri alınacaktır.",
+    "Kampanyaya yurt içi işlemler dahildir.",
+    "Kampanyaya bonus kullanımları dahil değildir.",
+    "Taksitli harcamalar kampanyaya dahil değildir.",
+    "Kampanya kapsamındaki ödül kazanımlarınızda iade ve iptal işlemleri dikkate alınacaktır.",
+    "Farklı ürün kategorilerinde satış yapan sanal mağazalardan yapılacak işlemler kampanyaya dahil değildir.",
+    "Aynı gün aynı iş yerinden yapılan harcamaların sadece ilki kampanyaya dahil edilecektir.",
+    "Finans kuruluşları ve ödeme hizmet sağlayıcıları üzerinden gerçekleşen harcama işlemleri ile dijital cüzdana yapılan yüklemeler ve dijital cüzdan kullanılarak yapılan harcamalar kampanyaya dahil değildir.",
+    "Garanti BBVA kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.",
+    "KAMPANYA BAŞLANGIÇ VE BİTİŞ",
+    "1 - 31 Aralık 2026",
+    "BONUS GEÇERLİLİK TARİHİ",
+    "3 Ocak - 3 Şubat 2027"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "bonus:bonus-theatre-clix-kampanyasi",
+   "kurum": "Bonus",
+   "baslik": "18 yaşından küçük çocuğunu ilk kez Ailem alanına ekleyenlere özel, Theatre Clıx platformunda 1 aylık abonelik hediye!",
+   "kaynak": "https://www.bonus.com.tr/kampanyalar/bonus-theatre-clix-kampanyasi",
+   "servisler": [
+    "Theatre Clix"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-08-26",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": true,
+    "not": "Yalnız servisin web sitesinden ödemeler sayılır"
+   },
+   "uygunluk": {
+    "yeni_musteri": true,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "İndirim kodu 1 aylık abonelik ücreti ile sınırlıdır.",
+    "Dijital platform abonelik ödemesinin Bankamız kartlarından biri ile yapılması gerekmektedir.",
+    "Kişiye özel üretilen indirim kodları, kod alınan tarihten en geç 1 ay sonrasına kadar kullanılabilir. Bu tarihe kadar kullanılmayan kodlar geçerliliğini yitirecektir.",
+    "İndirim kodları para ile satılamaz veya paraya çevrilemez.",
+    "Kampanya, Theatre Clix web sitesi üzerinden yapılan ödemelerde geçerlidir. Bu kapsamda kampanya ve kodlar, sonradan ödemeli olarak satın alınan işlemlerde geçerli olmayacaktır.",
+    "Kampanya Theatre Clix platformuna gerçekleştirilecek 1 aylık abonelik için kullanılabilecektir. Bir kez kullanılan kampanya kodu tekrar kullanılamayacaktır.",
+    "Kampanya dönemi içinde 1 kişi en fazla 1 indirim kodu kazanabilir. Kodlar tek kullanımlıktır, bölünemez",
+    "Satın alma aşamasında kampanya kodunun kullanılmaması durumunda, kampanyaya sonradan katılım sağlanamayacağını hatırlatmak isteriz.",
+    "İndirim kodu kullanılarak yapılan ödeme iptal edilmemelidir veya işlemler üzerinde değişiklik yapılmamalıdır. İndirim kodu kullanılarak gerçekleştirilen ödemenin iptal edilmesi veya değiştirilmesi halinde, kod geçersiz hale gelir, indirim tutarı iade edilmez, kampanya herhangi bir kazanılmış hak sağlamaz.",
+    "Bu kampanyadan 18 yaşından küçükler yararlanamaz. Kazanılan indirim asıl kart sahibinin ilgili kartına yapılacaktır.",
+    "Ailem alanına, Garanti BBVA Mobil ana sayfada \" Durumum \" alanından ulaşabilirsiniz.",
+    "Finans kuruluşları ve ödeme hizmet sağlayıcıları üzerinden gerçekleşen harcama işlemleri ile dijital cüzdana yapılan yüklemeler ve dijital cüzdan kullanılarak yapılan harcamalar kampanyaya dahil değildir.",
+    "Garanti BBVA ve Kumbaravan Biletleme Organizasyon Prodüksiyon Şivan Adalı ( TheatreClix.com ) kampanya süresini ve kapsamını müştereken değiştirme hakkını saklı tutar. Kampanya koşullarında değişiklik olması halinde, değişiklik öncesinde ödemesini tamamlamamış olan kullanıcılar bakımından herhangi bir hak doğmaz. Bu durumda, kullanıcılar kazanılmış hak iddiasında bulunamazlar.",
+    "KAMPANYA BAŞLANGIÇ VE BİTİŞ",
+    "26 Ağustos - 31 Aralık 2026"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "maximum:maximumdan-s-sport-plusta-ayricalik-firsati",
+   "kurum": "Maximum",
+   "baslik": "S Sport Plus yıllık üyelikte fırsatlar!",
+   "kaynak": "https://www.maximum.com.tr/kampanyalar/maximumdan-s-sport-plusta-ayricalik-firsati",
+   "servisler": [
+    "S Sport+"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Mil",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-09-28",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store",
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme App Store / Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": "SON 29 GÜN",
+    "kart_notu": "Maximum Genç Kart",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "BİREYSEL",
+    "TİCARİ",
+    "Maximum Kart'a Başvurun",
+    "Maximum Dünyası",
+    "Geri",
+    "Maximum Dünyası",
+    "Maximum Kartlar",
+    "Maximum Kart",
+    "Maximum Gold Kart",
+    "Maximum Genç Kart",
+    "Maximum Platinum Kart",
+    "Maximum Aidatsız Kart",
+    "Maximum Sanal Kart",
+    "Maximum Pati Kart",
+    "MaxSticker Kart",
+    "Maximum Kredi Kartı",
+    "Temassız Özellikli Kredi Kartı",
+    "Hemen Başvur",
+    "Logolu Maximum Kartlar",
+    "Maximum TEMA Kart",
+    "Maximum Göztepe Kart",
+    "Maximum Samsunspor Kart",
+    "Büyük Kulüp Platinum Kart",
+    "Trabzonspor Maximum Kart",
+    "Mersin Üniversitesini Geliştirme Vakfı (MÜGEV) Maximum Kart",
+    "Maximum Fenerbahçe Kart",
+    "Ön Ödemeli Kartlar",
+    "Maximum Gaming Kart",
+    "MaxiPara Kart",
+    "Dijital Bankamatik Kartı",
+    "1907 Fenerbahçe Maximum Gaming Kart",
+    "Doğasever Maxipara Kart",
+    "Bankamatik Kartları",
+    "Alışveriş keyfini ve hayatı maksimumda yaşamak isteyenlerin kartı!",
+    "Maximum Kart ile Türkiye çapında sayısı 440.000’i aşan Maximum üye işyerinde alışverişlerinizden MaxiPuan kazanıp, biriktirdiğiniz MaxiPuanları Maximum üye işyerlerinde kullanabilirsiniz.",
+    "Hemen Başvur",
+    "Maximum Özellikleri",
+    "Geri",
+    "Maximum Özellikleri"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "maximum:12-aya-varan-amazon-prime-uyeligi",
+   "kurum": "Maximum",
+   "baslik": "​İş Bankası kart sahiplerine 12 aya varan Amazon Prime üyeliği!",
+   "kaynak": "https://www.maximum.com.tr/kampanyalar/12-aya-varan-amazon-prime-uyeligi",
+   "servisler": [
+    "Amazon Prime"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Mil",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": "SON 149 GÜN",
+    "kart_notu": "Maximum Genç Kart",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "İş Bankası kart sahiplerine 12 aya varan Amazon Prime üyeliği!",
+    "BİREYSEL",
+    "TİCARİ",
+    "Maximum Kart'a Başvurun",
+    "Maximum Dünyası",
+    "Geri",
+    "Maximum Dünyası",
+    "Maximum Kartlar",
+    "Maximum Kart",
+    "Maximum Gold Kart",
+    "Maximum Genç Kart",
+    "Maximum Platinum Kart",
+    "Maximum Aidatsız Kart",
+    "Maximum Sanal Kart",
+    "Maximum Pati Kart",
+    "MaxSticker Kart",
+    "Maximum Kredi Kartı",
+    "Temassız Özellikli Kredi Kartı",
+    "Hemen Başvur",
+    "Logolu Maximum Kartlar",
+    "Maximum TEMA Kart",
+    "Maximum Göztepe Kart",
+    "Maximum Samsunspor Kart",
+    "Büyük Kulüp Platinum Kart",
+    "Trabzonspor Maximum Kart",
+    "Mersin Üniversitesini Geliştirme Vakfı (MÜGEV) Maximum Kart",
+    "Maximum Fenerbahçe Kart",
+    "Ön Ödemeli Kartlar",
+    "Maximum Gaming Kart",
+    "MaxiPara Kart",
+    "Dijital Bankamatik Kartı",
+    "1907 Fenerbahçe Maximum Gaming Kart",
+    "Doğasever Maxipara Kart",
+    "Bankamatik Kartları",
+    "Alışveriş keyfini ve hayatı maksimumda yaşamak isteyenlerin kartı!",
+    "Maximum Kart ile Türkiye çapında sayısı 440.000’i aşan Maximum üye işyerinde alışverişlerinizden MaxiPuan kazanıp, biriktirdiğiniz MaxiPuanları Maximum üye işyerlerinde kullanabilirsiniz.",
+    "Hemen Başvur",
+    "Maximum Özellikleri",
+    "Geri"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "maximum:macfitlerde-maximum-kartiniza-yeni-ve-yillik-uyeliklerde-ilk-aya-ozel-indirim",
+   "kurum": "Maximum",
+   "baslik": "MACFit'lerde Maximum Kart'ınıza Yeni ve Yıllık Üyeliklerde İlk Aya Özel İndirim Ayrıcalığı!",
+   "kaynak": "https://www.maximum.com.tr/kampanyalar/macfitlerde-maximum-kartiniza-yeni-ve-yillik-uyeliklerde-ilk-aya-ozel-indirim",
+   "servisler": [],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Mil",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": true,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya dahil olan kartlar: İş Bankası Maximum, Maximiles ve Privia markalı tüm bireysel kredi kartları kampanyaya dahildir.",
+    "Kampanyaya dahil olmayan kart ve işlemler: Aidatsız Kartlar, Bankamatik Kartlar, MaxiPara Kartlar, Vadematik Kartlar, Ticari Bankamatik ve Kredi Kartları ile yapılan işlemler, Maximum Fırsat ve MaxiPuan kullanılarak yapılan alışverişler, ürün iptal ve iade işlemleri, Maximum POS cihazından yapılmayan işlemler kampanyaya dahil değildir. Üyelik yenilemeler kampanyaya dahil değildir.",
+    "Ek koşullar:",
+    "Kampanya, MACFit'lere ilk kez yeni üye olacak Maximum Kart sahibi müşterilerimizin yıllık üyelik ödemelerinin ilk ayında geçerlidir. İndirim tutarı ilk ay üyelik bedeline yansıtılmaktadır.",
+    "Kampanyaya hem peşin hem de aydan aya taahhütlü yıllık üyelikler dahildir.",
+    "İlk aya uygulanan %50 indirim anında ödeme tutarına yansıtılacağından, Bankamız tarafından kartınıza herhangi bir indirim yansıtılmayacaktır. Alışveriş slibiniz, faturanız ve kredi kartı hesap özetinizde indirimli tutar yer alacaktır.",
+    "Kampanya kapsamında üyeliğe uygulanacak indirim, yalnızca MACFit kulüplerinde gerçekleştirilen üyelik işlemlerinde geçerlidir.",
+    "Kampanya kart bazında değil müşteri bazındadır. Kampanyadan her müşterimiz yalnız bir kez faydalanabilecektir.",
+    "Ek kart sahibi ve ek kartın bağlı olduğu asıl kart sahibi müşteriler kampanyadan ayrı ayrı yararlanamayacaktır.",
+    "Kampanya diğer MaxiPuan ve/veya indirim kampanyalarıyla birleştirilemez.",
+    "Türkiye İş Bankası A.Ş. ve Mars Spor Kulübü ve Tesisleri İşletmeciliği A.Ş. kampanyayı durdurma veya kampanya koşullarında değişiklik yapma hakkına sahiptir."
+   ],
+   "kontrol": [
+    "üst sınır",
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "maximum:is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim",
+   "kurum": "Maximum",
+   "baslik": "İş Bankası Visa Logolu Kartlarınız ile Hepsiburada Premium Üyelerine Özel 50 TL İndirim Fırsatı!",
+   "kaynak": "https://www.maximum.com.tr/kampanyalar/is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim",
+   "servisler": [
+    "Hepsiburada"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Maxipuan",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 50.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 45000.0,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Maximum Genç Kart",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "BİREYSEL",
+    "TİCARİ",
+    "Maximum Kart'a Başvurun",
+    "Maximum Dünyası",
+    "Geri",
+    "Maximum Dünyası",
+    "Maximum Kartlar",
+    "Maximum Kart",
+    "Maximum Gold Kart",
+    "Maximum Genç Kart",
+    "Maximum Platinum Kart",
+    "Maximum Aidatsız Kart",
+    "Maximum Sanal Kart",
+    "Maximum Pati Kart",
+    "MaxSticker Kart",
+    "Maximum Kredi Kartı",
+    "Temassız Özellikli Kredi Kartı",
+    "Hemen Başvur",
+    "Logolu Maximum Kartlar",
+    "Maximum TEMA Kart",
+    "Maximum Göztepe Kart",
+    "Maximum Samsunspor Kart",
+    "Büyük Kulüp Platinum Kart",
+    "Trabzonspor Maximum Kart",
+    "Mersin Üniversitesini Geliştirme Vakfı (MÜGEV) Maximum Kart",
+    "Maximum Fenerbahçe Kart",
+    "Ön Ödemeli Kartlar",
+    "Maximum Gaming Kart",
+    "MaxiPara Kart",
+    "Dijital Bankamatik Kartı",
+    "1907 Fenerbahçe Maximum Gaming Kart",
+    "Doğasever Maxipara Kart",
+    "Bankamatik Kartları",
+    "Alışveriş keyfini ve hayatı maksimumda yaşamak isteyenlerin kartı!",
+    "Maximum Kart ile Türkiye çapında sayısı 440.000’i aşan Maximum üye işyerinde alışverişlerinizden MaxiPuan kazanıp, biriktirdiğiniz MaxiPuanları Maximum üye işyerlerinde kullanabilirsiniz.",
+    "Hemen Başvur",
+    "Maximum Özellikleri",
+    "Geri",
+    "Maximum Özellikleri"
+   ],
+   "kontrol": [
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "qnb:secili-yapay-zeka-platformlarinda-300-tlye-varan-parapuan-43765",
+   "kurum": "QNB",
+   "baslik": "Seçili Yapay Zekâ Platformlarında 300 TL’ye Varan ParaPuan!",
+   "kaynak": "https://www.qnbcard.com.tr/kampanyalar/secili-yapay-zeka-platformlarinda-300-tlye-varan-parapuan-43765",
+   "servisler": [
+    "Midjourney",
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Mil",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 300.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 750.0,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Ana Sayfa",
+    "Kampanyalar",
+    "QNB Bireysel Kredi Kartı'nızla 1-31 Aralık 2026 tarihleri arasında harcama yapmadan önce QNB Mobil/Kampanyalar menüsünden, bankamızda kayıtlı olan cep telefonunuzdan YZEKA yazıp 2273'e SMS göndererek veya 0850 222 09 00 numaralı Çağrı Merkezimizden kayıt olarak, seçili yapay zekâ platformlarından tek seferde yapacağınız 750 TL ve üzeri harcamalarınıza 150 TL, toplamda 300 TL değerinde ParaPuan kazanma fırsatı! Miles&Smiles Kart’lar kampanyaya dahil değildir. ParaPuan kullanılarak yapılan harcamalar dahil değildir. Aynı gün aynı iş yerinde yapılan işlemlerden yalnızca ilki kampanya kapsamında ödül kazanır. Kampanya kapsamında kazanılan ve kullanılmayan ParaPuan'lar 1 Şubat 2027 tarihinde kartınızdan geri alınacaktır.",
+    "Kampanya 1-31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanya ChatGPT, Gemini, Claude ve Midjourney platformlarından yapılan harcamalarda geçerlidir.",
+    "Kampanya kapsamında kazanılan ParaPuan'lar 31 Ocak 2027'ye kadar kullanılabilecektir.",
+    "Kampanyaya harcama yapmadan önce QNB Mobil/Kampanyalar menüsünden, bankamızda kayıtlı olan cep telefonunuzdan YZEKA yazıp 2273'e SMS göndererek veya 0850 222 09 00 numaralı Çağrı Merkezimizden kayıt olabilirsiniz. Gönderilecek her SMS, operatörlerin kendi kampanya katılım mesaj tarifeleri üzerinden ücretlendirilir.",
+    "Kampanyaya dahil olan müşterilerimiz taraflarına iletilecek kampanya katılım SMS’ini takiben yapacakları kampanya koşullarını sağlayan harcamalardan ParaPuan kazanmaya başlayacaktır.",
+    "Her müşteri kampanyaya bir kez katılabilir.",
+    "Kampanya süresi boyunca 750 TL ve üzeri yaptığınız her harcamada işlem başı 150 TL değerinde ParaPuan kazanırsınız. Kampanya bitimine kadar toplamda en fazla 300 TL değerinde ParaPuan kazanabilirsiniz.",
+    "Miles&Smiles ve Ticari kredi kartları kampanyaya dahil değildir.",
+    "Kazandığınız ParaPuanları QNB Mobil ve İnternet Bankacılığı kanallarında görüntüleyebilirsiniz.",
+    "Aynı gün aynı iş yerinde yapılan işlemlerden yalnızca ilki kampanya kapsamında ödül kazanır.",
+    "ParaPuan kullanılarak yapılan harcamalar dahil değildir.",
+    "Kampanya kapsamında ek kartlarla yapılan harcamalardan kazanılan ParaPuan'lar, ek karta yüklenecektir.",
+    "Her müşteri kampanyaya yalnızca bir kez katılabilir.",
+    "Kampanya diğer kampanyalar ile birleştirilemez.",
+    "Kazanılan ParaPuan'lar QNB POS'u olan fiziksel mağazalarda veya Trendyol, n11 gibi e-ticaret platformlarında kullanılabilir.",
+    "Kampanya kapsamında kazanılan ve kullanılmayan ParaPuan'lar 1 Şubat 2027 tarihinde kartınızdan geri alınacaktır.",
+    "Kampanya kapsamında satın alınan ürün veya hizmetlerle ilgili yaşanabilecek her türlü sorun, itiraz ve şikâyetler, ilgili iş yerlerinin şikâyet hatlarına iletilebilir.",
+    "Kampanyadan çıkış yapmak istenmesi durumunda QNB Mobil'den, IPTAL YZEKA yazıp 2273'e SMS göndererek ya da 0850 222 0 900 no'lu telefondan Telefon Bankacılığı'nı arayarak çıkış işleminizi gerçekleştirebilirsiniz.",
+    "QNB Bank A.Ş. kampanyayı durdurma, sonlandırma ve değiştirme hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "vakıfbank:dijital-platformlarda-200-tl-worldpuan-41292",
+   "kurum": "VakıfBank",
+   "baslik": "Dijital platformlarda 200 TL Worldpuan!",
+   "kaynak": "https://www.vakifkart.com.tr/kampanyalar/dijital-platformlarda-200-tl-worldpuan-41292",
+   "servisler": [
+    "Amazon Prime",
+    "YouTube Premium",
+    "beIN CONNECT",
+    "Apple TV+",
+    "Netflix",
+    "Spotify",
+    "Max",
+    "tabii",
+    "Exxen",
+    "Fizy",
+    "Gain"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Worldpuan",
+    "deger_tipi": "YUZDE",
+    "oran": 25.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 200.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanyaya Like Card, Kampüs kredi kartları ve bağlı sanal kart işlemleri, Ticari Kartlar, Bankomat Kartlar, iade ve puan kullanımı işlemleri dahil değildir.",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "VakıfBank bireysel kredi kartları ile 1-31 Aralık 2026 tarihleri arasında Netflix, HBO Max, Bein Connect, Exxen, Tabii, Youtube Premium, Amazon Prime Video, Gain, Spotify, Fizy ve Apple TV üzerinden yapacağınız abonelik ödemelerinizin %25’i değerinde, her işlemde en fazla 50 TL Worldpuan, toplam 200 TL'ye varan Worldpuan hediye edilecektir.",
+    "Kampanya müşteri bazında geçerli olup, bir müşteri kampanyadan en fazla 200 TL Worldpuan kazanabilir.",
+    "Bu kampanya için Kartınla Kazan-Katıldınız Kontrol Et ekranında geçerli işlem ve kazanılan indirim gösterimi yapılmayacaktır.",
+    "Kampanyaya sadece VakıfBank Mobil’de yer alan “Kartınla Kazan” üzerinden “Hemen Katıl’’ tuşunu tıklayarak katılım sağlayabilirsiniz.",
+    "Kampanyaya Like Card, Kampüs kredi kartları ve bağlı sanal kart işlemleri, Ticari Kartlar, Bankomat Kartlar, iade ve puan kullanımı işlemleri dahil değildir.",
+    "Kampanyaya peşin veya taksitlendirme yapılabilen harcamalar dahildir. Operatörler üzerinden faturalandırılan fizy üyeliklerinde yapılan harcamalar kampanyaya dahil değildir.",
+    "Kampanya kapsamında kazanılan Worldpuan'lar 14 Ocak 2027 tarihine kadar, bireysel ve kullanıma açık olan kredi kartınıza yüklenecek olup, bir gün sonra kullanılabilir olacaktır. Worldpuan’ların son kullanım tarihi 14 Şubat 2027 olacaktır. Kullanılmayan Worldpuan’lar 15 Şubat 2027 tarihinde geri alınacaktır.",
+    "İşlem iptal/iade durumunda yüklenen puanlar geri alınacak olup, avans puan kullanımı kaynaklı geri alım yapılamadığı durumda ilgili tutar kadar kartınıza borç yansıtılacaktır.",
+    "VakıfBank, kampanya kapsamında satın alınan ürün ve hizmetle ilgili herhangi bir sorumluluk taşımaz. Kampanya kapsamında aldığınız ürün ve hizmetlerle ilgili her türlü soru ve talebinizle ilgili şirketin müşteri hizmetlerine iletebilirsiniz.",
+    "Bu kampanya diğer kampanyalar ile birleştirilemez .",
+    "VakıfBank kötü niyetli katılım ve kullanımları eleme hakkına sahiptir. Kampanyanın kötüye kullanımının ve/veya suistimalinin tespit edilmesi halinde VakıfBank kampanyaya katılımı iptal etme hakkını saklı tutar.",
+    "VakıfBank kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme hakkına sahiptir."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "enpara:chatgpt-gemini-kampanyasi",
+   "kurum": "Enpara",
+   "baslik": "ChatGPT ve Gemini üyelik ücretlerinizin 250 TL’si bizden!",
+   "kaynak": "https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi",
+   "servisler": [
+    "ChatGPT",
+    "Gemini"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 2750.0,
+    "aylik_tavan": 250.0,
+    "islem_tavani": null,
+    "harcama_tabani": 500.0,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-02-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store",
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme App Store / Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "31 Aralık 2026’ya kadar her ay, ChatGPT ve Gemini üyelikleriniz için Enpara Kredi Kartı’nız veya Encard’ınız ile ay boyunca yapacağınız toplam 500 TL’ye kadar olan harcamalarınızın %50’si bizden!",
+    "Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!",
+    "Geçerlilik tarihi",
+    "01 Şubat 2026 - 31 Aralık 2026",
+    "Ayın Enparalıları",
+    "Kampanyadan yararlanabilmek için:",
+    "Enpara Kredi Kartı’nız veya Encard’ınız ile ChatGPT veya Gemini üyelikleri için harcamanızın olması,",
+    "Ödeme yaptığınız her ay, harcama yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli.",
+    "Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.",
+    "Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız .",
+    "Kampanya 1 Şubat 2026 – 31 Aralık 2026 tarihleri arasında her ay Enpara Kredi Kartı’nız veya Encard’ınız ile ChatGPT ve Gemini üyelik ödemeleri kapsamında yapılan harcamalar için geçerlidir. (Sanal kredi kartı veya Sanal Encard ile yapılan harcamalar da kampanyaya dahildir.)",
+    "Google Play Store ve App Store üzerinden yapılan harcamalar kampanyaya dahildir.",
+    "Kampanyadan yararlanmak için harcama yaptığınız ayın sonuna kadar \"Ayın Enparalısı\" olmanız gerekir.",
+    "Kampanya boyunca toplam 500 TL'ye kadar yapılan harcamalar için %50 iade kazanılır. Ay içinde toplamda 500 TL üzerinde harcama yapılması durumunda, 500 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 250 TL, kampanya bitimine kadar ise toplamda en fazla 2.750 TL iade alınabilir.",
+    "Kampanyaya ChatGPT Go, Plus ve Pro ile Gemini Plus, Pro ve Ultra üyelik paketleri dahildir.",
+    "Kampanya boyunca her ay, her platform üzerinden bir üyeliğiniz için iadeye hak kazanabilirsiniz. Aynı platform üzerinden birden fazla üyelik için harcamanızın bulunması durumunda, en yüksek tutarlı olan işleminiz dikkate alınır.",
+    "Örnek 1: Şubat ayı içerisinde 719.99 TL tutarında Gemini ve 249.99 TL tutarında ChatGPT harcaması yaptığınızı ve toplam harcama tutarınızın 500 TL üzerinde olduğunu varsayalım. Kampanyadan yararlanıp 9 Mart’ta 250 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.",
+    "Örnek 2: Şubat ayı içerisinde yalnızca 249.99 TL tutarında ChatGPT harcaması yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta 125 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.",
+    "Kazanılan iadeler bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İade kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.",
+    "Kampanya kapsamında harcama yapılan aboneliğin iptal edilmesi durumunda, iptal edilen üyelik(ler) için kampanya iadesi yapılmaz.",
+    "Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü sorun, itiraz ve şikayeti ilgili firmanın müşteri hizmetleri kanallarına iletebilirsiniz. Enpara, satın alınan ürün ve hizmetlerle ilgili herhangi bir sorumluluk taşımaz.",
+    "Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "enpara:netflix-spotify-youtube-kampanyasi",
+   "kurum": "Enpara",
+   "baslik": "Dizi, film, müzik keyfinizin 150 TL’si bizden!",
+   "kaynak": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
+   "servisler": [
+    "YouTube Premium",
+    "Apple TV+",
+    "Netflix",
+    "Spotify"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 1650.0,
+    "aylik_tavan": 150.0,
+    "islem_tavani": null,
+    "harcama_tabani": 300.0,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-02-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "31 Aralık 2026’ya kadar her ay, Netflix, Spotify ve Youtube Premium üyelikleriniz için Enpara Kredi Kartı’nızla ay boyunca yapacağınız toplam 300 TL’ye kadar olan harcamalarınızın %50’si bizden!",
+    "Kampanyadan yararlanmak için harcama yaptığınız ay Ayın Enparalısı olmanız yeterli!",
+    "Geçerlilik tarihi",
+    "01 Şubat 2026 - 31 Aralık 2026",
+    "Ayın Enparalıları",
+    "Kampanyadan yararlanabilmek için:",
+    "Enpara Kredi Kartı’nız ile Netflix, Spotify, Youtube Premium platformları üzerinden harcama yapmanız,",
+    "Harcama yaptığınız her ay, harcama yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli.",
+    "Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.",
+    "Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız .",
+    "Kampanya 1 Şubat 2026 – 31 Aralık 2026 tarihleri arasında her ay Enpara Kredi Kartı ile Netflix, Spotify ve Youtube Premium platformları üzerinden yapılan harcamalar için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)",
+    "Kampanyadan yararlanmak için harcama yaptığınız ayın sonuna kadar \"Ayın Enparalısı\" olmanız gerekir.",
+    "Kampanya boyunca toplam 300 TL'ye kadar yapılan harcamalar için %50 iade kazanılır. Ay içinde toplamda 300 TL üzerinde harcama yapılması durumunda, 300 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 150 TL, kampanya bitimine kadar ise toplamda en fazla 1.650 TL iade alınabilir.",
+    "Kampanyaya Netflix, Spotify ve Youtube Premium platformlarında yer alan tüm üyelik paketleri dahildir.",
+    "Örnek 1: Şubat ayı içerisinde 99 TL tutarında Spotify ve 289,99 TL tutarında Netflix harcaması yaptığınızı ve toplam harcama tutarınızın 300 TL üzerinde olduğunu varsayalım. Kampanyadan yararlanıp 9 Mart’ta 150 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.",
+    "Örnek 2: Şubat ayı içerisinde yalnızca 159.99 TL tutarında Youtube Premium harcaması yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta 80 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.",
+    "Kampanya, Youtube Premium’un kendi web sitesinden, Netflix ve Spotify’ın mobil uygulamaları ve web siteleri üzerinden Enpara.com Kredi Kartı ile yaptığınız tüm üyelik paketleri harcamalarında geçerlidir. Diğer platformlar (ör: iTunes, Google Play, Apple TV vb.) ve ödeme yöntemleri (ör: telekomünikasyon şirketi üzerinden faturalandırma) aracılığıyla yapılan harcamalar kampanyaya dahil değildir.",
+    "İlgili ay dönemsel olarak yaptığımız farklı bir Netflix kampanyasından yararlanmanız durumunda, bu kampanyamızdan sadece YouTube Premium ve Spotify harcamalarınız için iade alabilirsiniz.",
+    "Kazanılan iadeler bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İade kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.",
+    "Kampanya kapsamında harcama yapılan aboneliğin iptal edilmesi durumunda, iptal edilen üyelik(ler) için kampanya iadesi yapılmaz.",
+    "Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü sorun, itiraz ve şikayeti ilgili firmanın müşteri hizmetleri kanallarına iletebilirsiniz. Enpara, satın alınan ürün ve hizmetlerle ilgili herhangi bir sorumluluk taşımaz.",
+    "Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "enpara:oyun-kampanyasi",
+   "kurum": "Enpara",
+   "baslik": "Oyun keyfinizin 150 TL’si bizden!",
+   "kaynak": "https://www.enpara.com/kampanyalar/oyun-kampanyasi",
+   "servisler": [
+    "PlayStation",
+    "Epic Games",
+    "Apple TV+",
+    "Steam",
+    "Xbox Game Pass"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 150.0
+   },
+   "limitler": {
+    "toplam_tavan": 1650.0,
+    "aylik_tavan": 150.0,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 750.0,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-02-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "31 Aralık 2026'ya kadar her ay Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) üzerinden Enpara Kredi Kartı’nız ile tek seferde yapacağınız 750 TL ve üzeri ilk harcamanızın 150 TL’si bizden!",
+    "Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!",
+    "Geçerlilik tarihi",
+    "01 Şubat 2026 - 31 Aralık 2026",
+    "Ayın Enparalıları",
+    "Kampanyadan yararlanabilmek için:",
+    "Enpara Kredi Kartı’nız ile Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) platformlarından tek seferde 750 TL ve üzeri bir harcama yapmanız,",
+    "Ödeme yaptığınız her ay, harcama yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli. “Ayın Enparalısı” olmanız yeterli.",
+    "Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.",
+    "Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız .",
+    "Kampanya 1 Şubat 2026 – 31 Aralık 2026 tarihleri arasında her ay Enpara Kredi Kartı ile Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) üzerinden tek seferde yapılan 750 TL ve üzeri ilk harcama için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)",
+    "Kampanyadan yararlanmak için harcama yaptığınız ayın sonuna kadar \"Ayın Enparalısı\" olmanız gerekir.",
+    "Kampanya boyunca ilgili ay yapılan 750 TL ve üzeri ilk harcama için 150 TL iade kazanılır. Aylık maksimum 150 TL, kampanya bitimine kadar ise toplamda en fazla 1.650 TL iade alınabilir.",
+    "Kampanyaya Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) platformlarından yapılan tüm harcamalar dahildir.",
+    "Örneğin; Şubat ayı içerisinde tek seferde 850 TL tutarında Steam harcaması yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta 150 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.<",
+    "Kampanya, Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) platformlarının kendi mobil uygulamaları ile web siteleri üzerinden Enpara Kredi Kartı ile yaptığınız tüm harcamalarda geçerlidir. Diğer platformlar (ör: iTunes, Google Play, Apple TV vb.) ve ödeme yöntemleri (ör: telekomünikasyon şirketi üzerinden faturalandırma) aracılığıyla yapılan harcamalar kampanyaya dahil değildir.",
+    "Kazanılan iadeler bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İade kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.",
+    "Kampanya kapsamında satın alınan ürün veya ürünlerin iptal veya iade edilmesi ve bu iptal/iade sonrasında alışveriş tutarının 750 TL’nin altına düşmesi durumunda, ilgili alışverişten iade alınmaz. Kampanya kapsamında iadenizin Vadesiz TL hesaplarına yansıtılmasından sonra iptal veya iade edilen alışverişlerden alınan iade tutarı Vadesiz TL hesabından geri tahsil edilir.",
+    "Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü sorun, itiraz ve şikayeti ilgili firmanın müşteri hizmetleri kanallarına iletebilirsiniz. Enpara, satın alınan ürün ve hizmetlerle ilgili herhangi bir sorumluluk taşımaz.",
+    "Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "enpara:trendyol-plus-uyelik-ucretiniz-bizden",
+   "kurum": "Enpara",
+   "baslik": "Trendyol Plus üyelik ücretiniz bizden :)",
+   "kaynak": "https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden",
+   "servisler": [
+    "Trendyol Plus"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-10-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!",
+    "Geçerlilik tarihi",
+    "01 Ekim 2026 - 31 Aralık 2026",
+    "Ayın Enparalıları",
+    "Kampanyadan yararlanabilmek için:",
+    "Enpara Kredi Kartı’nız ile Trendyol Plus üyelik ücretini ödemeniz,",
+    "Ödeme yaptığınız her ay, ödeme yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli.",
+    "Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.",
+    "Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız .",
+    "Kampanya 1 Ekim 2026 – 31 Aralık 2026 tarihleri arasında her ay Enpara Kredi Kartı’nız ile yapacağınız Trendyol Plus üyelik ücreti ödemesi için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)",
+    "Kampanyadan yararlanmak için ödeme yaptığınız ayın sonuna kadar \"Ayın Enparalısı\" olmanız gerekir.",
+    "Trendyol’dan yaptığınız alışverişleriniz sırasında sepetinize dahil edilerek yapılan üyelik ücreti ödemeleri kampanya kapsamında değildir. Kampanya sadece alışverişlerinizden bağımsız olarak yapılan üyelik ücret ödemeleri için geçerlidir.",
+    "Trendyol Plus üyelik satın alım sürecinde tahsil edilen 1 TL tutarındaki ilk ödeme kampanya kapsamına dahil değildir.",
+    "Kazanılan iadeler bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İade kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.",
+    "Kampanya kapsamında harcama yapılan aboneliğin iptal edilmesi durumunda, iptal edilen üyelik(ler) için kampanya iadesi yapılmaz.",
+    "Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü sorun, itiraz ve şikayeti ilgili firmanın müşteri hizmetleri kanallarına iletebilirsiniz. Enpara, satın alınan ürün ve hizmetlerle ilgili herhangi bir sorumluluk taşımaz.",
+    "Enpara kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "enpara:ogrenci-kampanyasi",
+   "kurum": "Enpara",
+   "baslik": "“Öğrenci” paketi üyelik ücretiniz + 500 TL bizden!",
+   "kaynak": "https://www.enpara.com/kampanyalar/ogrenci-kampanyasi",
+   "servisler": [
+    "YouTube Premium",
+    "Apple TV+",
+    "Spotify"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 500.0
+   },
+   "limitler": {
+    "toplam_tavan": 500.0,
+    "aylik_tavan": 7500.0,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-02-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanya sadece sistemlerimizdeki çalışma durumu “Öğrenci” olan ve 01.01.2003 ve sonrasında doğan müşterilerimiz için geçerlidir. Encard Genç ile yapılan harcamalar kampanya kapsamında değildir.",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "ERTESI_AY_GUNU",
+    "gun": 7,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Spotify Premium “Öğrenci” veya Youtube Premium “Öğrenci” paketlerinden en az bir tanesine üye olan ve aynı zamanda Encard veya Enpara Kredi Kartı ile aylık en az 7.500 TL harcama yapan öğrencilerin, 31 Aralık 2026’ya kadar her ay, hem “Öğrenci” paketi aylık üyelik ücretlerini hem de ek olarak harcamalarının 500 TL’sini iade ediyoruz.",
+    "Geçerlilik tarihi",
+    "01 Şubat 2026 - 31 Aralık 2026",
+    "Öğrenci Müşterilerimiz",
+    "Kampanyadan yararlanabilmek için:",
+    "2003 yılı veya sonrasında doğmuş olmanız ve sistemlerimizdeki çalışma durumunuzun “Öğrenci” olarak gözükmesi,",
+    "Ay boyunca Enpara Kredi Kartı veya Encard’ınız ile yapacağınız toplam harcamaların en az 7.500 TL olması,",
+    "Harcama yaptığınız ay Enpara Kredi Kartı veya Encard’ınız ile en az bir adet Youtube Premium Öğrenci veya Spotify Premium Öğrenci paketi üyeliği ödemesi yapmış olmanız yeterli.",
+    "Kampanya boyunca her ay alacağınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.",
+    "Kampanya, 1 Şubat 2026 - 31 Aralık 2026 tarihleri arasında Enpara Kredi Kartı ya da Encard’nızla yapacağınız harcamalar için geçerlidir. (Sanal kredi kartı veya Sanal Encard ile yapılan harcamalar da kampanyaya dahildir.)",
+    "Kampanyadan yararlanabilmek için ay boyunca Enpara Kredi Kartı ya da Encard’ınızla yapacağınız toplam harcamaların en az 7.500 TL olması ve aynı zamanda ay içinde Spotify Premium “Öğrenci” veya Youtube Premium “Öğrenci” paketlerinden en az bir tanesine ödeme yapmanız gerekir.",
+    "Kampanya sadece sistemlerimizdeki çalışma durumu “Öğrenci” olan ve 01.01.2003 ve sonrasında doğan müşterilerimiz için geçerlidir. Encard Genç ile yapılan harcamalar kampanya kapsamında değildir.",
+    "Kampanya kapsamında satın alınan ürün veya ürünlerin iptal edilmesi durumunda, net harcamalarınızın toplamda 7.500 TL’nin altına düşmesi durumunda kampanyadan yararlanamazsınız.",
+    "Aynı ay içerisinde hem Youtube Premium Öğrenci hem de Spotify Premium Öğrenci paketi veya birden çok kez öğrenci paketi üyeliği ödemesi yapmanız durumunda, sadece en yüksek tutarlı bir adet “Öğrenci” paketi üyeliğinize ait ücretin iadesini alırsınız.",
+    "Örnek: Şubat ayı boyunca Enpara Kredi Kartı veya Encard’ınız ile toplamda 7.800 TL harcama işlemi yaptığınızı varsayalım. 9 Mart’ta 500 TL ve öğrenci paketi üyelik ücretinizin iadesini alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayı içerisinde Enpara Kredi Kartı’nız veya Encard’ınız ile en az bir adet Youtube Premium Öğrenci veya Spotify Premium Öğrenci paketi üyeliği ödemesi gerçekleştirmiş olmanız gerekir.",
+    "Aylık toplam 7.500 TL harcama tutarına ulaşabilmek için harcamalarınızın bir kısmını Encard’ınız ile bir kısmını ise Enpara Kredi Kartı’nız ile yapabilirsiniz.",
+    "Kampanya boyunca aylık maksimum 500 TL ve 1 adet Öğrenci Paketi üyelik ücreti kadar, kampanya bitimine kadar ise toplamda 5.500 TL ve 11 adet Öğrenci Paketi üyelik ücreti kadar iade kazanılabilir.",
+    "Kampanya, Youtube Premium’un kendi web sitesinden ve Spotify’ın mobil uygulamaları ve web siteleri üzerinden Enpara Kredi Kartı’nız veya Encard’ınız ile yaptığınız Öğrenci paketleri harcamalarında geçerlidir. Diğer platformlar (ör: iTunes, Google Play, Apple TV vb.) ve ödeme yöntemleri (ör: telekomünikasyon şirketi üzerinden faturalandırma) aracılığıyla yapılan harcamalar veya öğrenci aboneliği dışındaki paket tutarları kampanyaya dahil değildir.",
+    "Ay boyunca yapılan harcamalara ait iadeler bir sonraki takip eden ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip edilen ilk iş gününde gerçekleştirilir. İade alan müşteriler Enpara tarafından aynı gün gönderilen bir mobil bildirim ile bilgilendirilir.",
+    "Kampanya kapsamında satın alınan ürün veya ürünlerin iptal veya iade edilmesi durumunda, oluşan net harcama tutarlarınız kampanya kapsamında değerlendirilir. Kampanya kapsamında iadenizin Vadesiz TL hesaplarına yansıtılmasından sonra iptal veya iade edilen alışverişlerden alınan iade tutarı Vadesiz TL hesabından geri tahsil edilir.",
+    "Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü sorun, itiraz ve şikayeti ilgili firmanın müşteri hizmetleri kanallarına iletebilirsiniz. Enpara, satın alınan ürün ve hizmetlerle ilgili herhangi bir sorumluluk taşımaz.",
+    "Enpara kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "bankkart:mastercard-logolu-bankkartinizla-google-playde-50-indirim",
+   "kurum": "Bankkart",
+   "baslik": "Mastercard Logolu Bankkart'ınızla Google Play'de %50 İndirim",
+   "kaynak": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/mastercard-logolu-bankkartinizla-google-playde-50-indirim",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "google_play"
+   ],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-10-13",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Paylaş",
+    "Kampanya Dönemi",
+    "13 Ekim - 31 Aralık 2026",
+    "Sektör:",
+    "Diğer",
+    "Mastercard logolu bireysel Bankkart'a özel Google Play’de yapılan 5$ ve üzeri harcamalarda geçerli %50 indirim.",
+    "Kampanya Koşulları:",
+    "Kampanya 31 Aralık 2026 'ya kadar Mastercard logolu bireysel Bankkart ile tek seferde yapılan 5$ ve üzeri Google Play harcamalarında geçerlidir.",
+    "Kampanya sadece Mastercard logolu bireysel Bankkart için geçerlidir (kredi kartı ve banka kartı geçerlidir, ticari kartlarda geçerli değildir).",
+    "Google Play ödemelerinde harcanan tutarın %50'si oranında indirim nakit geri iade olarak sağlanacaktır. Kampanya kapsamında her kart ayda sadece bir kez ve en fazla 5$ nakit geri iade alabilecektir.",
+    "Detaylı kampanya koşulları için Google Play Harcamalarında %50 İndirim | Mastercard | Masterpass Türkiye linkini ziyaret edebilirsiniz."
+   ],
+   "kontrol": [
+    "üst sınır"
+   ],
+   "bitti": false,
+   "ilgi": "mağaza"
+  },
+  {
+   "id": "bankkart:bankkart-genclilere-dijital-platform-odemelerinde-50-jest-lira",
+   "kurum": "Bankkart",
+   "baslik": "Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira",
+   "kaynak": "https://www.bankkart.com.tr/kampanyalar/hobi-ve-oyuncak/bankkart-genclilere-dijital-platform-odemelerinde-50-jest-lira",
+   "servisler": [
+    "YouTube Premium",
+    "Amazon Prime",
+    "Disney+",
+    "Netflix",
+    "Spotify",
+    "Exxen",
+    "Gain"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Jest Lira",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 500.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 30.0,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "SABIT_TARIH",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": "2027-01-07"
+   },
+   "kosullar": [
+    "Paylaş",
+    "Kampanya Dönemi",
+    "01 - 31 Aralık 2026",
+    "Kart Numarası ile Katıl",
+    "TCKN ile Katıl",
+    "CEP TELEFONU NUMARANIZ",
+    "501",
+    "504",
+    "505",
+    "506",
+    "507",
+    "530",
+    "531",
+    "532",
+    "533",
+    "534",
+    "535",
+    "536",
+    "537",
+    "538",
+    "539",
+    "541",
+    "542",
+    "543",
+    "544",
+    "545",
+    "546",
+    "548",
+    "549",
+    "550",
+    "551",
+    "552",
+    "553",
+    "554",
+    "555",
+    "556",
+    "561",
+    "KARTINIZIN SON 6 HANESİ",
+    "GÜVENLİK KODU"
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "pep:exxen-uyeliginin-psi-pepten",
+   "kurum": "Pep",
+   "baslik": "Exxen üyeliğinin %50’si PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/exxen-uyeliginin-psi-pepten/",
+   "servisler": [
+    "Exxen"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 110.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart’la yapılan Exxen üyelik harcamalarının %50’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 110 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarını harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişte kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal / iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:blutv-uyeliginin-psi-pepten",
+   "kurum": "Pep",
+   "baslik": "Max üyeliğinin %50’si PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/blutv-uyeliginin-psi-pepten/",
+   "servisler": [
+    "Max"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 50.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart’la yapılan Max üyelik harcamalarının %50’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 50 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarını harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişte kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal / iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:disney-uyeliginin-psi-pepten",
+   "kurum": "Pep",
+   "baslik": "Disney + üyeliğinin %50’si PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/disney-uyeliginin-psi-pepten/",
+   "servisler": [
+    "Disney+"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 85.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart’la yapılan Disney + üyelik harcamalarının %50’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 85 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarını harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişte kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal / iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:steam-harcamalarina-nakit-iade-pepten",
+   "kurum": "Pep",
+   "baslik": "Steam harcamalarına %20 nakit iade PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/steam-harcamalarina-nakit-iade-pepten/",
+   "servisler": [
+    "Steam"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 20.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 75.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart’la yapılan Steam harcamalarının %20’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 75 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarını harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişte kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal / iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:playstation-harcamalarina-nakit-iade-pepten",
+   "kurum": "Pep",
+   "baslik": "PlayStation harcamalarına %20 nakit iade PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/playstation-harcamalarina-nakit-iade-pepten/",
+   "servisler": [
+    "PlayStation"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 20.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 75.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart’la yapılan PlayStation harcamalarının %20’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 75 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarını harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişte kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal / iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:chatgpt-uyeliginin-u-pepten",
+   "kurum": "Pep",
+   "baslik": "ChatGPT üyeliğinin %10’u PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/chatgpt-uyeliginin-u-pepten/",
+   "servisler": [
+    "ChatGPT"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 150.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart ile yapılan CHATGPT harcamalarının %10’u iade edilecektir.",
+    "Kampanyadan ayda en fazla 150 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarını harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişte kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal / iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:netflix-uyeliginin-psi-pepten",
+   "kurum": "Pep",
+   "baslik": "Netflix üyeliğinin %50’si PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/netflix-uyeliginin-psi-pepten/",
+   "servisler": [
+    "Netflix"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 75.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart ile yapılan Netflix üyelik harcamalarının %50’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 75 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 2.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarını harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişte kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal / iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kampanya kapsamında kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:app-store-ve-play-store-harcamalarinda-nakit-iade-pepten",
+   "kurum": "Pep",
+   "baslik": "App Store harcamalarına %10 nakit iade PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/app-store-ve-play-store-harcamalarinda-nakit-iade-pepten/",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "app_store"
+   ],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 100.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya süresince, PeP Kart’la yapılan App Store harcamalarının %10’u iade edilecektir.",
+    "Kampanyadan ayda en fazla 100 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.500 kişi ile sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarının harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişlerde kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal/iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kampanya kapsamında kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP Mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "mağaza"
+  },
+  {
+   "id": "pep:youtube-uyeliginin-psi-pepten",
+   "kurum": "Pep",
+   "baslik": "Youtube üyeliğinin %50’si PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/youtube-uyeliginin-psi-pepten/",
+   "servisler": [
+    "YouTube Premium"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 30.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihleri arasında geçerlidir.",
+    "Kampanya boyunca PeP Kart ile yapılan YouTube üyelik harcamalarının %50’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 30 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 2.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarının harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişlerde kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişinin iptal / iadesi durumunda hediye tutar geri alınacaktır.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kampanya kapsamında kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP Mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:spotify-uyeliginin-psi-pepten",
+   "kurum": "Pep",
+   "baslik": "Spotify üyeliğinin %50’si PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/spotify-uyeliginin-psi-pepten/",
+   "servisler": [
+    "Spotify"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 30.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya boyunca PeP Kart ile yapılan Spotify üyelik harcamalarının %50’si iade edilecektir.",
+    "Kampanyadan ayda en fazla 30 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 2.000 kişiyle sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP Ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarının harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart ile yapılacak alışverişlerde kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişinin iptal / iadesi durumunda hediye tutar geri alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kampanya kapsamında kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP Mobil üzerinden ‘’KAMPANYAYA KATIL’’ butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "pep:play-store-harcamalarina-nakit-iade-pepten",
+   "kurum": "Pep",
+   "baslik": "Play Store harcamalarına %10 nakit iade PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/play-store-harcamalarina-nakit-iade-pepten/",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "google_play"
+   ],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 100.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Detayları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya süresince, PeP Kart’la yapılan Play Store harcamalarının %10’u iade edilecektir.",
+    "Kampanyadan ayda en fazla 100 TL nakit iade kazanılabilir.",
+    "Ortak markalı kartlar kampanyaya dahil değildir.",
+    "Kampanya katılım limiti 1.500 kişi ile sınırlıdır.",
+    "Kampanyadan kazanılan ödül tutarı, işlem yapılan ayı takip eden ay içerisinde PeP ödül hesabınıza yüklenecektir.",
+    "Yüklenen ödül tutarının harcama süresi 3 (üç) aydır.",
+    "Kazanılan ödül fiziksel ve sanal PeP Kart’la yapılacak alışverişlerde kullanılabilir.",
+    "PeP, kampanya kurallarında ve tarihlerinde değişiklik yapma, kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan alışverişin iptal/iadesi durumunda hediye tutarı geri alınacaktır.",
+    "Kampanyaya katılım sağlanması durumunda, kampanya kapsamında kazanılan ödül tutarı en az 1 adet kullanıma açık PeP Kart olması durumunda yüklenecektir.",
+    "Kampanya faydasının ticari amaçlı kullanımları ya da adil kullanım dışı kötü niyetli kullanımlarla suistimal edilmesi durumunda gerekli hukuki önlemler alınacaktır.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce PeP Mobil üzerinden ”KAMPANYAYA KATIL” butonuna tıklanması gerekmektedir.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "mağaza"
+  },
+  {
+   "id": "on dijital:on-kredi-karti-chatgpt-kampanyasi",
+   "kurum": "ON Dijital",
+   "baslik": "ON Kredi Kartı ChatGPT Kampanyası",
+   "kaynak": "https://on.com.tr/kampanyalar/on-kredi-karti-chatgpt-kampanyasi",
+   "servisler": [
+    "ChatGPT"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 15.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 250.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store",
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme App Store / Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "ON Kredi Kartı ChatGPT Kampanyası ON Kredi Kartı Sağlık Sonradan Taksitlendirme Kampanyası ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası ON Extra Bellona Kampanyası Troy Club Üyelerine Özel Kampanya",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "ChatGPT harcamalarınıza %50, en fazla 250 TL iade fırsatını kaçırma !",
+    "Kampanya 01.12.2026 09:00 ile 31.12.2026 23:59 tarihleri arasında yapılan harcamalar için geçerli olacaktır.",
+    "Kampanyadan sadece ON Dijital müşterileri faydalanabilir.",
+    "Kampanyadan faydalanmaya başlamak için ilk harcamadan önce ON Dijital'den \"Hemen Katıl\" butonuna tıklayarak kampanyaya kaydolması gerekmektedir.",
+    "Kampanya kapsamında ChatGPT üyelikleriniz için yapacağınız harcamaların %50’si, en fazla 250 TL iade verilecektir",
+    "Kampanya sadece ilgili platformun kendi sistemi üzerinden yapılan harcamalarda geçerlidir. (ChatGPT Websitesi üzerinden)",
+    "Google Play Store ve App Store üzerinden yapılan harcamalar kampanyaya dahil değildir.",
+    "Harcamanın Fiziki veya Sanal ON Kredi Kartı ile yapılması gerekmektedir.",
+    "Kampanya kapsamında bir müşteri en fazla 250 TL iade kazanabilir.",
+    "Kampanya kapsamında yapılan harcamalarda iade ve iptal işlemleri dikkate alınacaktır, iptal veya iade sonucu harcama tutarında değişiklik olması halinde yapılacak iade tutarı da değişiklik gösterebilir.",
+    "Kampanya kapsamında firmaların kendi cüzdan uygulamalarına para yüklenerek yapılan alışveriş işlemler ve cüzdan ödemeleri veya bakiye yüklemeleri kampanya kapsamı dışındadır.",
+    "Kampanyadan kazanılan nakit iadeler 5 iş gününde kredi kartına yansıtılacaktır.",
+    "Alışverişin gerçekleştirildiği iş yerinin sistemde kayıtlı sektör bilgisinin doğru olmasının sorumluluğu iş yerine aittir.",
+    "İadenin yüklenebilmesi için Kredi Kartının açık statüde olması gerekmektedir.",
+    "ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
+    "Benzer İçerikler",
+    "Nota Çiçek Kampanyası",
+    "ON’lulara özel Nota Çiçek'te %15 İndirim!"
+   ],
+   "kontrol": [
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "hayat finans:biz-kart-dijital-uyelikler-kampanyasi",
+   "kurum": "Hayat Finans",
+   "baslik": "Biz Kart ile Dijital Üyeliklerde %75 Nakit İade Fırsatı!",
+   "kaynak": "https://hayatfinans.com.tr/kampanyalar/biz-kart-dijital-uyelikler-kampanyasi",
+   "servisler": [
+    "YouTube Premium",
+    "Netflix",
+    "Spotify",
+    "Max",
+    "ChatGPT",
+    "tabii",
+    "TOD"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 75.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-06-16",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store",
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme App Store / Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 1,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Dönemi: 16 Haziran - 31 Aralık 2026",
+    "Kampanya Koşulları",
+    "Kampanya Hayat Finans Katılım Bankası bireysel müşterileri için geçerlidir.",
+    "Kampanyadan yararlanabilmek için Hayat Finans banka kartına sahip olmanız ve yakınınıza en az 1 adet Biz Kart tanımlamış olmanız gerekmektedir.",
+    "Hayat Finans Mobil Uygulaması > Tüm işlemler > Kartlar > Biz Kart Başvurusu",
+    "Hayat Finans Mobil",
+    "Kampanyadan yararlanabilmek için Hayat Finans Banka Kartınızın “yurt dışı işlemleri ve şifresiz internet alışverişine” açık olması gerekmektedir.",
+    "Yakınlarınıza tanımladığınız Biz Kart’lar ile ödeme yapılmasını isterseniz “yurt dışı işlemleri ve şifresiz internet alışverişine” açık olması gerekmektedir.",
+    "Kart ayarlarınızı güncellemek veya kontrol etmek için: Tüm işlemler > Kartlar > Tüm Kartlarım > İlgili Kart Seçimi > Ayarlar menüsünden kart ayarlarınızı görüntüleyebilir ve güncelleyebilirsiniz.",
+    "Yakınlarınıza tanımladığınız Biz Kart’lar için kart ayarlarını güncellemek veya kontrol etmek için: Tüm işlemler > Kartlar > Tüm Kartlarım > İlgili Biz Kart seçimi > Ayarlar > Kart Yetkileri menüsünden ayarlarınızı görüntüleyebilir ve güncelleyebilirsiniz.",
+    "Kampanya kapsamındaki dijital platformlar:",
+    "✔ Spotify",
+    "✔ Netflix",
+    "✔ Chatgpt Open Ai",
+    "✔ HBO Max",
+    "✔ YouTube Premium",
+    "✔ tabii",
+    "✔ TOD",
+    "Kampanya kapsamında yapılan dijital üyelik ödemelerinin toplamının %75’i oranında nakit ödül kazanılacaktır.",
+    "Hayat Finans banka kartınız ve yakınlarınıza verdiğiniz Biz Kart’lar üzerinden yapılacak dijital üyelik ödemeleri kampanya kapsamındadır, her iki karttan yapılacak dijital üyelik ödemeleri kapsamınca kazanılabilecek maksimum nakit ödül tutarı toplamda 300 TL’dir.",
+    "Harcamalar yalnızca ilgili platformların resmî web sitesi veya mobil uygulamaları üzerinden Hayat Finans banka veya yakınınıza tanımladınız Biz Kart’lar ile yapılmalıdır.",
+    "App Store, Google Play Store, AppGallery gibi uygulama mağazaları üzerinden yapılan ödemeler kampanya kapsamında değildir. Tabii ödemeleri istisna kapsamında olup, Tabii abonelik ödemelerinde yalnızca Google Play Store üzerinden gerçekleştirilen ödemeler kampanya kapsamındadır.",
+    "Kazanılan nakit ödüller ilgili ayın kapanışını takip eden 1 iş günü içerisinde Hayat Finans cari hesabınıza (asıl kart sahibinin) aktarılacaktır.Örnek Ağustos ayında harcama yapıldı ise nakit ödüller Eylül ayının ilk iş günü içinde yüklenir.",
+    "Nakit ödülün yatırabilmesi için harcama yapılan kartın/kartların açık olması gerekmektedir.",
+    "Ödeme iptal veya iade işlemleri kampanya kapsamında değerlendirilmeyecektir.",
+    "Bu kampanya Hayat Finans’ın diğer kampanyaları ile birleştirilemez.",
+    "Dijital platformlardaki üyelik koşulları ve fiyatlamalar, ilgili firmaların sorumluluğundadır.",
+    "Hayat Finans, kampanya süresince bu koşullardaki değişikliklerden sorumlu değildir.",
+    "Tespit edilen usulsüzlük hâlinde, kazanımlar iptal edilir ve/veya geri alınabilir.",
+    "Yasal/idari takibi olan veya hakkında haciz süreci başlatılan müşteriler kampanyadan yararlanamaz.",
+    "Hayat Finans, kampanya koşullarını değiştirme veya kampanyayı sonlandırma hakkını saklı tutar.",
+    "Hayat Finans Mobil"
+   ],
+   "kontrol": [
+    "üst sınır"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "teb:dijital-uyelik",
+   "kurum": "TEB",
+   "baslik": "Dijital Platformlarda %50 Bonus Fırsatı!",
+   "kaynak": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/dijital-uyelik",
+   "servisler": [
+    "YouTube Premium",
+    "Amazon Prime",
+    "beIN CONNECT",
+    "Apple Music",
+    "Netflix",
+    "Spotify",
+    "TV+",
+    "S Sport+",
+    "ChatGPT",
+    "Deezer",
+    "Exxen",
+    "BluTV",
+    "Fizy",
+    "MUBI",
+    "Gain",
+    "Xbox Game Pass"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Bonus",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 3600.0,
+    "aylik_tavan": 300.0,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store",
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme App Store / Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": true,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "TEB SANAL KART",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "CEPTETEB Kredi Kartlarına Dijital Platformlarda %50 Bonus Fırsatı! | CEPTETEB",
+    "Çerez Ayarları",
+    "Herhangi bir web sitesini ziyaret ettiğinizde site, internet tarayıcınız aracılığıyla bilgisayarınıza veya mobil cihazınıza \"çerez\" adı verilen tanımlama dosyaları bırakır. Tercihleriniz ve cihazınız hakkında birtakım bilgileri kapsayan çerezler, internet sitesinin ziyaretinizle ilgili bilgileri hatırlamasına ve web sitesinin beklediğiniz şekilde çalışmasına yardımcı olur. Bilgiler çoğunlukla sizi doğrudan tanımlamaz ancak size daha kişiselleştirilmiş bir web deneyimi sunar. Dilerseniz bazı çerez türlerine izin vermemeyi seçebilirsiniz. Ancak bazı çerez türlerine izin vermediğiniz durumda web site deneyiminiz ve sunabildiğimiz hizmetler bu durumdan etkilenebilir. Daha fazla bilgi edinmek ve varsayılan ayarları değiştirmek için çerez başlıklarına tıklayabilirsiniz.",
+    "Zorunlu Çerezler ✔",
+    "Zorunlu Çerezler",
+    "Web sitemizde gezinebilmeniz ve web sitemizin size sunduğu temel özelliklerinden faydalanabilmeniz için zorunlu olarak sunulan çerezlerdir. Bu çerezler olmadan web sitemizi sağlıklı bir şekilde görüntüleyemez ve özelliklerinden faydalanmazsınız. Bunlar geçici çerezler olup, tarayıcınızı kapattığınız anda silinmektedir.",
+    "Etkilenen Çerezler:",
+    "__RequestVerificationToken",
+    "ASP.NET_SessionId",
+    "elementor",
+    "accordion",
+    "sessionid",
+    "dtCookie",
+    "btnMainPageMarifetliPopupClicked",
+    "BIGipServercookiewarden-content-https.app~cookiewarden-content-https_pool",
+    "İstatistik Çerezleri ×",
+    "İstatistik Çerezleri",
+    "Web sitemizin performansını arttırmamıza ve kullanıcı deneyimini iyileştirmemize yardımcı olan istatistik çerezleri; kullanıcıların sayfalarımızı ziyaret sıklığı, sayfalarımızda geçirdiği toplam zaman, alınan hataların kaynağı gibi kullanım verileri hakkında bilgi sağlamaktadır.",
+    "Etkilenen Çerezler:",
+    "__utma",
+    "__utmc",
+    "__utmz",
+    "Kapalı İstatistik Çerezleri Açık",
+    "Pazarlama Çerezleri ×",
+    "Pazarlama Çerezleri",
+    "Bankamızın bilgisi dahilinde kullanılan üçüncü parti tedarikçilere ait çerezlerdir. Bu çerezlerle birlikte müşteri deneyimi artırılmakta, kişiselleştirilmiş reklamlar sunulabilmekte ve yayınlanan reklamların takibi, performans ölçümleri ve hedeflemeleri yapılabilmektedir.",
+    "Etkilenen Çerezler:",
+    "_ga_BBP19N91YP",
+    "Kapalı Pazarlama Çerezleri Açık",
+    "Hepsini Reddet Güncel Ayarları Kaydet Hepsine İzin Ver",
+    "Web sitemizde çerezler kullanılmaktadır. Çerez Politika ’mızı inceleyerek çerezler hakkında detaylı bilgi alabilir, \"Kişiselleştir\" ile çerezleri yönetebilirsiniz. Pazarlama çerezlerine \"Kabul Ediyorum\" seçeneği ile de izin verebilirsiniz.",
+    "Hepsini Reddet Kişiselleştir Kabul Ediyorum",
+    "Web sitemizde daha iyi bir deneyim yaşamak için güncel bir tarayıcı kullanmanızı öneririz. Detaylı bilgi için tıklayınız.",
+    "En Yakın ATM",
+    "Ürün Hizmet ve Ücretleri",
+    "Parolamı Al/Unuttum",
+    "HESAP AÇ",
+    "İHTİYAÇ KREDİSİ",
+    "KREDİ KARTI"
+   ],
+   "kontrol": [
+    "bitiş tarihi",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "n kolay:digiturk-bein-connect-kampanyasi",
+   "kurum": "N Kolay",
+   "baslik": "N Kolay banka kartınla beIN CONNECT paketlerinde 1.500 TL’ye varan avantaj!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/digiturk-bein-connect-kampanyasi",
+   "servisler": [
+    "beIN CONNECT",
+    "Digiturk"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 888.0
+   },
+   "limitler": {
+    "toplam_tavan": 1500.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "N Kolay banka veya dijital banka kartıyla, beIN CONNECT kampanya sayfası üzerinden 12 Aylık Taraftar Paketi 5.988 TL yerine 5.100 TL’ye, 12 Aylık Full Paket ise 7.188 TL yerine 6.300 TL’ye satın alına",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "N Kolay banka veya dijital kartınla seçili beIN CONNECT paketini 888 TL indirimle öde, üstelik ödemenin 612 TL'sini iade olarak geri kazan!",
+    "N Kolay Mobil'i indir",
+    "Kampanya Detay",
+    "1-31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "N Kolay banka veya dijital banka kartıyla, beIN CONNECT kampanya sayfası üzerinden 12 Aylık Taraftar Paketi 5.988 TL yerine 5.100 TL’ye, 12 Aylık Full Paket ise 7.188 TL yerine 6.300 TL’ye satın alınabilir. Bu sayfa üzerinden yapılan paket alımlarında 612 TL iade ile toplam 1.500 TL avantaj sağlanır. N Kolay sanal kart ile yapılan harcamalar kampanya kapsamı dışındadır.",
+    "Yıllık üyelik bedeline uygulanan 888 TL indirim işlem anında sepete yansımaktadır. 612 TL iade tutarı ise harcamanın yapıldığı N Kolay banka kartının bağlı olduğu hesaba en geç 2 iş günü içinde yansır.",
+    "Yalnızca N Kolay banka kartı veya N Kolay dijital banka kartı ile beIN CONNECT kampanya sayfası üzerinden seçili paketlerde yapılan harcamalar kampanya kapsamındadır.",
+    "Kampanya müşteri bazında olup, bir müşteri kampanya kapsamında en fazla 612 TL iade kazanabilecektir.",
+    "Ödül yüklemelerinin yapılacağı tarihte kartın ve hesabın açık olması gerekmektedir.",
+    "Kampanya kazanımları, şartları sağlayan alışverişin iptal ya da iade edilmesi durumunda geri alınacaktır.",
+    "Yüklenen iade sadece alışverişlerde kullanılabilir, nakit iade ve başka bir karta transferi mümkün değildir.",
+    "Kampanya başka kampanya/ indirimlerle veya diğer N Kolay kampanyaları ile birleştirilemez.",
+    "beIN Connect paket kodları teslim edildikten sonra iptal veya iade yapılamaz. Nakde çevrilemez, iade yapılamaz ve bir başkasına devredilemez.",
+    "Kampanya kapsamında hizmeti sağlayacak firmanın, hizmeti sağlaması sırasında doğabilecek olumsuz durumlardan Aktif Bank sorumlu değildir.",
+    "N Kolay bir Aktif Bank markası olup Digiturk ile müştereken alacakları karar ile önceden bildirmeksizin kampanya kapsamı, süresi ve koşullarında tek taraflı değişiklik yapma veya kampanyayı bitirme yahut dondurma hakkını saklı tutar.",
+    "Sıkça Sorulan Sorular",
+    "Kampanyalara katılarak kazanabileceğin, kullanım süresi bulunmayan TL bakiyedir. Kazandığın iade/hediyeyi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin. Nakit olarak ATM’den çekemez veya transfer edemezsin.",
+    "İade/hediye, kampanya şartlarında belirtilen süre içerisinde hesabına veya kartına yansır. İndirim ise işlem anında harcama tutarından düşülür.",
+    "İade/hediye, kampanya şartlarında belirtilen süre içerisinde yansır ve belirli bir süre sonra silinmez. Puandan farklı olarak, kazandığın iade/hediyeyi dilediğin iş yerinde kullanabilirsin, puan kullanımına uygun POS aramana gerek kalmaz.",
+    "Yararlanabileceğin tüm kampanyaları incelemek için www.nkolay.com/kampanyalar adresini ziyaret edebilirsin. Kampanya şartlarını yerine getirerek N Kolay’ın avantajlarından faydalanabilir, harcadıkça iade/hediye kazanabilirsin.",
+    "Kampanya ödülünü N Kolay banka kartı veya dijital banka kartı ile kazandıysan, iade/hediye bakiyeni N Kolay Mobil Hesaplar adımından kartının bağlı olduğu hesabı seçerek görüntüleyebilirsin.",
+    "Kampanya ödülünü N Kolay sanal kart ile kazandıysan, N Kolay Mobil Kartlar Son Kart Hareketlerim adımlarını takip ederek görüntüleyebilirsin.",
+    "Kazandığın iade/hediyeyi market, akaryakıt, kozmetik, giyim gibi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "n kolay:taraftar-digiturk-bein-connect-kampanyasi",
+   "kurum": "N Kolay",
+   "baslik": "Passo Taraftar banka kartınla beIN CONNECT paketlerinde 1.500 TL’ye varan avantaj!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/taraftar-digiturk-bein-connect-kampanyasi",
+   "servisler": [
+    "beIN CONNECT"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 888.0
+   },
+   "limitler": {
+    "toplam_tavan": 1500.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanya ödülünü N Kolay sanal kart ile kazandıysan, N Kolay Mobil Kartlar Son Kart Hareketlerim adımlarını takip ederek görüntüleyebilirsin.",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Passo Taraftar banka ya da dijital banka kartınla seçili beIN CONNECT paketini 888 TL indirimle öde, üstelik ödemenin 612 TL'sini de iade olarak geri kazan!",
+    "N Kolay Mobil'i indir",
+    "Kampanya Detay",
+    "1-31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Passo Taraftar banka ya da dijital banka kartıyla, beIN CONNECT kampanya sayfası üzerinden 12 Aylık Taraftar Paketi 5.988 TL yerine 5.100 TL’ye, 12 Aylık Full Paket ise 7.188 TL yerine 6.300 TL’ye satın alınabilir. Bu sayfa üzerinden yapılan paket alımlarında 612 TL iade ile toplam 1.500 TL avantaj sağlanır.",
+    "Yıllık üyelik bedeline uygulanan 888 TL indirim işlem anında sepete yansımaktadır. 612 TL iade tutarı ise harcamanın yapıldığı Passo Taraftar banka kartının bağlı olduğu hesaba en geç 2 iş günü içinde yansır.",
+    "Yalnızca Passo Taraftar banka kartı ya da Passo Taraftar dijital banka kartı ile beIN CONNECT kampanya sayfası üzerinden seçili paketlerde yapılan harcamalar kampanya kapsamındadır.",
+    "Passolig Kartlar ve Passo Taraftar cüzdan kartlar kampanyaya dahil değildir.",
+    "Kampanya müşteri bazında olup, bir müşteri kampanya kapsamında en fazla 612 TL iade kazanabilecektir.",
+    "Ödül yüklemelerinin yapılacağı tarihte kartın ve hesabın açık olması gerekmektedir.",
+    "Kampanya kazanımları, şartları sağlayan alışverişin iptal ya da iade edilmesi durumunda geri alınacaktır.",
+    "Yüklenen iade sadece alışverişlerde kullanılabilir, nakit iade ve başka bir karta transferi mümkün değildir.",
+    "Kampanya, başka kampanya/ indirimlerle veya diğer N Kolay/Passo Taraftar Kart kampanyaları ile birleştirilemez.",
+    "beIN Connect paket kodları teslim edildikten sonra iptal veya iade yapılamaz. Nakde çevrilemez, iade yapılamaz ve bir başkasına devredilemez.",
+    "Kampanya kapsamında hizmeti sağlayacak firmanın, hizmeti sağlaması sırasında doğabilecek olumsuz durumlardan Aktif Bank sorumlu değildir.",
+    "Passo Taraftar Kart bir Aktif Bank markası olup, banka kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
+    "Sıkça Sorulan Sorular",
+    "Kampanyalara katılarak kazanabileceğin, kullanım süresi bulunmayan TL bakiyedir. Kazandığın iade/hediyeyi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin. Nakit olarak ATM’den çekemez veya transfer edemezsin.",
+    "İade/hediye, kampanya şartlarında belirtilen süre içerisinde hesabına veya kartına yansır. İndirim ise işlem anında harcama tutarından düşülür.",
+    "İade/hediye, kampanya şartlarında belirtilen süre içerisinde yansır ve belirli bir süre sonra silinmez. Puandan farklı olarak, kazandığın iade/hediyeyi dilediğin iş yerinde kullanabilirsin, puan kullanımına uygun POS aramana gerek kalmaz.",
+    "Yararlanabileceğin tüm kampanyaları incelemek için www.nkolay.com/kampanyalar adresini ziyaret edebilirsin. Kampanya şartlarını yerine getirerek N Kolay’ın avantajlarından faydalanabilir, harcadıkça iade/hediye kazanabilirsin.",
+    "Kampanya ödülünü N Kolay banka kartı veya dijital banka kartı ile kazandıysan, iade/hediye bakiyeni N Kolay Mobil Hesaplar adımından kartının bağlı olduğu hesabı seçerek görüntüleyebilirsin.",
+    "Kampanya ödülünü N Kolay sanal kart ile kazandıysan, N Kolay Mobil Kartlar Son Kart Hareketlerim adımlarını takip ederek görüntüleyebilirsin.",
+    "Kazandığın iade/hediyeyi market, akaryakıt, kozmetik, giyim gibi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "n kolay:dijital-oyun-harcamalarina-500-tl-iade",
+   "kurum": "N Kolay",
+   "baslik": "Dijital oyun harcamana 500 TL’ye varan iade!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/dijital-oyun-harcamalarina-500-tl-iade",
+   "servisler": [
+    "PlayStation",
+    "Epic Games",
+    "Steam",
+    "Xbox Game Pass"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 500.0
+   },
+   "limitler": {
+    "toplam_tavan": 500.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 4500.0,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "N Kolay banka veya dijital banka kartı ile (Steam, Epic Games, PlayStation Store, XBOX ve PUBG gibi) dijital oyun platformlarından yapılacak; 2.000 TL- 3.499 TL arasındaki harcamaya 200 TL, 3.500 TL- ",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "N Kolay banka veya dijital banka kartınla seçili dijital oyun harcamana 500 TL’ye varan iade kazan!",
+    "N Kolay Mobil'i indir",
+    "Kampanya Detay",
+    "1-31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "N Kolay banka veya dijital banka kartı ile (Steam, Epic Games, PlayStation Store, XBOX ve PUBG gibi) dijital oyun platformlarından yapılacak; 2.000 TL- 3.499 TL arasındaki harcamaya 200 TL, 3.500 TL- 4.499 TL arasındaki harcamaya 400 TL, 4.500 TL ve üzerindeki harcamaya 500 TL iade kazanılabilir. N Kolay sanal kart ile yapılan harcamalar kampanya kapsamında değildir.",
+    "Harcamanın yapıldığı N Kolay banka kartının bağlı olduğu hesaba en geç 2 iş günü içinde yansır.",
+    "Yalnızca N Kolay banka kartı veya N Kolay dijital banka kartı ile yapılan harcamalar kampanya kapsamındadır.",
+    "Kampanya müşteri bazındadır. Her müşteri kampanyadan yalnızca bir defa faydalanabilir ve en fazla 500 TL iade kazanabilir.",
+    "Ödül yüklemelerinin yapılacağı tarihte kartın ve hesabın açık olması gerekmektedir.",
+    "Kampanya kazanımları, şartları sağlayan harcamanın iptal ya da iade edilmesi durumunda geri alınacaktır.",
+    "Yüklenen iade sadece alışverişlerde kullanılabilir, nakit iade ve başka bir karta transferi mümkün değildir.",
+    "N Kolay sanal kart ile yapılan harcamalar kampanya kapsamında değildir.",
+    "Ödül kazanımları, harcama yapılan iş yerinin faaliyet alanına bağlı olup, kampanya (5816 veya 5817 MCC koduna) dijital oyun faaliyet alanına sahip (Steam, Epic Games, PlayStation Store, XBOX ve PUBG gibi) iş yerlerinde geçerlidir. Dijital oyun alanında faaliyeti olmayan iş yerleri ve/veya kampanya şartlarında belirtilmemiş iş yerleri kampanya kapsamından hariç tutulacaktır.",
+    "Harcamanın gerçekleştirildiği iş yerinin, MCC (üye iş yeri kodu) bilgisinin doğru olması bankamız sorumluluğunda bulunmamaktadır.",
+    "Firmaların kendi cüzdan uygulamalarına para yüklenerek yapılan işlemler ve/veya cüzdan yüklemeleri kampanya kapsamı dışındadır.",
+    "Kampanya diğer N Kolay kampanyaları ile birleştirilemez.",
+    "N Kolay bir Aktif Bank markası olup, banka kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
+    "Sıkça Sorulan Sorular",
+    "Kampanyalara katılarak kazanabileceğin, kullanım süresi bulunmayan TL bakiyedir. Kazandığın iade/hediyeyi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin. Nakit olarak ATM’den çekemez veya transfer edemezsin.",
+    "İade/hediye, kampanya şartlarında belirtilen süre içerisinde hesabına veya kartına yansır. İndirim ise işlem anında harcama tutarından düşülür.",
+    "İade/hediye, kampanya şartlarında belirtilen süre içerisinde yansır ve belirli bir süre sonra silinmez. Puandan farklı olarak, kazandığın iade/hediyeyi dilediğin iş yerinde kullanabilirsin, puan kullanımına uygun POS aramana gerek kalmaz.",
+    "Yararlanabileceğin tüm kampanyaları incelemek için www.nkolay.com/kampanyalar adresini ziyaret edebilirsin. Kampanya şartlarını yerine getirerek N Kolay’ın avantajlarından faydalanabilir, harcadıkça iade/hediye kazanabilirsin.",
+    "Kampanya ödülünü N Kolay banka kartı veya dijital banka kartı ile kazandıysan, iade/hediye bakiyeni N Kolay Mobil> Hesaplar adımından kartının bağlı olduğu hesabı seçerek görüntüleyebilirsin. Kampanya ödülünü N Kolay sanal kart ile kazandıysan, N",
+    "Kolay Mobil Kartlar Son Kart Hareketlerim adımlarını takip ederek görüntüleyebilirsin.",
+    "Kazandığın iade/hediyeyi market, akaryakıt, kozmetik, giyim gibi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "n kolay:theatre-clix-kampanyasi",
+   "kurum": "N Kolay",
+   "baslik": "N Kolay dijital banka kartından Theatre Clix üyeliği hediye!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/theatre-clix-kampanyasi",
+   "servisler": [
+    "Theatre Clix"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Puan",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 1000.0,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "N Kolay sanal kart ile yapılan harcamalar kampanya kapsamında değildir.",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "N Kolay dijital banka kartınla yapacağın 1.000 TL ve üzeri harcamana, 1 aylık Theatre Clix üyeliği hediye. Dilediğin yerden tiyatro ve müzikalin keyfini online çıkar!",
+    "N Kolay Mobil'i indir",
+    "Kampanya Detay",
+    "1-31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanya döneminde N Kolay dijital banka kartı ile tek seferde 1.000 TL ve üzeri harcama yapan müşteriler, TIYATRO yazarak 3050’ye kısa mesaj göndermesi halinde üyelik kodu talebinde bulunabilir.",
+    "Kampanya koşulunu sağlayarak, kısa mesajla üyelik kodu talep eden müşterilerin kodları, takip eden haftanın ilk iş gününde (resmî tatil olması durumunda ise mesainin başladığı ilk iş gününde) kısa mesaj olarak gönderilir.",
+    "Yalnızca N Kolay dijital banka kartı ile tek seferde yapılan 1.000 TL ve üzeri uygun harcamalar kampanya kapsamındadır.",
+    "Kampanya müşteri bazındadır. Bir müşteri kampanyadan yalnızca bir kez yararlanabilir ve bir adet Theatre Clix üyelik kodu kazanabilir.",
+    "Kazanılan üyelik kodu bir aylık abonelik ücreti ile sınırlı olup, takip eden ayın son iş gününe kadar kullanılmalıdır.",
+    "Kampanyaya kısa mesaj yoluyla tüm Türk Telekom, Turkcell ve Vodafone hattı ile katılım yapılabilir. Kampanyaya katılım Türk Telekom aboneleri için 1,99 TL, Turkcell aboneleri için 2,02 TL KDV ve ÖİV dâhil olarak ücretlendirilir. Vodafone abonelerine ücret yansıtmamaktadır.",
+    "Kampanya katılımı için kısa mesaj gönderiminin yapıldığı telefon numarası, bankamızda müşteri adına kayıtlı olan telefon numarası olmalıdır.",
+    "Üyelik kodlarının gönderileceği tarihte kartın ve hesabın açık olması gerekmektedir.",
+    "Kampanya üyelik kodu paraya çevrilemez veya başkasına satılamaz.",
+    "Üyelik kodları, şartları sağlayan koşulların gerçekleşmemesi durumunda iptal edilecektir. Eğer üyelik kodu kullanılmışsa kod tutarı kadar karta borç olarak yansıtılacaktır.",
+    "N Kolay sanal kart ile yapılan harcamalar kampanya kapsamında değildir.",
+    "Online alışverişler ve karekod ödeme ile yapılan alışverişler kampanya kapsamındadır.",
+    "Cüzdan ve ön ödemeli kartlara para yükleme, hediye çeki, Passo Taraftar kart başvuru, vizeleme işlemi, e-pin gibi nakit ihtiva eden işlemler, SGK/vergi ödemeleri, kamu ödemeleri, sigorta, bireysel emeklilik ödemeleri, ulaşım yüklemeleri, fatura ödemeleri ve kuyum harcamaları kampanya kapsamında değildir.",
+    "Kampanya kapsamında iletilen üyelik kodunun kaybedilmesi, silinmesi veya üçüncü kişilerle paylaşılması nedeniyle oluşabilecek durumlardan Aktif Bank sorumlu değildir.",
+    "Kampanya, başka kampanya/indirimlerle veya diğer N Kolay kampanyaları ile birleştirilemez.",
+    "N Kolay bir Aktif Bank markası olup Theatre Clix ile müştereken alacakları karar ile önceden bildirmeksizin kampanya kapsamı, süresi ve koşullarında tek taraflı değişiklik yapma veya kampanyayı bitirme yahut dondurma hakkını saklı tutar.",
+    "Kazanılan kampanya kodunun www.TheatreClix.com‘da kullanabilmesi için sayfadaki \"Kod Kullan\" adımına girilerek \"Aylık Abonelik\" türünün seçilmesi gerekir. Ödeme sayfasında yer alan \"Kampanya Kodu\" alanına kısa mesajla gelen üyelik kodu girilerek işlem tamamlanır.",
+    "Kampanya kapsamında hizmeti sağlayacak firmanın, hizmeti sağlaması sırasında doğabilecek olumsuz durumlardan Aktif Bank sorumlu değildir. Hizmete ilişkin her türlü soru ve talepler için 0(545) 860 99 22 Theatre Clix İletişim ve WhatsApp hattı aranmalıdır.",
+    "Sıkça Sorulan Sorular",
+    "Kampanyalara katılarak kazanabileceğin, kullanım süresi bulunmayan TL bakiyedir. Kazandığın iade/hediyeyi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin. Nakit olarak ATM’den çekemez veya transfer edemezsin.",
+    "İade/hediye, kampanya şartlarında belirtilen süre içerisinde hesabına veya kartına yansır. İndirim ise işlem anında harcama tutarından düşülür.",
+    "İade/hediye, kampanya şartlarında belirtilen süre içerisinde yansır ve belirli bir süre sonra silinmez. Puandan farklı olarak, kazandığın iade/hediyeyi dilediğin iş yerinde kullanabilirsin, puan kullanımına uygun POS aramana gerek kalmaz.",
+    "Yararlanabileceğin tüm kampanyaları incelemek için www.nkolay.com/kampanyalar adresini ziyaret edebilirsin. Kampanya şartlarını yerine getirerek N Kolay’ın avantajlarından faydalanabilir, harcadıkça iade/hediye kazanabilirsin.",
+    "Kampanya ödülünü N Kolay banka kartı veya dijital banka kartı ile kazandıysan, iade/hediye bakiyeni N Kolay Mobil Hesaplar adımından kartının bağlı olduğu hesabı seçerek görüntüleyebilirsin. Kampanya ödülünü N Kolay sanal kart ile kazandıysan, N Kolay Mobil Kartlar Son Kart Hareketlerim adımlarını takip ederek görüntüleyebilirsin.",
+    "Kazandığın iade/hediyeyi market, akaryakıt, kozmetik, giyim gibi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin."
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "n kolay:n-kolay-extra-tabii-kampanyasi",
+   "kurum": "N Kolay",
+   "baslik": "“tabii” Premium Üyeliğin N Kolay Extra’dan!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/n-kolay-extra-tabii-kampanyasi",
+   "servisler": [
+    "tabii"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "N Kolay Extra'lı müşteriler “tabii” platformu üzerinden orijinal dizileri, en prestijli UEFA maçlarını ve binlerce saatlik içerikleri izleme fırsatı yakalıyor!",
+    "N Kolay Mobil'i indir",
+    "Kampanya Detay",
+    "Kampanya Nisan 2026 ve sonrasında, N Kolay Extra’lı olan müşteriler için geçerlidir.",
+    "N Kolay Extra’ya özel kampanya kodunun son kullanma tarihi Ekim 2026’dır. Bu tarihe kadar geçerli kampanya kodu ile 1 ay boyunca “tabii Premium” içerikleri ücretsiz izlenebilir. Kod aktif edildikten sonra 1 ay süreyle kullanılabilir. Eylül 2026’da aktif edilen kodlar için son kullanım tarihi Ekim 2026’dır.",
+    "Avantaj, N Kolay Extra’lı olunan aydan sonraki ay açılır. Örn: Müşteri nisan ayı içinde görevlerini gerçekleştirerek nisan ayı sonunda N Kolay Extra’lı olduysa ilgili avantaj, mayıs ayı başında açılır.",
+    "“tabii” kampanyasına katılmak için müşterinin, Extra dönemi içinde TABİİ yazarak 3050’ye kısa mesaj atması gerekir. Kampanya katılımı başarıyla gerçekleşen ve şartları sağlayarak ilgili ay içinde Extra’lı olan müşterilere, bir sonraki ayın başında avantaj açılır ve yeni ayın ilk 5 iş günü içinde kupon kodu SMS olarak gönderilir. Örneğin; Haziran ayı içinde ilgili ödüle ve avantajlara talip olunması durumunda SMS’in o ay içinde atılıp, görevlerin gerçekleştirilmesi gerekir. Extra’lı olduktan sonra Temmuz ayı başında değil, görevlerin yapıldığı aynı ay içinde gönderim yapılmalıdır.",
+    "Kampanyaya kısa mesaj yoluyla tüm Türk Telekom, Turkcell ve Vodafone hatları ile katılım yapılabilir. Kampanyaya katılım Türk Telekom aboneleri için 1,99 TL, Turkcell aboneleri için 2,02 TL KDV ve ÖİV dâhil olarak ücretlendirilir. Vodafone abonelerine ücret yansıtılmaz.",
+    "SMS gönderiminin yapıldığı telefon numarasının bankamızda kayıtlı olan telefon numarası olması gerekir. Belirtilen şekilde başarılı SMS gönderildiği durumda, aynı telefon numarasına Extra’lı olduğu ayın bitimi ve yeni ayın başında kampanya kodu gönderilir.",
+    "Kazanılmış olan kupon kodu ile “tabii” platformu üzerinden orijinal diziler, en prestijli UEFA maçları ve daha binlerce içeriği 1 ay boyunca izleme hakkı tanınır. 1 aylık süre kampanya kodunun aktif edilmesi ile başlar.",
+    "“tabii” platformuna üyelik oluşturma ve hediye kodun kullanma kılavuzu için tabii.com sayfası ziyaret edilmeli ve işlemler ilgili dosyada belirtildiği gibi tamamlanmalıdır.",
+    "Kupon kodları nakde çevrilemez, para iadesi yapılamaz ve devredilemez.",
+    "Kupon kodları tek kullanımlıktır. Kampanya müşteri bazlı olup, her müşteri kampanyadan sadece bir kere yararlanabilir.",
+    "Kampanya kapsamında verilecek kupon kodları sınırlı sayıdadır. N Kolay Extra’ya özel verilecek kodlar banka tarafından belirlenen limite ulaştığında kampanya durdurulur.",
+    "Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü sorun, itiraz ve şikâyet ilgili firmanın müşteri hizmetleri kanallarına iletilmelidir. N Kolay, satın alınan ürün ve hizmetlerle ilgili herhangi bir sorumluluk taşımamaktadır.",
+    "N Kolay bir Aktif Bank markası olup banka kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "n kolay:s-sport-plus-uyelik-hediye",
+   "kurum": "N Kolay",
+   "baslik": "Passo Taraftar banka kartın ile yapacağın S Sport Plus üyeliğine 500 TL’ye varan hediye!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/s-sport-plus-uyelik-hediye",
+   "servisler": [
+    "S Sport+"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 20.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 100.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store",
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme App Store / Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Passo Taraftar banka kartı ya da Passo Taraftar dijital banka kartınla, S Sport Plus yıllık üyeliğine 2.799 TL yerine 2.399 TL öde, üstelik harcamalarının %20’sini de iade olarak geri kazan!",
+    "N Kolay Mobil'i indir",
+    "Kampanya Detay",
+    "1-31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Passo Taraftar banka kartı ya da Passo Taraftar dijital banka kartınla, S Sport Plus üzerinden TARAFTARPLUS promosyon kodunu kullanarak yapacağın yıllık üyelik ücreti harcamanda 400 TL indirimden yararlanabilirsin. Ayrıca her S Sport Plus harcamanda %20, toplam 100 TL iade kazanabilirsin.",
+    "S Sport Plus hakkında detaylı bilgiye buradan ulaşabilirsin.",
+    "Yıllık üyelik bedeline uygulanan 400 TL indirim işlem anında sepete yansımaktadır. %20 iade tutarı ise harcamanın yapıldığı Passo Taraftar banka kartı ya da Passo Taraftar dijital banka kartının bağlı olduğu hesaba en geç 2 iş günü içinde yansır.",
+    "Yalnızca Passo Taraftar banka kartı ve Passo Taraftar dijital banka kartı ile yapılan harcamalar kampanya kapsamındadır.",
+    "Promosyon kodu kampanya süresince geçerli olup sadece www.ssportplus.com üzerinden yapılacak yıllık üyeliklerde indirim sağlamaktadır. İndirim App Store ve Play Store üzerinden gerçekleştirilecek S Sport Plus üyeliklerinde geçerli değildir.",
+    "Kampanyada geçerli promosyon kodu bir kez kullanabilir. Kampanya S Sport Plus’ın devam eden diğer indirim ve kampanyaları ile birleştirilemez.",
+    "Kampanya kapsamında kullanılacak promosyon kodu ile S Sport Plus’ı 1 yıl boyunca 2.799 TL yerine 2.399 TL karşılığında kullanabilirsin. Üyeliği iptal etmediğin takdirde indirimli kampanya döneminin ardından S Sport Plus yıllık paket üyeliği otomatik yenileme özelliğiyle takip eden dönem için güncel fiyatlar ile yenilenir.",
+    "Kampanya kapsamında harcamalardan kazanılacak iade ise müşteri bazında olup, bir müşteri S Sport Plus aylık veya yıllık üyelik ücret harcamalarında kampanya kapsamında en fazla 100 TL iade kazanabilecektir.",
+    "Ödül yüklemelerinin yapılacağı tarihte harcama yapılan hesabın ve kartın açık olması gerekmektedir",
+    "Kampanya kazanımları, şartları sağlayan alışverişin iptal ya da iade edilmesi durumunda geri alınacaktır.",
+    "Yüklenen ödüller sadece alışverişlerde kullanılabilir, nakit iade ve başka bir karta transferi mümkün değildir.",
+    "Passolig Kartlar ve Passo Taraftar cüzdan kartlar kampanyaya dahil değildir.",
+    "Kampanya, başka kampanya/ indirimlerle veya diğer N Kolay/Passo Taraftar Kart kampanyaları ile birleştirilemez.",
+    "Passo Taraftar Kart bir Aktif Bank markası olup, banka kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
+    "Promosyon kodu kullanım detayları:",
+    "Promosyon kodunu aldıktan sonra aşağıdaki üyelik adımlarını takip ederek S Sport Plus yayınlarını izlemeye hemen başlayabilirsin.",
+    "1. S Sport Plus web sitesine girip “Üye Ol” butonuna tıkla,",
+    "2. Üyelik bilgilerini tanımla,",
+    "3. Herhangi bir paket seçimi yapmadan kampanya kodunu, “Promosyon Kodu” alanına girip S Sport Plus üyeliğini başlat,",
+    "4. Üyeliğin tamamlandığı bilgisini ekranda görünecektir.",
+    "S Sport Plus üzerinde hesap oluşturmuş, ancak aktif ücretli üyeliğin bulunmuyorsa, www.ssportplus.com üzerinden üye girişi yaptıktan sonra kilitli gördüğün içeriklerden birine tıklayarak ‘’Promosyon Kodu’’ alanına promosyon kodunu girebilir ve üyeliğini başlatabilirsin.",
+    "Sıkça Sorulan Sorular",
+    "Kampanyalara katılarak kazanabileceğin, kullanım süresi bulunmayan TL bakiyedir. Kazandığın iade/hediyeyi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin. Nakit olarak ATM’den çekemez veya transfer edemezsin.",
+    "İade/hediye, kampanya şartlarında belirtilen süre içerisinde hesabına veya kartına yansır. İndirim ise işlem anında harcama tutarından düşülür.",
+    "İade/hediye, kampanya şartlarında belirtilen süre içerisinde yansır ve belirli bir süre sonra silinmez. Puandan farklı olarak, kazandığın iade/hediyeyi dilediğin iş yerinde kullanabilirsin, puan kullanımına uygun POS aramana gerek kalmaz.",
+    "Yararlanabileceğin tüm kampanyaları incelemek için www.nkolay.com/kampanyalar adresini ziyaret edebilirsin. Kampanya şartlarını yerine getirerek N Kolay’ın Passo Taraftar banka kartına özel avantajlarından faydalanabilir, harcadıkça iade/hediye kazanabilirsin.",
+    "Kampanya ödülünü Passo Taraftar banka kartı veya Passo Taraftar dijital banka kartı ile kazandıysan, iade/hediye bakiyeni N Kolay Mobil Hesaplar adımından kartının bağlı olduğu hesabı seçerek görüntüleyebilirsin.",
+    "Kazandığın iade/hediyeyi market, akaryakıt, kozmetik, giyim gibi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin."
+   ],
+   "kontrol": [
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "n kolay:n-kolay-extra-yapay-zeka-odeme-iadesi-kampanyasi",
+   "kurum": "N Kolay",
+   "baslik": "N Kolay Extra’dan, Yapay Zekâ Harcamana İade!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/n-kolay-extra-yapay-zeka-odeme-iadesi-kampanyasi",
+   "servisler": [
+    "Midjourney",
+    "Claude",
+    "Gemini"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 150.0
+   },
+   "limitler": {
+    "toplam_tavan": 150.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Yapay zeka platformları ödemelerinde 150 TL’ye varan iade fırsatı seni bekliyor!",
+    "N Kolay Mobil'i indir",
+    "Kampanya Detay",
+    "Kampanya Ocak 2026 ve sonrasında, N Kolay Extra’lı olan müşteriler için geçerlidir.",
+    "Kampanya müşteri bazlı olup, kampanya kapsamında aynı ay içerisinde en fazla 150 TL iade kazanabilir.",
+    "Kampanya tarihleri arasında yalnızca N Kolay kartınla yapılacak yapay zekâ platformları ödemelerine 150 TL’ye varan iade sağlanacaktır.",
+    "Avantaj, N Kolay Extra’lı olduktan sonra ki ayı takip eden ilk iş günü açılır. Örn: Müşteri Şubat ayı içinde görevlerini gerçekleştirdi ve Şubat sonunda Extra’lı oldu. Avantajları Mart ayı başında açılır, yapay zeka ödemesini Mart ayında yaparsa iadesini de aynı ay içinde alır. N Kolay Extra’lı olmayan müşteriler kampanyadan faydalanamaz.",
+    "Ödül yüklemelerinin yapılacağı tarihte açık bir N Kolay kartının olması gerekmektedir. Açık bir kartın olmazsa ödül yüklemesi gerçekleştirilmeyecektir.",
+    "Yüklenen iade sadece alışverişlerde kullanılabilir, nakit veya başka bir karta iadesi mümkün değildir.",
+    "Ödül kazanımları, harcama yapılan işyerinin faaliyet alanına bağlı olup, kampanya yapay zeka platformuna sahip (örneğin; Chatgbt, Claude, Ideogram, Midjourney, Nova, Poe, Gemini vb) işyerlerinde geçerlidir. Yapay zekâ platformlarına sahip olmayan işyerleri ve/veya kampanya şartlarına uymayan iş yerleri kampanya kapsamından hariç tutulacaktır.",
+    "Kampanya kapsamında satın alınan ürün veya ürünlerin iptal veya iade edilmesi durumunda, iptal/iade edilen ürün(ler) için kampanya iadesi kazanılmaz.",
+    "Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü sorun, itiraz ve şikâyeti ilgili firmanın müşteri hizmetleri kanallarına iletebilirsiniz. N Kolay, satın alınan ürün ve hizmetlerle ilgili herhangi bir sorumluluk taşımaz.",
+    "N Kolay bir Aktif Bank markası olup, banka kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "n kolay:passo-taraftar-dijital-platform-20-iade",
+   "kurum": "N Kolay",
+   "baslik": "Passo Taraftar banka kartınla dijital yayın platformu harcamalarına %20 iade!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/passo-taraftar-dijital-platform-20-iade",
+   "servisler": [
+    "YouTube Premium",
+    "Apple TV+",
+    "Netflix",
+    "Spotify",
+    "tabii",
+    "Exxen",
+    "MUBI"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 20.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 100.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Passo Taraftar banka kartı ya da Passo Taraftar dijital banka kartınla yapacağın dijital yayın platformu harcamalarına %20, toplamda 100 TL iade!",
+    "N Kolay Mobil'i indir",
+    "Kampanya Detay",
+    "1-31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Passo Taraftar banka kartı ya da Passo Taraftar dijital banka kartıyla yapılacak dijital yayın platformu harcamalarına %20, toplamda 100 TL iade kazanılabilir.",
+    "Harcamanın yapıldığı Passo Taraftar banka kartı ya da Passo Taraftar dijital banka kartının bağlı olduğu hesaba en geç 2 iş günü içinde yansır.",
+    "Yalnızca Passo Taraftar banka kartı ya da Passo Taraftar dijital banka kartı ile yapılan harcamalar kampanya kapsamındadır.",
+    "Kampanya müşteri bazında olup, bir müşteri en fazla 100 TL iade kazanabilecektir.",
+    "Ödül yüklemelerinin yapılacağı tarihte hesabın ve kartın açık olması gerekmektedir.",
+    "Kampanya kazanımları, şartları sağlayan harcamanın iptal ya da iade edilmesi durumunda geri alınacaktır.",
+    "Yüklenen ödül sadece alışverişlerde kullanılabilir, nakit iade ve başka bir karta transferi mümkün değildir.",
+    "Passolig Kartlar ve Passo Taraftar cüzdan kartlar kampanyaya dahil değildir.",
+    "Kampanya, başka kampanya/ indirimlerle veya diğer N Kolay/Passo Taraftar kart kampanyaları ile birleştirilemez.",
+    "Ödül kazanımları, harcama yapılan işyerinin faaliyet alanına bağlı olup, kampanya dijital yayın platformuna sahip (Örneğin; Netflix, Iyzico/AmazonPrimeTR, DisneyPlus, Exxen, Tabii, Mubi, TodTV, Youtube Premium vb ) işyerlerinde geçerlidir. Dijital yayın platformlarına alanında faaliyeti olmayan işyerleri ve/veya kampanya şartlarında belirtilmemiş iş yerleri kampanya kapsamından hariç tutulacaktır.",
+    "Kampanya dijital yayın platformlarının kendi web siteleri veya mobil uygulamalar üzerinden yapılan harcamalarda geçerlidir. Diğer platformlar (ör: iTunes, Spotify, Google Play, Apple TV vb.) vb ödeme yöntemleri (ör: telekomünikasyon şirketi üzerinden faturalandırma) aracılığıyla yapılan harcamalar parçalanamayacağından dolayı kampanyaya dahil değildir. Üyelik dışında yapılan farklı harcamalar kampanyaya dahil edilmez.",
+    "Passo Taraftar Kart bir Aktif Bank markası olup, banka kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
+    "Sıkça Sorulan Sorular",
+    "Kampanyalara katılarak kazanabileceğin, kullanım süresi bulunmayan TL bakiyedir. Kazandığın iade/hediyeyi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin. Nakit olarak ATM’den çekemez veya transfer edemezsin.",
+    "İade/hediye, kampanya şartlarında belirtilen süre içerisinde hesabına veya kartına yansır. İndirim ise işlem anında harcama tutarından düşülür.",
+    "İade/hediye, kampanya şartlarında belirtilen süre içerisinde yansır ve belirli bir süre sonra silinmez. Puandan farklı olarak, kazandığın iade/hediyeyi dilediğin iş yerinde kullanabilirsin, puan kullanımına uygun POS aramana gerek kalmaz.",
+    "Yararlanabileceğin tüm kampanyaları incelemek için www.nkolay.com/kampanyalar adresini ziyaret edebilirsin. Kampanya şartlarını yerine getirerek N Kolay’ın Passo Taraftar banka kartına özel avantajlarından faydalanabilir, harcadıkça iade/hediye kazanabilirsin.",
+    "Kampanya ödülünü Passo Taraftar banka kartı veya Passo Taraftar dijital banka kartı ile kazandıysan, iade/hediye bakiyeni N Kolay Mobil Hesaplar adımından kartının bağlı olduğu hesabı seçerek görüntüleyebilirsin.",
+    "Kazandığın iade/hediyeyi market, akaryakıt, kozmetik, giyim gibi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin."
+   ],
+   "kontrol": [
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "n kolay:n-kolay-s-sport-iade-firsati",
+   "kurum": "N Kolay",
+   "baslik": "N Kolay kartınla S Sport Plus üyeliğinde 500 TL’ye varan hediye!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/n-kolay-s-sport-iade-firsati",
+   "servisler": [
+    "S Sport+"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 20.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 100.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store",
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme App Store / Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "N Kolay banka kartı, dijital banka kartı veya sanal kartla S Sport Plus üzerinden NKOLAYSSPLUS promosyon kodunu kullanarak yapılacak yıllık üyelik ücreti harcamasında 400 TL indirimden yararlanılabili",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "N Kolay Mobil'i indir",
+    "Kampanya Detay",
+    "1-31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "N Kolay banka kartı, dijital banka kartı veya sanal kartla S Sport Plus üzerinden NKOLAYSSPLUS promosyon kodunu kullanarak yapılacak yıllık üyelik ücreti harcamasında 400 TL indirimden yararlanılabilir. Ayrıca her S Sport Plus harcamasında %20, toplam 100 TL iade kazanılabilir.",
+    "S Sport Plus hakkında detaylı bilgiye buradan ulaşabilirsin.",
+    "Yıllık üyelik bedeline uygulanan 400 TL indirim işlem anında sepete yansımaktadır. %20 iade tutarı ise harcamanın yapıldığı N Kolay banka kartının bağlı olduğu hesaba veya N Kolay sanal karta en geç 2 iş günü içinde yansır.",
+    "Yalnızca N Kolay banka kartı, N Kolay dijital banka kartı veya N Kolay sanal kart ile yapılan harcamalar kampanya kapsamındadır.",
+    "Promosyon kodu kampanya süresince geçerli olup sadece www.ssportplus.com üzerinden yapılacak yıllık üyelik üyeliklerde indirim sağlamaktadır. İndirim App Store ve Play Store üzerinden gerçekleştirilecek S Sport Plus üyeliklerinde geçerli değildir.",
+    "Kampanyada geçerli promosyon kodu bir kez kullanabilir. Kampanya S Sport Plus’ın devam eden diğer indirim ve kampanyaları ile birleştirilemez.",
+    "Kampanya kapsamında kullanılacak promosyon kodu ile S Sport Plus 1 yıl boyunca 2.799 TL yerine 2.399 TL karşılığında kullanılabilir. Üyelik iptal edilmediği takdirde indirimli kampanya döneminin ardından S Sport Plus yıllık paket üyeliği, otomatik yenileme özelliğiyle takip eden dönem için güncel fiyatlar üzerinden yenilenir.",
+    "Kampanyadan kazanılacak iade müşteri bazında olup, bir müşteri S Sport Plus aylık veya yıllık üyelik ücret harcamalarında kampanya kapsamında en fazla 100 TL iade kazanabilecektir.",
+    "Ödül yüklemelerinin yapılacağı tarihte kartın ve hesabın açık olması gerekmektedir.",
+    "Kampanya kazanımları, şartları sağlayan alışverişin iptal ya da iade edilmesi durumunda geri alınacaktır.",
+    "Yüklenen iade sadece alışverişlerde kullanılabilir, nakit iade ve başka bir karta transferi mümkün değildir.",
+    "Kampanya diğer N Kolay kampanyaları ile birleştirilemez.",
+    "N Kolay bir Aktif Bank markası olup, banka kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
+    "Promosyon Kodu Kullanım Detayları",
+    "Promosyon kodunu aldıktan sonra aşağıdaki üyelik adımlarını takip ederek S Sport Plus yayınlarını izlemeye hemen başlayabilirsin.",
+    "1. S Sport Plus web sitesine girip “Üye Ol” butonuna tıkla,",
+    "2. Üyelik bilgilerini tanımla,",
+    "3. Herhangi bir paket seçimi yapmadan kampanya kodunu, “Promosyon Kodu” alanına girip S Sport Plus üyeliğini başlat,",
+    "4. Üyeliğin tamamlandı bilgisi ekranda görünecektir.",
+    "S Sport Plus üzerinde hesap oluşturdun, ancak aktif ücretli üyeliğin bulunmuyorsa, www.ssportplus.com üzerinden üye girişi yaptıktan sonra kilitli gördüğün içeriklerden birine tıklayarak ‘’Promosyon Kodu’’ alanına promosyon kodunu girebilir ve üyeliğini başlatabilirsin.",
+    "Sıkça Sorulan Sorular",
+    "Kampanyalara katılarak kazanabileceğin, kullanım süresi bulunmayan TL bakiyedir. Kazandığın iade/hediyeyi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin. Nakit olarak ATM’den çekemez veya transfer edemezsin.",
+    "İade/hediye, kampanya şartlarında belirtilen süre içerisinde hesabına veya kartına yansır. İndirim ise işlem anında harcama tutarından düşülür.",
+    "İade/hediye, kampanya şartlarında belirtilen süre içerisinde yansır ve belirli bir süre sonra silinmez. Puandan farklı olarak, kazandığın iade/hediyeyi dilediğin iş yerinde kullanabilirsin, puan kullanımına uygun POS aramana gerek kalmaz.",
+    "Yararlanabileceğin tüm kampanyaları incelemek için www.nkolay.com/kampanyalar adresini ziyaret edebilirsin. Kampanya şartlarını yerine getirerek N Kolay’ın avantajlarından faydalanabilir, harcadıkça iade/hediye kazanabilirsin.",
+    "Kampanya ödülünü N Kolay banka kartı veya dijital banka kartı ile kazandıysan, iade/hediye bakiyeni N Kolay Mobil> Hesaplar adımından kartının bağlı olduğu hesabı seçerek görüntüleyebilirsin.",
+    "Kampanya ödülünü N Kolay sanal kart ile kazandıysan, N Kolay Mobil>Kartlar > Son Kart Hareketlerim adımlarını takip ederek görüntüleyebilirsin.",
+    "Kazandığın iade/hediyeyi market, akaryakıt, kozmetik, giyim gibi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin."
+   ],
+   "kontrol": [
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "n kolay:dijital-platform-odemesi-iade-kampanyasi",
+   "kurum": "N Kolay",
+   "baslik": "Dijital yayın platformu harcamalarının %50'si N Kolay Extra'dan!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/dijital-platform-odemesi-iade-kampanyasi",
+   "servisler": [
+    "Apple TV+",
+    "Netflix",
+    "tabii",
+    "Exxen",
+    "MUBI"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 100.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanya tarihleri arasında yalnızca N Kolay kartınla yapılacak dijital yayın platform ödemelerine %50 indirim sağlanacaktır. Yalnızca N Kolay banka kartı, N Kolay dijital banka kartı veya N Kolay san",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Dijital yayın platform ödemelerinde %50 iade fırsatı seni bekliyor!",
+    "N Kolay Mobil'i indir",
+    "Kampanya Detay",
+    "Kampanya Katılım Koşulları",
+    "Kampanya Haziran 2025 ve sonrasında, N Kolay Extra’lı olan müşteriler için geçerlidir.",
+    "Kampanya müşteri bazlı olup, kampanya kapsamında aynı ay içerisinde en fazla 100 TL iade kazanabilir.",
+    "Kampanya tarihleri arasında yalnızca N Kolay kartınla yapılacak dijital yayın platform ödemelerine %50 indirim sağlanacaktır. Yalnızca N Kolay banka kartı, N Kolay dijital banka kartı veya N Kolay sanal kart ile yapılan harcamalar kampanya kapsamındadır.",
+    "Avantaj, N Kolay Extra’lı olduktan sonra ki ayı takip eden ilk iş günü açılır. Örn: Müşteri Mayıs ayı içinde görevlerini gerçekleştirdi ve Mayıs sonunda Extra’lı oldu. Avantajları Haziran ayı başında açılır, dijital yayın platform ödemesini Haziran ayında yaparsa iadesini de aynı ay içinde alır. N Kolay Extra’lı olmayan müşteriler kampanyadan faydalanamaz.",
+    "Ödül yüklemelerinin yapılacağı tarihte N Kolay kartının açık olması gerekmektedir. Avantajdan fayda kazanmaya başladığın günün 10. gününe kadar açık bir kartın olmazsa ödül yüklemesi gerçekleştirilmeyecektir.",
+    "Yüklenen iade sadece alışverişlerde kullanılabilir, nakit veya başka bir karta iadesi mümkün değildir.",
+    "Kampanya dijital yayın platformların kendi web siteleri veya mobil uygulamaları üzerinden yapılan harcamalarda geçerlidir. Diğer platformlar (ör: iTunes, Google Play, Apple TV vb.) vb ödeme yöntemleri (ör: telekomünikasyon şirketi üzerinden faturalandırma) aracılığıyla yapılan harcamalar ayrıştırılamayacağından dolayı kampanyaya dahil değildir. Üyelik haricinde yapılan farklı harcamalar kampanyaya dahil edilmez.",
+    "Ödül kazanımları, harcama yapılan işyerinin faaliyet alanına bağlı olup, kampanya Dijital yayın platformuna sahip (örneğin; Netflix, Iyzico/AmazonPrimeTR, DisneyPlus, Exxen, Tabii, Mubi, TodTV, Ssportplus vb ) işyerlerinde geçerlidir. Dijital yayın platformlarına sahip olmayan işyerleri ve/veya kampanya şartlarına uymayan iş yerleri kampanya kapsamından hariç tutulacaktır.",
+    "Kampanya kapsamında satın alınan ürün veya ürünlerin iptal veya iade edilmesi durumunda, iptal/iade edilen ürün(ler) için kampanya iadesi kazanılmaz.",
+    "Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü sorun, itiraz ve şikâyeti ilgili firmanın müşteri hizmetleri kanallarına iletebilirsiniz. N Kolay, satın alınan ürün ve hizmetlerle ilgili herhangi bir sorumluluk taşımaz.",
+    "N Kolay bir Aktif Bank markası olup, banka kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "bitiş tarihi",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "n kolay:google-play-kampanyasi",
+   "kurum": "N Kolay",
+   "baslik": "Mastercard® logolu N Kolay banka kartınla tek seferde yapacağın 5$ ve üzeri Google Play harcamalarında %50 indirim!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/google-play-kampanyasi",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "google_play"
+   ],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya koşullarının sağlanması durumunda, para iadesi en geç 30 gün sonra ilgili banka tarafından hesaba yansıtılacaktır.",
+    "Yalnızca Mastercard logolu N Kolay banka kartlarıyla yapılan harcamalar kampanya kapsamındadır. (ön ödemeli kartlarda geçerli değildir)",
+    "Kampanya kapsamında her kart ayda sadece bir kez ve en fazla 5$ nakit geri iade alabilecektir.",
+    "Kampanya, 31 Aralık 2026 saat 23:59’da sona erecektir.",
+    "Kullanıcıların Mastercard logolu N Kolay banka kartlarıyla kampanyadan faydalanabilmeleri için gerekli harcamayı yapmadan önce  www.masterpassturkiye.com/googleplay adresinde yer alan adımları izleyerek kampanyaya kaydolmaları gerekmektedir.",
+    "Yabancı kurlar üzerinden yapılan işlemlere ait indirimler, bankanın indirimi işlemek için kullandığı kurların farklı olması durumunda kur bazında değişiklik gösterebilir. Bu uygulamalardan kaynaklanan farklılıklarda Mastercard’ın herhangi bir sorumluluğu bulunmamaktadır.",
+    "Kampanya koşullarının sağlanması durumunda, para iadesi en geç 30 gün sonra banka tarafından hesaba yansıtılacaktır.",
+    "Program bir kotaya tabidir. Mastercard kota dolunca kampanyayı durdurma hakkına sahiptir.",
+    "Bir kullanıcı, kampanyadan bir kez yararlanabilir.",
+    "Kampanya başka kampanyalarla birleştirilemez, indirim tutarı bölünemez ve stoklarla sınırlıdır.",
+    "Kampanya ile ilgili soru ve geri bildirimler için masterpassturkiye@mplusgroup.com.tr adresine ulaşılabilir. Dönüşler en geç 14 iş günü içerisinde sağlanacaktır.",
+    "Mastercard kampanya süresince herhangi bir zamanda kampanya koşullarında tek taraflı değişiklik yapma hakkına sahiptir.",
+    "N Kolay bir Aktif Bank markası olup, banka kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
+    "Kampanya kapsamında yapılan ödemelerde Google Play'in bu kampanyada bir sorumluluğu yoktur."
+   ],
+   "kontrol": [
+    "üst sınır",
+    "bitiş tarihi",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "mağaza"
+  },
+  {
+   "id": "n kolay:nkolay-fx-doviz-altin-kampanyasi",
+   "kurum": "N Kolay",
+   "baslik": "N Kolay FX ile kıymetli maden ve döviz işlemlerin TOD Süper Lig paketi kazandırıyor!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/nkolay-fx-doviz-altin-kampanyasi",
+   "servisler": [
+    "Apple TV+",
+    "TOD"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": true,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Süper lig coşkusunu doyasıya yaşamak için hemen N Kolaylı ol, bu fırsatı kaçırma.",
+    "N Kolay Mobil'i indir",
+    "Kampanya Detay",
+    "Kampanya 2.03.2026 – 31.03.2026 tarihleri arasında geçerlidir.",
+    "Kampanyadan sadece kampanya dönemi içerisinde ilk kez N Kolaylı olacak müşterilerimiz faydalanabilecektir.",
+    "Kurumsal müşteriler kampanyaya katılamayacaktır.",
+    "Kampanyaya katılmak isteyen müşterilerimiz 3050’ye “SUPERLIG boşluk TCKN” yazarak SMS göndermesi gerekmektedir. Şartları sağlasa dahi eğer kampanya katılım SMS göndermemiş müşterilerimiz kampanyadan faydalanamayacaktır.",
+    "Kampanya dönemi içerisinde N Kolay FX üzerinden en az 50.000 TL işlem hacmi (alış veya satış işlemi) gerçekleştirilmesi gerekmektedir. (N Kolay FX’te yer alan tüm pariteler özelindeki döviz veya kıymetli maden işlemleri dahildir. Alış veya satış işlemlerinde işlem hacmi TL tutar üzerinden hesaplanacaktır. Arbitraj işlemlerinde işlem hacmi ise müşteri alış tutarı üzerinden TL’ye çevrilerek hesaplanacaktır.)",
+    "Kampanya şartını sağlayan müşterilere, kampanya şartlarını sağladıkları günden itibaren ilk 5 iş günü içerisinde 1 ay geçerli TOD Süper Lig paket üyeliği hediye edilecektir. TOD üyelik kodu müşterilerimize bankamızda kayıtlı olan telefon numarasına gönderilecektir.",
+    "N Kolay bir Aktif Bank markası olup, Aktif Bank ve Digitürk kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
+    "TOD 1 aylık süper lig paket üyeliği detayları:",
+    "Kampanya kodunun süresi; kodun ilk defa aktifleştirildiği tarihten itibaren 1 aydır. Aktif hale getirilmemiş kodlar için son kullanım süresi 1 Nisan 2026’dır. Bu tarihe kadar geçerli kampanya kodu ile 1 Aylık Trendyol Süper Lig Paketi içerikleri ücretsiz izlenebilecektir.",
+    "Kazanılmış olan kupon kodu ile 2025-26 Süper Lig Futbol sezonu içerisinde oynanacak maç yayınlarını 1 ay boyunca izleme hakkı tanınmaktadır. 1 aylık süre kampanya kodunun aktive edilmesi ile başlayacaktır.",
+    "Kampanya kodunun aktive edilmesi için www.todtv.com.tr sayfası ziyaret edilmeli ve sayfanın en altında yer alan ''KUPON KODU'' alanına ya da https://www.todtv.com.tr/kupon-kodu linkine tıklanarak ilgili alana, sms ile ulaşan “Kupon Kodu” girilmeli ve son olarak da ücretsiz üyelik işlemleri tamamlanmalıdır.",
+    "Kupon kodunun kullanımına ait detaylı yönlendirmeye buradan ulaşabilirsin.",
+    "Aylık Süper Lig Paket’in aktive edilmesi durumunda, ilgili içerikler www.todtv.com.tr ve TOD mobil uygulamalarında ve Smart TV TOD uygulaması üzerinden izlenebilecektir. (Web + Cep + Tablet + Apple TV + Android TV + Smart TV)",
+    "Paket şifreleri, yurt içi TOD servisi için geçerlidir.",
+    "Paket şifreleri nakde çevrilemez, para iadesi yapılamaz ve devredilemez.",
+    "Paket şifreleri tek kullanımlıktır. Kampanya müşteri bazlı olup, her müşteri sadece bir kere yararlanabilecektir.",
+    "Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü sorun, itiraz ve şikâyet ilgili firmanın müşteri hizmetleri kanallarına iletilmelidir. N Kolay, satın alınan ürün ve hizmetlerle ilgili herhangi bir sorumluluk taşımamaktadır."
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
   }
  ],
  "bitenler": [
-  "papara:youtube"
+  "papara:youtube",
+  "maximum:yapay-zeka-odemenize-maxipuan",
+  "maximum:digiturk-yildiz-dolu-paketinde-yillik-aboneliklere-maxipuan",
+  "maximum:macfitlerde-genclere-ozel-yillik-uyeliklerde-indirim-firsati",
+  "maximum:dijital-platform-odemelerinize-maxipuan-firsati",
+  "maximum:amazon-prime-uyeliginiz-maximiles-blackten",
+  "enpara:canva-kampanyasi",
+  "n kolay:s-sport-plus-uyelik-500tl-hediye",
+  "n kolay:dijital-oyun-harcamasi-iade-kampanyasi"
  ],
  "elenenler": [
   {
@@ -4267,6 +7929,171 @@
   {
    "kurum": "TKPAY",
    "baslik": "Birebir İngilizce'de %30 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Bonus",
+   "baslik": "2.000 TL - 1.000.000 TL arası dıjıtal.gıb.gov.tr'den yapılan Gelir Vergisi ödemelerinize 3 taksit!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Bonus",
+   "baslik": "1.000.000 TL - 5.000.000 TL arası dıjıtal.gıb.gov.tr'den yapılan Gelir Vergisi ödemelerinize ücretsiz 2 taksit!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Bonus",
+   "baslik": "Bonus Parkorman'da %10 bonus!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Bonus",
+   "baslik": "Seçili yemek platformlarında 300 TL bonus kazanma fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Bonus",
+   "baslik": "Seçili E-ticaret platformlarında toplamda 500 TL bonus fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Maximum",
+   "baslik": "Kültür ve Eğlence Harcamalarınıza Maximum Fırsatlar",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Maximum",
+   "baslik": "Mobil Temassız ve TR Karekod Ödemelerinize Toplam 600 TL MaxiPuan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Maximum",
+   "baslik": "Maximum'dan MACFit’te 1000 TL İndirim Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Maximum",
+   "baslik": "Maximum Eğlence Günleri",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "World",
+   "baslik": "Mastercard logolu kartınız ile yurt dışındaki fiziki poslardan toplamda yapacağınız 30.000 TL ve üzeri harcamalarınızda Yurt Dışı Çıkış Harç Pulu tutarınız iade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "World",
+   "baslik": "Yapı Kredi Yayınları’nda peşin fiyatına 4 aya varan taksit!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "World",
+   "baslik": "World Cinezone sinema biletlerinde %10 indirim!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Axess",
+   "baslik": "CarrefourSA’nın dijital cüzdanı Payfour’dan tek seferde yapacağınız 3.000 TL ve üzeri ilk yüklemenize 150 TL chip-para!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Axess",
+   "baslik": "Axess’e özel Pomellato’da 3 aya varan taksit!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Axess",
+   "baslik": "Kampanyalar",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "QNB",
+   "baslik": "Yılbaşı kampanyalarımız ile 10.000 TL’ye varan ParaPuan kazanın!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "QNB",
+   "baslik": "Trendyol'da peşin fiyatına 6 taksit!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "QNB",
+   "baslik": "Hepsiburada'da peşin fiyatına 6 taksit!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "QNB",
+   "baslik": "n11’de peşin fiyatına 3 taksit!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "QNB",
+   "baslik": "Yargıcı'da Peşin Fiyatına 5 Taksit!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "VakıfBank",
+   "baslik": "Dijital Ekstre ile doğayı birlikte koruyalım!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Bankkart",
+   "baslik": "Yeni Yıl Alışverişlerinize Toplam 3.000 TL Jest Lira",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Bankkart",
+   "baslik": "EBSCOhost'ta Ücretsiz Dijital Kütüphane",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "ON Dijital",
+   "baslik": "ON Dijital’de Yeni Müşterilere Özel Vadeli Hesap Faizi!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "ON Dijital",
+   "baslik": "Maximum Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "N Kolay",
+   "baslik": "N Kolay’la ayın 20’sinde harca, 250 TL iade kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "N Kolay",
+   "baslik": "N Kolay Extra’dan, Passo Taraftar dijital banka kart başvurularına iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "N Kolay",
+   "baslik": "İKSV film festival biletinin 200 TL’si N Kolay kartından hediye!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "N Kolay",
+   "baslik": "Bayrama özel eğlence harcamana %10 iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "N Kolay",
+   "baslik": "Passo Taraftar dijital banka kartı ile alışverişlerine %50 iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "N Kolay",
+   "baslik": "N Kolay kartınla ara tatile özel eğlence harcamana %10 iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "N Kolay",
+   "baslik": "N Kolay kartınla ara tatile özel eğlence harcamana %10 hediye!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "N Kolay",
+   "baslik": "N Kolay sanal kart ile ara tatile özel eğlence harcamana %10 hediye!",
    "neden": "servis yok"
   }
  ],

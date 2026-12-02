@@ -21,11 +21,12 @@ TAKMA = {
     "YouTube Premium": ["youtube premium", "youtube"],
     "Spotify": ["spotify"], "Apple Music": ["apple music"], "Deezer": ["deezer"], "Fizy": ["fizy"], "Storytel": ["storytel"],
     "Disney+": ["disney+", "disney plus", "disney"],
-    "Max": ["hbo max", "hbomax"],
+    "Max": ["hbo max", "hbomax"],  # yalın "Max" aşağıda: yalnız "Max üyeliği / aboneliği / paketi" gibi ("iPhone Pro Max" değil)
     "TV+": ["tv+", "tv plus", "tvplus"],
     "tabii": ["tabii"], "TOD": ["tod tv", "tod"], "Exxen": ["exxen"], "MUBI": ["mubi"], "S Sport+": ["s sport"],
     "Gain": ["gain"], "BluTV": ["blutv"], "Shahid": ["shahid"],
     "D-Smart": ["d-smart", "dsmart"],
+    "beIN CONNECT": ["bein connect", "beinconnect"], "Digiturk": ["digiturk"], "Theatre Clix": ["theatre clix"],
     "Apple TV+": ["apple tv"],
     "ChatGPT": ["chatgpt", "openai"],
     "Claude": ["claude"], "Gemini": ["gemini"], "Google One": ["google one"], "Perplexity": ["perplexity"],
@@ -45,7 +46,7 @@ TAKMA = {
 }
 MAGAZALAR = {"app_store": ["app store", "apple store"], "google_play": ["google play", "play store"]}
 # başlıkta geçmesi yeten genel sözcükler; metnin içinde geçmesi ise yalnız GUCLU olanlar için yeter ("üyelik" her yerde geçebilir)
-GENEL = ["dijital platform", "dijital üyelik", "dijital yayın", "yapay zeka", "yapay zekâ", "abonelik", "üyelik",
+GENEL = ["oyun keyfi", "oyun harcama", "oyun platform", "dijital platform", "dijital üyelik", "dijital yayın", "yapay zeka", "yapay zekâ", "abonelik", "üyelik",
          "oyun platform", "film, dizi", "dizi, film", "müzik platform"]
 GUCLU = ["dijital platform", "dijital üyelik", "dijital yayın", "yapay zeka", "yapay zekâ", "oyun platform", "müzik platform"]
 # abonelik olmayan (oyun içi alım vb.) servisler: kampanyada yalnız bunlar varsa ilgisizdir
@@ -86,6 +87,8 @@ def _latin(t: str) -> str:
 
 
 _TAKMA_DESEN = sorted(((a, sid, _sinir(a)) for sid, al in TAKMA.items() for a in al), key=lambda x: -len(x[0]))
+_TAKMA_DESEN.append(("max", "Max", re.compile(
+    rf"(?<![{HARF}])max(?=\s+(?:üyeli|aboneli|plan|paket|standart|premium|temel|reklamsiz))")))
 
 
 def servisler(t: str) -> list[str]:
@@ -219,7 +222,8 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     # --- dönem
     yil = bugun.year
     bas = son = None
-    m1 = re.search(r"(\d{2})\.(\d{2})\.(\d{4})\s*[-–]\s*(\d{2})\.(\d{2})\.(\d{4})", t)
+    # "01.12.2026 - 31.12.2026", "01.12.2026 09:00 ile 31.12.2026 23:59"
+    m1 = re.search(r"(\d{2})\.(\d{2})\.(\d{4})(?:\s+\d{1,2}:\d{2})?\s*(?:[-–]|ile)\s*(\d{2})\.(\d{2})\.(\d{4})", t)
     m2 = re.search(r"(\d{1,2})\s*" + AY + r"?\s*(\d{4})?\s*[-–]\s*(\d{1,2})\s+" + AY + r"\s*(\d{4})?", t)
     if m1:
         bas = datetime.date(int(m1.group(3)), int(m1.group(2)), int(m1.group(1))).isoformat()
@@ -229,7 +233,9 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         son = _tarih(m2.group(4), m2.group(5), y2, yil)
         bas = _tarih(m2.group(1), m2.group(2) or m2.group(5), m2.group(3) or y2, yil)
     m3 = re.search(r"son (?:geçerlilik|katılım) tarihi:?\s*(\d{1,2})\s+" + AY + r"\s+(\d{4})", t) \
-        or re.search(r"son gün:?\s*(\d{2})\.(\d{2})\.(\d{4})", t)
+        or re.search(r"son gün:?\s*(\d{2})\.(\d{2})\.(\d{4})", t) \
+        or re.search(r"(\d{2})\.(\d{2})\.(\d{4})\s*(?:tarihine|'?[ty]?[ae]) kadar", t) \
+        or re.search(r"(\d{1,2})\s+" + AY + r"\s+(\d{4})(?:'?[a-zçğıöşü]*)?\s+(?:tarihine\s+)?kadar", t)
     if not son and m3:
         if m3.group(2).isdigit():
             son = datetime.date(int(m3.group(3)), int(m3.group(2)), int(m3.group(1))).isoformat()

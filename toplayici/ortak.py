@@ -10,7 +10,7 @@ BEKLEME = 1.0  # iki istek arası saniye: sitelere yük bindirmemek için
 _son_istek = 0.0
 
 
-def getir(url: str, deneme: int = 3) -> str:
+def getir(url: str, deneme: int = 4) -> str:
     """Sayfanın HTML'i. Hata olursa birkaç kez dener, olmazsa hatayı yükseltir."""
     global _son_istek
     for n in range(deneme):
@@ -26,7 +26,7 @@ def getir(url: str, deneme: int = 3) -> str:
             _son_istek = time.time()
             if n == deneme - 1:
                 raise
-            time.sleep(3 * (n + 1))
+            time.sleep(6 * (n + 1))  # bazı siteler (Maximum) çok istekte bağlantıyı bir süre kesiyor
     return ""
 
 
@@ -112,4 +112,21 @@ def linkler(html: str, desen: str, kok: str) -> list[str]:
         if u not in gorulen:
             gorulen.add(u)
             sonuc.append(u)
+    return sonuc
+
+
+def baglantilar(html: str, desen: str, kok: str) -> dict[str, str]:
+    """Desene uyan bağlantılar ve görünen yazıları (aynı adrese giden bütün bağlantıların yazısı birleşik).
+    Ön süzgeç için: kampanyanın kartındaki başlık çoğu zaman bağlantının içindedir."""
+    sonuc: dict[str, str] = {}
+    for m in re.finditer(r'<a\s([^>]*)>(.*?)</a>', html, re.S | re.I):
+        h = re.search(r'href="(' + desen + r')(?:[?#][^"]*)?"', m.group(1))
+        if not h:
+            continue
+        u = h.group(1)
+        if not u.startswith("http"):
+            u = kok.rstrip("/") + "/" + u.lstrip("/")
+        ek = " ".join(re.findall(r'(?:title|aria-label|alt)="([^"]*)"', m.group(0)))
+        yazi = _html.unescape(re.sub(r"<[^>]+>", " ", m.group(2)) + " " + ek)
+        sonuc[u] = (sonuc.get(u, "") + " " + re.sub(r"\s+", " ", yazi)).strip()
     return sonuc
