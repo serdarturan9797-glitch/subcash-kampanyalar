@@ -1,4 +1,4 @@
-# GitHub sunucularını engelleyen kurumları (şu an Papara) bu bilgisayardan okuyup GitHub'a gönderir.
+﻿# GitHub sunucularını engelleyen kurumları (şu an Papara) bu bilgisayardan okuyup GitHub'a gönderir.
 # Kullanım:  .\yerelde_guncelle.ps1            (Papara)
 #            .\yerelde_guncelle.ps1 papara tami (birden çok kurum)
 param([string[]]$Kurumlar = @("papara"))
