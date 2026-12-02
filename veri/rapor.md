@@ -1,6 +1,6 @@
-# Abonelik kampanyaları (88 etkin)
+# Abonelik kampanyaları (78 etkin)
 
-Toplama: 2026-12-02T23:04:29 · ⚠️ okunamadı, önceki veri: Papara · biten: 9 · elenen (abonelikle ilgisiz): 145
+Toplama: 2026-12-02T23:06:32 · ⚠️ okunamadı, önceki veri: Axess, Papara · biten: 9 · elenen (abonelikle ilgisiz): 139
 
 ### Bankkart · Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira
 - **Servisler:** YouTube Premium, Amazon Prime, Disney+, Netflix, Spotify, Exxen, Gain
@@ -233,7 +233,7 @@ Toplama: 2026-12-02T23:04:29 · ⚠️ okunamadı, önceki veri: Papara · biten
 
 ### ON Dijital · ON Kredi Kartı ChatGPT Kampanyası
 - **Servisler:** ChatGPT
-- **Ödül:** NAKIT %15 · toplam en çok 250 TL
+- **Ödül:** NAKIT %0 · toplam en çok 250 TL; en az 500 TL
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** App Store, Google Play — Ödeme App Store / Google Play üzerinden
 - **Şartlar:** önce katıl
@@ -475,30 +475,6 @@ Toplama: 2026-12-02T23:04:29 · ⚠️ okunamadı, önceki veri: Papara · biten
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı)
 - [Kaynak](https://paycell.com.tr/kampanyalar/youtube-premium-aboneliginin-yarisi-bizden)
 
-### Pep · App Store harcamalarına %10 nakit iade PeP’ten!
-- **Servisler:** — · mağaza: App Store
-- **Ödül:** NAKIT %10 · toplam en çok 100 TL · yenilenme: aylik
-- **Dönem:** ? → 2026-12-31 · **İade:** ?
-- **Kanal:** App Store
-- ⚠️ **Kontrol:** iade zamanı
-- [Kaynak](https://www.peple.com.tr/kampanya/app-store-ve-play-store-harcamalarinda-nakit-iade-pepten/)
-
-### Pep · ChatGPT üyeliğinin %10’u PeP’ten!
-- **Servisler:** ChatGPT
-- **Ödül:** NAKIT %10 · toplam en çok 150 TL · yenilenme: aylik
-- **Dönem:** ? → 2026-12-31 · **İade:** ?
-- **Kanal:** web/uygulama, Google Play, App Store
-- ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
-- [Kaynak](https://www.peple.com.tr/kampanya/chatgpt-uyeliginin-u-pepten/)
-
-### Pep · Disney + üyeliğinin %50’si PeP’ten!
-- **Servisler:** Disney+
-- **Ödül:** NAKIT %50 · toplam en çok 85 TL · yenilenme: aylik
-- **Dönem:** ? → 2026-12-31 · **İade:** ?
-- **Kanal:** web/uygulama, Google Play, App Store
-- ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
-- [Kaynak](https://www.peple.com.tr/kampanya/disney-uyeliginin-psi-pepten/)
-
 ### Pep · Exxen üyeliğinin %50’si PeP’ten!
 - **Servisler:** Exxen
 - **Ödül:** NAKIT %50 · toplam en çok 110 TL · yenilenme: aylik
@@ -506,62 +482,6 @@ Toplama: 2026-12-02T23:04:29 · ⚠️ okunamadı, önceki veri: Papara · biten
 - **Kanal:** web/uygulama, Google Play, App Store
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.peple.com.tr/kampanya/exxen-uyeliginin-psi-pepten/)
-
-### Pep · Max üyeliğinin %50’si PeP’ten!
-- **Servisler:** Max
-- **Ödül:** NAKIT %50 · toplam en çok 50 TL · yenilenme: aylik
-- **Dönem:** ? → 2026-12-31 · **İade:** ?
-- **Kanal:** web/uygulama, Google Play, App Store
-- ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
-- [Kaynak](https://www.peple.com.tr/kampanya/blutv-uyeliginin-psi-pepten/)
-
-### Pep · Netflix üyeliğinin %50’si PeP’ten!
-- **Servisler:** Netflix
-- **Ödül:** NAKIT %50 · toplam en çok 75 TL · yenilenme: aylik
-- **Dönem:** ? → 2026-12-31 · **İade:** ?
-- **Kanal:** web/uygulama, Google Play, App Store
-- ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
-- [Kaynak](https://www.peple.com.tr/kampanya/netflix-uyeliginin-psi-pepten/)
-
-### Pep · Play Store harcamalarına %10 nakit iade PeP’ten!
-- **Servisler:** — · mağaza: Google Play
-- **Ödül:** NAKIT %10 · toplam en çok 100 TL · yenilenme: aylik
-- **Dönem:** ? → 2026-12-31 · **İade:** ?
-- **Kanal:** Google Play
-- ⚠️ **Kontrol:** iade zamanı
-- [Kaynak](https://www.peple.com.tr/kampanya/play-store-harcamalarina-nakit-iade-pepten/)
-
-### Pep · PlayStation harcamalarına %20 nakit iade PeP’ten!
-- **Servisler:** PlayStation
-- **Ödül:** NAKIT %20 · toplam en çok 75 TL · yenilenme: aylik
-- **Dönem:** ? → 2026-12-31 · **İade:** ?
-- **Kanal:** web/uygulama, Google Play, App Store
-- ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
-- [Kaynak](https://www.peple.com.tr/kampanya/playstation-harcamalarina-nakit-iade-pepten/)
-
-### Pep · Spotify üyeliğinin %50’si PeP’ten!
-- **Servisler:** Spotify
-- **Ödül:** NAKIT %50 · toplam en çok 30 TL · yenilenme: aylik
-- **Dönem:** ? → 2026-12-31 · **İade:** ?
-- **Kanal:** web/uygulama, Google Play, App Store
-- ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
-- [Kaynak](https://www.peple.com.tr/kampanya/spotify-uyeliginin-psi-pepten/)
-
-### Pep · Steam harcamalarına %20 nakit iade PeP’ten!
-- **Servisler:** Steam
-- **Ödül:** NAKIT %20 · toplam en çok 75 TL · yenilenme: aylik
-- **Dönem:** ? → 2026-12-31 · **İade:** ?
-- **Kanal:** web/uygulama, Google Play, App Store
-- ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
-- [Kaynak](https://www.peple.com.tr/kampanya/steam-harcamalarina-nakit-iade-pepten/)
-
-### Pep · Youtube üyeliğinin %50’si PeP’ten!
-- **Servisler:** YouTube Premium
-- **Ödül:** NAKIT %50 · toplam en çok 30 TL · yenilenme: aylik
-- **Dönem:** ? → ? · **İade:** ?
-- **Kanal:** web/uygulama, Google Play, App Store
-- ⚠️ **Kontrol:** bitiş tarihi, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
-- [Kaynak](https://www.peple.com.tr/kampanya/youtube-uyeliginin-psi-pepten/)
 
 ### QNB · Seçili Yapay Zekâ Platformlarında 300 TL’ye Varan ParaPuan!
 - **Servisler:** Midjourney, ChatGPT, Claude, Gemini
@@ -897,22 +817,16 @@ Toplama: 2026-12-02T23:04:29 · ⚠️ okunamadı, önceki veri: Papara · biten
 - Maximum · Mobil Temassız ve TR Karekod Ödemelerinize Toplam 600 TL MaxiPuan! (başlık ilgisiz)
 - Maximum · Maximum'dan MACFit’te 1000 TL İndirim Fırsatı! (servis yok)
 - Maximum · Maximum Eğlence Günleri (servis yok)
-- World · Mastercard logolu kartınız ile yurt dışındaki fiziki poslardan toplamda yapacağınız 30.000 TL ve üzeri harcamalarınızda Yurt Dışı Çıkış Harç Pulu tutarınız iade! (başlık ilgisiz)
-- World · Yapı Kredi Yayınları’nda peşin fiyatına 4 aya varan taksit! (başlık ilgisiz)
-- World · World Cinezone sinema biletlerinde %10 indirim! (başlık ilgisiz)
 - Axess · CarrefourSA’nın dijital cüzdanı Payfour’dan tek seferde yapacağınız 3.000 TL ve üzeri ilk yüklemenize 150 TL chip-para! (servis yok)
 - Axess · Axess’e özel Pomellato’da 3 aya varan taksit! (başlık ilgisiz)
 - Axess · Kampanyalar (servis yok)
 - QNB · Yılbaşı kampanyalarımız ile 10.000 TL’ye varan ParaPuan kazanın! (servis yok)
 - QNB · Trendyol'da peşin fiyatına 6 taksit! (başlık ilgisiz)
-- QNB · Hepsiburada'da peşin fiyatına 6 taksit! (başlık ilgisiz)
 - QNB · n11’de peşin fiyatına 3 taksit! (başlık ilgisiz)
 - QNB · Yargıcı'da Peşin Fiyatına 5 Taksit! (başlık ilgisiz)
 - VakıfBank · Dijital Ekstre ile doğayı birlikte koruyalım! (servis yok)
-- Bankkart · Yeni Yıl Alışverişlerinize Toplam 3.000 TL Jest Lira (servis yok)
 - Bankkart · EBSCOhost'ta Ücretsiz Dijital Kütüphane (servis yok)
-- ON Dijital · ON Dijital’de Yeni Müşterilere Özel Vadeli Hesap Faizi! (servis yok)
-- ON Dijital · Maximum Kampanyası (servis yok)
+- ON Dijital · ON Dijital’de Yeni Müşterilere Özel Vadeli Hesap Faizi! (servis yalnız anılmış)
 - N Kolay · N Kolay’la ayın 20’sinde harca, 250 TL iade kazan! (servis yok)
 - N Kolay · N Kolay Extra’dan, Passo Taraftar dijital banka kart başvurularına iade! (servis yok)
 - N Kolay · İKSV film festival biletinin 200 TL’si N Kolay kartından hediye! (başlık ilgisiz)
