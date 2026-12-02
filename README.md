@@ -39,3 +39,12 @@ python -m toplayici.yaz             # siteleri okumadan, son ham veriden yeniden
 
 `toplayici/kaynaklar.py` içinde `Kaynak`'tan bir sınıf: liste adresi, kampanya bağlantısı deseni, metnin başlangıç / bitiş işaretleri.
 Liste sayfası tıklamayla açılıyorsa `adresler()`, ayrıntı JavaScript ile doluyorsa `tarayiciyla = True`.
+
+## GitHub'da çalışma
+
+- `.github/workflows/topla.yml` her **pazartesi 06:00**'da (Türkiye) çalışır; **Actions → Kampanyaları topla → Run workflow** ile elle de başlatılır
+  (isteğe bağlı: yalnız bazı kurumlar, örn. `tami tkpay`). Sonuç değiştiyse `veri/` klasörünü kendisi kaydeder.
+- Uygulamanın indireceği adres: `https://raw.githubusercontent.com/serdarturan9797-glitch/subcash-kampanyalar/main/veri/kampanyalar.json`
+- Bir kurum okunamazsa (site değişti ya da erişimi engelledi) o kurumun **son başarılı verisi korunur** ve `kampanyalar.json` → `eski_veri` listesinde adı yazar.
+  Güvenlik kontrolü / bot engeli sayfaları kampanya sayılmaz ve **aşılmaya çalışılmaz**.
+- **Papara** GitHub sunucularını engelliyor (403). Papara'yı bu bilgisayardan güncellemek için: `.\yerelde_guncelle.ps1`

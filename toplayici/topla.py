@@ -10,6 +10,9 @@ from .ortak import Tarayici
 
 KOK = Path(__file__).resolve().parent.parent
 
+# bot engeli / güvenlik kontrolü sayfaları: kampanya sayılmaz, hata olarak kaydedilir (engel aşılmaya çalışılmaz)
+ENGEL = ("güvenlik kontrolünü tamamlayın", "Bir dakika lütfen", "Just a moment", "Access denied", "Attention Required")
+
 
 def topla(yalniz: set[str] | None = None) -> dict:
     tarayici = Tarayici()
@@ -24,7 +27,10 @@ def topla(yalniz: set[str] | None = None) -> dict:
                 kayit["adresler"] = len(adresler)
                 for u in adresler:
                     try:
-                        kayit["kampanyalar"].append(k.oku(u, tarayici))
+                        d = k.oku(u, tarayici)
+                        if any(e in d["metin"][:600] or e in d["baslik"] for e in ENGEL):
+                            raise RuntimeError("site güvenlik kontrolü gösterdi (bot engeli)")
+                        kayit["kampanyalar"].append(d)
                     except Exception as e:
                         kayit["hatalar"].append(f"{u}: {e}")
             except Exception:

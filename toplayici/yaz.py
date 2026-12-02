@@ -54,9 +54,14 @@ def satir(k: dict) -> str:
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     sonuc = calistir()
+    ham = json.loads((KOK / "veri" / "ham.json").read_text(encoding="utf-8"))
+    # bu çalışmada okunamayıp önceki verisi korunan kurumlar (uygulama "güncel olmayabilir" diyebilsin)
+    sonuc["eski_veri"] = sorted(k for k, v in ham["kaynaklar"].items() if v.get("eski_veri"))
     (KOK / "veri" / "kampanyalar.json").write_text(json.dumps(sonuc, ensure_ascii=False, indent=1), encoding="utf-8")
     ks = sonuc["kampanyalar"]
-    rapor = [f"# Abonelik kampanyaları ({len(ks)} etkin)\n", f"Toplama: {sonuc['uretim']} · biten: {len(sonuc['bitenler'])} · elenen (abonelikle ilgisiz): {len(sonuc['elenenler'])}\n"]
+    rapor = [f"# Abonelik kampanyaları ({len(ks)} etkin)\n", f"Toplama: {sonuc['uretim']}"
+             + (f" · ⚠️ okunamadı, önceki veri: {', '.join(sonuc['eski_veri'])}" if sonuc["eski_veri"] else "")
+             + f" · biten: {len(sonuc['bitenler'])} · elenen (abonelikle ilgisiz): {len(sonuc['elenenler'])}\n"]
     for k in sorted(ks, key=lambda x: (x["kurum"], x["baslik"])):
         rapor.append(satir(k))
     rapor.append("\n## Elenenler\n")
