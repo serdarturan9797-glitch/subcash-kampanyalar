@@ -1,0 +1,66 @@
+"""3. aşama: ayrılmış kampanyaları veri/kampanyalar.json'a (uygulamanın indireceği dosya) ve veri/rapor.md'ye (insan için) yazar."""
+import json
+import sys
+
+from .ayirici import KOK, calistir
+
+KANAL = {"direct": "web/uygulama", "google_play": "Google Play", "app_store": "App Store"}
+
+
+def tl(x):
+    if x is None:
+        return "—"
+    return (f"{x:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")).removesuffix(",00") + " TL"
+
+
+def satir(k: dict) -> str:
+    o, l, d = k["odul"], k["limitler"], k["donem"]
+    deger = f"%{o['oran']:g}" if o["deger_tipi"] == "YUZDE" else (tl(o["tutar"]) if o["tutar"] else "?")
+    tavan = []
+    if l["aylik_tavan"]:
+        tavan.append(f"ayda en çok {tl(l['aylik_tavan'])}")
+    if l["toplam_tavan"]:
+        tavan.append(f"toplam en çok {tl(l['toplam_tavan'])}")
+    if l["islem_tavani"]:
+        tavan.append(f"işlem başı en çok {tl(l['islem_tavani'])}")
+    if l["harcama_tabani"]:
+        tavan.append(f"{tl(l['harcama_tabani'])} harcamaya kadar")
+    if l["en_az_harcama"]:
+        tavan.append(("tek işlemde " if l["tek_islemde"] else "") + f"en az {tl(l['en_az_harcama'])}")
+    if l["aylik_islem_siniri"]:
+        tavan.append(f"ayda {l['aylik_islem_siniri']} işlem")
+    if l["musteri_basina_bir_kez"]:
+        tavan.append("kişi başı bir kez")
+    u = k["uygunluk"]
+    rozet = [r for r, v in [("yeni müşteri", u["yeni_musteri"]), ("servise ilk kez abone olana", u["servise_yeni"]),
+                            ("önce katıl", u["katilim_gerekli"]), ("kimlik doğrulama", u["kimlik_dogrulama"]),
+                            (f"ödeme: {u['odeme_yolu']}", u["odeme_yolu"]), (f"{u['operator']} müşterisi", u["operator"])] if v]
+    od = k["odeme"]
+    odeme = {"HEMEN": "hemen", "SABIT_TARIH": f"{od['tarih']} tarihinde", "ERTESI_AY_GUNU": f"ertesi ayın {od['gun']}. {'iş ' if od['is_gunu'] else ''}günü",
+             "HARCAMADAN_SONRA": f"harcamadan {od['gun']} {'iş ' if od['is_gunu'] else ''}gün sonra"}.get(od["tip"], "?")
+    return (f"### {k['kurum']} · {k['baslik']}\n"
+            f"- **Servisler:** {', '.join(k['servisler']) or '—'}{' · mağaza: ' + ', '.join(KANAL[m] for m in k['magaza_kampanyasi']) if k['magaza_kampanyasi'] else ''}\n"
+            f"- **Ödül:** {o['tur'] or '?'} {deger}{' (' + o['birim'] + ')' if o['birim'] != 'TL' else ''} · {'; '.join(tavan) or 'sınır yok/okunamadı'}"
+            f"{' · yenilenme: ' + l['yenilenme'].lower() if l['yenilenme'] else ''}\n"
+            f"- **Dönem:** {d['baslangic'] or '?'} → {d['bitis'] or '?'} · **İade:** {odeme}\n"
+            f"- **Kanal:** {', '.join(KANAL[c] for c in k['kanal']['kanallar'])}{' — ' + k['kanal']['not'] if k['kanal']['not'] else ''}\n"
+            + (f"- **Şartlar:** {', '.join(rozet)}\n" if rozet else "")
+            + (f"- **Ön koşul:** {u['on_kosul']}\n" if u["on_kosul"] else "")
+            + (f"- **Kart:** {u['kart_notu']}\n" if u["kart_notu"] else "")
+            + (f"- ⚠️ **Kontrol:** {', '.join(k['kontrol'])}\n" if k["kontrol"] else "")
+            + f"- [Kaynak]({k['kaynak']})\n")
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sonuc = calistir()
+    (KOK / "veri" / "kampanyalar.json").write_text(json.dumps(sonuc, ensure_ascii=False, indent=1), encoding="utf-8")
+    ks = sonuc["kampanyalar"]
+    rapor = [f"# Abonelik kampanyaları ({len(ks)} etkin)\n", f"Toplama: {sonuc['uretim']} · biten: {len(sonuc['bitenler'])} · elenen (abonelikle ilgisiz): {len(sonuc['elenenler'])}\n"]
+    for k in sorted(ks, key=lambda x: (x["kurum"], x["baslik"])):
+        rapor.append(satir(k))
+    rapor.append("\n## Elenenler\n")
+    rapor += [f"- {e['kurum']} · {e['baslik']} ({e['neden']})" for e in sonuc["elenenler"]]
+    (KOK / "veri" / "rapor.md").write_text("\n".join(rapor), encoding="utf-8")
+    print(f"{len(ks)} etkin kampanya, {len(sonuc['bitenler'])} biten, {len(sonuc['elenenler'])} elenen; "
+          f"kontrol isteyen: {sum(1 for k in ks if k['kontrol'])}")

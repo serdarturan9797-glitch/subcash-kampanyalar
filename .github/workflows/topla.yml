@@ -1,0 +1,47 @@
+name: Kampanyaları topla
+
+on:
+  schedule:
+    - cron: "0 3 * * 1"   # her pazartesi 06:00 (Türkiye)
+  workflow_dispatch:       # GitHub'da "Run workflow" düğmesiyle elle
+    inputs:
+      kurumlar:
+        description: "Yalnız bu kurumlar (boşluklu, örn. 'tami tkpay'); boş = hepsi"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: topla
+  cancel-in-progress: false
+
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kütüphaneler
+        run: |
+          python -m pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Siteleri oku ve ayır
+        env:
+          TZ: Europe/Istanbul
+        run: python -m toplayici.calistir ${{ github.event.inputs.kurumlar }}
+      - name: Değiştiyse kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add veri/
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok"
+          else
+            git commit -m "Kampanyalar güncellendi ($(TZ=Europe/Istanbul date +%Y-%m-%d))"
+            git push
+          fi

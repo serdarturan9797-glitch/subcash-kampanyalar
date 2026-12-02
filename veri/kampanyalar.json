@@ -1,0 +1,4273 @@
+{
+ "surum": 1,
+ "uretim": "2026-12-02T17:45:36",
+ "kampanyalar": [
+  {
+   "id": "papara:app-store",
+   "kurum": "Papara",
+   "baslik": "App Store",
+   "kaynak": "https://www.papara.com/cashback/app-store",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "app_store"
+   ],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 25.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 50.0,
+    "islem_tavani": null,
+    "harcama_tabani": 200.0,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.",
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "App Store",
+    "Dijital Ürünler",
+    "Her ay 50 TL anında nakit kazan",
+    "1 Aralık - 31 Aralık",
+    "App Store’da Papara Card’ın ile yapacağın toplam 200 TL’ye kadar olan harcamanın %25 'i hesabına anında nakit olarak geçer.",
+    "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "mağaza"
+  },
+  {
+   "id": "papara:play-store",
+   "kurum": "Papara",
+   "baslik": "Play Store",
+   "kaynak": "https://www.papara.com/cashback/play-store",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "google_play"
+   ],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 25.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 50.0,
+    "islem_tavani": null,
+    "harcama_tabani": 200.0,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.",
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Play Store",
+    "Dijital Ürünler",
+    "Her ay 50 TL anında nakit kazan",
+    "1 Aralık - 31 Aralık",
+    "Play Store’da Papara Card’ın ile yapacağın toplam 200 TL’ye kadar olan harcamanın %25 ’i hesabına anında nakit olarak geçer.",
+    "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "mağaza"
+  },
+  {
+   "id": "papara:oyun-cashback",
+   "kurum": "Papara",
+   "baslik": "Oyun Cashback",
+   "kaynak": "https://www.papara.com/cashback/oyun-cashback",
+   "servisler": [
+    "PlayStation",
+    "Epic Games",
+    "Steam",
+    "Xbox Game Pass"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 20.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 250.0,
+    "islem_tavani": null,
+    "harcama_tabani": 1250.0,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": true,
+    "not": "Yalnız servisin web sitesinden ödemeler sayılır"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.",
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Oyun Cashback",
+    "Oyun",
+    "Her ay 250 TL anında nakit kazan",
+    "1 Aralık - 31 Aralık",
+    "Seçili oyun platformlarında Papara Card’ın ile yapacağın toplam 1.250 TL’ye kadar olan harcamanın %20 ’si hesabına anında nakit olarak geçer.",
+    "Steam, Epic Games, Riot Games, Xbox, PUBG Mobile ve PlayStation web siteleri üzerinden yapılan harcamalarda geçerlidir.",
+    "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "metin"
+  },
+  {
+   "id": "papara:platform-cashback",
+   "kurum": "Papara",
+   "baslik": "Platform Cashback",
+   "kaynak": "https://www.papara.com/cashback/platform-cashback",
+   "servisler": [
+    "Amazon Prime",
+    "Netflix",
+    "YouTube Premium",
+    "Spotify",
+    "Disney+",
+    "Max",
+    "tabii",
+    "Exxen",
+    "TOD"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 150.0,
+    "islem_tavani": null,
+    "harcama_tabani": 300.0,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": true,
+    "not": "Yalnız servisin web sitesinden ödemeler sayılır"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.",
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Platform Cashback",
+    "Platform",
+    "Her ay 150 TL anında nakit kazan",
+    "1 Aralık - 31 Aralık",
+    "Seçili dijital platformlarda Papara Card’ın ile yapacağın toplam 300 TL’ye kadar olan harcamanın %50 ’si hesabına anında nakit olarak geçer.",
+    "YouTube, Netflix, Spotify, Amazon Prime, Disney+, HBO Max, tabii, TOD ve Exxen web siteleri üzerinden yapılan harcamalarda geçerlidir.",
+    "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "metin"
+  },
+  {
+   "id": "papara:yapay-zeka-cashback",
+   "kurum": "Papara",
+   "baslik": "Yapay Zeka Cashback",
+   "kaynak": "https://www.papara.com/cashback/yapay-zeka-cashback",
+   "servisler": [
+    "Google One",
+    "ChatGPT",
+    "Claude"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 25.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 250.0,
+    "islem_tavani": null,
+    "harcama_tabani": 1000.0,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": true,
+    "not": "Yalnız servisin web sitesinden ödemeler sayılır"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.",
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Yapay Zeka Cashback",
+    "Yapay Zeka",
+    "Her ay 250 TL anında nakit kazan",
+    "1 Aralık - 31 Aralık",
+    "Seçili yapay zeka üyeliklerinde Papara Card’ın ile yapacağın toplam 1.000 TL’ye kadar olan harcamanın %25 ’i hesabına anında nakit olarak geçer.",
+    "ChatGPT, Claude ve Google One web siteleri üzerinden yapılan harcamalarda geçerlidir.",
+    "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "paycell:ubisoft-keyfini-paycell-ile-katla",
+   "kurum": "Paycell",
+   "baslik": "Ubisoft+ keyfini Paycell’le katla!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/ubisoft-keyfini-paycell-ile-katla",
+   "servisler": [
+    "Ubisoft+"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Puan",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": "Faturana Yansıt (Turkcell hattı)",
+    "operator": "Turkcell",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya Turkcell müşterileri katılabilir.",
+    "Kampanya 1 Aralık 2026 – 03 Ocak 2027 tarihleri arasında geçerlidir.",
+    "Kampanyaya katıldıktan sonra https://gameplus.com.tr/ubisoft adresinden Turkcell Faturana Yansıt ile yapılacak ilk Ubisoft+ Classics veya Ubisoft+ Premium ödemesi kampanyaya dahil olacaktır. Bu paketler dışındaki paketler kampanyaya dahil değildir.",
+    "Koşulları sağlayan kullanıcılar 5.000 Paycell Puan kazanacaktır.",
+    "Kampanyaya katılmak için Paycell uygulamasından HEMEN KATIL butonuna tıklanması gerekmektedir.",
+    "Diğer Koşullar",
+    "Kampanyadan Turkcell müşterileri yararlanabilir.",
+    "Her kullanıcı 1 ay içerisinde yalnızca 1 kere ve sadece kendisi için kampanyadan yararlanabilir.",
+    "Kazanılan Paycell Puan, Paycell uygulaması Hediye Dünyası sayfasında internet paketi, hediye para ve indirim kuponu alımlarında kullanılabilir.",
+    "Kazanılan puanların geçerlilik süresi 1 haftadır.",
+    "Kazanılan ödül başkasına devredilemez ve/veya ödülün nakit karşılığı talep edilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:frink-uyeligine-190-tl-nakit-iade",
+   "kurum": "Paycell",
+   "baslik": "Frink üyeliğine 190 TL nakit iade!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/frink-uyeligine-190-tl-nakit-iade",
+   "servisler": [
+    "Frink"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 190.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": true,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-15"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanya ödülü sanal ya da fiziksel Paycell Kart’lar ile Frink aylık üyeliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Paycell müşterileri katılabilir.",
+    "Kampanya 01.12.2026 - 15.12.2026 tarihleri arasında geçerlidir.",
+    "Kampanya ödülü sanal ya da fiziksel Paycell Kart’lar ile Frink aylık üyeliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
+    "Frink, kahve severler ile kahve mağazalarını bir araya getiren ilk ve tek kahve üyelik uygulamasıdır. Aylık üyeliğini oluşturarak 60 ilde 700’den fazla Frink noktasından dilediğin kadar kahve alabilirsin.",
+    "Frink mobil uygulamasını indir, üyeliğini başlat!",
+    "Paycell Kart ile Frink üyeliği ödemesi yapıldığında 190 TL nakit iade kazanılacaktır.",
+    "Kampanyadan ödül kazanılabilmesi için minimum 1.900TL tutarında harcama yapılması gereklidir.",
+    "Kampanyaya Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp katılmanız gerekmektedir.",
+    "Diğer Koşullar",
+    "Kampanya kişiye özeldir.",
+    "190 TL nakit iade işlem sonrası Paycell Kart’a yüklenecektir.",
+    "Kampanya döneminde yapılan ilk harcama dikkate alınacaktır.",
+    "Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.",
+    "Müşteriler kampanyadan kart tipinden bağımsız telefon numarası üzerinden tek bir kez yararlanabilir.",
+    "Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.",
+    "Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.",
+    "Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT / Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.",
+    "Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.",
+    "Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:instagram-plus-bizden-app",
+   "kurum": "Paycell",
+   "baslik": "Instagram Plus’ın bizden!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/instagram-plus-bizden-app",
+   "servisler": [
+    "Instagram"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 56.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme App Store üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": true,
+    "odeme_yolu": "Faturana Yansıt (Turkcell hattı)",
+    "operator": "Turkcell",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 35,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Turkcell müşterileri katılabilir.",
+    "Kampanya 01 Aralık 2026 – 03 Ocak 2027 tarihleri arasında geçerlidir.",
+    "Kampanyaya katılan kullanıcıların hattına 56 TL Hediye Para tanımlanacaktır. Tanımı yapılan her hediye paranın 35 gün içerisinde kullanılması gerekmektedir. Kampanya katılımı sonrası kazanılan hediye para,App Store üzerinden Turkcell Faturana Yansıt ile ilk Instagram Plus üyeliği ödemesinde otomatik olarak kullanılacaktır.",
+    "Koşulları sağlayan kullanıcılar Instagram Plus üyeliği ödemelerini hediye para kullanarak ödemiş olacaklardır.",
+    "Kampanyaya Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp katılmanız gerekmektedir. Daha sonrasında App Store’da Turkcell Faturana Yansıt ile harcama yapılmalıdır. Eğer App Store hesabınızdaki ödeme yönteminiz Turkcell Faturana Yansıt değilse bu linke tıklayarak hızlıca ödeme yönteminizi değiştirebilirsiniz.",
+    "Diğer Koşullar",
+    "Kampanya kapsamında kazanılan hediye para App Store’daki tüm harcamalarda geçerlidir. Kampanya katılımı sonrası Turkcell Faturana Yansıt ile Instagram Plus üyeliği ödemesi dışında farklı bir harcama yapılırsa, hediye para o harcamada otomatik olarak kullanılır.",
+    "Kampanyadan Turkcell müşterileri yararlanabilir.",
+    "Her kullanıcı 1 ay içerisinde yalnızca 1 kere ve sadece kendisi için kampanyadan yararlanabilir.",
+    "Kampanyaya katıldıktan sonra hediye para gün içerisinde hatta yüklenecektir.",
+    "Kazanılan her hediye para 35 gün geçerlidir.",
+    "Kampanyadan yararlanabilmek için ödeme işleminin App Store üzerinden Turkcell faturasına yansıtılarak yapılması gerekmektedir.",
+    "Kazanılan ödül başkasına devredilemez ve ödülün nakit karşılığı talep edilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.",
+    "Hediye Para: Kullanıcıların Turkcell faturasına yansıtarak yaptıkları harcamalarda indirim olarak kullanabildikleri sanal para birimidir."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:instagram-plus-bizden-google",
+   "kurum": "Paycell",
+   "baslik": "Instagram Plus’ın bizden!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/instagram-plus-bizden-google",
+   "servisler": [
+    "Instagram"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 56.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": true,
+    "odeme_yolu": "Faturana Yansıt (Turkcell hattı)",
+    "operator": "Turkcell",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 35,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Turkcell müşterileri katılabilir.",
+    "Kampanya 01 Aralık 2026 – 03 Ocak 2027 tarihleri arasında geçerlidir.",
+    "Kampanyaya katılan kullanıcıların hattına 56 TL Hediye Para tanımlanacaktır. Tanımı yapılan her hediye paranın 35 gün içerisinde kullanılması gerekmektedir. Kampanya katılımı sonrası kazanılan hediye para,Google Play Store üzerinden Turkcell Faturana Yansıt ile ilk Instagram Plus üyeliği ödemesinde otomatik olarak kullanılacaktır.",
+    "Koşulları sağlayan kullanıcılar Instagram Plus üyeliği ödemelerini hediye para kullanarak ödemiş olacaklardır.",
+    "Kampanyaya Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp katılmanız gerekmektedir. Daha sonrasında Google Play’de Faturana Yansıt ile harcama yapılmalıdır. Eğer Google Play hesabınızdaki ödeme yönteminiz Turkcell Faturana Yansıt değilse bu linke tıklayarak hızlıca ödeme yönteminizi değiştirebilirsiniz.",
+    "Diğer Koşullar",
+    "Kampanya kapsamında kazanılan hediye para Google Play Store’daki tüm harcamalarda geçerlidir. Kampanya katılımı sonrası Turkcell Faturana Yansıt ile Instagram Plus üyeliği ödemesi dışında farklı bir harcama yapılırsa, hediye para o harcamada otomatik olarak kullanılır.",
+    "Kampanyadan Turkcell müşterileri yararlanabilir.",
+    "Her kullanıcı 1 ay içerisinde yalnızca 1 kere ve sadece kendisi için kampanyadan yararlanabilir.",
+    "Kampanyaya katıldıktan sonra hediye para gün içerisinde hatta yüklenecektir.",
+    "Kazanılan her hediye para 35 gün geçerlidir.",
+    "Kampanyadan yararlanabilmek için ödeme işleminin Google Play Store üzerinden Turkcell faturasına yansıtılarak yapılması gerekmektedir.",
+    "Kazanılan ödül başkasına devredilemez ve ödülün nakit karşılığı talep edilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.",
+    "Hediye Para: Kullanıcıların Turkcell faturasına yansıtarak yaptıkları harcamalarda indirim olarak kullanabildikleri sanal para birimidir."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:spotify-premium-aboneliginin-yarisi-bizden",
+   "kurum": "Paycell",
+   "baslik": "Spotify Premium Aboneliğinin Yarısı Bizden!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/spotify-premium-aboneliginin-yarisi-bizden",
+   "servisler": [
+    "Spotify"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 57.5,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": true,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-10-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanya ödülü sanal ya da fiziksel Paycell Kart’lar ile Spotify Premium aylık aboneliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Paycell müşterileri katılabilir.",
+    "Kampanya 01.10.2026 - 31.12.2026 tarihleri arasında geçerlidir.",
+    "Kampanya ödülü sanal ya da fiziksel Paycell Kart’lar ile Spotify Premium aylık aboneliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
+    "Paycell Kart ile Spotify Premium aboneliği yapıldığında %50 nakit iade kazanılacaktır. Her kullanıcı kampanyadan en fazla 57.50 TL kazanabilir.",
+    "Kampanyaya Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp katılmanız gerekmektedir.",
+    "Bir kez katıldıktan sonra kampanya süresince (01.10.2026 – 31.12.2026) Spotify ödemelerinizde her ay %50 nakit iade otomatik olarak yüklenecektir.",
+    "Diğer Koşullar",
+    "Kampanya kişiye özeldir.",
+    "%50 nakit iade işlem sonrası Paycell Kart’a yüklenecektir.",
+    "Kampanya döneminde yapılan ilk harcama dikkate alınacaktır.",
+    "Kampanya aylık olarak yenilenecektir.",
+    "Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.",
+    "Müşteriler kampanyadan kart tipinden bağımsız telefon numarası üzerinden tek bir kez yararlanabilir.",
+    "Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.",
+    "Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.",
+    "Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT / Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.",
+    "Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.",
+    "Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:google-play-de-250tl-hediye-para",
+   "kurum": "Paycell",
+   "baslik": "Google Play’de 250 TL Hediye Para!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/google-play-de-250tl-hediye-para",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "google_play"
+   ],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 250.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": "Faturana Yansıt (Turkcell hattı)",
+    "operator": "Turkcell",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyen kullanıcılar katılabilir.",
+    "Kampanya 01 Aralık 2026 – 03 Ocak 2027 tarihleri arasında geçerlidir.",
+    "Kazanılan hediye para, Google Play’de Turkcell Faturana Yansıt ile kullanılabilir.",
+    "Kampanya katılımı sonrası Google Play’de geçerli 250 TL Hediye Para kazanılacaktır.",
+    "Kampanyaya Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp katılmanız gerekmektedir. Daha sonrasında Google Play’de Faturana Yansıt ile harcama yapılmalıdır. Eğer Google Play hesabınızdaki ödeme yönteminiz Turkcell Faturana Yansıt değilse bu linke tıklayarak hızlıca ödeme yönteminizi değiştirebilirsiniz.",
+    "Diğer Koşullar",
+    "Faturana Yansıt ile Google Play’de yapacağınız harcamalar faturalı hatlarda Turkcell faturasına yansır, ön ödemeli hatlarda ise TL bakiyesinden düşer.",
+    "Kampanya seçili müşterilerimize özeldir.",
+    "Kampanyadan Turkcell müşterileri yararlanabilir.",
+    "Hediye paranın geçerlilik süresi 2 haftadır. Bu süre içinde kullanılmayan hediye para geçerliliğini yitirecektir.",
+    "Hediye para, satın alınan ürünün tutarından düşülecek ve eğer varsa kalan tutar Turkcell faturasına yansıtılacak ya da TL bakiyesinden düşecektir. Satın alınan ürün tutarı, hediye para tutarından düşükse herhangi bir tutar yansımayacaktır.",
+    "Kazanılan hediye para Paycell uygulaması Hediye Dünyam – Kuponlarım alanından görüntülenebilir.",
+    "Kazanılan ödül başkasına devredilemez ve/veya ödülün nakit karşılığı talep edilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.",
+    "Hediye Para: Kullanıcıların Turkcell faturasına yansıtarak yaptıkları harcamalarda indirim olarak kullanabildikleri sanal para birimidir."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "mağaza"
+  },
+  {
+   "id": "paycell:amazon-prime-uyeliginin-yarisi-bizden",
+   "kurum": "Paycell",
+   "baslik": "Amazon Prime Üyeliğinin Yarısı Bizden!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/amazon-prime-uyeliginin-yarisi-bizden",
+   "servisler": [
+    "Amazon Prime"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 34.95,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 69.9,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": true,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-10-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Amazon Prime üyeliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır. Kampanya 69,90 TL ve üzeri har",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Paycell müşterileri katılabilir.",
+    "Kampanya 01.10.2026 - 31.12.2026 tarihleri arasında geçerlidir.",
+    "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Amazon Prime üyeliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır. Kampanya 69,90 TL ve üzeri harcamalarda geçerlidir.",
+    "Paycell Kart ile Amazon Prime üyeliği yapıldığında %50 nakit iade kazanılacaktır. Her kullanıcı kampanyadan en fazla 34.95 TL kazanabilir.",
+    "Kampanyaya Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp katılmanız gerekmektedir.",
+    "Bir kez katıldıktan sonra kampanya süresince (01.07.2026 – 30.09.2026) Amazon Prime ödemelerinizde her ay %50 nakit iade otomatik olarak yüklenecektir.",
+    "Diğer Koşullar",
+    "Kampanya kişiye özeldir.",
+    "%50 nakit iade işlem sonrası Paycell Kart’a yüklenecektir.",
+    "Kampanya döneminde yapılan ilk harcama dikkate alınacaktır.",
+    "Kampanya aylık olarak yenilenecektir.",
+    "Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.",
+    "Müşteriler kampanyadan kart tipinden bağımsız telefon numarası üzerinden tek bir kez yararlanabilir.",
+    "Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.",
+    "Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.",
+    "Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT / Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.",
+    "Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:youtube-premium-aboneliginin-yarisi-bizden",
+   "kurum": "Paycell",
+   "baslik": "Youtube Premium Aboneliğinin Yarısı Bizden!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/youtube-premium-aboneliginin-yarisi-bizden",
+   "servisler": [
+    "YouTube Premium"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 59.99,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": true,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-10-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanya ödülü sanal ya da fiziksel Paycell Kart’lar ile Youtube Premium aylık aboneliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Paycell müşterileri katılabilir.",
+    "Kampanya 01.10.2026 - 31.12.2026 tarihleri arasında geçerlidir.",
+    "Kampanya ödülü sanal ya da fiziksel Paycell Kart’lar ile Youtube Premium aylık aboneliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
+    "Paycell Kart ile Youtube Premium aboneliği yapıldığında %50 nakit iade kazanılacaktır. Her kullanıcı kampanyadan en fazla 59.99 TL kazanabilir.",
+    "Kampanyaya Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp katılmanız gerekmektedir.",
+    "Bir kez katıldıktan sonra kampanya süresince (01.10.2026 – 31.12.2026) Youtube Premium ödemelerinizde her ay %50 nakit iade otomatik olarak yüklenecektir.",
+    "Diğer Koşullar",
+    "Kampanya kişiye özeldir.",
+    "%50 nakit iade işlem sonrası Paycell Kart’a yüklenecektir.",
+    "Kampanya döneminde yapılan ilk harcama dikkate alınacaktır.",
+    "Kampanya aylık olarak yenilenecektir.",
+    "Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.",
+    "Müşteriler kampanyadan kart tipinden bağımsız telefon numarası üzerinden tek bir kez yararlanabilir.",
+    "Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.",
+    "Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.",
+    "Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT / Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.",
+    "Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.",
+    "Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:app-store-da-250-tl-hediye-para",
+   "kurum": "Paycell",
+   "baslik": "App Store’da 250 TL Hediye Para!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/app-store-da-250-tl-hediye-para",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "app_store"
+   ],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 250.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": "Faturana Yansıt (Turkcell hattı)",
+    "operator": "Turkcell",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyen kullanıcılar katılabilir.",
+    "Kampanya 01 Aralık 2026 – 03 Ocak 2027 tarihleri arasında geçerlidir.",
+    "Kazanılan hediye para, App Store’da Turkcell Faturana Yansıt ile kullanılabilir.",
+    "Kampanya katılımı sonrası App Store’da geçerli 250 TL Hediye Para kazanılacaktır.",
+    "Kampanyaya Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp katılmanız gerekmektedir. Daha sonrasında App Store’da Turkcell Faturana Yansıt ile harcama yapılmalıdır. Eğer App Store hesabınızdaki ödeme yönteminiz Turkcell Faturana Yansıt değilse bu linke tıklayarak hızlıca ödeme yönteminizi değiştirebilirsiniz.",
+    "Diğer Koşullar",
+    "Faturana Yansıt ile App Store’da yapacağınız harcamalar faturalı hatlarda Turkcell faturasına yansır, ön ödemeli hatlarda ise TL bakiyesinden düşer.",
+    "Kampanya seçili müşterilerimize özeldir.",
+    "Kampanyadan Turkcell müşterileri yararlanabilir.",
+    "Hediye paranın geçerlilik süresi 2 haftadır. Bu süre içinde kullanılmayan hediye para geçerliliğini yitirecektir.",
+    "Hediye para, satın alınan ürünün tutarından düşülecek ve eğer varsa kalan tutar Turkcell faturasına yansıtılacak ya da TL bakiyesinden düşecektir. Satın alınan ürün tutarı, hediye para tutarından düşükse herhangi bir tutar yansımayacaktır.",
+    "Kazanılan hediye para Paycell uygulaması Hediye Dünyam – Kuponlarım alanından görüntülenebilir.",
+    "Kazanılan ödül başkasına devredilemez ve/veya ödülün nakit karşılığı talep edilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.",
+    "Hediye Para: Kullanıcıların Turkcell faturasına yansıtarak yaptıkları harcamalarda indirim olarak kullanabildikleri sanal para birimidir."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "mağaza"
+  },
+  {
+   "id": "paycell:instagram-ve-x-te-aninda-yuzde-20-nakit-iade",
+   "kurum": "Paycell",
+   "baslik": "Instagram ve X’te anında %20 nakit iade!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/instagram-ve-x-te-aninda-yuzde-20-nakit-iade",
+   "servisler": [
+    "Instagram"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 20.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 150.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": true,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-15"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Instagram ve X’te yapılacak doğrulanmış hesap ya da reklam ödemelerinde geçerlidir.",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Paycell müşterileri katılabilir.",
+    "Kampanya 01.12.2026 - 15.12.2026 tarihleri arasında geçerlidir.",
+    "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Instagram ve X’te yapılacak doğrulanmış hesap ya da reklam ödemelerinde geçerlidir.",
+    "Paycell Kart ile Instagram ve X’te yapılacak doğrulanmış hesap ya da reklam ödemelerinde harcama tutarının %20’si kadar nakit iade kazanılacaktır. Her kullanıcı kampanyadan en fazla 150 TL kazanabilir.",
+    "Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.",
+    "Diğer Koşullar",
+    "Kampanya kişiye özeldir.",
+    "Hediyeler Paycell Kart’a işlem sonrası yüklenecektir.",
+    "Kampanya tek kullanımlıktır.",
+    "Kampanya döneminde yapılan ilk harcama dikkate alınacaktır.",
+    "Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.",
+    "Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.",
+    "Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.",
+    "Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.",
+    "Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT/Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.",
+    "Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:yapay-zeka-ve-tasarim-uygulamalarinda-aninda-yuzde20-nakit-iade",
+   "kurum": "Paycell",
+   "baslik": "Yapay zeka ve tasarım uygulamalarında anında %20 nakit iade!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/yapay-zeka-ve-tasarim-uygulamalarinda-aninda-yuzde20-nakit-iade",
+   "servisler": [
+    "Perplexity",
+    "Midjourney",
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "CapCut",
+    "Runway",
+    "Canva",
+    "VEED"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 20.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 250.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": true,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-15"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": true,
+    "not": "Yalnız servisin web sitesinden ödemeler sayılır"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile CapCut, Canva, ChatGPT, Claude, Google Gemini, Midjourney, Perplexity, Runway ML ve Veed’de üyelik yapılması ya da mevcut üyelik bedelinin Paycell Ka",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Paycell müşterileri katılabilir.",
+    "Kampanya 01.12.2026 - 15.12.2026 tarihleri arasında geçerlidir.",
+    "Kampanya sanal ya da fiziksel Paycell Kart’lar ile CapCut, Canva, ChatGPT, Claude, Google Gemini, Midjourney, Perplexity, Runway ML ve Veed’de üyelik yapılması ya da mevcut üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
+    "ChatGPT harcamaları için yalnızca chatgpt.com web sitesi üzerinden yapılan aboneliklerde nakit iade kazanımı olacaktır.",
+    "Paycell Kart ile CapCut, Canva, ChatGPT, Claude, Google Gemini, Midjourney, Perplexity, Runway ML ve Veed’de üyelik yapılması ya da mevcut üyelik bedelinin Paycell Kart ile ödenmesi durumunda harcama tutarının %20’si kadar nakit iade kazanılacaktır. Her kullanıcı kampanyadan en fazla 250 TL kazanabilir.",
+    "Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.",
+    "Diğer Koşullar",
+    "Kampanya kişiye özeldir.",
+    "Hediyeler Paycell Kart’a işlem sonrası yüklenecektir.",
+    "Kampanya tek kullanımlıktır.",
+    "Kampanya döneminde yapılan ilk harcama dikkate alınacaktır.",
+    "Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.",
+    "Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.",
+    "Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.",
+    "Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.",
+    "Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT/Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.",
+    "Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "paycell:playstation-networkte-yuzde-20-nakit-iade",
+   "kurum": "Paycell",
+   "baslik": "PlayStation Network’te anında %20 nakit iade!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/playstation-networkte-yuzde-20-nakit-iade",
+   "servisler": [
+    "PlayStation"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 20.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 300.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": true,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-15"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile PlayStation Network’te harcama yapılması durumunda geçerlidir. Kampanyaya PlayStation Store ve PlayStation Plus harcamaları dahildir.",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Paycell müşterileri katılabilir.",
+    "Kampanya 01.12.2026 - 15.12.2026 tarihleri arasında geçerlidir.",
+    "Kampanya sanal ya da fiziksel Paycell Kart’lar ile PlayStation Network’te harcama yapılması durumunda geçerlidir. Kampanyaya PlayStation Store ve PlayStation Plus harcamaları dahildir.",
+    "Paycell Kart ile PlayStation Network’te harcama yapılması durumunda harcama tutarının %20’si kadar nakit iade kazanılacaktır. Her kullanıcı kampanyadan en fazla 300 TL kazanabilir.",
+    "Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.",
+    "Diğer Koşullar",
+    "Kampanya kişiye özeldir.",
+    "Hediyeler Paycell Kart’a işlem sonrası yüklenecektir.",
+    "Kampanya tek kullanımlıktır.",
+    "Kampanya döneminde yapılan ilk harcama dikkate alınacaktır.",
+    "Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.",
+    "Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.",
+    "Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.",
+    "Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.",
+    "Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT/Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.",
+    "Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:spotifyin-3-ay-boyunca-bizden",
+   "kurum": "Paycell",
+   "baslik": "Spotify’ın 3 ay boyunca bizden!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/spotifyin-3-ay-boyunca-bizden",
+   "servisler": [
+    "Spotify"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 115.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": "Faturana Yansıt (Turkcell hattı)",
+    "operator": "Turkcell",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyenler katılabilir. Ekim ayında Turkcell faturasına yansıtarak Spotify işlemi yapmamış olan kullanıcılar Paycell uygulamasında görüntüleyebilir.",
+    "Kampanya 1 Aralık – 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanyaya katıldıktan sonra kullanıcıya 115 TL Hediye Para tanımlanacaktır. Tanımı yapılan hediye para, Aralık ayında https://www.spotify.com/tr-tr/premium/ adresinden Turkcell Faturana Yansıt ile ilk Spotify Premium ödemesinde kullanılacaktır.",
+    "Aralık ayında kampanyaya katılıp Spotify Premium ödemesini Turkcell Faturana Yansıt ile yapan kullanıcılar, 2027 Ocak ayında geçerli olacak 115 TL Hediye Para kazanacaktır.",
+    "Ocak ayında Spotify Premium ödemesini Turkcell Faturana Yansıt ile yapan kullanıcılar, 2027 Şubat ayında geçerli olacak 115 TL Hediye Para kazanacaktır.",
+    "Şubat ayındaki ödeme sonrası herhangi bir kazanım olmayacaktır.",
+    "Koşulları sağlayan kullanıcılar 3 ay boyunca Spotify Premium ödemelerini hediye para kullanarak ödemiş olacaklardır.",
+    "Kampanyaya Paycell uygulamasından HEMEN KATIL butonuna tıklayarak katılabilirsin.",
+    "Diğer Koşullar",
+    "Kampanyadan Turkcell müşterileri yararlanabilir.",
+    "Her kullanıcı 1 ay içerisinde yalnızca 1 kere ve sadece kendisi için kampanyadan yararlanabilir.",
+    "Kampanya katılımı 30 Aralık’ta bitecektir. Kampanya süresince katılım sağlamış olanlar koşulları sağladığı durumda 2027 Ocak ve Şubat aylarında kazanmaya devam edecektir.",
+    "Kampanyaya katıldıktan sonra hediye para gün içerisinde hatta yüklenecektir.",
+    "Kazanılan her hediye para 35 gün geçerlidir.",
+    "Kampanyadan yararlanabilmek için tüm ödeme işlemlerinin https://www.spotify.com/tr-tr/premium/ adresi üzerinden yapılması gerekmektedir.",
+    "Kazanılan ödül başkasına devredilemez ve/veya ödülün nakit karşılığı talep edilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.",
+    "Hediye Para: Müşterilerin belirli bir harcama yaptıklarında kazandıkları ve sonraki alışverişlerinde indirim olarak kullanabildikleri sanal para birimidir."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:xbox-game-pass-aboneliginizin-225-tl-si-paycellden",
+   "kurum": "Paycell",
+   "baslik": "XBOX Game Pass Aboneliğinin 225 TL’ si Paycell’den!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/xbox-game-pass-aboneliginizin-225-tl-si-paycellden",
+   "servisler": [
+    "Xbox Game Pass"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 225.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": "Faturana Yansıt (Turkcell hattı)",
+    "operator": "Turkcell",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya kişiye özeldir.",
+    "Kampanya 01 Aralık 2026 – 03 Ocak 2027 tarihleri arasında geçerlidir.",
+    "https://www.xbox.com/tr-TR/xbox-game-pass ’de tıklayarak istenilen abonelik paketlerini seçerek “Ödeme Yöntemleri – Cep Telefonu” ile ödeme adımından ödeme yapılabilir.",
+    "Kampanyaya katılan müşterilerimize XBOX’ta geçerli 225 TL Hediye Para tanımlanacaktır. Turkcell Faturana Yansıt ile yapılacak ilk XBOX GamePass işlemine 225 TL indirim yansıyacaktır.",
+    "Kampanyaya Paycell uygulamasından HEMEN KATIL butonuna tıklayarak katılabilirsin.",
+    "Diğer Koşullar",
+    "225 TL Hediye Para Turkcell Faturana Yansıt ile Microsoft Store üzerinden yapılacak XBOX GamePass aboneliği sırasında indirim olarak yansıtılacaktır.",
+    "Kazanılan ödül 35 gün geçerlidir.",
+    "Kampanyadan Turkcell müşterileri yararlanabilir.",
+    "Kazanılan hediye para Paycell uygulaması Hediye Dünyam – Kuponlarım alanından görüntülenebilir.",
+    "Kazanılan ödül başkasına devredilemez ve/veya ödülün nakit karşılığı talep edilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:paycellliler-simdi-youtube-premiumda",
+   "kurum": "Paycell",
+   "baslik": "Paycell’liler Şimdi YouTube Premium’da!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/paycellliler-simdi-youtube-premiumda",
+   "servisler": [
+    "YouTube Premium",
+    "YouTube Music",
+    "Exxen"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "BEDAVA_DONEM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2025-01-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": true,
+    "odeme_yolu": "Faturana Yansıt (Turkcell hattı)",
+    "operator": "Turkcell",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Turkcell müşterileri katılabilir.",
+    "Kampanya 01 Ocak 2025 – 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Ödülü kazanmak için kampanyaya katılım sağlandıktan sonra Google Play, Turkcell Pasaj, Hepsiburada, n11, iyzico, Kahve Dünyası, PUBG Mobile, RIOT, Zula, Eğlence Fabrikası, Oyunfor, İstanbulkart, Exxen, Exxenspor, Kazan Kazan, Gameforge harcamalarınızda ya da altın, gümüş ya da platin alımlarında dilediğiniz tutarda Turkcell faturanıza yansıtarak yapacağınız işleme 2 ay boyunca YouTube Premium aboneliği ücretsiz sunulacaktır.",
+    "Faturana Yansıt ile dilediğin tutarda harcama yap, 2 ay boyunca YouTube Premium’u ücretsiz dene.",
+    "Kampanyaya Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp katılmanız gerekmektedir.",
+    "Diğer Koşullar",
+    "Turkcell Faturana Yansıt anlaşmalı Paycell noktalarında sadece cep telefonu numaranızı kullanarak, kolay ve güvenli ödeme yapmanızı sağlar. Yaptığınız harcamalarınızı Turkcell faturanıza yansıtarak veya TL bakiyenizden düşerek ödemenizi yaparsınız.",
+    "Kampanyadan ödül kazanmak için harcama yapmadan Paycell Uygulamasından kampanyaya HEMEN KATIL butonuna tıklayarak katılmanız gerekmektedir. Katılım ücretsizdir.",
+    "Ödülü kazanmak için kampanyaya katılım sağlandıktan sonra Google Play, Turkcell Pasaj, Hepsiburada, n11, iyzico, Kahve Dünyası, PUBG Mobile, RIOT, Zula, Eğlence Fabrikası, Oyunfor, İstanbulkart, Exxen, Exxenspor, Kazan Kazan, Gameforge harcamalarınızda ya da altın, gümüş ya da platin alımlarında dilediğiniz tutarda Turkcell faturanıza yansıtarak yapacağınız işleme 2 ay boyunca YouTube Premium aboneliği ücretsiz sunulacaktır.",
+    "Avantajdan yararlanabilmek için bir Google hesabı gereklidir.",
+    "Kampanyadan Turkcell, Android işletim sistemine sahip, bireysel hazır kart veya faturalı ses hattı sahibi aboneler yararlanabilir.",
+    "Avantajdan yalnızca şu anda YouTube Music Premium veya YouTube Premium abonesi olmayan, daha önce YouTube Music Premium, YouTube Premium veya Google Play Müzik abonesi olmamış olan veya daha önce bir YouTube Music Premium, YouTube Premium veya Google Play Müzik promosyonuna katılmamış olan hesaplar yararlanabilir.",
+    "Kampanyadan Turkcell bireysel hazır kart veya faturalı ses hattı sahibi aboneler yararlanabilir.",
+    "Avantajdan 31.12.2026 tarihine kadar yararlanılması gerekir.",
+    "Turkcell’in sunmuş olduğu farklı YouTube Premium kampanyalarından şifre almış aboneler bu kampanyadan faydalanamayacaklardır.",
+    "Kayıt sırasında geçerli bir ödeme şekli belirtilmesi gereklidir ancak deneme süresi sona erene kadar ücret alınmayacaktır. Deneme süresinin sonunda, standart abonelik ücreti sizden otomatik olarak alınacaktır.",
+    "Deneme süresini, süre dolmadan istediğiniz zaman ücretsiz olarak sonlandırabilirsiniz.",
+    "Promosyon şartlarının tamamını şu adreste bulabilirsiniz: https://www.youtube.com/premium/retrictions",
+    "Kampanyadan her müşteri en fazla 1 kez yararlanabilir.",
+    "Kampanya stoklarla sınırlıdır.",
+    "Kazanılan ödülün nakit karşılığı talep edilemez.",
+    "Google Play aracılığıyla Google Hesabım sayfasına girip “Ödeme Yöntemleri” alanından “Paycell | Turkcell”i seçerek kolayca Turkcell Faturana Yansıt tanımı yapabilirsiniz.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "ödül değeri"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:paycell-ile-youtube-premium-uyeligi-kazan",
+   "kurum": "Paycell",
+   "baslik": "2 Ay Ücretsiz YouTube Üyeliği!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/paycell-ile-youtube-premium-uyeligi-kazan",
+   "servisler": [
+    "YouTube Premium",
+    "YouTube Music"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "BEDAVA_DONEM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2025-01-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": true,
+    "odeme_yolu": null,
+    "operator": "Turkcell",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Turkcell müşterileri katılabilir.",
+    "Kampanya 01.01.2025 – 31.12.2026 tarihleri arasında geçerlidir.",
+    "Kampanya dahilinde harcama yapılması zorunlu değildir. Katılım yeterlidir.",
+    "Kampanyaya katılan kullanıcılar 2 ay boyunca YouTube Premium üyeliği kazanacaktır.",
+    "Kampanyaya HEMEN KATIL butonundan katılarak kazanabilirsiniz.",
+    "Diğer Koşullar",
+    "Avantajdan yalnızca şu anda YouTube Music Premium veya YouTube Premium abonesi olmayan, daha önce YouTube Music Premium, YouTube Premium veya Google Play Müzik abonesi olmamış olan veya daha önce bir YouTube Music Premium, YouTube Premium veya Google Play Müzik promosyonuna katılmamış olan hesaplar yararlanabilir.",
+    "Kampanyadan Turkcell bireysel hazır kart veya faturalı ses hattı sahibi aboneler yararlanabilir.",
+    "Avantajdan 31.12.2026 tarihine kadar yararlanılması gerekir.",
+    "Turkcell’in sunmuş olduğu farklı YouTube Premium kampanyalarından şifre almış aboneler bu kampanyadan faydalanamayacaklardır.",
+    "Kayıt sırasında geçerli bir ödeme şekli belirtilmesi gereklidir ancak deneme süresi sona erene kadar ücret alınmayacaktır. Deneme süresinin sonunda, standart abonelik ücreti sizden otomatik olarak alınacaktır.",
+    "Deneme süresini, süre dolmadan istediğiniz zaman ücretsiz olarak sonlandırabilirsiniz.",
+    "Promosyon şartlarının tamamını şu adreste bulabilirsiniz: https://www.youtube.com/premium/retrictions",
+    "Kampanyadan her müşteri en fazla 1 kez yararlanabilir.",
+    "Kampanya stoklarla sınırlıdır.",
+    "Kazanılan ödülün nakit karşılığı talep edilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:steamde-200-tlye-varan-nakit-iade",
+   "kurum": "Paycell",
+   "baslik": "STEAM’de 200 TL Nakit İade!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/steamde-200-tlye-varan-nakit-iade",
+   "servisler": [
+    "Steam"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 200.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 500.0,
+    "tek_islemde": true,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": true,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-15"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Steam’de tek seferde 500 TL ve üzeri yapılacak harcamalarda geçerlidir.",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Paycell müşterileri katılabilir.",
+    "Kampanya 01.12.2026 - 15.12.2026 tarihleri arasında geçerlidir.",
+    "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Steam’de tek seferde 500 TL ve üzeri yapılacak harcamalarda geçerlidir.",
+    "Paycell Kart ile Steam’de tek seferde 500 TL ve üzeri harcama yapılması durumunda nakit iade kazanılacaktır. Kampanya dahilinde 500 TL ile 999 TL arası işlem yapanlar 100 TL, 1000 TL ve üzeri işlem yapanlar 200 TL nakit iade kazanacaktır.",
+    "Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.",
+    "Diğer Koşullar",
+    "Kampanya kişiye özeldir.",
+    "Hediyeler Paycell Kart’a işlem sonrası yüklenecektir.",
+    "Kampanya döneminde yapılan ilk harcama dikkate alınacaktır.",
+    "Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.",
+    "Müşteriler kampanyadan kart tipinden bağımsız telefon numarası üzerinden tek bir kez yararlanabilir.",
+    "Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.",
+    "Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.",
+    "Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.",
+    "Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT/Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.",
+    "Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:paycell-kart-ile-epic-gamesde-200-tlye-varan-hediyeler",
+   "kurum": "Paycell",
+   "baslik": "Epic Games Store’da 200 TL Nakit İade!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/paycell-kart-ile-epic-gamesde-200-tlye-varan-hediyeler",
+   "servisler": [
+    "Epic Games"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 200.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 500.0,
+    "tek_islemde": true,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": true,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-15"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Epic Games Store’da tek seferde 500 TL ve üzeri yapılacak harcamalarda geçerlidir.",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Paycell müşterileri katılabilir.",
+    "Kampanya 01.12.2026 - 15.12.2026 tarihleri arasında geçerlidir.",
+    "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Epic Games Store’da tek seferde 500 TL ve üzeri yapılacak harcamalarda geçerlidir.",
+    "Paycell Kart ile Epic Games Store’da tek seferde 500 TL ve üzeri harcama yapılması durumunda nakit iade kazanılacaktır. Kampanya dahilinde 500 TL ile 999 TL arası işlem yapanlar 100 TL, 1000 TL ve üzeri işlem yapanlar 200 TL nakit iade kazanacaktır.",
+    "Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.",
+    "Diğer Koşullar",
+    "Kampanya kişiye özeldir.",
+    "Hediyeler Paycell Kart’a işlem sonrası yüklenecektir.",
+    "Kampanya döneminde yapılan ilk harcama dikkate alınacaktır.",
+    "Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.",
+    "Müşteriler kampanyadan kart tipinden bağımsız telefon numarası üzerinden tek bir kez yararlanabilir.",
+    "Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.",
+    "Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.",
+    "Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.",
+    "Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT/Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.",
+    "Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:netflix-aboneliginin-yarisi-bizden",
+   "kurum": "Paycell",
+   "baslik": "Netflix Aboneliğinin Yarısı Bizden!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/netflix-aboneliginin-yarisi-bizden",
+   "servisler": [
+    "Netflix"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 129.99,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": true,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-10-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Netflix aylık aboneliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Paycell müşterileri katılabilir.",
+    "Kampanya 01.10.2026 - 31.12.2026 tarihleri arasında geçerlidir.",
+    "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Netflix aylık aboneliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
+    "Paycell Kart ile Netflix harcaması yapıldığında %50 nakit iade kazanılacaktır. Her kullanıcı kampanyadan en fazla 129.99 TL kazanabilir.",
+    "Kampanyaya Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp katılmanız gerekmektedir.",
+    "Bir kez katıldıktan sonra kampanya süresince (01.10.2026 – 31.12.2026) Netflix ödemelerinizde her ay %50 nakit iade otomatik olarak yüklenecektir.",
+    "Diğer Koşullar",
+    "Kampanya kişiye özeldir.",
+    "%50 nakit iade işlem sonrası Paycell Kart’a yüklenecektir.",
+    "Kampanya döneminde yapılan ilk harcama dikkate alınacaktır.",
+    "Kampanya aylık olarak yenilenecektir.",
+    "Kampanya kazanımı müşteri bazındadır. Bir müşteri kampanyadan kart sayısından bağımsız yalnızca bir kez faydalanabilir.",
+    "Müşteriler kampanyadan kart tipinden bağımsız telefon numarası üzerinden tek bir kez yararlanabilir.",
+    "Kampanya dahilinde iade ve iptal işlemleri dikkate alınacaktır.",
+    "Bu kampanya, başka bir kampanya ile birleştirilemez. Bir harcama ile sadece tek bir kampanyadan ödül kazanımı gerçekleşebilir.",
+    "Paycell Kartınız ile yapacağınız altın alım satımları, diğer kurumlara yapacağınız EFT / Havale işlemleri ve diğer kartlara ve cüzdan uygulamalarına yapacağınız yükleme işlemleri Paycell Kart kampanyalarına dahil değildir.",
+    "Kampanyalardan kazanılan nakit iadeler, kart ve TR karekod işlemlerinde kolayca harcanabilir. 2 Haziran 2026 tarihinden itibaren nakit iade tutarları ATM'den çekilememekte ve başka hesap ya da kartlara aktarılamamaktadır.",
+    "Kazanılan ödül ve nakit iadelerin kullanılabilmesi için hesabınızın aktif olması ve platform kurallarına uygun kullanılması gerekir. Hesabın kapatılması veya askıya alınması durumunda, henüz kullanılmamış ödüller iptal edilir ve nakde çevrilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "paycell:google-playde-75-tl-hediye-para",
+   "kurum": "Paycell",
+   "baslik": "Google Play’de 75 TL hediye para!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/google-playde-75-tl-hediye-para",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "google_play"
+   ],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 75.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 75.0,
+    "tek_islemde": true,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": "Faturana Yansıt (Turkcell hattı)",
+    "operator": "Turkcell",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Turkcell müşterileri katılabilir.",
+    "Kampanya 01 Aralık 2026 - 03 Ocak 2027 tarihleri arasında geçerlidir.",
+    "75 TL hediye, 03.01.2027 tarihine kadar Faturana Yansıt ile hediye para hariç Google Play’de tek seferde 75 TL ve üzeri harcama yapıldığında kazanılacaktır.",
+    "Paycell ile 75 TL Google Play harcamana 75 TL Hediye Para! Kampanyaya Paycell uygulamasından katılabilirsiniz.",
+    "Kampanyaya Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp katılmanız gerekmektedir.",
+    "Diğer Koşullar",
+    "Faturana Yansıt anlaşmalı Paycell noktalarında sadece cep telefonu numaranızı kullanarak, kolay ve güvenli ödeme yapmanızı sağlar. Yaptığınız harcamalarınızı Turkcell faturanıza yansıtarak veya TL bakiyenizden düşerek ödemenizi yaparsınız.",
+    "Google Play aracılığıyla Google Hesabım sayfasına girip “Ödeme Yöntemleri” alanından “Paycell | Turkcell”i seçerek kolayca Faturana Yansıt tanımı yapabilirsiniz.",
+    "Faturana Yansıt ile Google Play’de yapacağınız harcamalar fatura hatlarda Turkcell faturasına yansır, ön ödemeli hatlarda ise TL bakiyesinden düşer.",
+    "Kampanyadan Turkcell müşterileri yararlanabilir.",
+    "Kampanyaya katılmak için Paycell Uygulaması – Fırsatlar alanından kampanyaya HEMEN KATIL butonuna tıklanarak katılınması gerekmektedir. Katılım ücretsizdir.",
+    "75 TL hediye, 03.01.2027 tarihine kadar Faturana Yansıt ile hediye para hariç Google Play’de tek seferde 75 TL ve üzeri harcama yapıldığında kazanılacaktır.",
+    "Harcama sonrası kazanılan hediye gün içerisinde harcama yapılan hatta yüklenecektir.",
+    "Hediye paranın geçerlilik süresi 1 haftadır. Bu süre içinde kullanılmayan hediye para geçerliliğini yitirecektir.",
+    "Hediye para Google Play’de yapacağınız harcamalarda geçerlidir.",
+    "Hediye para, satın alınan ürünün tutarından düşülecek ve eğer varsa kalan tutar Turkcell faturasına yansıtılacak ya da TL bakiyesinden düşecektir. Satın alınan ürün tutarı, hediye para tutarından düşükse herhangi bir tutar yansımayacaktır.",
+    "Kazanılan hediye para Paycell uygulaması Hediye Dünyam – Kuponlarım alanından görüntülenebilir.",
+    "Kazanılan ödül başkasına devredilemez ve/veya ödülün nakit karşılığı talep edilemez.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.",
+    "Hediye Para: Müşterilerin belirli bir harcama yaptıklarında kazandıkları ve sonraki alışverişlerinde indirim olarak kullanabildikleri sanal para birimidir."
+   ],
+   "kontrol": [
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "mağaza"
+  },
+  {
+   "id": "paycell:app-store-harcamaniza-75-tl-hediye-para",
+   "kurum": "Paycell",
+   "baslik": "App Store Harcamanıza 75 TL Hediye Para!",
+   "kaynak": "https://paycell.com.tr/kampanyalar/app-store-harcamaniza-75-tl-hediye-para",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "app_store"
+   ],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 75.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 75.0,
+    "tek_islemde": true,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": "Faturana Yansıt (Turkcell hattı)",
+    "operator": "Turkcell",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya tüm Turkcell müşterileri katılabilir.",
+    "Kampanya 01 Aralık 2026 - 03 Ocak 2027 tarihleri arasında geçerlidir.",
+    "Faturana Yansıt ile hediye para hariç App Store, Apple TV veya iTunes’da tek seferde 75 TL ve üzeri harcama yapıldığında kazanılacaktır.",
+    "Paycell’den Turkcell Faturana Yansıt ile tek seferde 75 TL üzeri App Store harcamanıza tek seferde 75 TL hediye para!",
+    "Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.",
+    "Diğer Koşullar",
+    "Faturana Yansıt anlaşmalı Paycell noktalarında sadece cep telefonu numaranızı kullanarak, kolay ve güvenli ödeme yapmanızı sağlar.",
+    "Yaptığınız harcamalarınızı Turkcell faturanıza yansıtarak veya TL bakiyenizden düşerek ödemenizi yaparsınız.",
+    "Faturana Yansıt ile App Store, Apple TV veya iTunes’da yapacağınız harcamalar faturalı hatlarda Turkcell faturasına yansır, ön ödemeli hatlarda ise TL bakiyesinden düşer.",
+    "Kampanyadan Turkcell müşterileri yararlanabilir.",
+    "Kampanyaya katılmak için harcama yapmadan önce Paycell uygulaması – Fırsatlar alanındaki kampanyaya HEMEN KATIL butonuna tıklanarak katılınması gerekmektedir.",
+    "75 TL hediye, 3 Ocak 2027 tarihine kadar Faturana Yansıt ile hediye para hariç App Store, Apple TV veya iTunes’da tek seferde 75 TL ve üzeri harcama yapıldığında kazanılacaktır.",
+    "Harcama sonrası kazanılan hediye gün içerisinde harcama yapılan hatta yüklenecektir.",
+    "Hediye paranın geçerlilik süresi 1 haftadır. Bu süre içinde kullanılmayan hediye para geçerliliğini yitirecektir.",
+    "Kazanılan ödül başkasına devredilemez ve/veya ödülün nakit karşılığı talep edilemez.",
+    "Ayarlar ya da App Store aracılığıyla Apple Hesabım sayfasına girip “Ödemeleri Yönet” alanından “Faturana Yansıt”ı seçerek kolayca Faturana Yansıt tanımı yapabilirsiniz.",
+    "Hediye para App Store, Apple TV veya iTunes’da yapılacak harcamalarda geçerlidir.",
+    "Hattınızı Paycell Uygulaması’nı kullanarak, AC yazıp 5522’ye SMS göndererek ya da Çağrı merkezimizi 0850 622 60 60 numaralı telefondan arayarak Faturana Yansıt olarak açtırabilirsiniz.",
+    "Turkcell Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.",
+    "Hediye Para: Müşterilerin belirli bir harcama yaptıklarında kazandıkları ve sonraki alışverişlerinde indirim olarak kullanabildikleri sanal para birimidir."
+   ],
+   "kontrol": [
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "mağaza"
+  },
+  {
+   "id": "tami:playstationda-10-oraninda-100-tlye-varan-nakit-iade-kazan-aralik-26",
+   "kurum": "Tami",
+   "baslik": "Playstation'da Toplam 100 TL Nakit İadeyi Kaçırma!",
+   "kaynak": "https://www.tami.com.tr/kampanya/playstationda-10-oraninda-100-tlye-varan-nakit-iade-kazan-aralik-26",
+   "servisler": [
+    "PlayStation"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 100.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": false,
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": true,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "SABIT_TARIH",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": "2027-01-06"
+   },
+   "kosullar": [
+    "Kampanya Detayları:",
+    "Kampanya Tami kart ile Playstation Store’dan yapılan satın alma işlemlerinde geçerlidir.",
+    "Kampanya 1 - 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanya kapsamında Playstation Store’dan yapılan satın almalarda %10 oranında, en fazla 100 TL nakit iade kazanılabilir. Kampanyadan yararlanabilmek için minimum 500 TL’lik satın alma yapılması gerekmektedir.",
+    "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
+    "Anonim (kimlik doğrulaması yapmamış olan) müşteriler kampanyadan faydalanamaz.",
+    "Kampanyadan kazanılan nakit iade tutarları işlem yapılan kartlara 6 Ocak 2027 tarihinde yüklenecektir.",
+    "Kampanya müşteri bazındadır. 1 müşteri en fazla 100 TL nakit iade kazanabilir.",
+    "İptal ve iade işlemlerinde nakit iadeler geri alınacaktır.",
+    "Kampanya başka kampanya ve indirimlerle birleştirilemez.",
+    "Tami ve Playstation kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.",
+    "Kampanyaya katılım koşulu bulunmamaktadır.",
+    "Kampanyaya sanal POS’tan yapılan harcamalar dahildir.",
+    "Uygulama marketler üzerinden yapılan ödemeler Playstation nakit iade kampanyası kapsamında değerlendirilmez.",
+    "Tami’deki yenilik ve fırsatlardan haberdar olmak için iletişim izinlerini buradan açabilirsin."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "tami:steamde-10-oraninda-75-tlye-varan-nakit-iade-kazan-aralik-26",
+   "kurum": "Tami",
+   "baslik": "Steam'de Toplam 75 TL Nakit İadeyi Kaçırma!",
+   "kaynak": "https://www.tami.com.tr/kampanya/steamde-10-oraninda-75-tlye-varan-nakit-iade-kazan-aralik-26",
+   "servisler": [
+    "Steam"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 75.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": false,
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": true,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "SABIT_TARIH",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": "2027-01-06"
+   },
+   "kosullar": [
+    "Kampanya Detayları:",
+    "Kampanya Tami kart ile Steam’den yapılan satın alma işlemlerde geçerlidir.",
+    "Kampanya 1 - 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanya kapsamında Steam satın almalarında %10 oranında, en fazla 75 TL nakit iade kazanılabilir.",
+    "Kampanyadan yararlanılabilmesi için minimum 250 TL’lik satın alma yapılması gerekmektedir.",
+    "Anonim (kimlik doğrulaması yapmamış olan) müşteriler kampanyadan faydalanamaz.",
+    "Kampanyadan kazanılan nakit iade tutarları işlem yapılan kartlara 6 Ocak 2027 tarihinde yüklenecektir.",
+    "Kampanya müşteri bazındadır. 1 müşteri en fazla 75 TL nakit iade kazanabilir.",
+    "İptal ve iade işlemlerinde nakit iadeler geri alınacaktır.",
+    "Kampanya başka kampanya ve indirimlerle birleştirilemez.",
+    "Tami ve Steam kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.",
+    "Kampanyaya katılım koşulu bulunmamaktadır.",
+    "Kampanyaya sanal POS’tan yapılan harcamalar dahildir.",
+    "Uygulama marketler üzerinden yapılan ödemeler Steam nakit iade kampanyası kapsamında değerlendirilmez.",
+    "Kampanya kapsamındaki kazanımlar, Tami kart ile yapılacak alışverişlerde kullanılabilir. Para transferlerinde ve ATM'den para çekme işlemlerinde kullanılamaz.",
+    "Tami’deki yenilik ve fırsatlardan haberdar olmak için iletişim izinlerini buradan açabilirsin."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "tami:netflix-uyeliginde-50-oraninda-nakit-iade-aralik-26",
+   "kurum": "Tami",
+   "baslik": "Netflix Üyeliğinde %50 Oranında Nakit İade!",
+   "kaynak": "https://www.tami.com.tr/kampanya/netflix-uyeliginde-50-oraninda-nakit-iade-aralik-26",
+   "servisler": [
+    "Netflix"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 150.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": false,
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz"
+   },
+   "uygunluk": {
+    "yeni_musteri": true,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": true,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "SABIT_TARIH",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": "2027-01-06"
+   },
+   "kosullar": [
+    "Kampanya Detayları:",
+    "Kampanya Tami kart ile Netflix üyelik ödemelerinde yapılan işlemlerde geçerlidir.",
+    "Kampanya 1 - 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanya yalnızca Aralık ayında ilk kez Tami kart alan yeni müşterilere özeldir.",
+    "Kampanya kapsamında Netflix üyelik ödemelerinde %50 oranında, en fazla 150 TL nakit iade kazanılabilir.",
+    "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
+    "Kampanyaya katılım koşulu bulunmamaktadır.",
+    "Anonim (kimlik doğrulaması yapmamış olan) müşteriler kampanyadan faydalanamaz.",
+    "Kampanyadan kazanılan nakit iade tutarları işlem yapılan kartlara 6 Ocak 2027 tarihinde yüklenecektir.",
+    "Kampanya müşteri bazındadır. 1 müşteri en fazla 150 TL nakit iade kazanabilir.",
+    "İptal ve iade işlemlerinde nakit iadeler geri alınacaktır.",
+    "Kampanya başka kampanya ve indirimlerle birleştirilemez.",
+    "Tami ve Netflix kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.",
+    "Kampanyaya Sanal POS’tan yapılan harcamalar dahildir.",
+    "Uygulama marketler üzerinden yapılan ödemeler Netflix kampanyası kapsamında değerlendirilmez.",
+    "Kampanya kapsamındaki kazanımlar, Tami kart ile yapılacak alışverişlerde kullanılabilir. Para transferlerinde ve ATM'den para çekme işlemlerinde kullanılamaz.",
+    "Tami’deki yenilik ve fırsatlardan haberdar olmak için iletişim izinlerini buradan açabilirsin."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "tami:spotify-uyeliginde-50-oraninda-nakit-iade-aralik-26",
+   "kurum": "Tami",
+   "baslik": "Spotify Üyeliğinde %50 Oranında Nakit İade!",
+   "kaynak": "https://www.tami.com.tr/kampanya/spotify-uyeliginde-50-oraninda-nakit-iade-aralik-26",
+   "servisler": [
+    "Spotify"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 55.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": false,
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz"
+   },
+   "uygunluk": {
+    "yeni_musteri": true,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": true,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "SABIT_TARIH",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": "2027-01-06"
+   },
+   "kosullar": [
+    "Kampanya Detayları:",
+    "Kampanya Tami kart ile Spotify üyelik ödemelerinde yapılan işlemlerde geçerlidir.",
+    "Kampanya 1 - 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanya yalnızca Aralık ayında ilk kez Tami kart alan yeni müşterilere özeldir.",
+    "Kampanya kapsamında Spotify üyelik ödemelerinde %50 oranında, en fazla 55 TL nakit iade kazanılabilir.",
+    "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
+    "Kampanyaya katılım koşulu bulunmamaktadır.",
+    "Anonim (kimlik doğrulaması yapmamış olan) müşteriler kampanyadan faydalanamaz.",
+    "Kampanyadan kazanılan nakit iade tutarları işlem yapılan kartlara 6 Ocak 2027 tarihinde yüklenecektir.",
+    "Kampanya müşteri bazındadır. 1 müşteri en fazla 55 TL nakit iade kazanabilir.",
+    "İptal ve iade işlemlerinde nakit iadeler geri alınacaktır.",
+    "Kampanya başka kampanya ve indirimlerle birleştirilemez.",
+    "Tami kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.",
+    "Kampanyaya Sanal POS’tan yapılan harcamalar dahildir.",
+    "Uygulama marketler üzerinden yapılan ödemeler Spotify kampanyası kapsamında değerlendirilmez.",
+    "Kampanya kapsamındaki kazanımlar, Tami kart ile yapılacak alışverişlerde kullanılabilir. Para transferlerinde ve ATM'den para çekme işlemlerinde kullanılamaz.",
+    "Tami’deki yenilik ve fırsatlardan haberdar olmak için iletişim izinlerini buradan açabilirsin."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "tami:youtube-premium-uyeliginde-50-oraninda-nakit-iade-aralik-26",
+   "kurum": "Tami",
+   "baslik": "YouTube Premium Üyeliğinde %50 Oranında Nakit İade!",
+   "kaynak": "https://www.tami.com.tr/kampanya/youtube-premium-uyeliginde-50-oraninda-nakit-iade-aralik-26",
+   "servisler": [
+    "YouTube Premium"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 55.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": false,
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz"
+   },
+   "uygunluk": {
+    "yeni_musteri": true,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": true,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "SABIT_TARIH",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": "2027-01-06"
+   },
+   "kosullar": [
+    "Kampanya Detayları:",
+    "Kampanya Tami kart ile Youtube Premium üyelik ödemelerinde yapılan işlemlerde geçerlidir.",
+    "Kampanya 1 - 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanya yalnızca Aralık ayında ilk kez Tami kart alan yeni müşterilere özeldir.",
+    "Kampanya kapsamında YouTube Premium üyelik ödemelerinde %50 oranında, en fazla 55 TL nakit iade kazanılabilir.",
+    "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
+    "Anonim (kimlik doğrulaması yapmamış olan) müşteriler kampanyadan faydalanamaz.",
+    "Kampanyadan kazanılan nakit iade tutarları işlem yapılan kartlara 6 Ocak 2027 tarihinde yüklenecektir.",
+    "Kampanya müşteri bazındadır. 1 müşteri en fazla 55 TL nakit iade kazanabilir.",
+    "İptal ve iade işlemlerinde nakit iadeler geri alınacaktır.",
+    "Kampanya başka kampanya ve indirimlerle birleştirilemez.",
+    "Tami kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.",
+    "Kampanyaya katılım koşulu bulunmamaktadır.",
+    "Kampanyaya sanal POS’tan yapılan harcamalar dahildir.",
+    "Uygulama marketler üzerinden yapılan ödemeler Youtube kampanyası kapsamında değerlendirilmez.",
+    "Kampanya müşteri bazındadır.",
+    "Kampanya kapsamındaki kazanımlar, Tami kart ile yapılacak alışverişlerde kullanılabilir. Para transferlerinde ve ATM'den para çekme işlemlerinde kullanılamaz.",
+    "Tami’deki yenilik ve fırsatlardan haberdar olmak için iletişim izinlerini buradan açabilirsin."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "tami:netflix-uyeligini-tami-kartinla-tamamla-40-tlye-varan-iade-kazan-aralik-26",
+   "kurum": "Tami",
+   "baslik": "Netflix Üyeliğinde %10 Oranında Nakit İade!",
+   "kaynak": "https://www.tami.com.tr/kampanya/netflix-uyeligini-tami-kartinla-tamamla-40-tlye-varan-iade-kazan-aralik-26",
+   "servisler": [
+    "Netflix"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 40.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": false,
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": true,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "SABIT_TARIH",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": "2027-01-06"
+   },
+   "kosullar": [
+    "Kampanya Detayları:",
+    "Kampanya Tami kart ile Netflix üyelik ödemelerinde yapılan işlemlerde geçerlidir.",
+    "Kampanya 1 - 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanya kapsamında Netflix üyelik ödemelerinde %10 oranında, en fazla 40 TL nakit iade kazanılabilir.",
+    "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
+    "Kampanyaya katılım koşulu bulunmamaktadır.",
+    "Anonim (kimlik doğrulaması yapmamış olan) müşteriler kampanyadan faydalanamaz.",
+    "Kampanyadan kazanılan nakit iade tutarları işlem yapılan kartlara 6 Ocak 2027 tarihinde yüklenecektir.",
+    "Kampanya müşteri bazındadır. 1 müşteri en fazla 40 TL nakit iade kazanabilir.",
+    "İptal ve iade işlemlerinde nakit iadeler geri alınacaktır.",
+    "Kampanya başka kampanya, indirim ve yeni müşteri kampanyalarıyla birleştirilemez.",
+    "Tami ve Netflix kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.",
+    "Kampanyaya Sanal POS’tan yapılan harcamalar dahildir.",
+    "Uygulama marketler üzerinden yapılan ödemeler Netflix kampanyası kapsamında değerlendirilmez.",
+    "Kampanya kapsamındaki kazanımlar, Tami kart ile yapılacak alışverişlerde kullanılabilir. Para transferlerinde ve ATM'den para çekme işlemlerinde kullanılamaz.",
+    "Tami’deki yenilik ve fırsatlardan haberdar olmak için iletişim izinlerini buradan açabilirsin."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "tami:spotify-uyeliginde-toplam-30-tl-nakit-iade-aralik-26",
+   "kurum": "Tami",
+   "baslik": "Spotify Üyeliğinde Toplam 30 TL Nakit İade!",
+   "kaynak": "https://www.tami.com.tr/kampanya/spotify-uyeliginde-toplam-30-tl-nakit-iade-aralik-26",
+   "servisler": [
+    "Spotify"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 30.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": false,
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": true,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "SABIT_TARIH",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": "2027-01-06"
+   },
+   "kosullar": [
+    "Kampanya Detayları:",
+    "Kampanya Tami kart ile Spotify üyelik ödemelerinde yapılan işlemlerde geçerlidir.",
+    "Kampanya 1 - 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanya kapsamında Spotify üyelik ödemelerinde %10 oranında, en fazla 30 TL nakit iade kazanılabilir.",
+    "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
+    "Kampanyaya katılım koşulu bulunmamaktadır.",
+    "Anonim (kimlik doğrulaması yapmamış olan) müşteriler kampanyadan faydalanamaz.",
+    "Kampanyadan kazanılan nakit iade tutarları işlem yapılan kartlara 6 Ocak 2027 tarihinde yüklenecektir.",
+    "Kampanya müşteri bazındadır. 1 müşteri en fazla 30 TL nakit iade kazanabilir.",
+    "İptal ve iade işlemlerinde nakit iadeler geri alınacaktır.",
+    "Kampanya başka kampanya, indirim ve yeni müşteri kampanyalarıyla birleştirilemez.",
+    "Tami kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.",
+    "Kampanyaya Sanal POS’tan yapılan harcamalar dahildir.",
+    "Uygulama marketler üzerinden yapılan ödemeler Spotify kampanyası kapsamında değerlendirilmez.",
+    "Tami’deki yenilik ve fırsatlardan haberdar olmak için iletişim izinlerini buradan açabilirsin.",
+    "Kampanya kapsamındaki kazanımlar, Tami kart ile yapılacak alışverişlerde kullanılabilir. Para transferlerinde ve ATM'den para çekme işlemlerinde kullanılamaz."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "tami:youtubeta-10-oraninda-nakit-iade-kazan-aralik-26",
+   "kurum": "Tami",
+   "baslik": "YouTube'ta %10 Oranında Nakit İade Kazan!",
+   "kaynak": "https://www.tami.com.tr/kampanya/youtubeta-10-oraninda-nakit-iade-kazan-aralik-26",
+   "servisler": [
+    "YouTube Premium"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 30.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": false,
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": true,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "SABIT_TARIH",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": "2027-01-06"
+   },
+   "kosullar": [
+    "Kampanya Detayları:",
+    "Kampanya Tami kart ile Youtube Premium üyelik ödemelerinde yapılan işlemlerde geçerlidir.",
+    "Kampanya 1 - 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanya kapsamında YouTube Premium üyelik ödemelerinde %10 oranında, en fazla 30 TL nakit iade kazanılabilir.",
+    "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
+    "Anonim (kimlik doğrulaması yapmamış olan) müşteriler kampanyadan faydalanamaz.",
+    "Kampanyadan kazanılan nakit iade tutarları işlem yapılan kartlara 6 Ocak 2027 tarihinde yüklenecektir.",
+    "Kampanya müşteri bazındadır. 1 müşteri en fazla 30 TL nakit iade kazanabilir.",
+    "İptal ve iade işlemlerinde nakit iadeler geri alınacaktır.",
+    "Kampanya başka kampanya, indirim ve yeni müşteri kampanyalarıyla birleştirilemez.",
+    "Tami kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.",
+    "Kampanyaya katılım koşulu bulunmamaktadır.",
+    "Kampanyaya sanal POS'tan yapılan harcamalar dahildir.",
+    "Uygulama marketler üzerinden yapılan ödemeler Youtube kampanyası kapsamında değerlendirilmez.",
+    "Kampanya müşteri bazındadır.",
+    "Kampanya kapsamındaki kazanımlar, Tami kart ile yapılacak alışverişlerde kullanılabilir. Para transferlerinde ve ATM'den para çekme işlemlerinde kullanılamaz.",
+    "Tami'deki yenilik ve fırsatlardan haberdar olmak için iletişim izinlerini buradan açabilirsin."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "tami:chatgptde-50-tl-nakit-iade-kazan-aralik-26",
+   "kurum": "Tami",
+   "baslik": "ChatGPT Aboneliğinde Toplam 50 TL Nakit İade!",
+   "kaynak": "https://www.tami.com.tr/kampanya/chatgptde-50-tl-nakit-iade-kazan-aralik-26",
+   "servisler": [
+    "ChatGPT"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 50.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": true,
+    "not": "Yalnız servisin web sitesinden ödemeler sayılır"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": true,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "SABIT_TARIH",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": "2027-01-06"
+   },
+   "kosullar": [
+    "Kampanya Detayları:",
+    "Kampanya Tami kart ile https://chatgpt.com web sitesinden yapılan harcamalarda geçerlidir. Uygulama marketlerden yapılan harcamalar geçersizdir.",
+    "Kampanya 1 - 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanya kapsamında ChatGPT harcamalarına %10 nakit iade uygulanacaktır. Kampanya süresince müşteri başına toplamda en fazla 50 TL nakit iade kazanılabilir.",
+    "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
+    "Kampanyaya katılım koşulu bulunmamaktadır.",
+    "Anonim (kimlik doğrulaması yapmamış olan) müşteriler kampanyadan faydalanamaz.",
+    "Kampanyadan kazanılan nakit iade tutarları işlem yapılan kartlara 6 Ocak 2027 tarihinde yüklenecektir.",
+    "Kampanya müşteri bazındadır. 1 müşteri kampanya süresince en fazla 50 TL nakit iade kazanabilir.",
+    "İptal ve iade işlemlerinde nakit iadeler geri alınacaktır.",
+    "Kampanya başka kampanya ve indirimlerle birleştirilemez.",
+    "Kampanyaya sadece yurt içinde yapılan harcamalar dahildir.",
+    "Tami kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme yetkisine sahiptir.",
+    "Kampanya kapsamındaki kazanımlar, Tami kart ile yapılacak alışverişlerde kullanılabilir. Para transferlerinde ve ATM'den para çekme işlemlerinde kullanılamaz.",
+    "Tami’deki yenilik ve fırsatlardan haberdar olmak için iletişim izinlerini buradan açabilirsin."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "uption:gain",
+   "kurum": "Uption",
+   "baslik": "Gain'de 50 TL Nakit İade",
+   "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/gain",
+   "servisler": [
+    "Gain"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 50.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 50.0,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-07-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "kart_notu": "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 10,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Koşulları",
+    "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "1 Temmuz - 31 Aralık 2026 tarihleri arasında UPTION Kart ile Gain’de üyelik yapılması ya da mevcut üyelik bedelinin UPTION Kart ile ödenmesi durumunda kampanya geçerli olacaktır.",
+    "Kampanya kapsamında kazanılabilecek nakit iade her ay maksimum 50 TL'dir.",
+    "Nakit iade tutarı, harcamadan sonraki 10 iş günü içerisinde UPTION Kart’ına yatırılacaktır.",
+    "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
+    "Kampanya dönemi süresince yapılan kampanya kapsamındaki üyelik satın alma işleminde herhangi bir değişiklik (iptal/iade vs.) nakit iade kazanma durumunu etkileyebilir. Söz konusu üyelik satın alma iptali/iadesi hallerinde (iptal/iade kısmi olsa dahi) UPT Ödeme Hiz. ve Elektronik Para A.Ş. nakit iadeyi geri alma hak ve yetkisine sahiptir.",
+    "UPT Ödeme Hiz. ve Elektronik Para A.Ş. kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "uption:chatgpt",
+   "kurum": "Uption",
+   "baslik": "ChatGPT’de 70 TL Nakit İade",
+   "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/chatgpt",
+   "servisler": [
+    "ChatGPT"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 70.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 70.0,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-07-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": true,
+    "not": "Yalnız servisin web sitesinden ödemeler sayılır"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "kart_notu": "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 10,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Koşulları",
+    "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "1 Temmuz - 31 Aralık 2026 tarihleri arasında UPTION Kart ile ChatGPT harcamalarının UPTION Kart ile ödenmesi durumunda kampanya geçerli olacaktır.",
+    "Kampanya kapsamında kazanılabilecek nakit iade her ay maksimum 70 TL'dir.",
+    "chatgpt.com web sitesi üzerinden satın alınan tüm aboneliklerde nakit iadeye hak kazanılacaktır.",
+    "Nakit iade tutarı, harcamadan sonraki 10 iş günü içerisinde UPTION Kart’ına yatırılacaktır.",
+    "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
+    "Kampanya dönemi süresince yapılan kampanya kapsamındaki harcama işleminde herhangi bir değişiklik (iptal/iade vs.) nakit iade kazanma durumunu etkileyebilir. Söz konusu harcama iptali/iadesi hallerinde (iptal/iade kısmi olsa dahi) UPT Ödeme Hiz. ve Elektronik Para A.Ş. nakit iadeyi geri alma hak ve yetkisine sahiptir.",
+    "UPT Ödeme Hiz. ve Elektronik Para A.Ş. kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "uption:disney",
+   "kurum": "Uption",
+   "baslik": "Disney Plus'ta 40 TL Nakit İade",
+   "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/disney",
+   "servisler": [
+    "Disney+"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 40.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 40.0,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-07-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "kart_notu": "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 10,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "Disney Plus’ta 40 TL Nakit İade!",
+    "Kampanya Koşulları",
+    "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "1 Temmuz - 31 Aralık 2026 tarihleri arasında UPTION Kart ile Disney Plus’da üyelik yapılması ya da mevcut üyelik bedelinin UPTION Kart ile ödenmesi durumunda kampanya geçerli olacaktır.",
+    "Kampanya kapsamında kazanılabilecek nakit iade her ay maksimum 40 TL'dir.",
+    "İndirimli Disney Plus paketleri kampanyaya dahil değildir.",
+    "Nakit iade tutarı, harcamadan sonraki 10 iş günü içerisinde UPTION Kart’ına yatırılacaktır.",
+    "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
+    "Kampanya dönemi süresince yapılan kampanya kapsamındaki üyelik satın alma işleminde herhangi bir değişiklik (iptal/iade vs.) nakit iade kazanma durumunu etkileyebilir. Söz konusu üyelik satın alma iptali/iadesi hallerinde (iptal/iade kısmi olsa dahi) UPT Ödeme Hiz. ve Elektronik Para A.Ş. nakit iadeyi geri alma hak ve yetkisine sahiptir.",
+    "UPT Ödeme Hiz. ve Elektronik Para A.Ş. kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "uption:hbomax",
+   "kurum": "Uption",
+   "baslik": "HBO Max'te 70 TL Nakit İade",
+   "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/hbomax",
+   "servisler": [
+    "Max"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 70.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 70.0,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-07-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "kart_notu": "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 10,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Koşulları",
+    "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "1 Temmuz - 31 Aralık 2026 tarihleri arasında UPTION Kart ile Max'te üyelik yapılması ya da mevcut üyelik bedelinin UPTION Kart ile ödenmesi durumunda kampanya geçerli olacaktır.",
+    "Kampanya kapsamında kazanılabilecek nakit iade her ay maksimum 70 TL'dir.",
+    "Nakit iade tutarı, harcamadan sonraki 10 iş günü içerisinde UPTION Kart’ına yatırılacaktır.",
+    "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
+    "Kampanya dönemi süresince yapılan kampanya kapsamındaki üyelik satın alma işleminde herhangi bir değişiklik (iptal/iade vs.) nakit iade kazanma durumunu etkileyebilir. Söz konusu üyelik satın alma iptali/iadesi hallerinde (iptal/iade kısmi olsa dahi) UPT Ödeme Hiz. ve Elektronik Para A.Ş. nakit iadeyi geri alma hak ve yetkisine sahiptir.",
+    "UPT Ödeme Hiz. ve Elektronik Para A.Ş. kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "uption:shahid",
+   "kurum": "Uption",
+   "baslik": "Shahid'de %100 Nakit İade",
+   "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/shahid",
+   "servisler": [
+    "Shahid"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 100.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 140.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-07-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "kart_notu": "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 10,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "UPTION Kart ile yapacağın Shahid aboneliklerinde ücretin tamamı iade!",
+    "Kampanya Koşulları",
+    "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "‍ • 1 Temmuz - 31 Aralık 2026 tarihleri arasında UPTION Kart ile Shahid’te üyelik yapılması ya da mevcut üyelik bedelinin UPTION Kart ile ödenmesi durumunda kampanya geçerli olacaktır.",
+    "Kampanya kapsamında 139,99 TL'lik üyelik ücretinin tamamı iade edilirken daha yüksek tutarlı Shahid üyeliklerinde de kazanılabilecek nakit iade tutarı en fazla 140 TL 'dir. Her müşteri kampanyadan ayda 1 defa nakit iade kazanabilir.",
+    "Nakit iade tutarı, harcamadan sonraki 10 iş günü içerisinde UPTION Kart’a yatırılacaktır.",
+    "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
+    "Kampanya dönemi süresince yapılan kampanya kapsamındaki harcama işleminde herhangi bir değişiklik (iptal/iade vs.) nakit iade kazanma durumunu etkileyebilir. Söz konusu harcama iptali/iadesi hallerinde (iptal/iade kısmi olsa dahi) UPT Ödeme Hiz. ve Elektronik Para AŞ nakit iadeyi geri alma hak ve yetkisine sahiptir.",
+    "UPT Ödeme Hiz. Ve Elektronik Para AŞ kampanya koşullarında değişiklik yapma veya kampanyayı durdurma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "uption:hepsiburada",
+   "kurum": "Uption",
+   "baslik": "Hepsiburada Premium'da %100 Nakit İade",
+   "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/hepsiburada",
+   "servisler": [
+    "Hepsiburada"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 100.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 70.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-07-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "kart_notu": "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 10,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "Hepsiburada Premium Abonelik ücretinin tamamı iade.",
+    "‍ Kampanya Koşulları",
+    "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "‍ • 1 Temmuz - 31 Aralık 2026 tarihleri arasında UPTION Kart ile Hepsiburada Premium'da üyelik yapılması ya da mevcut üyelik bedelinin UPTION Kart ile ödenmesi durumunda kampanya geçerli olacaktır.",
+    "Kampanya kapsamında 69,90 TL'lik üyelik ücretinin tamamı iade edilirken daha yüksek tutarlı Hepsiburada Premium üyeliklerinde de kazanılabilecek nakit iade tutarı en fazla 70 TL 'dir. Her müşteri kampanyadan ayda 1 defa nakit iade kazanabilir.",
+    "Nakit iade tutarı, harcamadan sonraki 10 iş günü içerisinde UPTION Kart’a yatırılacaktır.",
+    "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
+    "Kampanya dönemi süresince yapılan kampanya kapsamındaki harcama işleminde herhangi bir değişiklik (iptal/iade vs.) nakit iade kazanma durumunu etkileyebilir. Söz konusu harcama iptali/iadesi hallerinde (iptal/iade kısmi olsa dahi) UPT Ödeme Hiz. ve Elektronik Para AŞ nakit iadeyi geri alma hak ve yetkisine sahiptir.",
+    "UPT Ödeme Hiz. Ve Elektronik Para AŞ kampanya koşullarında değişiklik yapma veya kampanyayı durdurma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "uption:spotify",
+   "kurum": "Uption",
+   "baslik": "Spotify'da 30 TL Nakit İade",
+   "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/spotify",
+   "servisler": [
+    "Spotify"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 30.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 30.0,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-07-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "kart_notu": "Kampanyaya fiziki UPTION Kart ve/veya sanal kart ile katılım sağlanabilir.",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 10,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "UPTION Kart ile ödeyeceğin Spotify üyeliğine 30 TL nakit iade.",
+    "Kampanya Koşulları",
+    "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "1 Temmuz - 31 Aralık 2026 tarihleri arasında UPTION Kart ile Spotify’da üyelik yapılması ya da mevcut üyelik bedelinin UPTION Kart ile ödenmesi durumunda kazanılacaktır.",
+    "Kampanya kapsamında kazanılabilecek nakit iade her ay maksimum 30 TL'dir.",
+    "Nakit iade tutarı, harcamadan sonraki 10 iş günü içerisinde UPTION Kart’ına yatırılacaktır.",
+    "Kampanyaya fiziki UPTION Kart ve/veya sanal kart ile katılım sağlanabilir.",
+    "Kampanya dönemi süresince yapılan kampanya kapsamındaki üyelik satın alma işleminde herhangi bir değişiklik (iptal/iade vs.) nakit iade kazanma durumunu etkileyebilir. Söz konusu üyelik satın alma iptali/iadesi hallerinde (iptal/iade kısmi olsa dahi) UPT Ödeme Hiz. ve Elektronik Para A.Ş. nakit iadeyi geri alma hak ve yetkisine sahiptir.",
+    "UPT Ödeme Hiz. ve Elektronik Para A.Ş. kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "uption:youtube",
+   "kurum": "Uption",
+   "baslik": "YouTube Premium'da 30 TL Nakit İade",
+   "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/youtube",
+   "servisler": [
+    "YouTube Premium"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 30.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 30.0,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-07-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "kart_notu": "Kampanyaya fiziki UPTION Kart ve/veya sanal kart ile katılım sağlanabilir.",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 10,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "‍ Kampanya Koşulları",
+    "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "1 Temmuz - 31 Aralık 2026 tarihleri arasında UPTION Kart ile YouTube Premium’da üyelik yapılması ya da mevcut üyelik bedelinin UPTION Kart ile ödenmesi durumunda kazanılacaktır.",
+    "Tamamı veya bir kısmı Google Play bakiyesiyle ödenen işlemler kampanyaya dahil değildir. İşlem tutarının tamamının UPTION Kart ile ödenmesi gerekmektedir.",
+    "Kampanya kapsamında kazanılabilecek nakit iade her ay maksimum 30 TL'dir.",
+    "Nakit iade tutarı, harcamadan sonraki 10 iş günü içerisinde UPTION Kart’ına yatırılacaktır.",
+    "Kampanyaya fiziki UPTION Kart ve/veya sanal kart ile katılım sağlanabilir.",
+    "Kampanya dönemi süresince yapılan kampanya kapsamındaki üyelik satın alma işleminde herhangi bir değişiklik (iptal/iade vs.) nakit iade kazanma durumunu etkileyebilir. Söz konusu üyelik satın alma iptali/iadesi hallerinde (iptal/iade kısmi olsa dahi) UPT Ödeme Hiz. ve Elektronik Para A.Ş. nakit iadeyi geri alma hak ve yetkisine sahiptir.",
+    "UPT Ödeme Hiz. ve Elektronik Para A.Ş. kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "uption:netflix",
+   "kurum": "Uption",
+   "baslik": "Netflix'te 40 TL Nakit İade",
+   "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/netflix",
+   "servisler": [
+    "Netflix"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 40.0
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 40.0,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": "2026-07-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "kart_notu": "Kampanyaya fiziki UPTION Kart ve/veya sanal kart ile katılım sağlanabilir.",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 10,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "‍ Kampanya Koşulları",
+    "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
+    "1 Temmuz - 31 Aralık 2026 tarihleri arasında UPTION Kart ile Netflix’te üyelik yapılması ya da mevcut üyelik bedelinin UPTION Kart ile ödenmesi durumunda kazanılacaktır.",
+    "Kampanya kapsamında kazanılabilecek nakit iade her ay maksimum 40 TL'dir.",
+    "Nakit iade tutarı, harcamadan sonraki 10 iş günü içerisinde UPTION Kart’ına yatırılacaktır.",
+    "Kampanyaya fiziki UPTION Kart ve/veya sanal kart ile katılım sağlanabilir.",
+    "Kampanya dönemi süresince yapılan kampanya kapsamındaki üyelik satın alma işleminde herhangi bir değişiklik (iptal/iade vs.) nakit iade kazanma durumunu etkileyebilir. Söz konusu üyelik satın alma iptali/iadesi hallerinde (iptal/iade kısmi olsa dahi) UPT Ödeme Hiz. ve Elektronik Para A.Ş. nakit iadeyi geri alma hak ve yetkisine sahiptir.",
+    "UPT Ödeme Hiz. ve Elektronik Para A.Ş. kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [
+    "kanal (belirtilmemiş, üçü de varsayıldı)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "tkpay:oyun-platformlarinda-nakit-iade",
+   "kurum": "TKPAY",
+   "baslik": "Oyun platformu ödemelerinde %50 nakit iade!",
+   "kaynak": "https://tkpay.com/tr/campaign/oyun-platformlarinda-nakit-iade",
+   "servisler": [
+    "PlayStation",
+    "Epic Games",
+    "Nintendo Switch Online",
+    "Steam",
+    "Xbox Game Pass"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 150.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-10-07",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": false,
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "ERTESI_AY_GUNU",
+    "gun": 15,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "Epic Games, Playstation Store, Steam, Nintendo ve XBOX platform ödemelerinizi TKPAY Kart ile yapın, harcamalarınızın %50’si nakit iade olarak TKPAY Cüzdan’ınıza geri dönsün. En sevdiğiniz oyunların keyfini TKPAY avantajıyla yarı fiyatına çıkarın!",
+    "Son Geçerlilik Tarihi",
+    "31 Aralık 2026",
+    "Kurallar & Koşullar",
+    "Kampanya; Epic Games, Playstation Store, Steam, Nintendo ve XBOX platformları üzerinden, 7 Ekim 2026-31 Aralık 2026 tarihleri arasında TKPAY Kart ile yapılan harcamalarda geçerlidir.",
+    "Kampanya dönemi boyunca bir kullanıcı en fazla 150 TL nakit iade kazanabilir.",
+    "Kampanya, platformların kendi web sitesi veya mobil uygulaması üzerinden, doğrudan ilgili platform tarafından tahsil edilen ödemelerde geçerlidir.",
+    "Kampanyadan kazanılan nakit iade tutarı nakit olarak çekilemez.",
+    "Başarısız, provizyonda kalan, tamamlanmayan veya kampanya koşullarını sağlamayan işlemler kampanya kapsamında değerlendirilmez.",
+    "Nakit iade kazandıran bir işlemin sonradan kısmen veya tamamen iade edilmesi hâlinde, ilgili işlem kapsamında kazanılan nakit iade tutarı TKPAY Cüzdan’ından geri alınabilir.",
+    "Kampanya koşullarının sağlanıp sağlanmadığının belirlenmesinde TKPAY sistemlerinde yer alan işlem kayıtları esas alınır.",
+    "Kazanılan nakit iadeler, işlemin gerçekleştiği ayı takip eden ayın en geç 15. iş günü içerisinde TKPAY Cüzdan hesabına otomatik olarak yüklenir, kampanya kapsamında kazanılan iade tutarları nakit olarak çekilemez ve farklı hesaplara transfer edilemez.",
+    "Kampanyanın kötüye kullanıldığının veya kampanya koşullarına aykırı işlem gerçekleştirildiğinin tespit edilmesi hâlinde TKPAY, kullanıcının kazanımlarını iptal etme hakkını saklı tutar.",
+    "TKPAY, kampanyayı durdurma ve kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
+    "Kampanya kapsamındaki platformlardan satın alınan üyelik ve hizmetlere ilişkin talep, iptal, itiraz ve şikayetler ilgili platformun müşteri hizmetleri kanallarına iletilmelidir."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "tkpay:dijital-platformlarda-nakit-iade",
+   "kurum": "TKPAY",
+   "baslik": "Dijital platform ödemelerinde %50 nakit iade!",
+   "kaynak": "https://tkpay.com/tr/campaign/dijital-platformlarda-nakit-iade",
+   "servisler": [
+    "YouTube Premium",
+    "Amazon Prime",
+    "Apple Music",
+    "Netflix",
+    "Spotify"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": 200.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": false,
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "ERTESI_AY_GUNU",
+    "gun": 15,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "Netflix, Amazon Prime, YouTube Premium, Spotify ve Apple Music abonelik ödemelerinizi TKPAY Kart ile yapın, harcamalarınızın %50’si nakit iade olarak TKPAY Cüzdan’ınıza geri dönsün. En sevdiğiniz dizi, film ve müzik platformlarının keyfini TKPAY avantajıyla yarı fiyatına çıkarın!",
+    "Son Geçerlilik Tarihi",
+    "31 Aralık 2026",
+    "Kurallar & Koşullar",
+    "Kampanya; Netflix, Amazon Prime, YouTube Premium, Spotify ve Apple Music platformları üzerinden TKPAY Kart ile yapılan harcamalarda geçerlidir.",
+    "Kampanyaya Netflix, Amazon Prime, YouTube Premium, Spotify ve Apple Music platformlarında yer alan tüm üyelik paketleri dahildir.",
+    "Kampanya dönemi boyunca bir kullanıcı en fazla 200 TL nakit iade kazanılabilir.",
+    "Kampanya, platformların kendi web sitesi veya mobil uygulaması üzerinden, doğrudan ilgili platform tarafından tahsil edilen abonelik ödemelerinde geçerlidir.",
+    "Kazanılan nakit iadeler, işlemin gerçekleştiği ayı takip eden ayın en geç 15. iş günü içerisinde TKPAY Cüzdan hesabına otomatik olarak yüklenir, kampanya kapsamında kazanılan iade tutarları nakit olarak çekilemez ve farklı hesaplara transfer edilemez.",
+    "Kampanya, diğer TKPAY indirim ve promosyonlarıyla birleştirilemez.",
+    "Kampanya kapsamındaki platformlardan satın alınan üyelik ve hizmetlere ilişkin talep, iptal, itiraz ve şikayetler ilgili platformun müşteri hizmetleri kanallarına iletilmelidir.",
+    "İptal veya iade edilen işlemler için tanımlanan nakit iadeler geri alınır.",
+    "TKPAY, kampanyayı durdurma ve kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "tkpay:yapay-zeka-nakit-iade",
+   "kurum": "TKPAY",
+   "baslik": "Yapay zeka harcamalarınızın 200 TL’si bizden!",
+   "kaynak": "https://tkpay.com/tr/campaign/yapay-zeka-nakit-iade",
+   "servisler": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 200.0
+   },
+   "limitler": {
+    "toplam_tavan": 200.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 400.0,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": false,
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": "ERTESI_AY_GUNU",
+    "gun": 15,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "ChatGPT, Gemini ve Claude yapay zeka harcamalarını TKPAY Kart ile yapın, 200 TL nakit iade kazanın.",
+    "Son Geçerlilik Tarihi",
+    "31 Aralık 2026",
+    "Kurallar & Koşullar",
+    "Kampanya; ChatGPT, Gemini ve Claude yapay zeka platformları üzerinden TKPAY Kart ile yapılan harcamalarda geçerlidir.",
+    "Kampanya dönemi boyunca bir kullanıcı en fazla 200 TL nakit iade kazanılabilir.",
+    "Kampanya, platformların kendi web sitesi veya mobil uygulaması üzerinden, doğrudan ilgili platform tarafından tahsil edilen 400 TL ve üzeri harcamalarda geçerlidir.",
+    "Kazanılan nakit iadeler, işlemin gerçekleştiği ayı takip eden ayın en geç 15. iş günü içerisinde TKPAY Cüzdan hesabına otomatik olarak yüklenir, kampanya kapsamında kazanılan iade tutarları nakit olarak çekilemez ve farklı hesaplara transfer edilemez.",
+    "Kampanya, diğer TKPAY indirim ve promosyonlarıyla birleştirilemez.",
+    "Kampanya kapsamındaki platformlardan satın alınan üyelik ve hizmetlere ilişkin talep, iptal, itiraz ve şikayetler ilgili platformun müşteri hizmetleri kanallarına iletilmelidir.",
+    "İptal veya iade edilen işlemler için tanımlanan nakit iadeler geri alınır.",
+    "TKPAY, kampanyayı durdurma ve kampanya koşullarında değişiklik yapma hakkını saklı tutar."
+   ],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "genel"
+  }
+ ],
+ "bitenler": [
+  "papara:youtube"
+ ],
+ "elenenler": [
+  {
+   "kurum": "Papara",
+   "baslik": "Starbucks",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Papara",
+   "baslik": "CarrefourSA",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Papara",
+   "baslik": "Market Cashback",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Papara",
+   "baslik": "Kahve Cashback",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Papara",
+   "baslik": "İnternet & TV Faturası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Papara",
+   "baslik": "Su Faturası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Papara",
+   "baslik": "Doğal Gaz Faturası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Papara",
+   "baslik": "Elektrik Faturası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Sticker Kart’ını aktive edene kart ücreti iade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Fatura Talimatlarına 300 TL’ye varan nakit iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Paycell Kart’la store harcamana 100 TL nakit iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "TROY Kartla D&R’da 1.000 TL indirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Harcadıkça Puan Kazan!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Evidea’da Paycell TROY karta 1.500 TL’ye 300 TL İndirim Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Tüm Aboneliklerin Tek Ekranda!",
+   "neden": "ödül yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Sticker Kart ile 300 TL nakit iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Okulyo Kart ile 150 TL nakit iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "DeFactoFIT'te 1 aylık UP aboneliğine 2 ay hediye!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "PUBG Mobile’da Yıldız Harekatçı Seti fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Sigortamnet’te İndirim!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "MLBB’de hediye paketi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Paycell ile internetin bitmez!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Paycell’den her ihtiyaca 250 TL Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "PUBG Mobile’da 50 TL hediye para!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "PUBG Mobile UC alımına %20 nakit iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Dijital Oyun Mağazalarında Anında 200 TL Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Davet Et, 50.000 Puan Kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Fatura Ödemeleri Ücretsiz!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Kıymetli Maden İşlemlerin Artık Ücretsiz!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Pasaj'da anında 150 TL nakit iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Yola Yolcu360 Fırsatlarıyla Çık!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Market ve Akaryakıt Harcamana Anında 125 TL Nakit İade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Simit Sarayı’nda 50 TL Nakit İade Hediye!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "CarrefourSA TR Karekod Harcamanıza Toplamda 100 TL’ye Varan %15 İade ve 100 TL Payfour Puan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Etstur Rezervasyonlarında 12 Ay Vade Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Superonline Otomatik Ödeme Talimatınıza Hediye!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Turkcell Mağazalarında Aksesuar Alımına 36 Aya Kadar Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Pasaj’da 36 Aya Varan Taksitle Alışveriş İmkanı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Paycell Kart'la Trendyol'da 250 TL nakit iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "TR Karekod Harcamanıza 100 TL Nakit İade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Trendyol’da %3.99 ‘dan başlayan avantajlı oranlar Paycell Alışveriş Limiti fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "PUBG Kart ile Anında 50 TL Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Paycell",
+   "baslik": "Turkcell Otomatik Ödeme Talimatınıza Hediye!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Tami",
+   "baslik": "Starbucks® Mobil’de Toplam 500 TL Nakit İade Kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Tami",
+   "baslik": "E-Ticaret'te Toplam 1.000 TL Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Tami",
+   "baslik": "Giyim ve Kozmetik'te Toplam 400 TL Nakit İade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Tami",
+   "baslik": "Elektrik & Elektronik'te 200 TL Nakit İade Hediye!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Tami",
+   "baslik": "Market Alışverişinde 300 TL Nakit İade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Tami",
+   "baslik": "Kitapyurdu'nda Toplam 200 TL Nakit İade Kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Tami",
+   "baslik": "Kafe ve Restoranlarda QR ile Öde, Toplam 250 TL Nakit İade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Tami",
+   "baslik": "ENUYGUN’da Toplam 250 TL Nakit İade Hediye!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Tami",
+   "baslik": "Bilet.com'da Toplam 200 TL Nakit İade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Tami",
+   "baslik": "Tıkla Gelsin® Seçili Siparişlerinde Toplam 100 TL Nakit İadeyi Kaçırma!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Tami",
+   "baslik": "Hop'ta Toplam 100 TL Nakit İade Hediye!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Tami",
+   "baslik": "English Time’da 1 Kur veya 30 Saat İş İngilizcesi Hediye!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Tami",
+   "baslik": "Sigortam.net’ten %10’a Varan İndirim ve Ücretsiz Finansal Rapor Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Tami",
+   "baslik": "zulaoyun.com'da 20.000'e varan Zula Altın hediye!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Uption",
+   "baslik": "Yemeksepeti’nde 150 TL İndirim Kuponu!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Uption",
+   "baslik": "UPTION ile Hesaba Al, 200 TL Nakit İade Kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Uption",
+   "baslik": "Tüm Kartlara Sabit 1 $/€ Ücretle Para Gönder!‍",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Uption",
+   "baslik": "20'den Fazla Ülkeye Sadece 1 USD’ye Para Gönder!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Uption",
+   "baslik": "UPTION Kart'tan Hoş Geldin Hediyesi!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Uption",
+   "baslik": "MetropolCard Noktalarında 3.000 TL'ye Kadar Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Uption",
+   "baslik": "Arkadaşını Davet Et, 500 TL Kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Millerini TL'ye Dönüştür!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "TK Official Store'da %20'ye Varan TK Para!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Harç Pulunuz TKPAY'den!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Yurt İçi Ödemelerde %3 TK Para!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Yurt Dışı Ödemelerde %5 TK Para!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Bankkart ile 1.250 TL Jest Lira ve 1.250 TL TK Para Kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Gençlik Kulübü üyelerine %20 TK Para!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Uzak Doğu Uçuşlarında 300 USD!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Yurt Dışı Restoran Harcamalarında %10 TK Para!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Yurt Dışı Ulaşım Harcamalarında %10 TK Para!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Turkish Airlines Holidays'te 10.000 TK Para!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "TKPAY Cüzdan ile Ücretsiz Para Transferi!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Havaist'te %15 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Espressolab'de %10 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Bitaksi'de %20 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Gloria Jeans'te 1 Kahve Alana 1 Kahve Hediye!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "LC Waikiki'de %5 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Pocket e-SIM'de %40 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "TKPAY Cüzdan ile ATM'den para çekme ve yatırma ücretsiz!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Havalines'da %25 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Pazarama'da %5 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Enterprise'da %13 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Galataport Deniz Dolmuşlarında %50 indirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Ipekyol'da 500 TL Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Machka'da 1.000 TL Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Twist'te 500 TL Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "IKEA'da %10 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Enplus'ta %5 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "En Yakıt'da %5 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Magnolia Bakery'de %10 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Le Pain Quotidien'de %15 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Signature Cave Cappadocia, Trademark Collection by Wyndham'da %15 İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "İstanbul Akvaryum'da %15 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Hotiç'te %20 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Ramada Resort by Wyndham Pamukkale Thermal'de %15 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Dedeman'da %10 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Jolly'de %5 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Kütahya Porselen'de %10 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Halalbooking'de %5 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Acıbadem Life'ta %10 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "PizzaLazza'da %20 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Saloon Burger'de %10 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Chocnette'de %10 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Legends of İstanbul'da %20 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Hızlı Çiçek'te %20 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Emaar Akvaryum'da %10 Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "AVVA'da 500 TL Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "TKPAY",
+   "baslik": "Birebir İngilizce'de %30 Nakit İade!",
+   "neden": "servis yok"
+  }
+ ]
+}

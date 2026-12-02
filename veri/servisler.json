@@ -1,0 +1,1322 @@
+[
+ {
+  "id": "Netflix",
+  "name": "Netflix",
+  "category": "Film / Dizi",
+  "domain": "netflix.com"
+ },
+ {
+  "id": "TV+",
+  "name": "TV+",
+  "category": "Film / Dizi",
+  "domain": "tvplus.com.tr"
+ },
+ {
+  "id": "Spotify",
+  "name": "Spotify",
+  "category": "Müzik",
+  "domain": "spotify.com"
+ },
+ {
+  "id": "YouTube Premium",
+  "name": "YouTube",
+  "category": "Video",
+  "domain": "youtube.com"
+ },
+ {
+  "id": "Apple TV+",
+  "name": "Apple TV+",
+  "category": "Film / Dizi",
+  "domain": "tv.apple.com"
+ },
+ {
+  "id": "Gemini",
+  "name": "Gemini",
+  "category": "Yapay zekâ",
+  "domain": "gemini.google.com"
+ },
+ {
+  "id": "TorBox",
+  "name": "TorBox",
+  "category": "Depolama",
+  "domain": "torbox.app"
+ },
+ {
+  "id": "Amazon Prime",
+  "name": "Prime Video",
+  "category": "Film / Dizi",
+  "domain": "primevideo.com"
+ },
+ {
+  "id": "Apple Music",
+  "name": "Apple Music",
+  "category": "Müzik",
+  "domain": "music.apple.com"
+ },
+ {
+  "id": "ESET",
+  "name": "ESET",
+  "category": "Güvenlik",
+  "domain": "eset.com"
+ },
+ {
+  "id": "Perplexity",
+  "name": "Perplexity",
+  "category": "Yapay zekâ",
+  "domain": "perplexity.ai"
+ },
+ {
+  "id": "Avast",
+  "name": "Avast",
+  "category": "Güvenlik",
+  "domain": "avast.com"
+ },
+ {
+  "id": "AVG",
+  "name": "AVG",
+  "category": "Güvenlik",
+  "domain": "avg.com"
+ },
+ {
+  "id": "Microsoft 365",
+  "name": "Microsoft 365",
+  "category": "İş",
+  "domain": "microsoft.com"
+ },
+ {
+  "id": "Moviebase",
+  "name": "Moviebase",
+  "category": "Film / Dizi",
+  "domain": "moviebase.app"
+ },
+ {
+  "id": "Norton",
+  "name": "Norton",
+  "category": "Güvenlik",
+  "domain": "norton.com"
+ },
+ {
+  "id": "Norton Cleaner",
+  "name": "Norton Cleaner",
+  "category": "Güvenlik",
+  "domain": "norton.com"
+ },
+ {
+  "id": "CapCut",
+  "name": "CapCut",
+  "category": "Fotoğraf / Video",
+  "domain": "capcut.com"
+ },
+ {
+  "id": "Disney+",
+  "name": "Disney+",
+  "category": "Film / Dizi",
+  "domain": "disneyplus.com"
+ },
+ {
+  "id": "Picsart",
+  "name": "Picsart",
+  "category": "Fotoğraf / Video",
+  "domain": "picsart.com"
+ },
+ {
+  "id": "Magnific",
+  "name": "Magnific",
+  "category": "Yapay zekâ",
+  "domain": "magnific.com"
+ },
+ {
+  "id": "Hepsiburada",
+  "name": "Hepsiburada",
+  "category": "Alışveriş",
+  "domain": "hepsiburada.com"
+ },
+ {
+  "id": "Pazarama",
+  "name": "Pazarama",
+  "category": "Alışveriş",
+  "domain": "pazarama.com"
+ },
+ {
+  "id": "Google One",
+  "name": "Google One",
+  "category": "Depolama",
+  "domain": "one.google.com"
+ },
+ {
+  "id": "ChatGPT",
+  "name": "ChatGPT",
+  "category": "Yapay zekâ",
+  "domain": "chatgpt.com"
+ },
+ {
+  "id": "Higgsfield",
+  "name": "Higgsfield",
+  "category": "Yapay zekâ",
+  "domain": "higgsfield.ai"
+ },
+ {
+  "id": "Max",
+  "name": "Max",
+  "category": "Film / Dizi",
+  "domain": "max.com"
+ },
+ {
+  "id": "Exxen",
+  "name": "Exxen",
+  "category": "Film / Dizi",
+  "domain": "exxen.com"
+ },
+ {
+  "id": "GAİN",
+  "name": "GAİN",
+  "category": "Film / Dizi",
+  "domain": "gain.tv"
+ },
+ {
+  "id": "TOD",
+  "name": "TOD",
+  "category": "Film / Dizi",
+  "domain": "tod.tv"
+ },
+ {
+  "id": "MUBI",
+  "name": "MUBI",
+  "category": "Film / Dizi",
+  "domain": "mubi.com"
+ },
+ {
+  "id": "beIN CONNECT",
+  "name": "beIN CONNECT",
+  "category": "Film / Dizi",
+  "domain": "beinconnect.com.tr"
+ },
+ {
+  "id": "Deezer",
+  "name": "Deezer",
+  "category": "Müzik",
+  "domain": "deezer.com"
+ },
+ {
+  "id": "Fizy",
+  "name": "Fizy",
+  "category": "Müzik",
+  "domain": "fizy.com"
+ },
+ {
+  "id": "Storytel",
+  "name": "Storytel",
+  "category": "Müzik",
+  "domain": "storytel.com"
+ },
+ {
+  "id": "S Sport+",
+  "name": "S Sport+",
+  "category": "Spor",
+  "domain": "ssportplus.com"
+ },
+ {
+  "id": "Claude",
+  "name": "Claude",
+  "category": "Yapay zekâ",
+  "domain": "claude.ai"
+ },
+ {
+  "id": "Midjourney",
+  "name": "Midjourney",
+  "category": "Yapay zekâ",
+  "domain": "midjourney.com"
+ },
+ {
+  "id": "Canva",
+  "name": "Canva",
+  "category": "Fotoğraf / Video",
+  "domain": "canva.com"
+ },
+ {
+  "id": "Runway",
+  "name": "Runway",
+  "category": "Fotoğraf / Video",
+  "domain": "runwayml.com"
+ },
+ {
+  "id": "VEED",
+  "name": "VEED",
+  "category": "Fotoğraf / Video",
+  "domain": "veed.io"
+ },
+ {
+  "id": "Google Workspace",
+  "name": "Google Workspace",
+  "category": "İş",
+  "domain": "workspace.google.com"
+ },
+ {
+  "id": "Google Cloud",
+  "name": "Google Cloud",
+  "category": "İş",
+  "domain": "cloud.google.com"
+ },
+ {
+  "id": "Google Ads",
+  "name": "Google Ads",
+  "category": "İş",
+  "domain": "ads.google.com"
+ },
+ {
+  "id": "Google Drive",
+  "name": "Google Drive",
+  "category": "Depolama",
+  "domain": "drive.google.com"
+ },
+ {
+  "id": "Steam",
+  "name": "Steam",
+  "category": "Oyun",
+  "domain": "store.steampowered.com"
+ },
+ {
+  "id": "Epic Games",
+  "name": "Epic Games",
+  "category": "Oyun",
+  "domain": "store.epicgames.com"
+ },
+ {
+  "id": "PlayStation",
+  "name": "PlayStation",
+  "category": "Oyun",
+  "domain": "playstation.com"
+ },
+ {
+  "id": "Lightroom",
+  "name": "Lightroom",
+  "category": "Fotoğraf / Video",
+  "domain": "lightroom.adobe.com"
+ },
+ {
+  "id": "Prequel",
+  "name": "Prequel",
+  "category": "Fotoğraf / Video",
+  "domain": "prequel.app"
+ },
+ {
+  "id": "Paramount+",
+  "name": "Paramount+",
+  "category": "Film / Dizi",
+  "domain": "paramountplus.com"
+ },
+ {
+  "id": "tabii",
+  "name": "tabii",
+  "category": "Film / Dizi",
+  "domain": "tabii.com"
+ },
+ {
+  "id": "Puhu TV",
+  "name": "Puhu TV",
+  "category": "Film / Dizi",
+  "domain": "puhutv.com"
+ },
+ {
+  "id": "Crunchyroll",
+  "name": "Crunchyroll",
+  "category": "Film / Dizi",
+  "domain": "crunchyroll.com"
+ },
+ {
+  "id": "Tivibu",
+  "name": "Tivibu Go",
+  "category": "Telekom / TV",
+  "domain": "tivibu.com.tr"
+ },
+ {
+  "id": "D-Smart",
+  "name": "D-Smart Go",
+  "category": "Telekom / TV",
+  "domain": "dsmart.com.tr"
+ },
+ {
+  "id": "Digiturk",
+  "name": "Digiturk",
+  "category": "Telekom / TV",
+  "domain": "digiturk.com.tr"
+ },
+ {
+  "id": "F1 TV",
+  "name": "F1 TV",
+  "category": "Spor",
+  "domain": "f1tv.formula1.com"
+ },
+ {
+  "id": "Strava",
+  "name": "Strava",
+  "category": "Sağlık / Fitness",
+  "domain": "strava.com"
+ },
+ {
+  "id": "YouTube Music",
+  "name": "YouTube Music",
+  "category": "Müzik",
+  "domain": "music.youtube.com"
+ },
+ {
+  "id": "Tidal",
+  "name": "Tidal",
+  "category": "Müzik",
+  "domain": "tidal.com"
+ },
+ {
+  "id": "SoundCloud",
+  "name": "SoundCloud",
+  "category": "Müzik",
+  "domain": "soundcloud.com"
+ },
+ {
+  "id": "Microsoft Copilot",
+  "name": "Microsoft Copilot",
+  "category": "Yapay zekâ",
+  "domain": "copilot.microsoft.com"
+ },
+ {
+  "id": "GitHub Copilot",
+  "name": "GitHub Copilot",
+  "category": "Yapay zekâ",
+  "domain": "github.com"
+ },
+ {
+  "id": "Cursor",
+  "name": "Cursor",
+  "category": "Yapay zekâ",
+  "domain": "cursor.com"
+ },
+ {
+  "id": "Grok",
+  "name": "Grok",
+  "category": "Yapay zekâ",
+  "domain": "grok.com"
+ },
+ {
+  "id": "Poe",
+  "name": "Poe",
+  "category": "Yapay zekâ",
+  "domain": "poe.com"
+ },
+ {
+  "id": "Suno",
+  "name": "Suno",
+  "category": "Yapay zekâ",
+  "domain": "suno.com"
+ },
+ {
+  "id": "ElevenLabs",
+  "name": "ElevenLabs",
+  "category": "Yapay zekâ",
+  "domain": "elevenlabs.io"
+ },
+ {
+  "id": "Leonardo AI",
+  "name": "Leonardo AI",
+  "category": "Yapay zekâ",
+  "domain": "leonardo.ai"
+ },
+ {
+  "id": "DeepL",
+  "name": "DeepL",
+  "category": "Yapay zekâ",
+  "domain": "deepl.com"
+ },
+ {
+  "id": "Grammarly",
+  "name": "Grammarly",
+  "category": "Yapay zekâ",
+  "domain": "grammarly.com"
+ },
+ {
+  "id": "Character.AI",
+  "name": "Character.AI",
+  "category": "Yapay zekâ",
+  "domain": "character.ai"
+ },
+ {
+  "id": "Lovable",
+  "name": "Lovable",
+  "category": "Yapay zekâ",
+  "domain": "lovable.dev"
+ },
+ {
+  "id": "Kling AI",
+  "name": "Kling AI",
+  "category": "Yapay zekâ",
+  "domain": "klingai.com"
+ },
+ {
+  "id": "Pika",
+  "name": "Pika",
+  "category": "Yapay zekâ",
+  "domain": "pika.art"
+ },
+ {
+  "id": "iCloud+",
+  "name": "iCloud+",
+  "category": "Depolama",
+  "domain": "icloud.com"
+ },
+ {
+  "id": "Dropbox",
+  "name": "Dropbox",
+  "category": "Depolama",
+  "domain": "dropbox.com"
+ },
+ {
+  "id": "MEGA",
+  "name": "MEGA",
+  "category": "Depolama",
+  "domain": "mega.io"
+ },
+ {
+  "id": "pCloud",
+  "name": "pCloud",
+  "category": "Depolama",
+  "domain": "pcloud.com"
+ },
+ {
+  "id": "Proton Drive",
+  "name": "Proton Drive",
+  "category": "Depolama",
+  "domain": "proton.me"
+ },
+ {
+  "id": "OneDrive",
+  "name": "OneDrive",
+  "category": "Depolama",
+  "domain": "onedrive.live.com"
+ },
+ {
+  "id": "Box",
+  "name": "Box",
+  "category": "Depolama",
+  "domain": "box.com"
+ },
+ {
+  "id": "Kaspersky",
+  "name": "Kaspersky",
+  "category": "Güvenlik",
+  "domain": "kaspersky.com.tr"
+ },
+ {
+  "id": "Bitdefender",
+  "name": "Bitdefender",
+  "category": "Güvenlik",
+  "domain": "bitdefender.com"
+ },
+ {
+  "id": "McAfee",
+  "name": "McAfee",
+  "category": "Güvenlik",
+  "domain": "mcafee.com"
+ },
+ {
+  "id": "Malwarebytes",
+  "name": "Malwarebytes",
+  "category": "Güvenlik",
+  "domain": "malwarebytes.com"
+ },
+ {
+  "id": "Trend Micro",
+  "name": "Trend Micro",
+  "category": "Güvenlik",
+  "domain": "trendmicro.com"
+ },
+ {
+  "id": "F-Secure",
+  "name": "F-Secure",
+  "category": "Güvenlik",
+  "domain": "f-secure.com"
+ },
+ {
+  "id": "1Password",
+  "name": "1Password",
+  "category": "Güvenlik",
+  "domain": "1password.com"
+ },
+ {
+  "id": "Bitwarden",
+  "name": "Bitwarden",
+  "category": "Güvenlik",
+  "domain": "bitwarden.com"
+ },
+ {
+  "id": "LastPass",
+  "name": "LastPass",
+  "category": "Güvenlik",
+  "domain": "lastpass.com"
+ },
+ {
+  "id": "Proton Pass",
+  "name": "Proton Pass",
+  "category": "Güvenlik",
+  "domain": "proton.me"
+ },
+ {
+  "id": "NordVPN",
+  "name": "NordVPN",
+  "category": "VPN / Gizlilik",
+  "domain": "nordvpn.com"
+ },
+ {
+  "id": "ExpressVPN",
+  "name": "ExpressVPN",
+  "category": "VPN / Gizlilik",
+  "domain": "expressvpn.com"
+ },
+ {
+  "id": "Surfshark",
+  "name": "Surfshark",
+  "category": "VPN / Gizlilik",
+  "domain": "surfshark.com"
+ },
+ {
+  "id": "Proton VPN",
+  "name": "Proton VPN",
+  "category": "VPN / Gizlilik",
+  "domain": "protonvpn.com"
+ },
+ {
+  "id": "CyberGhost",
+  "name": "CyberGhost",
+  "category": "VPN / Gizlilik",
+  "domain": "cyberghostvpn.com"
+ },
+ {
+  "id": "Mullvad",
+  "name": "Mullvad",
+  "category": "VPN / Gizlilik",
+  "domain": "mullvad.net"
+ },
+ {
+  "id": "IPVanish",
+  "name": "IPVanish",
+  "category": "VPN / Gizlilik",
+  "domain": "ipvanish.com"
+ },
+ {
+  "id": "Windscribe",
+  "name": "Windscribe",
+  "category": "VPN / Gizlilik",
+  "domain": "windscribe.com"
+ },
+ {
+  "id": "TunnelBear",
+  "name": "TunnelBear",
+  "category": "VPN / Gizlilik",
+  "domain": "tunnelbear.com"
+ },
+ {
+  "id": "Notion",
+  "name": "Notion",
+  "category": "İş",
+  "domain": "notion.com"
+ },
+ {
+  "id": "Evernote",
+  "name": "Evernote",
+  "category": "İş",
+  "domain": "evernote.com"
+ },
+ {
+  "id": "Todoist",
+  "name": "Todoist",
+  "category": "İş",
+  "domain": "todoist.com"
+ },
+ {
+  "id": "Zoom",
+  "name": "Zoom",
+  "category": "İş",
+  "domain": "zoom.us"
+ },
+ {
+  "id": "Adobe Creative Cloud",
+  "name": "Adobe Creative Cloud",
+  "category": "Fotoğraf / Video",
+  "domain": "adobe.com"
+ },
+ {
+  "id": "Adobe Acrobat",
+  "name": "Adobe Acrobat",
+  "category": "İş",
+  "domain": "acrobat.adobe.com"
+ },
+ {
+  "id": "Adobe Photoshop",
+  "name": "Adobe Photoshop",
+  "category": "Fotoğraf / Video",
+  "domain": "photoshop.adobe.com"
+ },
+ {
+  "id": "Adobe Premiere Pro",
+  "name": "Adobe Premiere Pro",
+  "category": "Fotoğraf / Video",
+  "domain": "adobe.com"
+ },
+ {
+  "id": "Adobe Express",
+  "name": "Adobe Express",
+  "category": "Fotoğraf / Video",
+  "domain": "express.adobe.com"
+ },
+ {
+  "id": "Figma",
+  "name": "Figma",
+  "category": "İş",
+  "domain": "figma.com"
+ },
+ {
+  "id": "Trello",
+  "name": "Trello",
+  "category": "İş",
+  "domain": "trello.com"
+ },
+ {
+  "id": "Miro",
+  "name": "Miro",
+  "category": "İş",
+  "domain": "miro.com"
+ },
+ {
+  "id": "Zapier",
+  "name": "Zapier",
+  "category": "İş",
+  "domain": "zapier.com"
+ },
+ {
+  "id": "Zoho",
+  "name": "Zoho",
+  "category": "İş",
+  "domain": "zoho.com"
+ },
+ {
+  "id": "LinkedIn Premium",
+  "name": "LinkedIn Premium",
+  "category": "Sosyal / Mesaj",
+  "domain": "linkedin.com"
+ },
+ {
+  "id": "Videoleap",
+  "name": "Videoleap",
+  "category": "Fotoğraf / Video",
+  "domain": "videoleapapp.com"
+ },
+ {
+  "id": "Remini",
+  "name": "Remini",
+  "category": "Fotoğraf / Video",
+  "domain": "remini.ai"
+ },
+ {
+  "id": "FaceApp",
+  "name": "FaceApp",
+  "category": "Fotoğraf / Video",
+  "domain": "faceapp.com"
+ },
+ {
+  "id": "Facetune",
+  "name": "Facetune",
+  "category": "Fotoğraf / Video",
+  "domain": "facetuneapp.com"
+ },
+ {
+  "id": "VSCO",
+  "name": "VSCO",
+  "category": "Fotoğraf / Video",
+  "domain": "vsco.co"
+ },
+ {
+  "id": "Photoroom",
+  "name": "Photoroom",
+  "category": "Fotoğraf / Video",
+  "domain": "photoroom.com"
+ },
+ {
+  "id": "Epidemic Sound",
+  "name": "Epidemic Sound",
+  "category": "Fotoğraf / Video",
+  "domain": "epidemicsound.com"
+ },
+ {
+  "id": "Artlist",
+  "name": "Artlist",
+  "category": "Fotoğraf / Video",
+  "domain": "artlist.io"
+ },
+ {
+  "id": "Envato Elements",
+  "name": "Envato Elements",
+  "category": "Fotoğraf / Video",
+  "domain": "elements.envato.com"
+ },
+ {
+  "id": "Trendyol Plus",
+  "name": "Trendyol Plus",
+  "category": "Alışveriş",
+  "domain": "trendyol.com"
+ },
+ {
+  "id": "Yemeksepeti Pro",
+  "name": "Yemeksepeti Pro",
+  "category": "Yemek / Ulaşım",
+  "domain": "yemeksepeti.com"
+ },
+ {
+  "id": "Getir",
+  "name": "Getir",
+  "category": "Yemek / Ulaşım",
+  "domain": "getir.com"
+ },
+ {
+  "id": "Uber One",
+  "name": "Uber One",
+  "category": "Yemek / Ulaşım",
+  "domain": "uber.com"
+ },
+ {
+  "id": "Xbox Game Pass",
+  "name": "Xbox Game Pass",
+  "category": "Oyun",
+  "domain": "xbox.com"
+ },
+ {
+  "id": "Nintendo Switch Online",
+  "name": "Nintendo Switch Online",
+  "category": "Oyun",
+  "domain": "nintendo.com"
+ },
+ {
+  "id": "EA Play",
+  "name": "EA Play",
+  "category": "Oyun",
+  "domain": "ea.com"
+ },
+ {
+  "id": "Ubisoft+",
+  "name": "Ubisoft+",
+  "category": "Oyun",
+  "domain": "ubisoft.com"
+ },
+ {
+  "id": "Apple Arcade",
+  "name": "Apple Arcade",
+  "category": "Oyun",
+  "domain": "apple.com"
+ },
+ {
+  "id": "GeForce NOW",
+  "name": "GeForce NOW",
+  "category": "Oyun",
+  "domain": "nvidia.com"
+ },
+ {
+  "id": "Discord Nitro",
+  "name": "Discord Nitro",
+  "category": "Sosyal / Mesaj",
+  "domain": "discord.com"
+ },
+ {
+  "id": "Roblox Premium",
+  "name": "Roblox Premium",
+  "category": "Oyun",
+  "domain": "roblox.com"
+ },
+ {
+  "id": "Twitch",
+  "name": "Twitch",
+  "category": "Video",
+  "domain": "twitch.tv"
+ },
+ {
+  "id": "Apple One",
+  "name": "Apple One",
+  "category": "Depolama",
+  "domain": "apple.com"
+ },
+ {
+  "id": "Duolingo",
+  "name": "Duolingo",
+  "category": "Eğitim / Dil",
+  "domain": "duolingo.com"
+ },
+ {
+  "id": "Coursera Plus",
+  "name": "Coursera Plus",
+  "category": "Eğitim / Dil",
+  "domain": "coursera.org"
+ },
+ {
+  "id": "Udemy",
+  "name": "Udemy",
+  "category": "Eğitim / Dil",
+  "domain": "udemy.com"
+ },
+ {
+  "id": "MasterClass",
+  "name": "MasterClass",
+  "category": "Eğitim / Dil",
+  "domain": "masterclass.com"
+ },
+ {
+  "id": "Busuu",
+  "name": "Busuu",
+  "category": "Eğitim / Dil",
+  "domain": "busuu.com"
+ },
+ {
+  "id": "Memrise",
+  "name": "Memrise",
+  "category": "Eğitim / Dil",
+  "domain": "memrise.com"
+ },
+ {
+  "id": "Quizlet",
+  "name": "Quizlet",
+  "category": "Eğitim / Dil",
+  "domain": "quizlet.com"
+ },
+ {
+  "id": "Codecademy",
+  "name": "Codecademy",
+  "category": "Eğitim / Dil",
+  "domain": "codecademy.com"
+ },
+ {
+  "id": "Fitbit Premium",
+  "name": "Fitbit Premium",
+  "category": "Sağlık / Fitness",
+  "domain": "fitbit.com"
+ },
+ {
+  "id": "Calm",
+  "name": "Calm",
+  "category": "Sağlık / Fitness",
+  "domain": "calm.com"
+ },
+ {
+  "id": "MyFitnessPal",
+  "name": "MyFitnessPal",
+  "category": "Sağlık / Fitness",
+  "domain": "myfitnesspal.com"
+ },
+ {
+  "id": "GitHub",
+  "name": "GitHub",
+  "category": "Yazılım / Bulut",
+  "domain": "github.com"
+ },
+ {
+  "id": "JetBrains",
+  "name": "JetBrains",
+  "category": "Yazılım / Bulut",
+  "domain": "jetbrains.com"
+ },
+ {
+  "id": "Cloudflare",
+  "name": "Cloudflare",
+  "category": "Yazılım / Bulut",
+  "domain": "cloudflare.com"
+ },
+ {
+  "id": "Hostinger",
+  "name": "Hostinger",
+  "category": "Yazılım / Bulut",
+  "domain": "hostinger.com.tr"
+ },
+ {
+  "id": "Telegram Premium",
+  "name": "Telegram Premium",
+  "category": "Sosyal / Mesaj",
+  "domain": "telegram.org"
+ },
+ {
+  "id": "X Premium",
+  "name": "X Premium",
+  "category": "Sosyal / Mesaj",
+  "domain": "x.com"
+ },
+ {
+  "id": "Snapchat+",
+  "name": "Snapchat+",
+  "category": "Sosyal / Mesaj",
+  "domain": "snapchat.com"
+ },
+ {
+  "id": "Tinder",
+  "name": "Tinder",
+  "category": "Sosyal / Mesaj",
+  "domain": "tinder.com"
+ },
+ {
+  "id": "Bumble",
+  "name": "Bumble",
+  "category": "Sosyal / Mesaj",
+  "domain": "bumble.com"
+ },
+ {
+  "id": "Hinge",
+  "name": "Hinge",
+  "category": "Sosyal / Mesaj",
+  "domain": "hinge.co"
+ },
+ {
+  "id": "Reddit Premium",
+  "name": "Reddit Premium",
+  "category": "Sosyal / Mesaj",
+  "domain": "reddit.com"
+ },
+ {
+  "id": "Truecaller",
+  "name": "Truecaller",
+  "category": "Sosyal / Mesaj",
+  "domain": "truecaller.com"
+ },
+ {
+  "id": "Turkcell",
+  "name": "Turkcell",
+  "category": "Telekom / TV",
+  "domain": "turkcell.com.tr"
+ },
+ {
+  "id": "Vodafone",
+  "name": "Vodafone",
+  "category": "Telekom / TV",
+  "domain": "vodafone.com.tr"
+ },
+ {
+  "id": "Türk Telekom",
+  "name": "Türk Telekom",
+  "category": "Telekom / TV",
+  "domain": "turktelekom.com.tr"
+ },
+ {
+  "id": "Superonline",
+  "name": "Superonline",
+  "category": "Telekom / TV",
+  "domain": "superonline.net"
+ },
+ {
+  "id": "TurkNet",
+  "name": "TurkNet",
+  "category": "Telekom / TV",
+  "domain": "turk.net"
+ },
+ {
+  "id": "Google Play",
+  "name": "Google Play",
+  "category": "Yazılım / Bulut",
+  "domain": "play.google.com"
+ },
+ {
+  "id": "Instagram",
+  "name": "Instagram",
+  "category": "Sosyal / Mesaj",
+  "domain": "instagram.com"
+ },
+ {
+  "id": "Facebook",
+  "name": "Facebook",
+  "category": "Sosyal / Mesaj",
+  "domain": "facebook.com"
+ },
+ {
+  "id": "WhatsApp",
+  "name": "WhatsApp",
+  "category": "Sosyal / Mesaj",
+  "domain": "whatsapp.com"
+ },
+ {
+  "id": "Meta One",
+  "name": "Meta One",
+  "category": "Sosyal / Mesaj",
+  "domain": "meta.com"
+ },
+ {
+  "id": "TopView",
+  "name": "TopView",
+  "category": "Yapay zekâ",
+  "domain": "topview.ai"
+ },
+ {
+  "id": "Audible",
+  "name": "Audible",
+  "category": "Kitap",
+  "domain": "audible.com"
+ },
+ {
+  "id": "Muud",
+  "name": "Muud",
+  "category": "Müzik",
+  "domain": "muud.com.tr"
+ },
+ {
+  "id": "Lifebox",
+  "name": "Lifebox",
+  "category": "Depolama",
+  "domain": "mylifebox.com"
+ },
+ {
+  "id": "Getcontact",
+  "name": "Getcontact",
+  "category": "Güvenlik",
+  "domain": "getcontact.com"
+ },
+ {
+  "id": "Babbel",
+  "name": "Babbel",
+  "category": "Eğitim / Dil",
+  "domain": "babbel.com"
+ },
+ {
+  "id": "Headspace",
+  "name": "Headspace",
+  "category": "Sağlık / Fitness",
+  "domain": "headspace.com"
+ },
+ {
+  "id": "Meditopia",
+  "name": "Meditopia",
+  "category": "Sağlık / Fitness",
+  "domain": "meditopia.com"
+ },
+ {
+  "id": "CamScanner",
+  "name": "CamScanner",
+  "category": "İş",
+  "domain": "camscanner.com"
+ },
+ {
+  "id": "HeyGen",
+  "name": "HeyGen",
+  "category": "Yapay zekâ",
+  "domain": "heygen.com"
+ },
+ {
+  "id": "Manus",
+  "name": "Manus",
+  "category": "Yapay zekâ",
+  "domain": "manus.im"
+ },
+ {
+  "id": "ChatOn",
+  "name": "ChatOn",
+  "category": "Yapay zekâ",
+  "domain": "chaton.ai"
+ },
+ {
+  "id": "Captions",
+  "name": "Captions",
+  "category": "Fotoğraf / Video",
+  "domain": "captions.ai"
+ },
+ {
+  "id": "InShot",
+  "name": "InShot",
+  "category": "Fotoğraf / Video",
+  "domain": "inshot.cc"
+ },
+ {
+  "id": "Meitu",
+  "name": "Meitu",
+  "category": "Fotoğraf / Video",
+  "domain": "meitu.com"
+ },
+ {
+  "id": "BeautyPlus",
+  "name": "BeautyPlus",
+  "category": "Fotoğraf / Video",
+  "domain": "beautyplus.com"
+ },
+ {
+  "id": "WeTransfer",
+  "name": "WeTransfer",
+  "category": "Depolama",
+  "domain": "wetransfer.com"
+ },
+ {
+  "id": "WPS Office",
+  "name": "WPS Office",
+  "category": "İş",
+  "domain": "wps.com"
+ },
+ {
+  "id": "VeePN",
+  "name": "VeePN",
+  "category": "VPN / Gizlilik",
+  "domain": "veepn.com"
+ },
+ {
+  "id": "Blinkist",
+  "name": "Blinkist",
+  "category": "Kitap",
+  "domain": "blinkist.com"
+ },
+ {
+  "id": "Smule",
+  "name": "Smule",
+  "category": "Müzik",
+  "domain": "smule.com"
+ },
+ {
+  "id": "Praktika",
+  "name": "Praktika",
+  "category": "Eğitim / Dil",
+  "domain": "praktika.ai"
+ },
+ {
+  "id": "Speak",
+  "name": "Speak",
+  "category": "Eğitim / Dil",
+  "domain": "speak.com"
+ },
+ {
+  "id": "HelloTalk",
+  "name": "HelloTalk",
+  "category": "Eğitim / Dil",
+  "domain": "hellotalk.com"
+ },
+ {
+  "id": "YAZIO",
+  "name": "YAZIO",
+  "category": "Sağlık / Fitness",
+  "domain": "yazio.com"
+ },
+ {
+  "id": "Badoo",
+  "name": "Badoo",
+  "category": "Sosyal / Mesaj",
+  "domain": "badoo.com"
+ },
+ {
+  "id": "Transkriptor",
+  "name": "Transkriptor",
+  "category": "İş",
+  "domain": "transkriptor.com"
+ },
+ {
+  "id": "Gamma",
+  "name": "Gamma",
+  "category": "Yapay zekâ",
+  "domain": "gamma.app"
+ },
+ {
+  "id": "Speechify",
+  "name": "Speechify",
+  "category": "Eğitim / Dil",
+  "domain": "speechify.com"
+ },
+ {
+  "id": "Lingokids",
+  "name": "Lingokids",
+  "category": "Eğitim / Dil",
+  "domain": "lingokids.com"
+ },
+ {
+  "id": "Bundle",
+  "name": "Bundle",
+  "category": "Haber / Dergi",
+  "domain": "bundle.app"
+ },
+ {
+  "id": "idefix",
+  "name": "idefix",
+  "category": "Alışveriş",
+  "domain": "idefix.com"
+ },
+ {
+  "id": "Adobe Audition",
+  "name": "Adobe Audition",
+  "category": "Fotoğraf / Video",
+  "domain": "adobe.com"
+ },
+ {
+  "id": "Adobe Animate",
+  "name": "Adobe Animate",
+  "category": "Fotoğraf / Video",
+  "domain": "adobe.com"
+ },
+ {
+  "id": "Adobe Dreamweaver",
+  "name": "Adobe Dreamweaver",
+  "category": "Fotoğraf / Video",
+  "domain": "adobe.com"
+ },
+ {
+  "id": "Adobe InCopy",
+  "name": "Adobe InCopy",
+  "category": "Fotoğraf / Video",
+  "domain": "adobe.com"
+ },
+ {
+  "id": "Adobe Illustrator (iPad)",
+  "name": "Adobe Illustrator (iPad)",
+  "category": "Fotoğraf / Video",
+  "domain": "adobe.com"
+ },
+ {
+  "id": "Adobe Substance 3D",
+  "name": "Adobe Substance 3D",
+  "category": "Fotoğraf / Video",
+  "domain": "adobe.com"
+ },
+ {
+  "id": "Adobe Stock",
+  "name": "Adobe Stock",
+  "category": "Fotoğraf / Video",
+  "domain": "stock.adobe.com"
+ },
+ {
+  "id": "Adobe Firefly",
+  "name": "Adobe Firefly",
+  "category": "Fotoğraf / Video",
+  "domain": "adobe.com/tr/products/firefly"
+ },
+ {
+  "id": "Photoshop Express",
+  "name": "Photoshop Express",
+  "category": "Fotoğraf / Video",
+  "domain": "adobe.com/products/photoshop-express"
+ },
+ {
+  "id": "Adobe Scan",
+  "name": "Adobe Scan",
+  "category": "İş",
+  "domain": "adobe.com/acrobat/mobile/scanner-app.html"
+ },
+ {
+  "id": "Windy",
+  "name": "Windy",
+  "category": "Hava Durumu",
+  "domain": "windy.com"
+ },
+ {
+  "id": "The Weather Channel",
+  "name": "The Weather Channel",
+  "category": "Hava Durumu",
+  "domain": "weather.com"
+ },
+ {
+  "id": "Windy.app",
+  "name": "Windy.app",
+  "category": "Hava Durumu",
+  "domain": "windy.app"
+ },
+ {
+  "id": "AccuWeather",
+  "name": "AccuWeather",
+  "category": "Hava Durumu",
+  "domain": "accuweather.com"
+ },
+ {
+  "id": "Hava Durumu Radar",
+  "name": "Hava Durumu Radar",
+  "category": "Hava Durumu",
+  "domain": "wetteronline.de"
+ }
+]
