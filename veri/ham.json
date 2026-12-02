@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-02T23:29:03",
+ "tarih": "2026-12-02T23:36:42",
  "kaynaklar": {
   "Papara": {
    "adresler": 14,
@@ -1131,10 +1131,17 @@
    "listede": 636
   },
   "World": {
-   "adresler": 0,
-   "kampanyalar": [],
+   "adresler": 1,
+   "kampanyalar": [
+    {
+     "kurum": "World",
+     "url": "https://www.worldcard.com.tr/kampanyalar/yapi-kredi-yayinlarinda-pesin-fiyatina-4-aya-varan-taksit-aralik",
+     "baslik": "Yapı Kredi Yayınları’nda peşin fiyatına 4 aya varan taksit!",
+     "metin": "Yapı Kredi Yayınları’nda peşin fiyatına 4 aya varan taksit!\nYapı Kredi Yayınları’ndan yapacağınız alışverişlerinizde peşin fiyatına 4 aya varan taksit fırsatı!\nBaşlangıç - Bitiş Tarihi\n01.12.2026\n-\n31.12.2026\nKampanya Koşulları\nKampanya Faydası\n• World’e özel Yapı Kredi Yayınları’ndan yapacağınız alışverişlere peşin fiyatına 4 aya varan taksit fırsatı sunulacaktır.\nKampanya Tarihi\n• Kampanya 1-31 Aralık 2026 tarihlerinde geçerlidir.\nKampanyaya Dahil Harcamalar\n• Kampanya sadece World Üye İşyerleri'nde Yapı Kredi Bankası POS’larından yapılan alışverişler için geçerlidir.\n• Kampanya koşulları kart çeşitleri bazında değişiklik gösterebilir.\n• World Lisans bankalarının katılım durumu değişiklik gösterebilmektedir.\n• Vade farksız 4 taksit uygulaması 5.000 TL ve üzeri alışverişler için geçerli olacaktır.\n• BDDK tarafından yayınlanan kredi kartları taksit sınırlaması kapsamında, satılan ürünün kategorisine göre taksit geçerli olmayabilir veya taksit sayıları değişiklik gösterebilir.\n• Kampanyaya dahil işlemler için Yapı Kredi sisteminde tanımlı olan sektör, marka ve üye işyeri tanımları geçerli olacaktır.\nDiğer Detaylar\n• Yazım hataları bağlayıcı değildir.\n• Yapı ve Kredi Bankası A.Ş. ve Yapı Kredi Kültür Sanat Yayıncılık Ticaret ve San. A.Ş. kampanyayı dilediği zaman durdurma ve/veya kampanya koşullarını değiştirme hakkına sahiptir."
+    }
+   ],
    "hatalar": [],
-   "listede": 6
+   "listede": 105
   },
   "Axess": {
    "adresler": 2,

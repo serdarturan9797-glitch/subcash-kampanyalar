@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-02T23:29:03",
+ "uretim": "2026-12-02T23:36:42",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -7975,6 +7975,11 @@
    "kurum": "Maximum",
    "baslik": "Maximum Eğlence Günleri",
    "neden": "servis yok"
+  },
+  {
+   "kurum": "World",
+   "baslik": "Yapı Kredi Yayınları’nda peşin fiyatına 4 aya varan taksit!",
+   "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Axess",

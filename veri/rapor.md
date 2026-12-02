@@ -1,6 +1,6 @@
 # Abonelik kampanyaları (88 etkin)
 
-Toplama: 2026-12-02T23:29:03 · biten: 9 · elenen (abonelikle ilgisiz): 138
+Toplama: 2026-12-02T23:36:42 · biten: 9 · elenen (abonelikle ilgisiz): 139
 
 ### Bankkart · Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira
 - **Servisler:** YouTube Premium, Amazon Prime, Disney+, Netflix, Spotify, Exxen, Gain
@@ -897,6 +897,7 @@ Toplama: 2026-12-02T23:29:03 · biten: 9 · elenen (abonelikle ilgisiz): 138
 - Maximum · Mobil Temassız ve TR Karekod Ödemelerinize Toplam 600 TL MaxiPuan! (başlık ilgisiz)
 - Maximum · Maximum'dan MACFit’te 1000 TL İndirim Fırsatı! (servis yok)
 - Maximum · Maximum Eğlence Günleri (servis yok)
+- World · Yapı Kredi Yayınları’nda peşin fiyatına 4 aya varan taksit! (başlık ilgisiz)
 - Axess · CarrefourSA’nın dijital cüzdanı Payfour’dan tek seferde yapacağınız 3.000 TL ve üzeri ilk yüklemenize 150 TL chip-para! (servis yok)
 - Axess · Kampanyalar (servis yok)
 - QNB · Yılbaşı kampanyalarımız ile 10.000 TL’ye varan ParaPuan kazanın! (servis yok)
