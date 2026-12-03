@@ -43,6 +43,20 @@ python -m toplayici.yaz             # siteleri okumadan, son ham veriden yeniden
 - `odeme` (iade ne zaman gelir): `tip` (HEMEN / HARCAMADAN_SONRA / ERTESI_AY_GUNU / SABIT_TARIH), `gun`, `is_gunu`, `tarih`
 - `kosullar`: koşul cümleleri (ekranda madde madde gösterilir); `kontrol`: emin olunamayan alanlar
 
+## Kart havuzu (`veri/kartlar.json`)
+
+`python -m toplayici.kartlar` yazar (kaynak: `toplayici/kartlar.py`, görünüm: `toplayici/kart_gorunum.py`).
+Uygulama kart eklerken bu listeden seçtirir: kurum → kart.
+
+- `kurumlar[]`: `id`, `ad`, `tur` (banka / katilim / dijital_banka / cuzdan), `kaynak`, `kampanya_toplaniyor`
+- `kartlar[]`: `id` (asla yeniden kullanılmaz, silinmez), `kurum`, `ad`, `tur` (kredi / sanal_kredi / banka / sanal_banka / on_odemeli / cuzdan),
+  `segment` (standart / gold / platinum / premium / genc / aidatsiz / emekli / taraftar), `aktif`, `eski_idler`,
+  `programlar[]` (`id` = kampanyalar.json'daki `kurum`; isteğe bağlı `baslangic` / `bitis`: TEB kredi kartları 10 Ocak 2027'de Bonus'tan Maximum'a geçer),
+  `odeme_yollari` (cüzdanlarda: kart, faturana_yansit), `renk` (çizilmiş kartın zemini), `gorsel` (bankanın sitesindeki **resmi görselin adresi**;
+  görsel buraya konmaz, uygulama indirir), `ag` (mastercard / visa / troy / amex), `grup` (kart eklerken tek satırda toplanan varyantın ana kartı), `not`
+- Kampanya kartlara programla eşlenir: Bonus kampanyası bütün Bonus kartlarına.
+- `python -m toplayici.kart_gorunum` bütün görsel adreslerini yoklar.
+
 ## Yeni kurum eklemek
 
 `toplayici/kaynaklar.py` içinde `Kaynak`'tan bir sınıf: liste adresi, kampanya bağlantısı deseni, metnin başlangıç / bitiş işaretleri.
