@@ -34,6 +34,8 @@ jobs:
       - name: Siteleri oku ve ayır
         env:
           TZ: Europe/Istanbul
+          # "Eksik bildir" form yanıtlarının CSV adresi (Settings → Secrets → Actions); yoksa bildirimler atlanır
+          BILDIRIM_CSV: ${{ secrets.BILDIRIM_CSV }}
         run: python -m toplayici.calistir ${{ github.event.inputs.kurumlar }}
       - name: Değiştiyse kaydet
         run: |

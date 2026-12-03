@@ -89,3 +89,22 @@ Liste sayfası tıklamayla açılıyorsa `adresler()`, ayrıntı JavaScript ile 
   Yalnız bazı sayfalar okunamazsa o sayfaların önceki kaydı korunur.
 - **Papara, Pep, Axess, Türkiye Finans, Ziraat Katılım, Opet** GitHub sunucularını engelliyor ya da onlara boş liste gösteriyor (403 / bot kontrolü / bağlantı kesme).
   Bunları bu bilgisayardan güncellemek için: `.\yerelde_guncelle.ps1`
+
+## Eksik bildir (`veri/bildirim.json`)
+
+Uygulamada elle eklenen (kişisel olmayan) bir kampanyanın sayfasında **Eksik bildir**, havuzdaki bir kampanyada **Hata bildir** var.
+Uygulama sahibinin Google Form'unu **doldurulmuş** açar; kullanıcı formda Gönder'e basar. Ad, hesap gönderilmez; yalnız kampanya
+bilgisi ve rastgele bir numara (`SB-XXXXXX`).
+
+**Form (bir kez):** Sorular (başlıklar bu sözcüklerle başlamalı): *Bildirim no*, *Tür* (çoktan seçmeli: `Eksik kampanya`, `Hatalı bilgi`),
+*Kart programı*, *Kampanya adı*, *Servisler*, *Ödül*, *Aylık limit*, *Bitiş tarihi*, *Kaynak bağlantısı*, *Açıklama*. E-posta toplama kapalı.
+Formun "Önceden doldurulmuş bağlantı"sındaki `entry.N` kimlikleri `bildirim.json` → `form.alanlar`'a
+(`no, tur, program, baslik, servisler, odul, limit, bitis, kaynak, not`), formun adresi `form.adres`'e yazılır.
+
+**Yanıtlar:** Formun yanıt tablosu → Dosya → Paylaş → Web'de yayınla → CSV. Bu adres depoya yazılmaz; GitHub'da
+Settings → Secrets and variables → Actions → `BILDIRIM_CSV`.
+
+**Her taramada** (`toplayici/bildirimler.py`, `yaz` aşamasında): eksik kampanya toplananlar arasında varsa `zaten_havuzda`,
+süresi geçmişse `suresi_doldu`, yoksa `kampanyalar.json`'a eklenir (`id`: `bildirim:SB-…`, `kontrol`: kullanıcı bildirdi) → `havuza_eklendi`.
+Hatalı bilgi bildirimi `alindi` olur; sahibinin kararı `durumlar` içine `"elle": true` ile yazılır (`duzeltildi` / `reddedildi`, `not`).
+Uygulama bu dosyayı havuzla birlikte indirir ve Ayarlar → Yönetim → *Bildirdiklerim*'de durumları gösterir.

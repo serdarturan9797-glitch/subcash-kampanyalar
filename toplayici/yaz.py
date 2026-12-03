@@ -2,6 +2,7 @@
 import json
 import sys
 
+from . import bildirimler
 from .ayirici import KOK, calistir
 
 KANAL = {"direct": "web/uygulama", "google_play": "Google Play", "app_store": "App Store"}
@@ -57,6 +58,8 @@ if __name__ == "__main__":
     ham = json.loads((KOK / "veri" / "ham.json").read_text(encoding="utf-8"))
     # bu çalışmada okunamayıp önceki verisi korunan kurumlar (uygulama "güncel olmayabilir" diyebilsin)
     sonuc["eski_veri"] = sorted(k for k, v in ham["kaynaklar"].items() if v.get("eski_veri"))
+    # uygulamadan "Eksik bildir"le gelen kampanyalar (Google Form yanıtları) ve bildirimlerin durumları
+    bildirimler.yaz(bildirimler.isle(sonuc, bildirimler.indir_csv()))
     (KOK / "veri" / "kampanyalar.json").write_text(json.dumps(sonuc, ensure_ascii=False, indent=1), encoding="utf-8")
     ks = sonuc["kampanyalar"]
     rapor = [f"# Abonelik kampanyaları ({len(ks)} etkin)\n", f"Toplama: {sonuc['uretim']}"
