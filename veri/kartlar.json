@@ -7,7 +7,7 @@
    "ad": "AHL Pay",
    "tur": "cuzdan",
    "kaynak": "https://www.ahlpay.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -23,7 +23,7 @@
    "ad": "Albaraka Türk",
    "tur": "katilim",
    "kaynak": "https://www.albaraka.com.tr/tr/bireysel/kartlar",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "resmi"
   },
   {
@@ -31,7 +31,7 @@
    "ad": "Alternatif Bank",
    "tur": "banka",
    "kaynak": "https://www.alternatifbank.com.tr/bireysel/kartlar",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "resmi"
   },
   {
@@ -39,7 +39,7 @@
    "ad": "American Express",
    "tur": "odeme_agi",
    "kaynak": "https://www.americanexpress.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -47,7 +47,7 @@
    "ad": "Anadolubank",
    "tur": "banka",
    "kaynak": "https://www.anadolubank.com.tr/bireysel/kartlar",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "resmi"
   },
   {
@@ -79,7 +79,7 @@
    "ad": "Dünya Katılım",
    "tur": "katilim",
    "kaynak": "https://www.dunyakatilim.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "resmi"
   },
   {
@@ -87,7 +87,7 @@
    "ad": "Emlak Katılım",
    "tur": "katilim",
    "kaynak": "https://www.emlakkatilim.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "resmi"
   },
   {
@@ -143,7 +143,7 @@
    "ad": "Hopi",
    "tur": "sadakat",
    "kaynak": "https://www.hopi.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -151,7 +151,7 @@
    "ad": "HSBC",
    "tur": "banka",
    "kaynak": "https://www.hsbc.com.tr/kredi-kartlari",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -183,7 +183,7 @@
    "ad": "Kuveyt Türk",
    "tur": "katilim",
    "kaynak": "https://www.kuveytturk.com.tr/kartlar",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -199,7 +199,7 @@
    "ad": "Money Kart",
    "tur": "sadakat",
    "kaynak": "https://www.money.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -215,7 +215,7 @@
    "ad": "Odeabank",
    "tur": "banka",
    "kaynak": "https://www.odeabank.com.tr/bireysel/kartlar",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "resmi"
   },
   {
@@ -223,7 +223,7 @@
    "ad": "Opet",
    "tur": "akaryakit",
    "kaynak": "https://www.opet.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -271,7 +271,7 @@
    "ad": "Petrol Ofisi",
    "tur": "akaryakit",
    "kaynak": "https://www.petrolofisi.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -279,7 +279,7 @@
    "ad": "Poca",
    "tur": "cuzdan",
    "kaynak": "https://www.poca.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -311,7 +311,7 @@
    "ad": "Shell",
    "tur": "akaryakit",
    "kaynak": "https://www.shell.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -319,7 +319,7 @@
    "ad": "Şekerbank",
    "tur": "banka",
    "kaynak": "https://www.sekerbank.com.tr/bireysel/kartlar",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "resmi"
   },
   {
@@ -383,15 +383,15 @@
    "ad": "Türk Telekom",
    "tur": "operator",
    "kaynak": "https://www.turktelekom.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
    "id": "turkiyefinans",
    "ad": "Türkiye Finans",
    "tur": "katilim",
-   "kaynak": "https://www.turkiyefinans.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kaynak": "https://www.happycard.com.tr/",
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -407,7 +407,7 @@
    "ad": "Vakıf Katılım",
    "tur": "katilim",
    "kaynak": "https://www.vakifkatilim.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -455,7 +455,7 @@
    "ad": "Ziraat Dinamik",
    "tur": "dijital_banka",
    "kaynak": "https://www.ziraatdinamik.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -463,7 +463,7 @@
    "ad": "Ziraat Katılım",
    "tur": "katilim",
    "kaynak": "https://www.ziraatkatilim.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -471,7 +471,7 @@
    "ad": "Zubizu",
    "tur": "sadakat",
    "kaynak": "https://www.zubizu.com/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   }
  ],

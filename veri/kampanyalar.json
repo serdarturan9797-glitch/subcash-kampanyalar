@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-03T04:35:21",
+ "uretim": "2026-12-03T05:03:23",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -9278,10 +9278,2315 @@
    ],
    "bitti": false,
    "ilgi": "servis"
+  },
+  {
+   "id": "vakıf katılım:vakif-katilimli-olanlara-tabiiden-premium-uyelik",
+   "kurum": "Vakıf Katılım",
+   "baslik": "Vakıf Katılımlı Olanlara tabii’den Premium Üyelik!",
+   "kaynak": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/vakif-katilimli-olanlara-tabiiden-premium-uyelik",
+   "servisler": [
+    "tabii"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "INDIRIM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Bildirimler",
+    "Vakıf Katılımlı Olanlara tabii’den Premium Üyelik!",
+    "Uygulamada bulunan 6 kriteri tamamlayın, ödülünüzü alın!",
+    "Her ay ayrıcalıklı indirimler VClub ile Vakıf Katılım Mobil'de!",
+    "Yatırımcı İlişkileri",
+    "Şube ve ATM'ler",
+    "Ürün ve Hizmet Ücretleri",
+    "English",
+    "Kendim İçin",
+    "İşim İçin",
+    "Hakkımızda",
+    "Bildirimler",
+    "Vakıf Katılımlı Olanlara tabii’den Premium Üyelik!",
+    "Uygulamada bulunan 6 kriteri tamamlayın, ödülünüzü alın!",
+    "Her ay ayrıcalıklı indirimler VClub ile Vakıf Katılım Mobil'de!",
+    "İnternet Şube",
+    "Bireysel Giriş",
+    "Kurumsal Giriş",
+    "Müşteri Ol",
+    "SİZE ÖZEL ÇÖZÜMLER",
+    "Bireysel Bankacılık",
+    "Dijital Bankacılık",
+    "Engelsiz Bankacılık",
+    "Vakıf Katılım Taksit Sistemi",
+    "ÜRÜN VE HİZMETLERİMİZ",
+    "Hesaplar",
+    "Yatırım",
+    "Finansmanlar",
+    "Kartlar",
+    "Sigorta ve Emeklilik",
+    "Ödemeler ve Hizmetler",
+    "Kampanyalar",
+    "Hesaplama Araçları",
+    "Başvuru Yap",
+    "Kolay ve Hızlı para transferi FAST Vakıf Katılım'da ücretsiz!",
+    "SİZE ÖZEL ÇÖZÜMLER",
+    "Ticari",
+    "KOBİ",
+    "Dijital Bankacılık"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "vakıf katılım:google-play-harcamalarinda-50-iade",
+   "kurum": "Vakıf Katılım",
+   "baslik": "Google Play Harcamalarında %50 İade!",
+   "kaynak": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/google-play-harcamalarinda-50-iade",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "google_play"
+   ],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-10-20",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Geçerlilik Tarihi",
+    "20 Ekim 2026 - 31 Aralık 2026",
+    "Kampanya Detayları",
+    "Kampanya Şartları",
+    "Kampanya Detayları",
+    "Mastercard logolu Vakıf Katılım Banka veya Kredi Kartı’nızı Google Play’de kullanın, $5 ve üzeri harcamalarınızda %50 iade hakkı kazanın!",
+    "Vakıf Katılım müşterisi değilseniz Vakıf Katılım Mobil ’i indirerek “ Vakıf Katılımlı Ol ” adımından ya da en yakın şubeye giderek müşteri olabilirsiniz.",
+    "Kredi kartı başvurunuzu Vakıf Katılım Mobil’de yer alan Başvurular > Başvuru Yap > Kredi Kartı Başvurusu adımlarıyla tamamlayabilirsiniz.",
+    "www.masterpassturkiye.com/googleplay adresinden kampanyaya katılıp Mastercard logolu Vakıf Katılım Banka veya Kredi Kartı’nızla yapacağınız $5 ve üzeri ödemelerde %50 iade hakkından yararlanabilirsiniz.",
+    "Kampanya Şartları",
+    "Kampanya Google Play ödemelerinde, Mastercard kampanya kuralları kapsamında yapılan harcamalar için geçerlidir.",
+    "Kampanya 31 Aralık 2026 23:59’da sona erecek olup, bu tarihten sonra yapılan işlemler için geçerli değildir.",
+    "Kampanya Mastercard logolu bireysel Vakıf Katılım Banka veya Kredi Kartları’yla tek seferde yapılacak 5$ ve üzeri Google Play harcamalarında geçerlidir.",
+    "VKart Business Kredi Kartları kampanyaya dâhil değildir.",
+    "Google Play ödemelerinde harcanan tutarın %50'si oranında harcama iadesi işlem esnasında karta yansıtılacaktır.",
+    "Kampanya kapsamında her kart ayda sadece bir kez ve en fazla $5 harcama iadesi kazanabilir.",
+    "Kullanıcıların kampanyadan faydalanabilmeleri için gerekli harcamayı yapmadan önce www.masterpassturkiye.com/googleplay adresinde yer alan adımları izleyerek kampanyaya kaydolmaları gerekmektedir.",
+    "Kampanya kapsamında yapılan ödemeler ve iadeleriyle ilgili olarak Google Play'in bu kampanyada bir sorumluluğu yoktur.",
+    "Program bir kotaya tabidir. Mastercard kota dolunca kampanyayı durdurma hakkına sahiptir.",
+    "Vakıf Katılım Bankası AŞ ve Mastercard kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
+    "Tümünü Göster"
+   ],
+   "kontrol": [
+    "üst sınır"
+   ],
+   "bitti": false,
+   "ilgi": "mağaza"
+  },
+  {
+   "id": "ziraat dinamik:Taraftari-oldugunuz-takimin-mac-coskusunu-TOD-Taraftar-Paketiyle-yakalayin-",
+   "kurum": "Ziraat Dinamik",
+   "baslik": "Taraftarı olduğunuz takımın maç coşkusunu TOD Taraftar Paketiyle yakalayın.",
+   "kaynak": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Taraftari-oldugunuz-takimin-mac-coskusunu-TOD-Taraftar-Paketiyle-yakalayin-",
+   "servisler": [
+    "beIN CONNECT",
+    "Digiturk",
+    "TOD"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "BEDAVA_DONEM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Gençlere BES",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Ana içeriğe atla",
+    "Ziraat Dinamik Mobil",
+    "Yepyeni Bir Banka",
+    "Göster",
+    "Daha yüksek erişilebilirlik modunu aç",
+    "Daha yüksek erişilebilirlik modunu kapat",
+    "Oturum Aç",
+    "Hakkımızda",
+    "Ürün ve Hizmet Ücretleri",
+    "Müşteri Ol",
+    "İnternet Bankacılığı Giriş",
+    "Bireysel",
+    "(Bu sayfa yeni pencerede açılacaktır)",
+    "Kurumsal",
+    "(Bu sayfa yeni pencerede açılacaktır)",
+    "Kendim İçin",
+    "İşim İçin",
+    "Mevduat",
+    "Mevduat Keşfet",
+    "Altın Hesapları",
+    "Altın Hesapları",
+    "Vadeli Hesaplar",
+    "Vadeli Hesaplar",
+    "Dinamik Kazandıran Hesap",
+    "Günlük Vadeli Mevduat Hesabı",
+    "Vadeli Türk Lirası Mevduat Hesabı",
+    "Vadesiz Hesaplar",
+    "Vadesiz Hesaplar",
+    "Vadesiz TL Hesap",
+    "Vadesiz Yabancı Para Mevduat Hesabı",
+    "Kartlar",
+    "Kartlar Keşfet",
+    "Kredi Kartı",
+    "Kredi Kartı",
+    "Dijital Kredi Kartı",
+    "Dijital Kredi Kartı",
+    "Banka Kartı",
+    "Banka Kartı",
+    "Dijital Banka Kartı"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "ziraat dinamik:Lifebox-ile-Anilarini-Guvenceye-Al--Hayatina-Yer-Ac-",
+   "kurum": "Ziraat Dinamik",
+   "baslik": "Lifebox ile Anılarını Güvenceye Al, Hayatına Yer Aç!",
+   "kaynak": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Lifebox-ile-Anilarini-Guvenceye-Al--Hayatina-Yer-Ac-",
+   "servisler": [
+    "Lifebox"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "INDIRIM",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 30.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Gençlere BES",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Ana içeriğe atla",
+    "Ziraat Dinamik Mobil",
+    "Yepyeni Bir Banka",
+    "Göster",
+    "Daha yüksek erişilebilirlik modunu aç",
+    "Daha yüksek erişilebilirlik modunu kapat",
+    "Oturum Aç",
+    "Hakkımızda",
+    "Ürün ve Hizmet Ücretleri",
+    "Müşteri Ol",
+    "İnternet Bankacılığı Giriş",
+    "Bireysel",
+    "(Bu sayfa yeni pencerede açılacaktır)",
+    "Kurumsal",
+    "(Bu sayfa yeni pencerede açılacaktır)",
+    "Kendim İçin",
+    "İşim İçin",
+    "Mevduat",
+    "Mevduat Keşfet",
+    "Altın Hesapları",
+    "Altın Hesapları",
+    "Vadeli Hesaplar",
+    "Vadeli Hesaplar",
+    "Dinamik Kazandıran Hesap",
+    "Günlük Vadeli Mevduat Hesabı",
+    "Vadeli Türk Lirası Mevduat Hesabı",
+    "Vadesiz Hesaplar",
+    "Vadesiz Hesaplar",
+    "Vadesiz TL Hesap",
+    "Vadesiz Yabancı Para Mevduat Hesabı",
+    "Kartlar",
+    "Kartlar Keşfet",
+    "Kredi Kartı",
+    "Kredi Kartı",
+    "Dijital Kredi Kartı",
+    "Dijital Kredi Kartı",
+    "Banka Kartı",
+    "Banka Kartı",
+    "Dijital Banka Kartı"
+   ],
+   "kontrol": [
+    "üst sınır",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "ziraat dinamik:Ziraat-Dinamikli-Spor-Tutkunlarina-Ozel-S-Sport-Plus-Ozel-Indirimi-",
+   "kurum": "Ziraat Dinamik",
+   "baslik": "Ziraat Dinamikli Spor Tutkunlarına Özel S Sport Plus Özel İndirimi!",
+   "kaynak": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Ziraat-Dinamikli-Spor-Tutkunlarina-Ozel-S-Sport-Plus-Ozel-Indirimi-",
+   "servisler": [
+    "S Sport+"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "INDIRIM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store",
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme App Store / Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Gençlere BES",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Ana içeriğe atla",
+    "Ziraat Dinamik Mobil",
+    "Yepyeni Bir Banka",
+    "Göster",
+    "Daha yüksek erişilebilirlik modunu aç",
+    "Daha yüksek erişilebilirlik modunu kapat",
+    "Oturum Aç",
+    "Hakkımızda",
+    "Ürün ve Hizmet Ücretleri",
+    "Müşteri Ol",
+    "İnternet Bankacılığı Giriş",
+    "Bireysel",
+    "(Bu sayfa yeni pencerede açılacaktır)",
+    "Kurumsal",
+    "(Bu sayfa yeni pencerede açılacaktır)",
+    "Kendim İçin",
+    "İşim İçin",
+    "Mevduat",
+    "Mevduat Keşfet",
+    "Altın Hesapları",
+    "Altın Hesapları",
+    "Vadeli Hesaplar",
+    "Vadeli Hesaplar",
+    "Dinamik Kazandıran Hesap",
+    "Günlük Vadeli Mevduat Hesabı",
+    "Vadeli Türk Lirası Mevduat Hesabı",
+    "Vadesiz Hesaplar",
+    "Vadesiz Hesaplar",
+    "Vadesiz TL Hesap",
+    "Vadesiz Yabancı Para Mevduat Hesabı",
+    "Kartlar",
+    "Kartlar Keşfet",
+    "Kredi Kartı",
+    "Kredi Kartı",
+    "Dijital Kredi Kartı",
+    "Dijital Kredi Kartı",
+    "Banka Kartı",
+    "Banka Kartı",
+    "Dijital Banka Kartı"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "bitiş tarihi",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "ziraat dinamik:Fizy-Premium-Uyeliginde-Firsat-",
+   "kurum": "Ziraat Dinamik",
+   "baslik": "Fizy Premium Üyeliğinde Fırsat!",
+   "kaynak": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Fizy-Premium-Uyeliginde-Firsat-",
+   "servisler": [
+    "Fizy"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "INDIRIM",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 20.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": "2026-06-25",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store",
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Ödeme App Store / Google Play üzerinden"
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Gençlere BES",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Ana içeriğe atla",
+    "Ziraat Dinamik Mobil",
+    "Yepyeni Bir Banka",
+    "Göster",
+    "Daha yüksek erişilebilirlik modunu aç",
+    "Daha yüksek erişilebilirlik modunu kapat",
+    "Oturum Aç",
+    "Hakkımızda",
+    "Ürün ve Hizmet Ücretleri",
+    "Müşteri Ol",
+    "İnternet Bankacılığı Giriş",
+    "Bireysel",
+    "(Bu sayfa yeni pencerede açılacaktır)",
+    "Kurumsal",
+    "(Bu sayfa yeni pencerede açılacaktır)",
+    "Kendim İçin",
+    "İşim İçin",
+    "Mevduat",
+    "Mevduat Keşfet",
+    "Altın Hesapları",
+    "Altın Hesapları",
+    "Vadeli Hesaplar",
+    "Vadeli Hesaplar",
+    "Dinamik Kazandıran Hesap",
+    "Günlük Vadeli Mevduat Hesabı",
+    "Vadeli Türk Lirası Mevduat Hesabı",
+    "Vadesiz Hesaplar",
+    "Vadesiz Hesaplar",
+    "Vadesiz TL Hesap",
+    "Vadesiz Yabancı Para Mevduat Hesabı",
+    "Kartlar",
+    "Kartlar Keşfet",
+    "Kredi Kartı",
+    "Kredi Kartı",
+    "Dijital Kredi Kartı",
+    "Dijital Kredi Kartı",
+    "Banka Kartı",
+    "Banka Kartı",
+    "Dijital Banka Kartı"
+   ],
+   "kontrol": [
+    "üst sınır",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "ziraat dinamik:Sadakatinizin-coskusunu-TOD-Taraftar-Paketi---Eglence-Paketi-ile-kutlayin--",
+   "kurum": "Ziraat Dinamik",
+   "baslik": "Sadakatinizin coşkusunu TOD Taraftar Paketi + Eğlence Paketi ile kutlayın !",
+   "kaynak": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Sadakatinizin-coskusunu-TOD-Taraftar-Paketi---Eglence-Paketi-ile-kutlayin--",
+   "servisler": [
+    "beIN CONNECT",
+    "Digiturk",
+    "TOD"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "BEDAVA_DONEM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Gençlere BES",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Ana içeriğe atla",
+    "Ziraat Dinamik Mobil",
+    "Yepyeni Bir Banka",
+    "Göster",
+    "Daha yüksek erişilebilirlik modunu aç",
+    "Daha yüksek erişilebilirlik modunu kapat",
+    "Oturum Aç",
+    "Hakkımızda",
+    "Ürün ve Hizmet Ücretleri",
+    "Müşteri Ol",
+    "İnternet Bankacılığı Giriş",
+    "Bireysel",
+    "(Bu sayfa yeni pencerede açılacaktır)",
+    "Kurumsal",
+    "(Bu sayfa yeni pencerede açılacaktır)",
+    "Kendim İçin",
+    "İşim İçin",
+    "Mevduat",
+    "Mevduat Keşfet",
+    "Altın Hesapları",
+    "Altın Hesapları",
+    "Vadeli Hesaplar",
+    "Vadeli Hesaplar",
+    "Dinamik Kazandıran Hesap",
+    "Günlük Vadeli Mevduat Hesabı",
+    "Vadeli Türk Lirası Mevduat Hesabı",
+    "Vadesiz Hesaplar",
+    "Vadesiz Hesaplar",
+    "Vadesiz TL Hesap",
+    "Vadesiz Yabancı Para Mevduat Hesabı",
+    "Kartlar",
+    "Kartlar Keşfet",
+    "Kredi Kartı",
+    "Kredi Kartı",
+    "Dijital Kredi Kartı",
+    "Dijital Kredi Kartı",
+    "Banka Kartı",
+    "Banka Kartı",
+    "Dijital Banka Kartı"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "şekerbank:sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi",
+   "kurum": "Şekerbank",
+   "baslik": "Şekerbank TROY Kartlılara TV+ Premium Yıllık Paketinde %50 özel fiyat uygulaması!",
+   "kaynak": "https://www.sekerbank.com.tr/bireysel/kampanyalar/kart-kampanyalari/sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi",
+   "servisler": [
+    "Max",
+    "TV+"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": true,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "Şekerbank TROY Kartlılara TV+ Premium Yıllık Paketinde %50 özel fiyat uygulaması!",
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Bu Kampanya Sona Ermiştir",
+    "TV+ Premium x",
+    "HBO Max Yıllık Paket ücretini şimdi ödeyin, TV+ ilk paket alımına özel %50 fiyat",
+    "uygulamasını kaçırmayın!",
+    "TV+’a Üye Olun.",
+    "Yıllık Paketi Seçin.",
+    "Şekerbank TROY Kartınızı Ekleyin.",
+    "Kampanya Kuponunu Seçin ve Uygulayın.",
+    "Kampanya Koşulları:",
+    "Kampanya 15 Nisan 2026 ve 15 Mayıs 2026 tarihleri arasında geçerlidir.",
+    "TV+’tan ilk kez paket alan Şekerbank TROY kart sahibi müşteriler TV+ Premium x HBO Max Standart Yıllık Paketini sepette uygulayabilecekleri %50 özel fiyat uygulamasıyla alma hakkını elde edeceklerdir.",
+    "Mevcutta aylık veya yıllık TV+ üyeliği bulunan kullanıcılar kampanyadan yararlanamaz. Kampanyaya aylık paket alımları dahil değildir. Kampanya, TV+ Premium x HBO Max’e yeni üye olanlar için geçerli olacaktır.",
+    "Kampanya kuponundan yararlanabilmek için TV+ web sitesi üzerinden yapılacak yıllık paket alımlarında, sepet aşamasında ödeme yöntemi olarak Şekerbank TROY logolu kart bilgilerinin girilmesi ve “İndirim Fırsatları” alanında yer alan TROY kampanyasına özel kupon kodunun sepete eklenmesi gerekmektedir.",
+    "Kampanya kapsamında sunulan %50 özel fiyat uygulaması, mevcut güncel fiyat üzerine ek olarak uygulanacaktır.",
+    "Kampanya kapsamında sunulan %50 özel fiyat uygulaması ile TV+ Premium x HBO Max Yıllık üyeliğini 1 yıl boyunca 1.799,99 TL yerine 899,99 TL karşılığında alabileceklerdir. Üyeliğinizi iptal etmediğiniz takdirde kampanya döneminin ardından TV+ yıllık paket üyeliğiniz, otomatik yenileme özelliği ile takip eden dönem için güncel fiyatlar ile yenilenir.",
+    "Kampanyadan yararlanabilmek için ödemenin Şekerbank TROY logolu kartla yapılması gereklidir. Ödeme sayfasında Şekerbank TROY logolu kart seçilmezse kupon uygulanmaz.",
+    "Üyeliğiniz başladıktan sonra TV+’ı cep telefonunuzdan, tabletinizden, bilgisayarınızdan ya da akıllı televizyonunuzdan indirip hemen izlemeye başlayabilirsiniz.",
+    "Kampanya başka kampanya koşulları ile birleştirilemez.",
+    "Kampanya kapsamında sunulan kupon kodları toplam 15.000 adet ile sınırlıdır.",
+    "Her katılımcı, kampanyaya 1 kez katılabilir.",
+    "Kullanıcılar, TV+ uygulama ve yayınlarına ilişkin sorular için 0850 808 0 808 numaralı destek hattıyla ya da destek@tvplus.com.tr üzerinden TV+ Müşteri İlişkileri ekibiyle iletişime geçebilir.",
+    "İptal veya iade edilen paket alımları kampanya kapsamına dâhil değildir.",
+    "Üyeliğin iptal edilmesi durumunda yalnızca kullanıcının ödediği tutar iade edilir; bu durumda kullanıcı kampanyadan yararlanmamış sayılır.",
+    "Kampanyaya katılan tüm kullanıcılar kampanya koşullarını kabul etmiş sayılır.",
+    "Kampanya katılım koşullarını https://tvplus.com.tr/ web sitesi üzerinden takip etmek, ilgili mevzuat uyarınca gerekli bilgilendirmeler yapılmak kaydıyla, kullanıcının sorumluluğundadır.",
+    "TV+ üyeliğe dahil hizmetlerin içeriğinde ve hizmet koşullarında değişiklik yapma hakkını saklı tutar. TV+ Premium x HBO Max Yıllık üyeliğine ilişkin tüm detaylı ve güncel koşullara https://tvplus.com.tr/abonelik adresinden ulaşılabilir. Söz konusu adreste yer alan bilgiler işbu kampanya koşullarının ayrılmaz bir parçasıdır.",
+    "Şekerbank, Bankalararası Kart Merkezi (BKM) ve TV+ kampanyayı istediği zaman değiştirme ve iptal etme hakkını saklı tutar.",
+    "Hizmetin sunulması ve/veya kuponların yansıtılması sırasında oluşabilecek teknik veya operasyonel sorun ve aksaklıklardan Şekerbank, BKM ve iştirakleri sorumlu değildir.",
+    "İnternet sitemizde çerezlerden faydalanılmaktadır. Ayrıntılı bilgi için Çerez Politikamızı inceleyebilirsiniz. X",
+    "Bize Ulaşın",
+    "Şube ve ATM'ler",
+    "Dijital Bankacılık",
+    "Basın Bültenleri ve Duyurular",
+    "Şekerbank’tan Ahilik Haftası’nda esnafa özel finansman imkanı",
+    "Şekerbank records 44% growth in the first nine months of the year",
+    "Şekerbank’tan yılın ilk dokuz ayında yüzde 44 büyüme",
+    "Şekerbank’a 7 uluslararası finans kuruluşundan 170 milyon dolarlık kaynak",
+    "Şekerbank’tan Dünya Kadın Çiftçiler Günü’ne özel masrafsız kredi",
+    "Şekerbank’tan Sivasspor taraftarlarına özel ‘Taraftar POS’"
+   ],
+   "kontrol": [
+    "üst sınır",
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "anadolubank:anadolubank-mastercard-039-iniz-ile-google-play-harcamalarinizda-50-indirim-kazanin",
+   "kurum": "Anadolubank",
+   "baslik": "Anadolubank Mastercard'ınız ile Google Play harcamalarınızda %50 indirim kazanın!",
+   "kaynak": "https://www.anadolubank.com.tr/kampanya/anadolubank-mastercard-039-iniz-ile-google-play-harcamalarinizda-50-indirim-kazanin",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "google_play"
+   ],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Bireysel Anadolubank Mastercard’ınız",
+    "ile tek seferde yapacağınız 5$ ve üzeri Google Play harcamalarınızda %50",
+    "indirim kazanın!",
+    "Kampanya Google Play ödemelerinde, Mastercard",
+    "kampanya kuralları kapsamında yapılan harcamalar için geçerlidir.",
+    "Kampanyaya katılım için son gün 31 Aralık 2026",
+    "olup, bu tarihten sonra yapılan işlemler için kampanya geçerli değildir.",
+    "Kampanya bireysel Anadolubank Mastercard'ınız ile tek seferde yapacağınız 5$ ve üzeri Google Play harcamalarında geçerlidir.",
+    "Google Play ödemelerinde harcanan tutarın %50'si",
+    "oranında indirim nakit geri iade olarak sağlanacaktır.",
+    "Kampanya sadece bireysel Anadolubank Mastercard",
+    "kartlar için geçerlidir. (kredi kartı ve banka kartı geçerlidir, ön ödemeli ve",
+    "ticari kartlarda geçerli değildir)",
+    "Kampanya, 25 Kasım 2025 saat 00:01’de başlayacak",
+    "olup 31 Aralık 2026 saat 23:59’da sona erecektir.",
+    "Kampanya kapsamında her kart ayda sadece bir kez",
+    "ve en fazla 5$ nakit geri iade alabilecektir.",
+    "Kampanyadan yararlanmak için Masterpass uygulaması",
+    "üzerinden ilgili kampanya sayfasındaki \"Hemen kaydol\" butonuna",
+    "tıklanması ve açılan ekran üzerinden kartın kampanyaya kaydedilmesi",
+    "gerekmektedir.",
+    "Masterpass üyesi olmayanlar, Masterpass uygulaması",
+    "üzerinden üye olduktan ve Anadolubank Mastercard kartını Masterpass’e",
+    "kaydettikten sonra ilgili kampanyaya kaydolabilirler.",
+    "Yabancı kurlar üzerinden yapılan işlemlere ait",
+    "indirimler, bankaların indirimi işlemek için kullandığı kurların farklı olması",
+    "durumunda kur bazında değişiklik gösterebilir. Bu uygulamalardan kaynaklanan",
+    "farklılıklarda Mastercard’ın herhangi bir sorumluluğu bulunmamaktadır.",
+    "Kampanya koşullarının sağlanması durumunda, para",
+    "iadesi en geç 30 gün sonra ilgili banka tarafından hesaba yansıtılacaktır.",
+    "Kampanya kapsamında yapılan ödemelerde Google",
+    "Play'in bu kampanyada bir sorumluluğu yoktur.",
+    "Program bir kotaya tabidir. Mastercard kota",
+    "dolunca kampanyayı durdurma hakkına sahiptir.",
+    "Kampanya ile ilgili soru ve geri bildirimler",
+    "için mastercard@mplusgroup.com.tr",
+    "adresine ulaşılabilir. Dönüşler en geç 14 iş günü içerisinde sağlanacaktır.",
+    "Mastercard kampanya süresince herhangi bir",
+    "zamanda kampanya koşullarında tek taraflı değişiklik yapma hakkına sahiptir."
+   ],
+   "kontrol": [
+    "üst sınır",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "mağaza"
+  },
+  {
+   "id": "anadolubank:o-wellness-dan-avantajli-spor-uyelikleri",
+   "kurum": "Anadolubank",
+   "baslik": "O'Wellness'dan Avantajlı Spor Üyelikleri!",
+   "kaynak": "https://www.anadolubank.com.tr/kampanya/o-wellness-dan-avantajli-spor-uyelikleri",
+   "servisler": [],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "INDIRIM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya",
+    "katılmak için ‘Kod Al’ butonunu tıklayarak katılım şifrenizi alabilirsiniz.",
+    "Kampanya kapsamında O'Wellness kulüplerinden; Dragos ve Vadi Şubelerinden",
+    "indirimli olarak faydalanabilirsiniz. İndirimden faydalanmak için, kodun üyelik",
+    "aşamasında ve spa hizmetlerinde rezervasyon sırasında belirtilmesi",
+    "gerekmektedir.",
+    "Kampanyada genel O'Wellness koşulları geçerlidir.",
+    "Kampanya kodları kişiye özel olup, tek kullanımlıktır.",
+    "Anadolubank ve O’Wellness kampanyayı durdurma ve değişiklik yapma hakkına",
+    "sahiptir.",
+    "Kampanya başlangıç tarihi: 30.10.2025",
+    "Kampanya bitiş tarihi: 27.12.2026",
+    "Anadolubanklı Ol",
+    "İndirmek için QR kodu okutun",
+    "Faydalı Sayfalar",
+    "Güvenlik",
+    "Sözleşmeler ve Bilgi Formları",
+    "Duyurular",
+    "Zaman Aşımı",
+    "Engelsiz Bankacılık",
+    "Dijital Hesap Kurye Takibi",
+    "Terimler Sözlüğü",
+    "Yuvam Hesap",
+    "Kredi Kartı Ekstre Görüntüle",
+    "Anadolubanklı Ol",
+    "Renkli Hesap Başvuru",
+    "Kredi Başvurusu",
+    "Firma Maaş Hesabı",
+    "Değerli Sitelerimiz",
+    "Webborsam",
+    "Anadolu Yatırım",
+    "Anadolu Leasing",
+    "Anadolu Factoring",
+    "İK Portal",
+    "Hakkımızda",
+    "Anadolubank'ı Tanıyın",
+    "Yatırımcı İlişkileri",
+    "Gayrimenkuller",
+    "İletişim"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "anadolubank:harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
+   "kurum": "Anadolubank",
+   "baslik": "Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı!",
+   "kaynak": "https://www.anadolubank.com.tr/kampanya/harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "google_play"
+   ],
+   "odul": {
+    "tur": "INDIRIM",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 20.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "● Kampanyadan",
+    "faydalanmak için ‘Kod Al’ butonunu tıklayarak katılım şifrenizi almanız",
+    "gerekmektedir. Şifrenizi aldıktan sonra https://hbrturkiye.com// üzerinden",
+    "yapacağınız alışverişlerde ve Google Play uygulamasında İndirim Kodu bölümüne,",
+    "aldığınız kodu girerek indirimden faydalanabilirsiniz.",
+    "● Her",
+    "kupon kodu tek kullanımlıktır.",
+    "● Kampanya",
+    "diğer kampanyalar ile birleştirilemez.",
+    "● Anadolubank",
+    "ve Harward Business Review kampanyayı durdurma ve değişiklik yapma hakkına",
+    "sahiptir.",
+    "Kampanya başlangıç tarihi: 26.09.2024",
+    "Kampanya bitiş tarihi: 31.12.2026",
+    "Anadolubanklı Ol",
+    "İndirmek için QR kodu okutun",
+    "Faydalı Sayfalar",
+    "Güvenlik",
+    "Sözleşmeler ve Bilgi Formları",
+    "Duyurular",
+    "Zaman Aşımı",
+    "Engelsiz Bankacılık",
+    "Dijital Hesap Kurye Takibi",
+    "Terimler Sözlüğü",
+    "Yuvam Hesap",
+    "Kredi Kartı Ekstre Görüntüle",
+    "Anadolubanklı Ol",
+    "Renkli Hesap Başvuru",
+    "Kredi Başvurusu",
+    "Firma Maaş Hesabı",
+    "Değerli Sitelerimiz",
+    "Webborsam",
+    "Anadolu Yatırım",
+    "Anadolu Leasing",
+    "Anadolu Factoring",
+    "İK Portal",
+    "Hakkımızda",
+    "Anadolubank'ı Tanıyın",
+    "Yatırımcı İlişkileri"
+   ],
+   "kontrol": [
+    "üst sınır",
+    "bitiş tarihi",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "anadolubank:gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati",
+   "kurum": "Anadolubank",
+   "baslik": "Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı!",
+   "kaynak": "https://www.anadolubank.com.tr/kampanya/gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati",
+   "servisler": [],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "INDIRIM",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 15.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyaya katılmak için ‘Kod Al’ butonunu tıklayarak katılım şifrenizi",
+    "alabilir ve https://gazeteoksijen.com/hesabim/abonelik sitesi üzerinden 1 yıllık dijital",
+    "aboneliklerden %15 indirimli olarak faydalanabilirsiniz.",
+    "● İndirim",
+    "hakkınızdan faydalanmak için; ödeme sırasında aldığınız kodu İndirim Kodu",
+    "bölümüne girmeniz gerekmektedir.",
+    "Kampanya, başka kampanyalarla birleştirilemez.",
+    "● Bu",
+    "kampanya ayrıcalığı paraya çevrilemez, başkasına devredilemez.",
+    "● Kampanyaya",
+    "katılan herkes kampanya koşullarını kabul etmiş sayılmaktadır.",
+    "● Anadolubank ve Gazete Oksijen kampanya koşullarında değişiklik yapma",
+    "ve istediği zaman kampanyayı sonlandırma hakkını saklı tutar.",
+    "Kampanya başlangıç tarihi: 03.09.2025",
+    "Kampanya bitiş tarihi: 31.12.2026",
+    "Anadolubanklı Ol",
+    "İndirmek için QR kodu okutun",
+    "Faydalı Sayfalar",
+    "Güvenlik",
+    "Sözleşmeler ve Bilgi Formları",
+    "Duyurular",
+    "Zaman Aşımı",
+    "Engelsiz Bankacılık",
+    "Dijital Hesap Kurye Takibi",
+    "Terimler Sözlüğü",
+    "Yuvam Hesap",
+    "Kredi Kartı Ekstre Görüntüle",
+    "Anadolubanklı Ol",
+    "Renkli Hesap Başvuru",
+    "Kredi Başvurusu",
+    "Firma Maaş Hesabı",
+    "Değerli Sitelerimiz",
+    "Webborsam",
+    "Anadolu Yatırım",
+    "Anadolu Leasing",
+    "Anadolu Factoring",
+    "İK Portal",
+    "Hakkımızda",
+    "Anadolubank'ı Tanıyın"
+   ],
+   "kontrol": [
+    "üst sınır",
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "anadolubank:studio-plus-dan-3-aylik-ucretsiz-abonelik-firsati",
+   "kurum": "Anadolubank",
+   "baslik": "Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı!",
+   "kaynak": "https://www.anadolubank.com.tr/kampanya/studio-plus-dan-3-aylik-ucretsiz-abonelik-firsati",
+   "servisler": [],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "BEDAVA_DONEM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanyadan",
+    "faydalanmak için ‘Kod Al’ butonunu tıklayarak katılım şifrenizi alabilirsiniz.",
+    "3 aylık ücretsiz abonelik fırsatından faydalanmak için https://get.studioplus.app/code",
+    "linkine gidin ve açılan ekrana kupon kodunuz ile e-posta adresinizi kaydedin.",
+    "Bu işlem aboneliğinizi aktifleştirecektir. Kupon kodunuzu başarıyla",
+    "aktifleştirdiniz” uyarısını görünce, ekrandaki yönergeyi takip edip uygulamayı",
+    "telefonunuza indirin. Uygulamaya aynı e-posta adresi ile giriş yapın (login",
+    "olun/şifrenizi belirleyin) ve işte bu kadar tüm grup derslere sınırsız",
+    "katılabileceksiniz.",
+    "Herhangi",
+    "bir sorun yaşanması halinde uygulama içinde yer alan Bize Ulaşın bölümünden",
+    "Studio Plus ile irtibata geçebilirsiniz.",
+    "Uygulama",
+    "hatırlatmalarını almak için bildirimleriniz açık olmalıdır. Uygulamayı ilk",
+    "indirdiğinizde kamera ve mikrofon erişim izni sorar, bunlara izin vermelisiniz.",
+    "Aboneliğimiz",
+    "grup derslerinde geçerli olup, 1-1 danışmanlıkları kapsamamaktadır.",
+    "Anadolubank ve Studio Plus kampanyayı durdurma ve değişiklik yapma hakkına",
+    "sahiptir.",
+    "Kampanya başlangıç tarihi: 09.02.2026",
+    "Kampanya bitiş tarihi: 31.12.2026",
+    "Anadolubanklı Ol",
+    "İndirmek için QR kodu okutun",
+    "Faydalı Sayfalar",
+    "Güvenlik",
+    "Sözleşmeler ve Bilgi Formları",
+    "Duyurular",
+    "Zaman Aşımı",
+    "Engelsiz Bankacılık",
+    "Dijital Hesap Kurye Takibi",
+    "Terimler Sözlüğü",
+    "Yuvam Hesap",
+    "Kredi Kartı Ekstre Görüntüle",
+    "Anadolubanklı Ol",
+    "Renkli Hesap Başvuru",
+    "Kredi Başvurusu",
+    "Firma Maaş Hesabı",
+    "Değerli Sitelerimiz",
+    "Webborsam"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "türk telekom:muud-ve-tivibu-goda-mobil-odeme-ile-harca-kullanim-bedeli-odeme",
+   "kurum": "Türk Telekom",
+   "baslik": "Muud ve Tivibu GO’da Mobil Ödeme ile Harca, Kullanım Bedeli Ödeme!",
+   "kaynak": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/muud-ve-tivibu-goda-mobil-odeme-ile-harca-kullanim-bedeli-odeme",
+   "servisler": [
+    "Tivibu",
+    "Muud"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Puan",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": "Faturana Yansıt",
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Sayfa Açıklaması",
+    "Muud ve Tivibu GO’da Türk Telekom Mobil Ödeme ile harcamanı faturana yansıt veya TL bakiyenden kullan, 3 ayda bir hattına yansıyan mobil ödeme kullanım bedelini ödeme!",
+    "Hattınız Mobil Ödeme kullanımına kapalı ise MOBILODEME KAYIT yazıp 5555'e kısa mesaj atarak kolayca açtırabilirsiniz.",
+    "PageID: 647 - PageWeb: /tt-mobil/kampanyalar - PageLib: /tt-mobil/kampanyalar/Sayfalar",
+    "Sayfa Detay",
+    "Detaylar",
+    "Kampanya Muud ve/veya Tivibu GO’da mobil ödeme ile yapılacak abonelikli harcamalarda geçerlidir.",
+    "Kampanya 31 Aralık 2026 tarihine kadar devam edecektir.",
+    "Mobil ödeme kullanım ücreti olarak 3 ayda bir alınan 79,90 TL, mobil ödeme ile Muud ve/veya Tivibu GO harcaması yapacak kullanıcılardan kampanya süresince alınmayacaktır.",
+    "Kampanyadan yalnızca faturalı ve faturasız TT Mobil bireysel müşterileri faydalanabilir.",
+    "Kampanya, Türk Telekom Mobil Ödeme ile Muud ve/veya Tivibu GO harcaması yapacak kullanıcılar için geçerli olup, bu servislere ek olarak başka bir mobil ödeme servisinde harcama yapılması durumunda kullanım bedeli ücreti alınacaktır.",
+    "Türk Telekom ve TT Ödeme ve Elektronik Para Hizmetleri A.Ş. kampanyayı durdurma ve değişiklik yapma hakkını saklı tutar.",
+    "Detaylı bilgi, istek ve sorunlar için TT Ödeme Müşteri Hizmetleri’ni (444 11 15) arayabilirsiniz.",
+    "Popüler Yeni Müşteri Kampanyaları",
+    "Elinde telefon tutan biri ve telefonda deniz kenarında bir video ve altında internet paketi kampanyası yer alıyor",
+    "YouTube Ek Paketlerine YouTube Premium!",
+    "YouTube ek paketi alanlara özel 3 ay ücretsiz YouTube Premium üyeliği!",
+    "İncele",
+    "Türk Telekom’dan Yaay ve BİP’te Ücretsiz İnternet Kampanyası",
+    "Tüm Türk Telekom’lulara Yaay ve BİP’te ücretsiz internet!",
+    "İncele",
+    "Dijital Puan",
+    "Puanlarınız hediyeye dönüşsün!",
+    "İncele",
+    "Tüm Yeni Müşteri Kampanyalarını Gör",
+    "Hakkımızda",
+    "İlk Bakışta Türk Telekom",
+    "Rakamlarla Türk Telekom",
+    "Kilometre Taşları",
+    "Ar-Ge",
+    "Türk Telekom Blog",
+    "Sosyal Sorumluluk",
+    "Sponsorluk",
+    "Satın Alma Portalı",
+    "Sürdürülebilirlik",
+    "İş Sürekliliği Politikası",
+    "Duyurular",
+    "Planlı Çalışma Duyuruları",
+    "Yatırımcı İlişkileri"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "türk telekom:prime-netflix-tarifeleri-tivibu-go-kampanyasi",
+   "kurum": "Türk Telekom",
+   "baslik": "Prime Netflix Tarifeleri Tivibu GO Kampanyası",
+   "kaynak": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/prime-netflix-tarifeleri-tivibu-go-kampanyasi",
+   "servisler": [
+    "Tivibu",
+    "Netflix"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "BEDAVA_DONEM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2027-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Ana Sayfa",
+    "Mobil",
+    "Kampanyalar",
+    "Prime Netflix Tarifeleri Tivibu GO Kampanyası",
+    "Sayfa Resmi",
+    "Yeni Müşteri Faturalı",
+    "Prime Netflix Tarifeleri Tivibu GO Kampanyası",
+    "Sayfa Açıklaması",
+    "Netflix Prime Tarifelerine gelenler 12 ay geçerli hediye Tivibu GO’nun tadını doya doya çıkarıyor!",
+    "Tivibu GO Süper Paket ile popüler yerli ve yabancı kanalları, spor, film, dizi, belgesel ve çocuk içeriklerini izleyebilirsiniz. Üstelik seçili BluTV içerikleri, BluTV Play 1, Play 2 kanalları, S Sport ve Tivibu Spor kanalları ile dolu dolu içerik dilediğin yerde Tivibu GO ile seninle!",
+    "* Tivibu GO kampanyasından ilk kez yararlananlara özeldir.",
+    "Bu ayrıcalık, Türk Telekom Prime Mobil Hat müşterilerine özeldir.",
+    "Bu Kampanyadan Faydalanmak İçin Türk Telekom Prime Mobil Müşterileri TİVİBU GO SUPER yazıp 5555 'e gönder",
+    "PageID: 679 - PageWeb: /tt-mobil/kampanyalar - PageLib: /tt-mobil/kampanyalar/Sayfalar",
+    "Sayfa Detay",
+    "Ayrıcalık Detayları",
+    "TİVİBU GO SUPER yazıp 5555'e SMS atılması gerekmektedir.",
+    "Kampanyadan Prime Netflix tarifelerindeki müşteriler faydalanabilir.",
+    "İlgili kampanya kodları 31.12.2027 tarihine kadar aktive edilerek kullanılabilir.",
+    "Kampanya kapsamında Tivibu GO Süper Paket aktivasyon kodu verilecektir.",
+    "SMS ile müşterilere iletilen aktivasyon kodu aşağıda belirtilen şekilde aktif edilmelidir:",
+    "Tivibu GO Süper Paket için; SMS ile gelen aktivasyon kodu link üzerinden",
+    "www.tivibu.com.tr/aktivasyon-kodu aktif edilmelidir.",
+    "Müşteri kampanya kapsamında sunulan faydalardan onay mesajı sonrasında yararlanmaya başlayacaktır. Daha önce ilgili kampanyadan faydalanan müşteriler tekrar aynı kampanyadan faydalanamayacak olup, kampanyadan 1 defa faydalanılabilir.",
+    "Kampanya kaydının başarıyla tamamlanmasının ardından SMS göndermek suretiyle bilgilendirme yapılacaktır. Müşteri kampanya kapsamında sunulan faydalardan onay mesajı sonrasında yararlanmaya başlayacaktır. Kampanya kaydının başarısız olması halinde de aboneye bilgi verilecektir.",
+    "Tivibu GO Süper Paket aktivasyon kodundan sadece Yeni Tivibu GO aboneleri faydalanabilir. Aboneler, aktivasyon kodunu link üzerinden",
+    "www.tivibu.com.tr/aktivasyon-kodu aktive edebilirler. 12 aylık ücretsiz kullanım süresi kampanya kodunun aktive edilmesiyle başlayacaktır. Tivibu Go hizmeti, 12 aylık ücretsiz kullanım süresi sonunda otomatik olarak sonlanacaktır.",
+    "Tivibu GO hizmetini 12 aylık ücretsiz kullanım süresi içinde de dilediğiniz zaman Iptal edebilirsiniz.",
+    "Tivibu GO’da, Kirala Satın Al kategorisinde yer alan ücretli içerikler ayrıca ücretlendirilir.",
+    "Tivibu GO, internet üzerinden veri akışı ile gerçekleşen bir hizmet olduğu için Tivibu GO'ya bağlantı gerçekleştirildiğinde internet paketinin kotası etkilenecektir.",
+    "Tivibu GO Süper Paketi 444 5 375 müşteri hizmetleri aracılığı ile iptal edilebilir.",
+    "Tivibu GO’ya, bilgisayarınız, akıllı cep telefonu/tablet ve desteklenen akıllı televizyonlar içerisinde bulunan Tivibu Smart TV uygulaması üzerinden erişim sağlayabilirsiniz.",
+    "Prime'a Özel Dijital Servisler kapsamında Tivibu GO Süper Paket için iletilen kodlar SMS ile ile kod iletilmesi ardından 12 ay süreyle geçerlidir.",
+    "Müşteri taahhüdü sadece Türk Telekom mobil Prime tarifelerine ait taahhütnamelerde yer alan tarife fiyat ve içeriklerini kapsamaktadır, Prime ayrıcalıkları taahhüt kapsamında değildir.",
+    "Tivibu GO hizmeti NET EKRAN 11 TELEVİZYON VE MEDYA HİZMETLERİ A.Ş tarafından sunulmaktadır."
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "vodafone:storytel-firsati",
+   "kurum": "Vodafone",
+   "baslik": "Storytel üyeliğinizin 2. ayı Vodafone’dan hediye!",
+   "kaynak": "https://www.vodafone.com.tr/kampanyalar/storytel-firsati",
+   "servisler": [
+    "Storytel"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": "Vodafone",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Tüm bireysel faturalı Vodafone müşterilerimize özel 1 ay öde, 2.ay hediye Storytel üyelik paketi Eğlence Yanımda’da! Hemen Eğlence Yanımda'dan üyeliğini başlat, fırsatı kaçırma.",
+    "1 Vodafone Yanımda uygulamasına giriş yapın",
+    "SMS ile iletilen linke tıklayın veya Yanımda’dan Eğlence menüsü içinde İzle Eğlen kategorisine girin ve «1 ay öde 2. ay hediye Storytel» paketine tıklayın.",
+    "2 Mobil ödeme servisini açın",
+    "1 ay öde 2. ay hediye Storytel üyeliği kampanyasından faydalanmak için mobil ödeme servisini açmanız gerekmektedir. Servisi açtıktan sonra bilgilendirmeleri okuyup onaylayarak «Devam et» butonuna tıklayın.",
+    "3 SMS doğrulama adımını tamamlayın",
+    "Telefonunuza gelen tek seferlik şifreyi girerek mobil ödeme onayını tamamlayın ve üyelik işlemleri için «Devam et» butonuna basın.",
+    "1 Vodafone Yanımda uygulamasına giriş yapın",
+    "SMS ile iletilen linke tıklayın veya Yanımda’dan Eğlence menüsü içinde İzle Eğlen kategorisine girin ve «1 ay öde 2. ay hediye Storytel» paketine tıklayın.",
+    "2 Mobil ödeme servisini açın",
+    "1 ay öde 2. ay hediye Storytel üyeliği kampanyasından faydalanmak için mobil ödeme servisini açmanız gerekmektedir. Servisi açtıktan sonra bilgilendirmeleri okuyup onaylayarak «Devam et» butonuna tıklayın.",
+    "3 SMS doğrulama adımını tamamlayın",
+    "Telefonunuza gelen tek seferlik şifreyi girerek mobil ödeme onayını tamamlayın ve üyelik işlemleri için «Devam et» butonuna basın.",
+    "4 Storytel üyeliğinizi aktifleştirin",
+    "Aktivasyonunuzu tamamlamak için e-mail ve şifre ile hesap oluşturarak Storytel üyeliğinizi kullanmaya başlayın, artık binlence kitap parmağınızın ucunda!",
+    "4 Storytel üyeliğinizi aktifleştirin",
+    "Aktivasyonunuzu tamamlamak için e-mail ve şifre ile hesap oluşturarak Storytel üyeliğinizi kullanmaya başlayın, artık binlence kitap parmağınızın ucunda!",
+    "Sıkça sorulan sorular",
+    "Storytel bir sesli kitap ve e-kitap aboneliği uygulamasıdır. Storytel ile aboneliğiniz süresince, Storytel kütüphanesinde yer alan 7.500'ün üzerinde Türkçe sesli kitap, 3.500'ün üzerinde Türkçe e-kitap; 250.000'den fazla İngilizce sesli kitap ve e-kitaba sınırsızca erişebilirsiniz. Ayrıca Almanca, Fransızca, İspanyolca ve Arapça dillerinde de toplam 300,000'den fazla sesli kitap ve e-kitap içeriğine de uygulama üzerinden ulaşabilirsiniz. Storytel'de internetiniz olmasa bile kitaplarla bağınız kesilmiyor. Dinleme ya da okumak istediğiniz kitapları uygulama içerisine indirip, dilediğiniz yerde ve dilediğiniz zaman dinleme ya da okuma özgürlüğüne sahipsiniz. Storytel'de dinleme hızınızı kendinize göre ayarlayabiliyorsunuz. Dilerseniz normal okuma hızından daha yavaş ya da isterseniz daha hızlı dinleyebilirsiniz. Storytel uygulaması, otomatik kapanabilir. Verilen sürelerden birini seçerek ne zaman kapanmasını istediğinizi siz belirleyebiliyorsunuz. Storytel dinlerken hayattan kopmuyorsunuz; ister yürürken dinle ister arabada, metroda, otobüsteyken dinle, ister yemek yaparken dinle ister gym'deyken dinle. Storytel hayatının her alanında her an yanında.",
+    "Vodafone Yanımda mobil uygulaması içerisindeki Eğlence menüsünde Dijital Üyelikler kategorisinden Storytel paketini seçip mobil ödeme onayı ve paket onay adımlarını tamamlamanız gerekmektedir. Bu onayların ardından mail adresi ve seçeceğiniz bir şifre ile Storytel üyeliğinizi oluşturabilirsiniz. Storytel üyeliğiniz başarılı olarak tamamlandıktan sonra aktivasyon gerçekleşecektir.",
+    "Bu kampanyadan 10 Mart 2025 tarihi itibarıyla, tüm Vodafone bireysel ve faturalı hat sahibi müşterilerimiz faydalanabilir. Kampanya kapsamında, müşterilerimize, aktivasyon adımlarını tamamlamaları halinde ilk ay %50 indirimli Storytel üyeliği verilmektedir.",
+    "İlk ay %50 indirimli paketini alıp aktifleştirdiğinizde; 1. ay mobil ödeme kampanyası ile sadece 165 TL ücretlendirildikten sonra 2.ayı herhangi bir ücret ödemen kullanabilirsiniz. 3. aydan itibaren paket faturanıza ek olarak 329.99 TL ’den ücretlendirilir.",
+    "Bu paketi Vodafone bireysel faturalı tarifelerdeki tüm müşterilerimiz yeterli mobil ödeme limitleri olması durumunda satın alabilir. Her müşteri bu paketi yalnızca 1 kez satın alabilir.",
+    "Vodafone Yanımda/Avantajlar Menüsü/ Eğlence Yanımda/Dijital Üyelikler adımlarını takip ederek İlk ay %50 indirimli Storytel üyeliğinden faydalanmak için üyelik aktivasyon işlemlerinizi başlatabilirsiniz. Kampanyadan faydalanabilmek için mobil ödeme adımlarını tamamlamanız, hattınız mobil ödemeye açık değilse, açmanız ve ücretlendirileceğiniz tutara onay vermeniz ve Hüküm ve Koşullarını kabul etmeniz gerekir. Mevcut Storytel hesabınızı kullanarak veya e-posta ve seçeceğiniz bir şifre ile yeni hesap oluşturarak Storytel üyeliğinizi aktifleştirebilirsiniz.",
+    "Mobil ödeme işlem adımları tamamlandıktan sonra 24 saat içinde aktivasyonunuzu tamamlamalısınız. Bu süre içinde aktivasyonunuzu tamamlamamanız durumunda satın alımınız iptal edilecek ve işlem tutarı tarafınıza iade edilecektir.",
+    "Üyelik oluştururken mevcut Storytel hesabınızı kullanabilir ya da yeni hesap yaratabilirsiniz. Mevcutta aktif Storytel aboneliği olmayan bir hesap ile de aktivasyonu yapabilirsiniz. Mevcut aktif hesabınızı iptal etmeniz durumunda kullanım süreniz bittikten sonra tekrar aktivasyonu yapabilirsiniz.",
+    "Üyelik oluştururken girdiğiniz hesap bilgilerine ait aktif bir Storytel aboneliğiniz bulunuyorsa bu uyarıyı"
+   ],
+   "kontrol": [
+    "üst sınır",
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "vodafone:chatgpt-kampanyasi",
+   "kurum": "Vodafone",
+   "baslik": "Sınırsız ChatGPT Paketi",
+   "kaynak": "https://www.vodafone.com.tr/kampanyalar/chatgpt-kampanyasi",
+   "servisler": [
+    "ChatGPT"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "BEDAVA_DONEM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": "Vodafone",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "3 Ay Ücretsiz ChatGPT Go Üyeliği",
+    "Esaslar",
+    "Sınırsız ChatGPT Paketi (“Paket”), ChatGPT uygulamasında geçerli sınırsız internet kullanım hakkı içerir.",
+    "Sınırsız ChatGPT Paketi, ChatGPT uygulaması kullanımı kapsamında tarifenin internet kotasından düşmeden kullanım yapılabilmesini sağlar. Bu uygulama dışındaki içerik sağlayıcılarından yapılan internet kullanımı tarife kotasından düşecektir.",
+    "Paketten aktif tüm Vodafone Bireysel Faturalı, Faturasız ve Kurumsal mobil tüm tarifelerdeki aboneler ücretsiz olarak yararlanabilir.",
+    "Aboneler Sınırsız ChatGPT Paketini, Vodafone Yanımda uygulamasından veya Vodafone mağazalarından aktifleştirebilirler. Paket tanımlandıktan sonra aktivasyon bilgi SMS’i iletilir.",
+    "Aboneler Sınırsız ChatGPT Paketinden, Vodafone’da kaldıkları sürece 12 ay boyunca faydalanabilir.",
+    "Sınırsız ChatGPT Paketi, tek seferliktir. Paket iptal edilmediği sürece aktivasyon anından itibaren 12 ay boyunca geçerli olacak şekilde Abonenin kullanımına açılır ve 12 ayın sonunda Sınırsız ChatGPT Paketi otomatik olarak sonlanır.",
+    "Sınırsız ChatGPT Paketi, ChatGPT uygulaması üzerinden ulaşılabilen veya indirilen diğer üçüncü parti uygulamalar ve harici internet sitesi uzantıları ve reklam bağlantıları için geçerli değildir, sadece ChatGPT uygulaması yönüne olan kullanımı kapsar.",
+    "Sınırsız ChatGPT Paket içerikleri sonraki dönemlere aktarılamaz veya 3. kişilere devredilemez, başka hediyeler ile birleştirilemez ve ticari gelir elde etmek amacı ile kullanılamaz/satılamaz.",
+    "Paket içeriğindeki internet kullanım hakkı yalnızca yurt içi kullanımlarda geçerlidir ve uluslararası dolaşımlarda kullanılamayacaktır. KKTC uluslararası dolaşım kapsamındadır. Yurtdışında kullanılan internet tarife kapsamında uluslararası dolaşım tarifesi üzerinden ücretlendirilir.",
+    "Sınırsız ChatGPT Paketinden faydalanacak olan faturalı ve/veya ön ödemeli hatta sahip Vodafone abonelerinin aktif bir internet paketinin bulunması gerekmektedir. Bu kural hem tüketici hem de kurumsal müşteri niteliğine sahip kullanıcılar için geçerlidir",
+    "Paketi kullanabilmek için telefonun internet ayarlarının yapılmış olması gerekmektedir.",
+    "Paket kapsamında sunulan haklar başka cihazlarla internet paylaşımı yapılarak kullanılamaz.",
+    "Paket dahilinde abonelerin sunulan haklarını 3. şahıslara trafik satışı yaparak kullanmalarına izin verilmez. FCT (sabit terminal) ve şirket santrallerinde toplu kullanım amaçlı olarak kullanımına izin verilmez.",
+    "IP adresini maskeleyen/gizleyen, HTTPS protokolü üzerinden DNS URL çözümlemesi sağlayan ya da şifrelenmemiş trafiğin şifrelenmesine sebep olan herhangi bir cihaz, uygulama ya da servis kullanıldığı takdirde, ilgili internet kullanımlarını Sınırsız ChatGPT Paketi kapsamına dahil edilememekte olup, tarifenin data hakları üzerinden ücretlendirilir.",
+    "Vodafone’un, ChatGPT uygulaması kapsamındaki içeriğe, bilgilerin doğruluğu ve güvenilirliğine ilişkin bir sorumluluğu bulunmamaktadır. Vodafone yalnızca, ilgili tarife kapsamındaki abonelerine internet kotasından düşmeyen sınırsız ChatGPT Paketi kullanım hakkı sağlar.",
+    "Abonenin Paket kapsamında sağlanan hakları bu esaslara veya mevzuata aykırı surette ticari amaç vb. şekilde kullandığının tespit edilmesi halinde Vodafone, Abone’nin paket kullanım hakkını derhal durdurma veya sona erdirme yetkisine sahiptir.",
+    "Abonenin hattını iptal etmesi, devretmesi, numara taşıma yapması halinde Sınırsız ChatGPT Paketi derhal sona erecektir.",
+    "Vodafone'un, paket özelliklerinde ve içeriğinde Bilgi Teknolojileri ve İletişim Kurumu tarafından belirlenen usullere uygun olarak değişiklik yapma hakkı saklıdır.",
+    "Paket aktivasyonu gerçekleştikten sonra ChatGPT uygulamasına sonradan eklenecek yeni özellikler ve kullanım senaryoları Paket kapsamı dışında kalabilir ve tarife kotasından düşebilir. Bu halde aboneler Paket kullanım hakları konusunda bilgilendirilecekleridir.",
+    "Abone, Sınırsız ChatGPT Paketi kapsamında herhangi bir teknik sorun ortaya çıkması durumunda Vodafone Müşteri Hizmetleri veya Vodafone internet sitesi vb. ilgili kanallar aracılığıyla Vodafone ile iletişime geçerek bilgi sahibi olabilir.",
+    "Sıkça Sorulan Sorular",
+    "Vodafone’lu müşterilerimize özel bu paket kapsamında, 12 ay boyunca ChatGPT kullanımında geçerli sınırsız internet hediye ediyoruz. Bu sayede yapay zeka destekli sohbet, içerik üretimi, araştırma, çeviri ve daha pek çok işlemi özgürce gerçekleştirebilirsiniz. Kampanya boyunca ChatGPT kullanımlarınız mevcut internet kotanızdan düşmez; böylece günlük kullanımınızı etkilemeden bu deneyimden faydalanabilirsiniz. ChatGPT uzantılı diğer uygulamalar için geçerli değildir, sadece ChatGPT kullanımlarını kapsar.",
+    "Hediyenizi Vodafone Yanımda uygulamasından, Dijital Asistan TOBi üzerinden veya Vodafone Mağazalarından kolayca aktifleştirebilirsiniz. Paketinizi Yanımda’dan almak isterseniz; giriş yaptıktan sonra, Tarife menüsü altındaki Ek Paket Al sayfasından kolayca görüntüleyebilir ve aktif edebilirsiniz. Aktivasyon sonrası ek bir işlem yapmanıza gerek kalmadan ChatGPT uygulamasındaki internet kullanımlarınız otomatik olarak bu paket üzerinden karşılanır. Süreç oldukça hızlı ve pratiktir; birkaç adımda kampanyaya dahil olup paketinizi hemen kullanmaya başlayabilirsiniz.",
+    "Hayır, kampanya kapsamında ChatGPT kullanırken gerçekleşen internet tüketimi mevcut tarifenizden düşmez. Tüm kullanım, kampanya dahilinde tanımlanan ayrı bir internet hakkı üzerinden karşılanır. Bu sayede tarifenizdeki internet paketinizi diğer uygulamalar ve günlük ihtiyaçlarınız için kullanmaya devam edebilir, ChatGPT deneyimini ek bir internet tüketimi kaygısı olmadan sürdürebilirsiniz.",
+    "ChatGPT ile metin yazabilir, fikir geliştirebilir, çeviri yapabilir, sorularınıza detaylı yanıtlar alabilir ya da görsel içerikler oluşturabilirsiniz. Eğitim, iş, günlük yaşam ya da yaratıcı proje"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "vodafone:storytel-indirim-firsati",
+   "kurum": "Vodafone",
+   "baslik": "Storytel’de ilk 90 gün sadece 90 TL",
+   "kaynak": "https://www.vodafone.com.tr/kampanyalar/storytel-indirim-firsati",
+   "servisler": [
+    "Storytel"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Storytel’de ilk 90 gün, sadece 90 TL fırsatını kaçırmayın. Kodunuzu 700.000’den fazla kitap ve dijital içeriğe erişmek için Vodafone’lulara özel hazırlanmış Storytel websitesinde aktif hale getirebilirsiniz. Marka faydasından yararlanmak için Vodafone Yanımda içerisindeki Happy’den indirim kodunuzu alabilirsiniz",
+    "Esaslar ve Diğer Merak Ettikleriniz",
+    "Esaslar",
+    "Marka faydası ile Storytel’de başlatılan aboneliklerde ilk 90 gün için tek seferde sadece 90 TL olarak ücretlendirilir.",
+    "Marka faydası 31.12.2026’ya kadar geçerlidir.",
+    "Her kullanıcı marka faydasını yalnızca 1 defa kullanabilir.",
+    "Marka faydasından yararlanmak için kodunuzu Vodafone kullanıcılarına özel hazırlanmış Storytel web sayfası üzerinde yer alan kampanya kodu alanına yazıp, Storytel hesabı oluşturduğunuzda ilk 90 gün boyunca tek seferlik 90 TL tutarında bir ödeme yapılır.",
+    "90 gün sonra abonelik iptal edilmezse ilk 2 aylık abonelikler için 164.99 TL/ay ödenir.",
+    "Aboneliğin iptal edilmediği durumda takip eden aylarda aktif aylık Storytel abonelik bedeli üzerinden ücretlendirme yapılır.",
+    "Storytel web sayfasında kodunuzu aktif hale getirdikten sonra, akıllı cihazınıza indireceğiniz Storytel uygulamasına kodu aktif hale getirirken belirlediğiniz e-posta adresi ve şifre ile giriş yapıp, dinleme deneyimine başlayabilirsiniz.",
+    "Marka faydası aktif Storytel aboneliği olmayan ve son 6 ayda benzer bir Storytel kampanyasından yararlanmamış kullanıcılar için geçerlidir.",
+    "Marka faydası kullanıldıktan sonra iptal-iade durumunda tekrar aktif olmaz.",
+    "Marka faydası karşılığında para iadesi yapılmaz.",
+    "Kampanya kapsamında kazanılan indirimler, haklar ve/veya verilen kodlar promosyon amaçlıdır ve kişisel kullanım içindir. 3. kişilere satılamaz, devredilemez veya paraya çevrilemez.",
+    "Vodafone tarafından verilen indirimler, haklar ve/veya kodların suistimal edildiği ya da para karşılığında satıldığı ve ya devredildiği tespit edilir ise kullanımlar engellenebilir.",
+    "Vodafone marka iş birlikteliklerini, marka itibarını korumak amacı ile gerekli gördüğü tedbirleri alabilir ve her türlü kanuni haklarını saklı tutar.",
+    "Ticari amaçlı oluşturulacak toplu siparişler kabul edilmeyecektir.",
+    "Vodafone ve Storytel ilgili indirimi bitirme ve değişiklik hakkını saklı tutar, indirim stoklarla sınırlıdır.",
+    "6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamındaki gizlilik politikamıza Gizlilik ve Güvenlik Politikaları adresinden ulaşabilirsiniz.",
+    "Instagram",
+    "Youtube",
+    "Facebook",
+    "Linkedin",
+    "Ürün ve Hizmetler",
+    "Yanımda Uygulaması",
+    "Vodafone 4.5G",
+    "Ürünler",
+    "Toptan",
+    "TOBi",
+    "V-Yaşam",
+    "Güvenli İnternet",
+    "E-Devlet ile Mobil Hat Başvurusu",
+    "Numara Taşıma Yeni Hat",
+    "Bağış Toplama Talep Formu",
+    "Vodafone Değerlerimiz",
+    "Sosyal Destek",
+    "Erişilebilir Mağazalar",
+    "E-Atık Geri Dönüşümü",
+    "Sürdürülebilirlik"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "vodafone:amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan",
+   "kurum": "Vodafone",
+   "baslik": "3 Ay Amazon Prime Üyeliği Vodafone'dan",
+   "kaynak": "https://www.vodafone.com.tr/kampanyalar/amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan",
+   "servisler": [
+    "Amazon Prime"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "INDIRIM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": true,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": "Faturana Yansıt",
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": "Kampanyadan, 13 Şubat 2026 itibariyle Vodafone'a son 30 gün içerisinde hattını taşıyarak veya yeni hat alarak gelen, faturasız hattan faturalı hatta geçen ya da aktif Vodafone Bireysel Faturalı abonesi olan herkes faydalanabilir.",
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Faturalı Kampanyalar",
+    "3 Ay Amazon Prime Üyeliği Vodafone'dan",
+    "Vodafone ayrıcalığıyla 3 aylık Amazon Prime üyeliği seni bekliyor!",
+    "Prime Video",
+    "Prime Video ile ödüllü diziler ve filmler",
+    "Bedava ve Hızlı Teslimat",
+    "Prime’a özel ücretsiz aynı gün ve ertesi gün teslimat ayrıcalığı",
+    "Fırsatlar",
+    "Prime'a özel indirimler ve fırsatlara erken erişim",
+    "Prime Gaming",
+    "Prime Gaming ile ücretsiz oyunlar ve Twitch kanal aboneliği",
+    "1 Vodafone Yanımda uygulamasına giriş yapın",
+    "SMS ile iletilen linke tıklayın veya Yanımda’dan Avantajlar menüsü’nde bulunan Eğlence kategorisi içinde yer alan Dijital Üyelikler bölümünden «İlk 3 Ay Vodafone’dan Amazon Prime» paketine tıklayın.",
+    "2 Faturana Yansıt servisini açın",
+    "İlk 3 ay Vodafone’dan Amazon Prime üyeliği kampanyasından faydalanmak için Faturana Yansıt servisini açmanız gerekmektedir. Servisi açtıktan sonra bilgilendirmeleri okuyup onaylayarak «Devam et» butonuna tıklayın.",
+    "3 SMS doğrulama adımını tamamlayın",
+    "Telefonunuza gelen tek seferlik şifreyi girerek mobil ödeme onayını tamamlayın ve üyelik işlemleri için «Devam et» butonuna basın.",
+    "1 Vodafone Yanımda uygulamasına giriş yapın",
+    "SMS ile iletilen linke tıklayın veya Yanımda’dan Avantajlar menüsü’nde bulunan Eğlence kategorisi içinde yer alan Dijital Üyelikler bölümünden «İlk 3 Ay Vodafone’dan Amazon Prime» paketine tıklayın.",
+    "2 Faturana Yansıt servisini açın",
+    "İlk 3 ay Vodafone’dan Amazon Prime üyeliği kampanyasından faydalanmak için Faturana Yansıt servisini açmanız gerekmektedir. Servisi açtıktan sonra bilgilendirmeleri okuyup onaylayarak «Devam et» butonuna tıklayın.",
+    "3 SMS doğrulama adımını tamamlayın",
+    "Telefonunuza gelen tek seferlik şifreyi girerek mobil ödeme onayını tamamlayın ve üyelik işlemleri için «Devam et» butonuna basın.",
+    "4 İkinci doğrulama adımını tamamlayın",
+    "Telefon numaranızı ve SMS ile gelen tek seferlik şifreyi girerek aktivasyona devam edin.",
+    "5 Amazon Prime teklifini seçerek ilerleyin",
+    "Teklif sayfasında «Amazon’da aktive et» butonuna tıklayın.",
+    "6 Mevcut Amazon hesabınız ile giriş yapın veya yeni bir hesap yaratın",
+    "Aktivasyonunuzu tamamlamak için aktif Amazon Prime üyeliği olmayan bir hesabınıza ait e-mail ve şifre ile giriş yaparak veya yeni hesap oluşturarak Amazon Prime üyeliğinizi kullanmaya başlayın, alışveriş ve eğlencenin keyfini çıkarın!",
+    "4 İkinci doğrulama adımını tamamlayın",
+    "Telefon numaranızı ve SMS ile gelen tek seferlik şifreyi girerek aktivasyona devam edin.",
+    "5 Amazon Prime teklifini seçerek ilerleyin",
+    "Teklif sayfasında «Amazon’da aktive et» butonuna tıklayın.",
+    "6 Mevcut Amazon hesabınız ile giriş yapın veya yeni bir hesap yaratın",
+    "Aktivasyonunuzu tamamlamak için aktif Amazon Prime üyeliği olmayan bir hesabınıza ait e-mail ve şifre ile giriş yaparak veya yeni hesap oluşturarak Amazon Prime üyeliğinizi kullanmaya başlayın, alışveriş ve eğlencenin keyfini çıkarın!",
+    "Esaslar ve Diğer Merak Ettikleriniz",
+    "Esaslar",
+    "3 Ay Amazon Prime Üyeliği Kampanyası Esaslar",
+    "Kampanya kapsamında Amazon Prime Üyelik Paketi ile sunulan Amazon Prime üyeliği, ilk 3 ay boyunca Vodafone tarafından karşılanır. Bu 3 aylık süre boyunca Amazon Prime üyeliği için tüketiciden herhangi bir üyelik bedeli tahsil edilmez. Kampanyadan yararlanmak için gerekli aktivasyon adımlarının tamamlanması gerekmektedir."
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "vodafone:findmykids-kampanyasi",
+   "kurum": "Vodafone",
+   "baslik": "FindMyKids'de 12 ay hediye abonelik",
+   "kaynak": "https://www.vodafone.com.tr/kampanyalar/findmykids-kampanyasi",
+   "servisler": [
+    "ChatGPT"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "KAMPANYA"
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": "Vodafone",
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": "FindMyKids Uygulaması 1 yıllık abonelik hediye fırsatını kaçırmayın. 16 yaş altı gençlere ve ebeveynlere özel; ebeveyn güvenlik uygulaması 12 ay hediye! 1 yıllık abonelik hediye fırsatından faydalanma",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "FindMyKids Uygulaması 1 yıllık abonelik hediye fırsatını kaçırmayın. 16 yaş altı gençlere ve ebeveynlere özel; ebeveyn güvenlik uygulaması 12 ay hediye! 1 yıllık abonelik hediye fırsatından faydalanmak için VodafoneYanımda içerisindeki Happy’den indirim kodunuzu alabilirsiniz.",
+    "Esaslar ve Diğer Merak Ettikleriniz",
+    "Esaslar",
+    "Kampanyadan faydalanmak Uygulama kullanımı için FindMyKids uygulaması ebeveynin telefonuna, Pingo uygulaması ise çocuğun telefonuna indirilmelidir.",
+    "Kodların son kullanım tarihi 31.12.2026’dır.",
+    "İndirim kodu ile beraber 12 ay geçerli ebeveyn kontrol uygulaması kullanıma aktif olacaktır.",
+    "12 ay geçerli abone kodu yalnızca 1 GSM tarafından 1 kere kullanılabilir olacaktır.",
+    "Klasik bağlılık grubuna üye olan müşteriler ilgili indirimden kampanya süresince 1 kez yararlanabilir.",
+    "Premium bağlılık grubuna üye olan Red müşterileri ilgili indirimden kampanya süresince 1 kez yararlanabilir.",
+    "Elite bağlılık grubuna üye olan Red müşterileri ilgili indirimden kampanya süresince 1 kez yararlanabilir.",
+    "Uygulama özellikleri IOS ve Android işletim sistemine göre değişebilmektedir.",
+    "Kampanya stoklarla sınırlıdır.",
+    "Kampanya kapsamında kazanılan indirimler, haklar ve/veya verilen kodlar promosyon amaçlıdır ve kişisel kullanım içindir. 3. kişilere satılamaz, devredilemez veya paraya çevrilemez.",
+    "Vodafone tarafından verilen indirimler, haklar ve/veya kodların suiistimal edildiği ya da para karşılığında satıldığı ve ya devredildiği tespit edilir ise kullanımlar engellenebilir.",
+    "Vodafone marka iş birlikteliklerini, marka itibarini korumak amacı ile gerekli gördüğü tedbirleri alabilir ve her türlü kanuni haklarını saklı tutar.",
+    "Ticari amaçlı oluşturulacak toplu siparişler kabul edilmeyecektir.",
+    "FindMyKids ve Vodafone kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
+    "6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamındaki Gizlilik ve Güvenlik Politikaları adresinden ulaşabilirsiniz.",
+    "Sıkça Sorulan Sorular",
+    "Find My Kids ücretsiz abonelik kampanyası, Vodafone Happy üzerinden alınan kod ile Find My Kids ebeveyn güvenlik uygulamasında 12 ay ücretsiz abonelik sağlayan bir kampanyadır.",
+    "Find My Kids; ebeveynlerin çocuklarının ekran süresini, kullandıkları uygulamaları ve içerikleri takip edebildiği, konum bilgisiyle güvenliği destekleyen kapsamlı bir uygulamadır. Bu sayede çocuğunuzun hem çevrim içi hem de gündelik hayatta güvende olmasını daha rahat takip edersiniz. Uygulama; anlık konum takibi, güvenli bölge bildirimleri ve ekran süresi sınırlama gibi özellikleriyle günlük kullanımda ebeveynlere pratik bir kontrol imkânı sunar.",
+    "Kampanya, 16 yaş altı çocuğu olan ebeveynler için geçerlidir. Yararlanmak için ebeveynin telefonuna Find My Kids, çocuğun telefonuna ise ona eşlik eden Pingo uygulamasının indirilmesi gerekir.",
+    "Find My Kids kampanyasına, Vodafone Yanımda uygulamasındaki Happy bölümünden aldığınız kodu, ilgili uygulamalar yüklendikten sonra Find My Kids’te ilgili alana girerek dahil olursunuz.",
+    "Adımlar şöyledir:",
+    "Vodafone Yanımda uygulamasını açın ve Happy bölümüne girin.",
+    "Find My Kids kampanyasını seçerek indirim kodunuzu alın.",
+    "Ebeveyn telefonuna Find My Kids, çocuğun telefonuna Pingo uygulamasını yükleyin.",
+    "Kampanya kodunu ilgili alana girerek 12 aylık ücretsiz aboneliği aktif edin.",
+    "Abonelik aktif edildikten sonra uygulamanın tüm ebeveyn kontrol özelliklerini 12 ay boyunca ücretsiz kullanabilirsiniz.",
+    "Find My Kids kampanyasından aşağıdaki Vodafone müşteri grupları yararlanabilir:",
+    "Klasik bağlılık grubundaki Vodafone müşterileri",
+    "Premium bağlılık grubundaki Red müşterileri",
+    "Elite bağlılık grubundaki Red müşterileri",
+    "Kampanyadan yararlanmak için ilgili müşteri grubunda yer almanız ve kodu Vodafone Yanımda uygulamasındaki Happy bölümünden almanız yeterlidir.",
+    "Find My Kids fırsatından tüm uygun müşteri grupları kampanya süresince 1 kez yararlanır.",
+    "Klasik grubundaki Vodafone müşterileri ile Premium ve Elite grubundaki Red müşterileri için kullanım hakkı kampanya süresince 1 defadır. Ayrıca her 12 aylık abonelik kodu yalnızca 1 GSM numarası tarafından 1 kez kullanılabilir. Kampanya stoklarla sınırlıdır; kodun kullanılmasıyla birlikte 12 ay geçerli ücretsiz abonelik başlar.",
+    "Instagram",
+    "Youtube",
+    "Facebook"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "bitiş tarihi",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
+   "id": "shell:shell-clubsmart-trendyol-plus-is-birligi.html",
+   "kurum": "Shell",
+   "baslik": "Shell ClubSmart ile Trendyol Plus’lılara Özel 75 TL Değerinde Smart Puan Hediye!",
+   "kaynak": "https://www.shell.com.tr/suruculer/shellden-avantajli-kampanyalar/shell-clubsmart-trendyol-plus-is-birligi.html",
+   "servisler": [
+    "Trendyol Plus"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Puan",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-04-13",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": true
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Ana içeriğe atla",
+    "İletişim",
+    "Kariyer",
+    "Medya",
+    "Change market",
+    "Ana Sayfa",
+    "Sürücüler",
+    "Kurumsal Müşteriler",
+    "Enerji ve İnovasyon",
+    "Sosyal Yatırım",
+    "Hakkımızda",
+    "Ana Sayfa",
+    "Sürücüler",
+    "Shell'den Avantajlı Kampanyalar",
+    "Shell ClubSmart ile Trendyol Plus’lılara Özel 75 TL Değerinde Smart Puan Hediye!",
+    "Shell ClubSmart ile Trendyol Plus’lılara Özel 75 TL Değerinde Smart Puan Hediye!",
+    "13.04.2026 – 31.12.2026 tarih aralığında Trendyol Plus ve Shell ClubSmart üyeleri Trendyol Plus üzerinden alacakları kampanya kodu ile 7.500 Smart Puan kazanıyor.",
+    "Kampanya Koşulları:",
+    "Kampanya kapsamında, 13.04.2026 – 31.12.2026 tarih aralığında Trendyol Plus ve Shell ClubSmart üyesi olan müşteriler, Trendyol uygulaması üzerinden temin edecekleri kampanya kodu ile 75 TL değerinde Smart Puan kazanacaktır.",
+    "Kampanya, toplam 50.000 adette kampanya kodunun aktifleştirilip kullanılması ile kendiliğinden sona erecektir.",
+    "Kampanyadan yararlanabilmek için kullanıcıların, Trendyol uygulaması üzerinden temin ettikleri kampanya kodunu 2313’e SMS yoluyla göndererek kampanyaya katılım sağlamaları gerekmektedir.",
+    "Kampanyadan yalnızca Trendyol Plus ve Shell ClubSmart üyeleri yararlanabilir.",
+    "Kampanyadan yararlanmak isteyen Trendyol Plus üyelerinin, aynı zamanda Shell ClubSmart üyeliklerini tamamlamış olmaları gerekmektedir.",
+    "Shell ClubSmart üyeliği; Shell Türkiye mobil uygulaması indirilerek gerçekleştirilebilir.",
+    "SMS ile kampanyaya katılmak için; “TRENDYOL” yazıldıktan sonra bir boşluk bırakılarak Trendyol uygulamasından temin edilen kampanya kodu yazılmalı ve tüm GSM operatörleri için 2313’e gönderilmelidir.",
+    "Trendyol uygulaması üzerinden alınan kampanya kodları tek kullanımlıktır ve her bir Shell ClubSmart üyesi kampanyadan yalnızca bir (1) kez faydalanabilir.",
+    "Kampanya kapsamında kazanılan 75 TL değerindeki 7.500 Smart Puan, kampanya katılımının ardından ilgili Shell ClubSmart hesabına yüklenecektir.",
+    "Smart Puanlar akaryakıt veya otogaz alımlarına ek olarak seçili illerde bulunan seçili Shell istasyonlarında markette de kullanılabilir. Smart Puanların yakıtta kullanılabilmesi için en az 5 TL tutarında yakıt alımı yapılması gerekmektedir.",
+    "Kampanya kapsamında kazanılan Smart Puanlar, kazanım tarihinden itibaren 1(bir) yıl boyunca geçerlidir.",
+    "Kampanya Kodlarının Trendyol uygulaması üzerinden son dağıtım tarihi ve alınan kodlar ile kampanyaya katılım için son tarih 31.12.2026 tarihidir.",
+    "Shell Ticari Kart, Shell Taşıt Tanıma Sistemi kullanan müşteriler ile Extra kart sahipleri kampanya kapsamı dışındadır.",
+    "Kampanyaya tüm Türk Telekom, Turkcell ve Vodafone hatları üzerinden ücretsiz olarak katılım sağlanabilir.",
+    "Kampanya kodları devredilemez, paraya çevrilemez, satılamaz ve başka kampanyalarla birleştirilemez; birden fazla kampanya kodu birlikte kullanılamaz.",
+    "Kampanya stoklarla sınırlıdır ve kampanya katılımları 50.000 adette kampanya kodu ile sınırlıdır.",
+    "Trendyol ve Shell, kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
+    "Kampanya kodlarına ilişkin uyuşmazlıklarda Trendyol kayıtları ve Shell kayıtları kesin delil niteliğindedir.",
+    "Kampanya hakkında detaylı ve güncel bilgiye Trendyol Uygulaması üzerinden ulaşılabilir.",
+    "Ana Sayfa",
+    "Sürücüler"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "petrol ofisi:lpg-musterilerine-ozel-tod-super-lig-paketi-hediye",
+   "kurum": "Petrol Ofisi",
+   "baslik": "LPG Müşterilerine Özel TOD Süper Lig Paketi Hediye!",
+   "kaynak": "https://www.petrolofisi.com.tr/kampanyalar/lpg-musterilerine-ozel-tod-super-lig-paketi-hediye",
+   "servisler": [
+    "TOD"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "BEDAVA_DONEM",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 5.0,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 1000.0,
+    "tek_islemde": true,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-11-02",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Petrol Ofisi Grubu",
+    "Petrol Ofisi Mobil",
+    "Kampanyalar",
+    "İletişim",
+    "English",
+    "Kurumsal",
+    "Petrol Ofisi Grubu",
+    "İnsan Kaynakları",
+    "Medya Merkezi",
+    "Tedarik Zinciri Yönetimi",
+    "Sağlık, Emniyet, Çevre, Güvenlik–Kalite",
+    "Haberler ve Duyurular",
+    "Blog",
+    "Hakkımızda",
+    "Tarihçe",
+    "Amaç ve Misyonumuz",
+    "Ortak Değerler",
+    "İlke ve Politikalarımız",
+    "İşveren Vaadimiz",
+    "Petrol Ofisi'nde Yaşam",
+    "Petrol Ofisi'nde Kariyer",
+    "İnsan Kaynakları Vizyonumuz",
+    "Reklam Filmleri",
+    "Logolar",
+    "Sürdürülebilirlik",
+    "Seyahat Rehberi",
+    "Madeni Yağ Rehberi",
+    "Araç Rehberi",
+    "Araç Bakım & Güvenliği",
+    "Akaryakıt & Otogaz Rehberi",
+    "Sürüş Rehberi",
+    "Size yakın mutlaka bir Petrol Ofisi istasyonu vardır.",
+    "İstasyon Ara",
+    "İstasyonlar",
+    "İstasyon Hizmetleri",
+    "Akaryakıt Fiyatları",
+    "Geçmiş Akaryakıt Fiyatları",
+    "Yakıt Tüketimi Hesaplama",
+    "MarketPlus"
+   ],
+   "kontrol": [
+    "üst sınır",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
   }
  ],
  "bitenler": [
-  "papara:youtube",
   "maximum:yapay-zeka-odemenize-maxipuan",
   "maximum:digiturk-yildiz-dolu-paketinde-yillik-aboneliklere-maxipuan",
   "maximum:macfitlerde-genclere-ozel-yillik-uyeliklerde-indirim-firsati",
@@ -9294,9 +11599,15 @@
   "getirfinans:youtube-1-eylul",
   "getirfinans:youtube-1-agustos",
   "getirfinans:nakit-iade-10-temmuz",
-  "getirfinans:nakit-iade-21-haziran"
+  "getirfinans:nakit-iade-21-haziran",
+  "türk telekom:aylik-youtube-ek-paketi-alanlara-ozel-youtube-premium-kampanyasi"
  ],
  "elenenler": [
+  {
+   "kurum": "Papara",
+   "baslik": "YouTube",
+   "neden": "servis yalnız anılmış"
+  },
   {
    "kurum": "Papara",
    "baslik": "Starbucks",
@@ -10820,6 +13131,1276 @@
   {
    "kurum": "Turkcell",
    "baslik": "Pronet İndirim Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Vatan'da 10.000 TL'ye Varan İndirim Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "D&R'da Troy Kartla 1.000 TL'ye Varan İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Troy ile Emlak Vergisi’nde 3 Taksit!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Kuveyt Türk Mobil'den Pratik BES Planınıza 2.000 TL Hediye!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Yeni Sağlam Kart Troy'lulara Özel Vade Farksız 5 Aya Varan Taksit İmkanı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Akaryakıt'ta 900 TL'ye Varan İndirim!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Kuveyt Türk Kartları ile Espressolab Online Mağazada %15 İndirim",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Daikin Harcamalarınıza 2.000 Mil Kazanma Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "BabyMall’da Vade Farksız 5 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Kuveyt Türk Müşterilerine Özel %2,99 Oranlı Kar Paylı Taksitlendirme Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Othello ile 2.000 Mil Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Penelope ile 2.000 Mil Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Getmobil’de Vade Farksız 12 Aya Varan Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Yalı Spor’da Vade Farksız 4 Aya Varan Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Vivense’de Vade Farksız 5 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Evidea’da 4 Aya Varan Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Sağlam Kart Sahipleri Halalbooking'de de Avantajlı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Colin’s’de Vade Farksız 4 Aya Varan Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Barçın Spor’da 4 Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Kuba Motor’da 12 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Altınyıldız Classics'te Vade Farksız 2 Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Avansas’da Vade Farksız 5 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Kuveyt Türk'lülere Windy Car'da %30 İndirim Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Gree Klima’da Vade Farksız 12 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Civil’de Vade Farksız 4 Aya Varan Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "DemirDöküm’de 12 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Kayra’da Vade Farksız 3 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Beymen’de Vade Farksız 4 Aya Varan Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Almila Mobilya’da 9 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Adore Mobilya’da Vade Farksız 9 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Yuki Motor’da Vade Farksız 12 Aya Varan Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Lajivert ve Ritmik Mobilya’da Vade Farksız 9 Aya Varan Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Kiğılı’da Vade Farksız 4 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Weltew’de 9 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Brandy’s Mağazalarında Vade Farksız 3 Aya Varan Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Koçtaş’ta Vade Farksız 6 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Vaillant’ta 12 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Vatan’da Vade Farksız 3 Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Gürgençler'de 9 Aya Varan Taksit İmkanı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Doğtaş Grubu'nda 5 Aya Varan Taksit İmkanı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Ramsey’de Vade Farksız 4 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Divarese’de Vade Farksız 4 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Gündoğdu Mobilya’da Vade Farksız 9 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "İmza’da Vade Farksız 6 Aya Varan Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Fakir’de Vade Farksız 3 Aya Varan Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Starwood Yapı Market’te Vade Farksız 3 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Tergan’da Vade Farksız 3 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Columbia’da Vade Farksız 6 Aya Varan Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Desa Grup’ta Vade Farksız 2 Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Yolcu360'ta Araç Kiralamada İndirim Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Konfor’da Vade Farksız 9 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Penelope ve Othello’da Vade Farksız 4 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Wome Deluxe Hotel’de 9 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "İşbir Yatak ile 6’ya Varan Taksit İmkanı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Yenilio'ya Özel Vade Farksız 12'ye Varan Taksit İmkanı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Korayspor ile Vade Farksız 4'e Varan Taksit İmkanı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Saat&Saat Alışverişlerinizde 5'e Varan Taksit İmkanı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Eğitim ve Sağlık Harcamalarınızda 5 Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Enplus ile 3 Aya Varan Vade Farksız Taksit İmkanı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Lastikcim.com'da Vade Farksız 6 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Sağlık Harcamalarınıza 5 Taksit İmkanı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Eğitim Harcamalarınıza 5 Taksit İmkanı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Doğalgazın En Güzeli 3 Taksitle Ödeneni!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Türkiye Finans",
+   "baslik": "Kampanyalar",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Türkiye Finans",
+   "baslik": "Kampanyalar",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Türkiye Finans",
+   "baslik": "Kampanyalar",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Türkiye Finans",
+   "baslik": "Kampanyalar",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Türkiye Finans",
+   "baslik": "Kampanyalar",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Türkiye Finans",
+   "baslik": "Kampanyalar",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Türkiye Finans",
+   "baslik": "Kampanyalar",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Türkiye Finans",
+   "baslik": "Kampanyalar",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Türkiye Finans",
+   "baslik": "Kampanyalar",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Türkiye Finans",
+   "baslik": "Kampanyalar",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "3 Ay Ertelemeli, %1,99 Kâr Payı Oranıyla Pratik Finansman Kart!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Albaraka'da Masraflara Son!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Görüntülü Görüşmeyle Müşterimiz Olun, 15.000 TL’ye Varan Ödül Kazanın!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Yurt Dışı Çıkış Harcı Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Vade Farksız 150.000 TL’ye Varan Destek!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Emekli Promosyon 2026",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Yakınını Davet Et Kampanyası",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Otomatik Fatura Ödeme Talimatlarınıza Toplamda 2.000 TL Worldpuan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Albaraka Türk Müşterilerine Özel OTORAPOR’ da %25 İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Sağlık Harcamalarına Vade Farksız 6 Taksit Kampanyası",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Eğitim Harcamalarınıza Vade Farksız 6 Taksit Kampanyası",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Kırtasiye Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Ücretsiz İSPARK Otopark Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "HGS Talimatınıza 500 TL Worldpuan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Akaryakıt Kampanyası",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "TROY Kart ile Avansas.com'da İndirim Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "TROY Kart Chippin Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "TROY kartla D&R’da 1.000 TL indirim Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "TROY Kartla idefix'te İndirim Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "TROY Kartla Turkcell Pasaj’da İndirim Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Otopark ve Vale Harcamalarınıza %50 İade Albaraka’da!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "8 Taksit Fırsatıyla KASKO Zamanı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Limitsiz İMM Sigortasında Vade Farksız 3 Taksit!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Havalara Uçuran Kampanya!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Park Sizden, Yarısı Bizden!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Keyifli Konaklamanın Albaraka Hali!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Restoran Harcamanızda Hesap Albaraka Usulü!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Kasko Sigortası Alımlarında Akaryakıt Harcamalarına 1000 TL İade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Albaraka Mobil'de Şimdi \"Seçkin Fırsatlar\" Zamanı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Albaraka Kredi Kartınızla İGDAŞ Faturalarınızda 3 Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Dijital Katılma Hesabı’na Özel Paylaşım Oranları!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Taksitlio.com Alışveriş Finansmanı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "albaFX’te Karma Düzey 1 Ücretsiz!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Dijitale Özel Konut ve Taşıt Finansmanı Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Trend Kredi Kart Kırtasiye Harcamaları İndirim Kampanyası!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Trend Kredi Kart ile Sinema Harcamalarına %25 İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Payını Sen Seç Finansmanı",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Hızlı Döviz İşlemleri Yanınızda!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Enterprise Araç Kiralama Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Enterprise Araç Kiralama Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Business Kart ile Elektronik Ürün Harcamanıza 250 TL Worldpuan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Togg Finansmanı",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Şubesiz Umre Finansmanı",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Eflatun Kredi Kart ile Kozmetik Harcamalarına 200 TL'ye Varan Worldpuan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Restoran Harcamalarınıza Özel %10 İndirim Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Otopark Harcamalarınıza Özel %10 İndirim Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Konaklamanın Ayrıcalıklı Hali!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Ortak ATM İş Birlikleri",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Yolcu360 - Yurt Dışı Araç Kiralamalarında %20 İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "Yolcu360 - Yurt İçi Araç Kiralamada %10 İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
+   "baslik": "eSIMbooking'te %50 İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Tamamla Kazan",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "“VClub Dünyası” Artık Vakıf Katılım Mobil’de!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "VKart’la Sağlıkta Vade Farksız 5 Taksit",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Etkinlik Biletlerinde 250 TL İndirim!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Otel Rezervasyonlarında 2.500 TL İndirim!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Sevimli Dostlarımızın Harcamalarına 5 Taksit!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Nota Çiçek’te %20 İndirim!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Arzum’da %15 İndirim!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Taze Çiçek’te %15 İndirim!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Mastercard’la Eğitimde Vade Farksız 5 Taksit",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "TROY’la Eğitimde Vade Farksız 5 Taksit",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Muhiku’da %20 İndirim!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Dijitalden Müşteri Ol, Hisse Senedi İşlemlerinde %75 Komisyon İndirimi Kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Vakıf Katılım Taksit Sistemiyle Yamaha İçin Her Zaman Bir Yol Var!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Espressolab Hediye Kahve Kampanyası",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Vakıf Katılım Taksit Sistemiyle Herkesin Aklı Honda!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "TROY’dan D&R’da 1.000 TL’ye Varan İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Evidea’da 300 TL İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Yemeksepeti’nde 150 TL İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "AVVA’da Tüm İndirimlere Ek %10 İndirim!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Vakıf Katılımlı Olanlara BİM’den 500 TL Hediye Çeki!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Martı Süper Üye Paketi Alımlarında 200 TL İndirim!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Vakıf Katılımlı Olanlara Hepsiburada'dan 500 TL Hediye Çeki!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Kasım Harcamalarının Yarısı VClub’dan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "TROY’dan Chippin İşyerlerinde 1.500 TL’ye Varan ChipPuan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "Harrem'de Tüm İndirimlere Ek %10 İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Ziraat Katılım",
+   "baslik": "Ziraat Katılım Bankası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Emlak Katılım Debit Kart ile İlk Harcamanızın Yarısı Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Emlak Katılım Paraf ve Emlak Katılım Debit Kart ile Tüm Harcamalarınızda 5.000 TL Hediye!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Emlak Katılım Paraf ile İGDAŞ Fatura Ödemelerinizde Vade Farksız 3 Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Emlak Katılım Debit Kart ile İlk Harcamanızın Yarısı Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Emlak Katılım Paraf Kartına Özel Lounge Hediye Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Emlak Katılım Kartlarına Özel Aksuvital’de %30 İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Emlak Katılım Paraf ve Emlak Katılım Debit Kart ile Akaryakıt Harcamalarınızda 5.000 TL Hediye!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Tüm Harcamalarınızın %10’u Emlak Katılım’dan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Emlak Katılım Paraf ile Doğum Gününüz Kutlu Olsun!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Emlak Katılım Paraf 5.000 TL ve Üzeri Harcamanıza 2.500 TL Hediye!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "TROY ile Getir’de 1.000 TL’ye Varan İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Emlak Katılım Paraf ve Emlak Katılım Debit Kart ile Market Harcamalarınızda 2.000 TL Hediye!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Enterprise Araç Kiralamalarında %35 İndirim Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "RentGo'da %40 İndirim Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Emlak Katılım Paraf ve Emlak Katılım Debit ile Biletinial Etkinliklerinde %20 İndirim!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "HediyeSepeti’nde Emlak Katılım Kartlarına Özel %20 İndirim Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Hızlı Çiçek’te Tüm İndirimlere Ek %20 İndirim Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Modanisa’da Tüm İndirimlere Ek %15 İndirim Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Marina Mayo’da Tüm Ürünlerde %15 İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Sachane’de %20 İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Petidi.com’da Emlak Katılım Kartlarına Özel %10 İndirim Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Emlak Katılım",
+   "baslik": "Dynoas’da Emlak Katılım Kartlarına Özel %40 İndirim Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "baslik": "Birikimlerinize Güneş Açsın!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "baslik": "Hediyeniz Altın Olsun, Fiziki Altın Alana Altın Hediye!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "baslik": "Altın Kazandıran Alışveriş Dünya Katılım’da !",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "baslik": "Davet Et, Altın Kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "baslik": "Doğal Gaz Faturalarınıza Vade Farksız 3 Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "baslik": "Kur Farkıyla Öndesin!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "baslik": "Dünya Katılım Paraf Aralık Ayı Kampanyaları",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Dünya Katılım",
+   "baslik": "⏰ Kampanya Süresi Dolmuştur! Yeni Müşterilere Özel Altına Altın Hediye Kampanyası!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "HSBC",
+   "baslik": "3 ay boyunca komisyonsuz pay senedi işlemi imkânı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "HSBC",
+   "baslik": "Çocuklarınızı Premier Junior’ın ayrıcalıklarla dolu dünyası ile tanıştırın, Modern Hesap’ta Hoş Geldin Faizinden Yararlanın!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "HSBC",
+   "baslik": "HSBC Premier’e Davet Et Kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "HSBC",
+   "baslik": "Zara, Massimo Dutti, Oysho, Bershka, Pull&Bear, Stradivarius, Lefties ve Zara Home mağazalarında 1,000 TL NakitPuan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "HSBC",
+   "baslik": "JACK&JONES mağazalarında 500 TL değerinde NakitPuan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "HSBC",
+   "baslik": "Yurt Dışı Duty Free Harcamalarında %15 İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "HSBC",
+   "baslik": "Yurt Dışı Restoran Harcamalarında %15 İndirim!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "HSBC",
+   "baslik": "Yurt dışı otel harcamalarında %10 İndirim!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "HSBC",
+   "baslik": "Sabiha Gökçen İç Hatlar Terminali’nde Geçerli Ücretsiz ALLWAYS Fast Track/Hızlı Geçiş",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "HSBC",
+   "baslik": "HSBC Premier kredi kartı sahiplerine Galataport Deniz Dolmuşları ile ulaşımda %50 indirim!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "HSBC",
+   "baslik": "HSBC Premier Mastercard Silver Logolu kredi kartınız ile Galataport Otopark 1TL!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Odeabank",
+   "baslik": "Aylık %3,05’ten başlayan faiz oranı ile İhtiyaç Kredisi Odea'da!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Odeabank",
+   "baslik": "Arkadaşını Davet Et, 37.500 TL Nakit Ödül Kazanma Şansını Yakala!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Odeabank",
+   "baslik": "Otomatik Fatura Talimatlarınıza Nakit İadeniz Odea'da!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Odeabank",
+   "baslik": "20 gram altın alımına 20 gram gümüş hediye!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Odeabank",
+   "baslik": "Odea’da TL Mevduatınıza %38,50'ye Varan Faiz Oranı Fırsatı",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Anadolubank",
+   "baslik": "Workhy’den Dünyada Dijital Şirketleşme Süreçlerinde %20 indirim fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Anadolubank",
+   "baslik": "Mükellef'ten Türkiye'de Dijital Şirketleşme Süreçlerinde %10 indirim fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Anadolubank",
+   "baslik": "Blueit Dijital Su Yönetimi ve Su Verimliliği Danışmanlık Hizmetlerinde %10 indirim ve 15 gün Ücretsiz Blueit Platform Erişimi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Anadolubank",
+   "baslik": "Paperzero'dan Dijital İmzada %25 indirim fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "GastroClub Ayrıcalıkları Alternatif Bank Mobil’de!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "%3,39 Faiz Oranı ile Yeni Müşterilere Özel Dijital İhtiyaç Kredisi Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "VOV Hesap Bitmeyen Hoş Geldin Faizi Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "VOV Kart Nakit İade Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "Giyim Alışverişlerinizde Toplam 1.000 TL Bonus!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "Beyaz Eşya ve Elektronik Harcamalarına 1.750 TL’ye Varan Bonus!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "Market Alışverişlerinize Toplam 1.200 TL Bonus!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "Market Harcamalarınıza 1.000 TL’ye varan Bonus!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "Mobilya Harcamalarınıza 2.000 TL’ye varan Bonus!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "Hisse Virman Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "Akaryakıt Harcamalarınıza Toplam 100 TL Bonus!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "Market Harcamalarınıza 500 TL Bonus!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "Trendyol Alışverişinize Toplam 500 TL Bonus!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "Ramazan Harcamalarınıza 1.500 TL’ye Varan Bonus!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "Opet İstasyonlarında 4 defa 1.300 TL ve Üzeri Harcamalarınıza 350 TL İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "Market Alışverişlerinize Toplam 1.000 TL Bonus!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "Şubat ayında yapacağınız alışverişlerinize toplam 1.200 TL’ye varan Bonus!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Alternatif Bank",
+   "baslik": "Total Energies İstasyonlarında tek seferde 4 defa 1.000 TL ve üzeri Harcamalarınıza 250 TL’ye varan İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Poca",
+   "baslik": "Çetinkaya - Poca APP",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Poca",
+   "baslik": "Gencallar - Poca APP",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Poca",
+   "baslik": "Çağrı Market - Poca APP",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Poca",
+   "baslik": "Kim Market - Poca APP",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Poca",
+   "baslik": "Mudo Concept - Poca APP",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Poca",
+   "baslik": "Mudo - Poca APP",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Poca",
+   "baslik": "Özdilek - Poca APP",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Poca",
+   "baslik": "Toyzz Shop - Poca APP",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Poca",
+   "baslik": "Medipol İstanbul - Poca APP",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Türk Telekom",
+   "baslik": "Dijital Puan",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Türk Telekom",
+   "baslik": "Dijital Servisler Kampanyası",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "American Express",
+   "baslik": "Yurt dışı harcamalarınıza 5.000 TL indirim!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "American Express",
+   "baslik": "Yurt dışı harcamalarınıza 2.500 TL indirim!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "American Express",
+   "baslik": "BonusFlaş'ın yeni yıl çekilişiyle Togg, Vespa veya iPhone 18 Pro Max kazanma şansını yakalayabilirsiniz!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Money Kart",
+   "baslik": "Migroskop Dijital",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Money Kart",
+   "baslik": "5M Migroskop Dijital",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Money Kart",
+   "baslik": "Migros Jet Dijital",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Money Kart",
+   "baslik": "MacroStyle Dijital",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Money Kart",
+   "baslik": "Piknik-Bahçe Dijital",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Opet",
+   "baslik": "Fasty Match Oyun Kampanyası",
    "neden": "servis yok"
   }
  ],

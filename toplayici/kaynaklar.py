@@ -169,6 +169,29 @@ def aday(metin: str) -> bool:
     return any(d.search(t) for d in _ON_DESEN) or bool(re.search(r"(?<![a-z])max\s+(?:üyeli|uyeli|aboneli)", t))
 
 
+_GENEL_SON = re.compile(r"\n(?:Benzer Kampanyalar|Diğer Kampanyalar|İlginizi Çekebilecek|İlginizi Çekebilir|İLGİNİZİ ÇEKEBİLECEK|"
+                        r"Tüm Kampanyalar|Kampanyalara Dön|Son Ziyaret Edilen|Öne Çıkan Kampanyalar|Diğer Fırsatlar)")
+
+
+def _madde_yogun(m: str, b: str, uzunluk: int = 6000) -> str:
+    """Bitiş işareti bilinmeyen sitede asıl içerik: başlığın geçtiği yerlerden, ardından en çok madde (•) ve koşul sözcüğü
+    gelen geçiş; oradan ilk genel bitiş başlığına ("Benzer Kampanyalar"…) ya da en çok `uzunluk` karaktere kadar."""
+    anahtar = b[:30]
+    en, en_puan = -1, -1
+    i = m.find(anahtar)
+    while i >= 0:
+        parca = m[i:i + 3500]
+        puan = parca.count("\n• ") * 3 + len(re.findall(r"(?i)kampanya|koşul|geçerli|tarih", parca))
+        if puan > en_puan:
+            en, en_puan = i, puan
+        i = m.find(anahtar, i + len(anahtar))
+    if en < 0:
+        return ""
+    parca = m[en:en + uzunluk]
+    k = _GENEL_SON.search(parca, 150)
+    return (parca[:k.start()] if k else parca).strip()
+
+
 class Banka(Kaynak):
     liste_adresleri: list[str] = []   # birden çok liste sayfası (boşsa liste_adresi)
     kategori_deseni = ""              # ilk liste sayfasındaki kategori / sayfa bağlantıları da gezilir
@@ -233,6 +256,8 @@ class Banka(Kaynak):
         metin = ""
         if self.bas:
             metin = arasi(m, self.bas, self.son)
+        elif b and not self.son:
+            metin = _madde_yogun(m, b)
         elif b:
             # Başlık sayfada birkaç kez geçer (sekme adı, menü, asıl içerik, "benzer kampanyalar").
             # Asıl içerik: ardından bir bitiş işareti gelen en son geçiş.
@@ -454,6 +479,239 @@ class Turkcell(Banka):
         return {"kurum": self.kurum, "url": url, "baslik": b, "metin": "\n".join(satirlar[bas:]).strip()}
 
 
+# --- Kalan kurumlar (2026-12-03). Bitiş işareti (son) verilmeyenlerde asıl içerik _madde_yogun ile bulunur.
+class KuveytTurk2(Banka):
+    kurum = "Kuveyt Türk"
+    kok = "https://www.kuveytturk.com.tr"
+    liste_adresi = "https://www.kuveytturk.com.tr/kampanyalar/kendim-icin/kart-kampanyalari"
+    desen = r"/kampanyalar/kendim-icin/kart-kampanyalari/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    daha_fazla = r"^\s*Daha Fazla Yükle\s*$"
+    on_suzgec = False
+
+
+class TurkiyeFinans(Banka):
+    # Happy Card kampanyaları ayrı sitede
+    kurum = "Türkiye Finans"
+    kok = "https://www.happycard.com.tr"
+    liste_adresi = "https://www.happycard.com.tr/Pages/Ana-Sayfa.aspx"
+    desen = r"/kampanyalar/Sayfalar/[A-Za-z0-9-]+\.aspx"
+    on_suzgec = False
+
+
+class Albaraka(Banka):
+    kurum = "Albaraka Türk"
+    kok = "https://www.albaraka.com.tr"
+    liste_adresi = "https://www.albaraka.com.tr/tr/kampanyalar"
+    desen = r"/tr/kampanyalar/detay/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+    daha_fazla = r"^\s*Daha Fazla Kampanya Göster\s*$"
+    on_suzgec = False
+
+
+class VakifKatilim(Banka):
+    kurum = "Vakıf Katılım"
+    kok = "https://www.vakifkatilim.com.tr"
+    liste_adresi = "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/"
+    desen = r"/tr/kendim-icin/kampanyalar/detay/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+    daha_fazla = r"^\s*Daha Fazla Kampanya Gör\s*$"
+    on_suzgec = False
+
+
+class ZiraatKatilim(Banka):
+    kurum = "Ziraat Katılım"
+    kok = "https://www.ziraatkatilim.com.tr"
+    liste_adresi = "https://www.ziraatkatilim.com.tr/kart-kampanyalari/ziraat-katilim-avantajli-bankkart-kampanyalari"
+    desen = r"(?:https://www\.ziraatkatilim\.com\.tr)?/kart-kampanyalari/[a-z0-9-]+"
+    haric = r"ziraat-katilim-avantajli-bankkart-kampanyalari$"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+    on_suzgec = False
+
+
+class EmlakKatilim(Banka):
+    kurum = "Emlak Katılım"
+    kok = "https://www.emlakkatilim.com.tr"
+    liste_adresi = "https://www.emlakkatilim.com.tr/tr/bireysel/kampanyalar"
+    desen = r"(?:https://www\.emlakkatilim\.com\.tr)?/(?:tr/)?bireysel/kampanyalar/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+    on_suzgec = False
+
+
+class DunyaKatilim(Banka):
+    kurum = "Dünya Katılım"
+    kok = "https://dunyakatilim.com.tr"
+    liste_adresi = "https://dunyakatilim.com.tr/kampanyalar"
+    desen = r"(?:https://dunyakatilim\.com\.tr)?/kampanyalar/[A-Za-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+    on_suzgec = False
+
+
+class ZiraatDinamik(Banka):
+    kurum = "Ziraat Dinamik"
+    kok = "https://www.ziraatdinamik.com.tr"
+    liste_adresi = "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar"
+    desen = r"(?:https://www\.ziraatdinamik\.com\.tr)?/tr/kendim-icin/kampanyalar/[A-Za-z0-9_-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+
+class Hsbc(Banka):
+    kurum = "HSBC"
+    kok = "https://www.hsbc.com.tr"
+    liste_adresi = "https://www.hsbc.com.tr/kartlar-ve-krediler/kampanyalar/guncel-kampanyalar"
+    desen = r"(?:https://www\.hsbc\.com\.tr)?/kartlar-ve-krediler/kampanyalar/guncel-kampanyalar/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+    on_suzgec = False
+
+
+class Odeabank(Banka):
+    kurum = "Odeabank"
+    kok = "https://www.odeabank.com.tr"
+    liste_adresi = "https://www.odeabank.com.tr/kampanyalar"
+    desen = r"(?:https://www\.odeabank\.com\.tr)?/kampanyalar/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+    daha_fazla = r"^\s*Daha Fazla\s*$"
+    on_suzgec = False
+
+
+class Sekerbank(Banka):
+    kurum = "Şekerbank"
+    kok = "https://www.sekerbank.com.tr"
+    liste_adresi = "https://www.sekerbank.com.tr/bireysel/kampanyalar/kart-kampanyalari"
+    desen = r"(?:https://www\.sekerbank\.com\.tr)?/bireysel/kampanyalar/kart-kampanyalari/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+    daha_fazla = r"^\s*Daha Fazla Görüntüle\s*$"
+
+
+class Anadolubank(Banka):
+    kurum = "Anadolubank"
+    kok = "https://www.anadolubank.com.tr"
+    liste_adresi = "https://www.anadolubank.com.tr/kampanyalar"
+    desen = r"(?:https://www\.anadolubank\.com\.tr)?/kampanya/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+
+class AlternatifBank(Banka):
+    kurum = "Alternatif Bank"
+    kok = "https://www.alternatifbank.com.tr"
+    liste_adresi = "https://www.alternatifbank.com.tr/kampanyalar"
+    desen = r"(?:https://www\.alternatifbank\.com\.tr)?/kampanyalar/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+    daha_fazla = r"^\s*Daha Fazlası\s*$"
+    on_suzgec = False
+
+
+class AhlPay(Banka):
+    kurum = "AHL Pay"
+    kok = "https://www.ahlpay.com.tr"
+    liste_adresi = "https://www.ahlpay.com.tr/kampanyalar"
+    desen = r"(?:https://www\.ahlpay\.com\.tr)?/kampanya/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+
+class Poca(Banka):
+    kurum = "Poca"
+    kok = "https://www.poca.com.tr"
+    liste_adresi = "https://www.poca.com.tr/kampanyalar/"
+    desen = r"(?:https://www\.poca\.com\.tr)?/kampanyalar/[a-z0-9-]+/?"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+    on_suzgec = False
+
+
+class TurkTelekom(Banka):
+    kurum = "Türk Telekom"
+    kok = "https://bireysel.turktelekom.com.tr"
+    liste_adresi = "https://bireysel.turktelekom.com.tr/mobil/kampanyalar"
+    desen = r"(?:https://bireysel\.turktelekom\.com\.tr)?/mobil/kampanyalar/[a-z0-9-]+"
+
+
+class VodafoneHat(Banka):
+    kurum = "Vodafone"
+    kok = "https://www.vodafone.com.tr"
+    liste_adresi = "https://www.vodafone.com.tr/kampanyalar"
+    desen = r"(?:https://www\.vodafone\.com\.tr)?/kampanyalar/[a-z0-9-]+"
+
+
+class AmericanExpress(Banka):
+    kurum = "American Express"
+    kok = "https://www.americanexpress.com.tr"
+    liste_adresleri = ["https://www.americanexpress.com.tr/", "https://www.americanexpress.com.tr/kampanyalar"]
+    desen = r"(?:https://www\.americanexpress\.com\.tr)?/kampanyalar/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+    daha_fazla = r"^\s*Daha Fazla Göster\s*$"
+    on_suzgec = False
+
+
+class Hopi(Banka):
+    kurum = "Hopi"
+    kok = "https://hopi.com.tr"
+    liste_adresi = "https://hopi.com.tr/kampanyalar"
+    desen = r"(?:https://hopi\.com\.tr)?/kampanya/[a-z0-9-]+/\d+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+
+class MoneyKart(Banka):
+    kurum = "Money Kart"
+    kok = "https://www.money.com.tr"
+    liste_adresi = "https://www.money.com.tr/mc/kampanyalara-bak/tum-kampanyalar/53"
+    desen = r"(?:https://www\.money\.com\.tr)?/mc/money-kampanyalari/[a-z0-9-]+/\d+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+
+class Zubizu(Banka):
+    kurum = "Zubizu"
+    kok = "https://www.zubizu.com"
+    liste_adresi = "https://www.zubizu.com/kampanyalar"
+    desen = r"(?:https://www\.zubizu\.com)?/kampanyalar/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+
+class Opet(Banka):
+    kurum = "Opet"
+    kok = "https://www.opet.com.tr"
+    liste_adresi = "https://www.opet.com.tr/kampanyalar"
+    desen = r"(?:https://www\.opet\.com\.tr)?/kampanyalar/[A-Za-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+    daha_fazla = r"^\s*Daha Fazla Göster\s*$"
+
+
+class Shell(Banka):
+    kurum = "Shell"
+    kok = "https://www.shell.com.tr"
+    liste_adresi = "https://www.shell.com.tr/suruculer/shellden-avantajli-kampanyalar.html"
+    desen = r"(?:https://www\.shell\.com\.tr)?/suruculer/shellden-avantajli-kampanyalar/[a-z0-9-]+\.html"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+
+class PetrolOfisi(Banka):
+    kurum = "Petrol Ofisi"
+    kok = "https://www.petrolofisi.com.tr"
+    liste_adresi = "https://www.petrolofisi.com.tr/kampanyalar"
+    desen = r"(?:https://www\.petrolofisi\.com\.tr)?/kampanyalar/[a-z0-9-]+"
+    haric = r"/kampanyalar/biten-kampanyalar$"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+
+
 class TrendyolPlus(Kaynak):
     # Trendyol Plus üyelerine verilen abonelik avantajları; Trendyol'un sayfası JavaScript'le doluyor ve koşul yazmıyor,
     # koşullar avantajı veren servisin kendi sayfasında (Spotify'ın Trendyol Plus teklif sayfası)
@@ -566,5 +824,8 @@ class Nkolay(Banka):
 # Kuveyt Türk, Fibabanka, Paraf sınıfları duruyor ama listede değil.
 BANKALAR = [Bonus(), Maximum(), World(), Axess(), Qnb(), VakifBank(), Enpara(), Bankkart(),
             Pep(), OnDijital(), Iyzico(), Pokus(), HayatFinans(), CepteTeb(), Teb(), Nkolay(),
-            Hadi(), Getirfinans(), Istanbulkart(), Paraf(), DenizBank(), Turkcell(), TrendyolPlus()]
+            Hadi(), Getirfinans(), Istanbulkart(), Paraf(), DenizBank(), Turkcell(), TrendyolPlus(),
+            KuveytTurk2(), TurkiyeFinans(), Albaraka(), VakifKatilim(), ZiraatKatilim(), EmlakKatilim(), DunyaKatilim(),
+            ZiraatDinamik(), Hsbc(), Odeabank(), Sekerbank(), Anadolubank(), AlternatifBank(), AhlPay(), Poca(), TurkTelekom(),
+            VodafoneHat(), AmericanExpress(), Hopi(), MoneyKart(), Zubizu(), Opet(), Shell(), PetrolOfisi()]
 KAYNAKLAR = [Papara(), Paycell(), Tami(), Uption(), Tkpay(), VodafonePay()] + BANKALAR

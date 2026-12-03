@@ -10,7 +10,13 @@ Başka bir derleme sitesine bağlı değildir; yapay zekâ kullanmaz, emin olama
 - **Banka / kart programı:** Bonus (Garanti BBVA), Maximum (İş Bankası), World (Yapı Kredi), Axess (Akbank), VakıfBank,
   Bankkart (Ziraat), Enpara, QNB, ON Dijital (Burgan), Hayat Finans, TEB (+ CEPTETEB), N Kolay, Paraf (Halkbank),
   Hadi (TOM Bank), Getirfinans, DenizBank (DenizKartım)
-- **Operatör / üyelik:** Turkcell (TV+, lifebox, fizy… kampanyaları), Trendyol Plus (Spotify'ın teklif sayfasından)
+- **Operatör / üyelik:** Turkcell (TV+, lifebox, fizy… kampanyaları), Türk Telekom, Vodafone (hat), Trendyol Plus (Spotify'ın teklif sayfasından)
+- **Katılım bankaları:** Kuveyt Türk, Türkiye Finans (Happy Card), Albaraka Türk, Vakıf Katılım, Ziraat Katılım, Emlak Katılım, Dünya Katılım
+- **Diğer bankalar:** Ziraat Dinamik, HSBC, Odeabank, Şekerbank, Anadolubank, Alternatif Bank, American Express
+- **Cüzdan / sadakat / akaryakıt:** AHL Pay, Poca, Hopi, Money Kart, Zubizu, Opet, Shell, Petrol Ofisi
+- **Kaynağı olmayan (kart havuzunda var, kampanyası toplanmıyor):** Visa (yalnız premium kartlara "my Visa"), Mastercard (bireysel liste yok),
+  Chippin (liste bağlantı vermiyor), Hayhay ve TotalEnergies (site bağlantıyı kesiyor), Rubikpara, Passo, Pazarama (kampanya sayfası yok / ürün indirimi)
+- Bitiş işareti (`son`) verilmeyen kaynakta asıl içerik, başlığın ardından en çok madde (•) gelen geçişten alınır (`_madde_yogun`).
 - Bankaların yüzlerce kampanyası var; listede adresinde/yazısında abonelik izi olanlar açılır (`aday()` ön süzgeci).
 - Vodafone Pay'in "Faturana Yansıt" kampanyaları kart adı **Vodafone Pay** ile kaydedilir (`odeme_yolu`: "Faturana Yansıt (Vodafone Pay)").
 

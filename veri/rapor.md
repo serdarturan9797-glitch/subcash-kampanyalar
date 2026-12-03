@@ -1,6 +1,46 @@
-# Abonelik kampanyaları (110 etkin)
+# Abonelik kampanyaları (132 etkin)
 
-Toplama: 2026-12-03T04:35:21 · ⚠️ okunamadı, önceki veri: Papara · biten: 14 · elenen (abonelikle ilgisiz): 305
+Toplama: 2026-12-03T05:03:23 · ⚠️ okunamadı, önceki veri: Papara · biten: 14 · elenen (abonelikle ilgisiz): 560
+
+### Anadolubank · Anadolubank Mastercard'ınız ile Google Play harcamalarınızda %50 indirim kazanın!
+- **Servisler:** — · mağaza: Google Play
+- **Ödül:** NAKIT %50 · kişi başı bir kez · yenilenme: kampanya
+- **Dönem:** ? → 2026-12-31 · **İade:** ?
+- **Kanal:** Google Play
+- ⚠️ **Kontrol:** üst sınır, iade zamanı
+- [Kaynak](https://www.anadolubank.com.tr/kampanya/anadolubank-mastercard-039-iniz-ile-google-play-harcamalarinizda-50-indirim-kazanin)
+
+### Anadolubank · Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı!
+- **Servisler:** —
+- **Ödül:** INDIRIM %15 · sınır yok/okunamadı
+- **Dönem:** ? → ? · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- ⚠️ **Kontrol:** üst sınır, bitiş tarihi, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.anadolubank.com.tr/kampanya/gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati)
+
+### Anadolubank · Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı!
+- **Servisler:** — · mağaza: Google Play
+- **Ödül:** INDIRIM %20 · sınır yok/okunamadı
+- **Dönem:** ? → ? · **İade:** ?
+- **Kanal:** Google Play
+- ⚠️ **Kontrol:** üst sınır, bitiş tarihi, iade zamanı
+- [Kaynak](https://www.anadolubank.com.tr/kampanya/harvard-business-review-dijital-aboneliklerde-20-indirim-firsati)
+
+### Anadolubank · O'Wellness'dan Avantajlı Spor Üyelikleri!
+- **Servisler:** —
+- **Ödül:** INDIRIM ? · sınır yok/okunamadı
+- **Dönem:** ? → ? · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.anadolubank.com.tr/kampanya/o-wellness-dan-avantajli-spor-uyelikleri)
+
+### Anadolubank · Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı!
+- **Servisler:** —
+- **Ödül:** BEDAVA_DONEM ? · sınır yok/okunamadı
+- **Dönem:** ? → ? · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.anadolubank.com.tr/kampanya/studio-plus-dan-3-aylik-ucretsiz-abonelik-firsati)
 
 ### Bankkart · Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira
 - **Servisler:** YouTube Premium, Amazon Prime, Disney+, Netflix, Spotify, Exxen, GAİN
@@ -683,6 +723,14 @@ Toplama: 2026-12-03T04:35:21 · ⚠️ okunamadı, önceki veri: Papara · biten
 - ⚠️ **Kontrol:** bitiş tarihi, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.peple.com.tr/kampanya/youtube-uyeliginin-psi-pepten/)
 
+### Petrol Ofisi · LPG Müşterilerine Özel TOD Süper Lig Paketi Hediye!
+- **Servisler:** TOD
+- **Ödül:** BEDAVA_DONEM %5 · tek işlemde en az 1.000 TL
+- **Dönem:** 2026-11-02 → 2026-12-31 · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- ⚠️ **Kontrol:** üst sınır, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.petrolofisi.com.tr/kampanyalar/lpg-musterilerine-ozel-tod-super-lig-paketi-hediye)
+
 ### QNB · Seçili Yapay Zekâ Platformlarında 300 TL’ye Varan ParaPuan!
 - **Servisler:** Midjourney, ChatGPT, Claude, Gemini
 - **Ödül:** PUAN ? (Mil) · toplam en çok 300 TL; en az 750 TL; kişi başı bir kez
@@ -691,6 +739,15 @@ Toplama: 2026-12-03T04:35:21 · ⚠️ okunamadı, önceki veri: Papara · biten
 - **Şartlar:** önce katıl
 - ⚠️ **Kontrol:** ödül değeri, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.qnbcard.com.tr/kampanyalar/secili-yapay-zeka-platformlarinda-300-tlye-varan-parapuan-43765)
+
+### Shell · Shell ClubSmart ile Trendyol Plus’lılara Özel 75 TL Değerinde Smart Puan Hediye!
+- **Servisler:** Trendyol Plus
+- **Ödül:** PUAN ? (Puan) · sınır yok/okunamadı
+- **Dönem:** 2026-04-13 → 2026-12-31 · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl
+- ⚠️ **Kontrol:** ödül değeri, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.shell.com.tr/suruculer/shellden-avantajli-kampanyalar/shell-clubsmart-trendyol-plus-is-birligi.html)
 
 ### TEB · Dijital Platformlarda %50 Bonus Fırsatı!
 - **Servisler:** YouTube Premium, Amazon Prime, beIN CONNECT, Apple Music, Netflix, Spotify, TV+, S Sport+, ChatGPT, Deezer, Exxen, BluTV, Fizy, MUBI, GAİN, Xbox Game Pass
@@ -857,6 +914,24 @@ Toplama: 2026-12-03T04:35:21 · ⚠️ okunamadı, önceki veri: Papara · biten
 - ⚠️ **Kontrol:** ödül değeri, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.turkcell.com.tr/kampanyalar/dijital-servis-kampanyalari/lifebox/ilk-3-ay-ucretsiz-250-gb-premium-lifebox-paketi)
 
+### Türk Telekom · Muud ve Tivibu GO’da Mobil Ödeme ile Harca, Kullanım Bedeli Ödeme!
+- **Servisler:** Tivibu, Muud
+- **Ödül:** PUAN ? (Puan) · sınır yok/okunamadı · yenilenme: kampanya
+- **Dönem:** ? → 2026-12-31 · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** ödeme: Faturana Yansıt
+- ⚠️ **Kontrol:** ödül değeri, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://bireysel.turktelekom.com.tr/mobil/kampanyalar/muud-ve-tivibu-goda-mobil-odeme-ile-harca-kullanim-bedeli-odeme)
+
+### Türk Telekom · Prime Netflix Tarifeleri Tivibu GO Kampanyası
+- **Servisler:** Tivibu, Netflix
+- **Ödül:** BEDAVA_DONEM ? · sınır yok/okunamadı
+- **Dönem:** ? → 2027-12-31 · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl
+- ⚠️ **Kontrol:** ödül değeri, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://bireysel.turktelekom.com.tr/mobil/kampanyalar/prime-netflix-tarifeleri-tivibu-go-kampanyasi)
+
 ### Uption · ChatGPT’de 70 TL Nakit İade
 - **Servisler:** ChatGPT
 - **Ödül:** NAKIT 70 TL · ayda en çok 70 TL · yenilenme: aylik
@@ -945,6 +1020,23 @@ Toplama: 2026-12-03T04:35:21 · ⚠️ okunamadı, önceki veri: Papara · biten
 - **Kart:** Kampanyaya fiziki UPTION Kart ve/veya sanal kart ile katılım sağlanabilir.
 - [Kaynak](https://www.uption.com.tr/en-son-kampanyalar/youtube)
 
+### Vakıf Katılım · Google Play Harcamalarında %50 İade!
+- **Servisler:** — · mağaza: Google Play
+- **Ödül:** NAKIT %50 · kişi başı bir kez
+- **Dönem:** 2026-10-20 → 2026-12-31 · **İade:** hemen
+- **Kanal:** Google Play
+- **Şartlar:** önce katıl
+- ⚠️ **Kontrol:** üst sınır
+- [Kaynak](https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/google-play-harcamalarinda-50-iade)
+
+### Vakıf Katılım · Vakıf Katılımlı Olanlara tabii’den Premium Üyelik!
+- **Servisler:** tabii
+- **Ödül:** INDIRIM ? · kişi başı bir kez · yenilenme: aylik
+- **Dönem:** ? → ? · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/vakif-katilimli-olanlara-tabiiden-premium-uyelik)
+
 ### VakıfBank · Dijital platformlarda 200 TL Worldpuan!
 - **Servisler:** Amazon Prime, YouTube Premium, beIN CONNECT, Apple TV+, Netflix, Spotify, Max, tabii, Exxen, Fizy, GAİN
 - **Ödül:** PUAN %25 (Worldpuan) · toplam en çok 200 TL · yenilenme: kampanya
@@ -954,6 +1046,52 @@ Toplama: 2026-12-03T04:35:21 · ⚠️ okunamadı, önceki veri: Papara · biten
 - **Kart:** Kampanyaya Like Card, Kampüs kredi kartları ve bağlı sanal kart işlemleri, Ticari Kartlar, Bankomat Kartlar, iade ve puan kullanımı işlemleri dahil değildir.
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.vakifkart.com.tr/kampanyalar/dijital-platformlarda-200-tl-worldpuan-41292)
+
+### Vodafone · 3 Ay Amazon Prime Üyeliği Vodafone'dan
+- **Servisler:** Amazon Prime
+- **Ödül:** INDIRIM ? · kişi başı bir kez
+- **Dönem:** ? → ? · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl, ödeme: Faturana Yansıt
+- **Ön koşul:** Kampanyadan, 13 Şubat 2026 itibariyle Vodafone'a son 30 gün içerisinde hattını taşıyarak veya yeni hat alarak gelen, faturasız hattan faturalı hatta geçen ya da aktif Vodafone Bireysel Faturalı abonesi olan herkes faydalanabilir.
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.vodafone.com.tr/kampanyalar/amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan)
+
+### Vodafone · FindMyKids'de 12 ay hediye abonelik
+- **Servisler:** ChatGPT
+- **Ödül:** NAKIT ? · sınır yok/okunamadı · yenilenme: kampanya
+- **Dönem:** ? → ? · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** Vodafone müşterisi
+- **Kart:** FindMyKids Uygulaması 1 yıllık abonelik hediye fırsatını kaçırmayın. 16 yaş altı gençlere ve ebeveynlere özel; ebeveyn güvenlik uygulaması 12 ay hediye! 1 yıllık abonelik hediye fırsatından faydalanma
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.vodafone.com.tr/kampanyalar/findmykids-kampanyasi)
+
+### Vodafone · Storytel üyeliğinizin 2. ayı Vodafone’dan hediye!
+- **Servisler:** Storytel
+- **Ödül:** NAKIT %50 · kişi başı bir kez
+- **Dönem:** ? → ? · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl, Vodafone müşterisi
+- ⚠️ **Kontrol:** üst sınır, bitiş tarihi, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.vodafone.com.tr/kampanyalar/storytel-firsati)
+
+### Vodafone · Storytel’de ilk 90 gün sadece 90 TL
+- **Servisler:** Storytel
+- **Ödül:** NAKIT ? · sınır yok/okunamadı
+- **Dönem:** ? → 2026-12-31 · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- ⚠️ **Kontrol:** ödül değeri, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.vodafone.com.tr/kampanyalar/storytel-indirim-firsati)
+
+### Vodafone · Sınırsız ChatGPT Paketi
+- **Servisler:** ChatGPT
+- **Ödül:** BEDAVA_DONEM ? · sınır yok/okunamadı · yenilenme: kampanya
+- **Dönem:** ? → ? · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl, Vodafone müşterisi
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.vodafone.com.tr/kampanyalar/chatgpt-kampanyasi)
 
 ### Vodafone Pay · Her Faturada Nakit İade Kazan!
 - **Servisler:** Turkcell, Vodafone, Türk Telekom
@@ -973,6 +1111,51 @@ Toplama: 2026-12-03T04:35:21 · ⚠️ okunamadı, önceki veri: Papara · biten
 - **Şartlar:** önce katıl, ödeme: Faturana Yansıt (Vodafone Pay), Vodafone müşterisi
 - [Kaynak](https://www.vodafonepay.com.tr/kampanyalar/yilbasi-alisverislerinize-ozel-500-tlye-varan-indirim)
 
+### Ziraat Dinamik · Fizy Premium Üyeliğinde Fırsat!
+- **Servisler:** Fizy
+- **Ödül:** INDIRIM %20 · sınır yok/okunamadı · yenilenme: kampanya
+- **Dönem:** 2026-06-25 → 2026-12-31 · **İade:** ?
+- **Kanal:** App Store, Google Play — Ödeme App Store / Google Play üzerinden
+- **Kart:** Gençlere BES
+- ⚠️ **Kontrol:** üst sınır, iade zamanı
+- [Kaynak](https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Fizy-Premium-Uyeliginde-Firsat-)
+
+### Ziraat Dinamik · Lifebox ile Anılarını Güvenceye Al, Hayatına Yer Aç!
+- **Servisler:** Lifebox
+- **Ödül:** INDIRIM %30 · kişi başı bir kez
+- **Dönem:** ? → 2026-12-31 · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- **Kart:** Gençlere BES
+- ⚠️ **Kontrol:** üst sınır, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Lifebox-ile-Anilarini-Guvenceye-Al--Hayatina-Yer-Ac-)
+
+### Ziraat Dinamik · Sadakatinizin coşkusunu TOD Taraftar Paketi + Eğlence Paketi ile kutlayın !
+- **Servisler:** beIN CONNECT, Digiturk, TOD
+- **Ödül:** BEDAVA_DONEM ? · sınır yok/okunamadı
+- **Dönem:** ? → 2026-12-31 · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- **Kart:** Gençlere BES
+- ⚠️ **Kontrol:** ödül değeri, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Sadakatinizin-coskusunu-TOD-Taraftar-Paketi---Eglence-Paketi-ile-kutlayin--)
+
+### Ziraat Dinamik · Taraftarı olduğunuz takımın maç coşkusunu TOD Taraftar Paketiyle yakalayın.
+- **Servisler:** beIN CONNECT, Digiturk, TOD
+- **Ödül:** BEDAVA_DONEM ? · sınır yok/okunamadı
+- **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- **Kart:** Gençlere BES
+- ⚠️ **Kontrol:** ödül değeri, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Taraftari-oldugunuz-takimin-mac-coskusunu-TOD-Taraftar-Paketiyle-yakalayin-)
+
+### Ziraat Dinamik · Ziraat Dinamikli Spor Tutkunlarına Özel S Sport Plus Özel İndirimi!
+- **Servisler:** S Sport+
+- **Ödül:** INDIRIM ? · kişi başı bir kez · yenilenme: kampanya
+- **Dönem:** ? → ? · **İade:** ?
+- **Kanal:** App Store, Google Play — Ödeme App Store / Google Play üzerinden
+- **Kart:** Gençlere BES
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, iade zamanı
+- [Kaynak](https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Ziraat-Dinamikli-Spor-Tutkunlarina-Ozel-S-Sport-Plus-Ozel-Indirimi-)
+
 ### İstanbulkart · İstanbulkart Plus ile Dijital Platform Ödemelerine %50 İade!
 - **Servisler:** Disney+, Netflix, YouTube Premium, Spotify, Max, Exxen
 - **Ödül:** NAKIT %50 · toplam en çok 250 TL · yenilenme: aylik
@@ -982,9 +1165,20 @@ Toplama: 2026-12-03T04:35:21 · ⚠️ okunamadı, önceki veri: Papara · biten
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.istanbulkart.istanbul/kampanyalar/detay?id=2760)
 
+### Şekerbank · Şekerbank TROY Kartlılara TV+ Premium Yıllık Paketinde %50 özel fiyat uygulaması!
+- **Servisler:** Max, TV+
+- **Ödül:** NAKIT %50 · sınır yok/okunamadı
+- **Dönem:** ? → ? · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** yeni müşteri
+- **Kart:** Şekerbank TROY Kartlılara TV+ Premium Yıllık Paketinde %50 özel fiyat uygulaması!
+- ⚠️ **Kontrol:** üst sınır, bitiş tarihi, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.sekerbank.com.tr/bireysel/kampanyalar/kart-kampanyalari/sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi)
+
 
 ## Elenenler
 
+- Papara · YouTube (servis yalnız anılmış)
 - Papara · Starbucks (servis yok)
 - Papara · CarrefourSA (servis yok)
 - Papara · Market Cashback (başlık ilgisiz)
@@ -1290,3 +1484,257 @@ Toplama: 2026-12-03T04:35:21 · ⚠️ okunamadı, önceki veri: Papara · biten
 - Turkcell · TV+ Yıllık Paket (ödül yok)
 - Turkcell · lifebox’ı keşfet, 1 GB internet hediyeni kazan! (ödül yok)
 - Turkcell · Pronet İndirim Kampanyası (servis yok)
+- Kuveyt Türk · Vatan'da 10.000 TL'ye Varan İndirim Fırsatı! (servis yok)
+- Kuveyt Türk · D&R'da Troy Kartla 1.000 TL'ye Varan İndirim! (servis yok)
+- Kuveyt Türk · Troy ile Emlak Vergisi’nde 3 Taksit! (başlık ilgisiz)
+- Kuveyt Türk · Kuveyt Türk Mobil'den Pratik BES Planınıza 2.000 TL Hediye! (servis yok)
+- Kuveyt Türk · Yeni Sağlam Kart Troy'lulara Özel Vade Farksız 5 Aya Varan Taksit İmkanı! (başlık ilgisiz)
+- Kuveyt Türk · Akaryakıt'ta 900 TL'ye Varan İndirim! (başlık ilgisiz)
+- Kuveyt Türk · Kuveyt Türk Kartları ile Espressolab Online Mağazada %15 İndirim (servis yok)
+- Kuveyt Türk · Daikin Harcamalarınıza 2.000 Mil Kazanma Fırsatı! (servis yok)
+- Kuveyt Türk · BabyMall’da Vade Farksız 5 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Kuveyt Türk Müşterilerine Özel %2,99 Oranlı Kar Paylı Taksitlendirme Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Othello ile 2.000 Mil Fırsatı! (servis yok)
+- Kuveyt Türk · Penelope ile 2.000 Mil Fırsatı! (servis yok)
+- Kuveyt Türk · Getmobil’de Vade Farksız 12 Aya Varan Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · Yalı Spor’da Vade Farksız 4 Aya Varan Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · Vivense’de Vade Farksız 5 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Evidea’da 4 Aya Varan Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · Sağlam Kart Sahipleri Halalbooking'de de Avantajlı! (servis yok)
+- Kuveyt Türk · Colin’s’de Vade Farksız 4 Aya Varan Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · Barçın Spor’da 4 Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Kuba Motor’da 12 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Altınyıldız Classics'te Vade Farksız 2 Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · Avansas’da Vade Farksız 5 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Kuveyt Türk'lülere Windy Car'da %30 İndirim Fırsatı! (servis yok)
+- Kuveyt Türk · Gree Klima’da Vade Farksız 12 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Civil’de Vade Farksız 4 Aya Varan Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · DemirDöküm’de 12 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Kayra’da Vade Farksız 3 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Beymen’de Vade Farksız 4 Aya Varan Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · Almila Mobilya’da 9 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Adore Mobilya’da Vade Farksız 9 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Yuki Motor’da Vade Farksız 12 Aya Varan Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · Lajivert ve Ritmik Mobilya’da Vade Farksız 9 Aya Varan Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · Kiğılı’da Vade Farksız 4 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Weltew’de 9 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Brandy’s Mağazalarında Vade Farksız 3 Aya Varan Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · Koçtaş’ta Vade Farksız 6 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Vaillant’ta 12 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Vatan’da Vade Farksız 3 Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Gürgençler'de 9 Aya Varan Taksit İmkanı! (başlık ilgisiz)
+- Kuveyt Türk · Doğtaş Grubu'nda 5 Aya Varan Taksit İmkanı! (başlık ilgisiz)
+- Kuveyt Türk · Ramsey’de Vade Farksız 4 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Divarese’de Vade Farksız 4 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Gündoğdu Mobilya’da Vade Farksız 9 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · İmza’da Vade Farksız 6 Aya Varan Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · Fakir’de Vade Farksız 3 Aya Varan Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · Starwood Yapı Market’te Vade Farksız 3 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Tergan’da Vade Farksız 3 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Columbia’da Vade Farksız 6 Aya Varan Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · Desa Grup’ta Vade Farksız 2 Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · Yolcu360'ta Araç Kiralamada İndirim Fırsatı! (servis yok)
+- Kuveyt Türk · Konfor’da Vade Farksız 9 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Penelope ve Othello’da Vade Farksız 4 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Wome Deluxe Hotel’de 9 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · İşbir Yatak ile 6’ya Varan Taksit İmkanı! (başlık ilgisiz)
+- Kuveyt Türk · Yenilio'ya Özel Vade Farksız 12'ye Varan Taksit İmkanı! (başlık ilgisiz)
+- Kuveyt Türk · Korayspor ile Vade Farksız 4'e Varan Taksit İmkanı! (başlık ilgisiz)
+- Kuveyt Türk · Saat&Saat Alışverişlerinizde 5'e Varan Taksit İmkanı! (başlık ilgisiz)
+- Kuveyt Türk · Eğitim ve Sağlık Harcamalarınızda 5 Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Enplus ile 3 Aya Varan Vade Farksız Taksit İmkanı! (başlık ilgisiz)
+- Kuveyt Türk · Lastikcim.com'da Vade Farksız 6 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Sağlık Harcamalarınıza 5 Taksit İmkanı (başlık ilgisiz)
+- Kuveyt Türk · Eğitim Harcamalarınıza 5 Taksit İmkanı (başlık ilgisiz)
+- Kuveyt Türk · Doğalgazın En Güzeli 3 Taksitle Ödeneni! (başlık ilgisiz)
+- Türkiye Finans · Kampanyalar (servis yok)
+- Türkiye Finans · Kampanyalar (servis yok)
+- Türkiye Finans · Kampanyalar (servis yok)
+- Türkiye Finans · Kampanyalar (servis yok)
+- Türkiye Finans · Kampanyalar (servis yok)
+- Türkiye Finans · Kampanyalar (servis yok)
+- Türkiye Finans · Kampanyalar (servis yok)
+- Türkiye Finans · Kampanyalar (servis yok)
+- Türkiye Finans · Kampanyalar (servis yok)
+- Türkiye Finans · Kampanyalar (servis yok)
+- Albaraka Türk · 3 Ay Ertelemeli, %1,99 Kâr Payı Oranıyla Pratik Finansman Kart! (servis yok)
+- Albaraka Türk · Albaraka'da Masraflara Son! (servis yok)
+- Albaraka Türk · Görüntülü Görüşmeyle Müşterimiz Olun, 15.000 TL’ye Varan Ödül Kazanın! (servis yok)
+- Albaraka Türk · Yurt Dışı Çıkış Harcı Kampanyası (servis yok)
+- Albaraka Türk · Vade Farksız 150.000 TL’ye Varan Destek! (servis yok)
+- Albaraka Türk · Emekli Promosyon 2026 (servis yok)
+- Albaraka Türk · Yakınını Davet Et Kampanyası (başlık ilgisiz)
+- Albaraka Türk · Otomatik Fatura Ödeme Talimatlarınıza Toplamda 2.000 TL Worldpuan! (servis yok)
+- Albaraka Türk · Albaraka Türk Müşterilerine Özel OTORAPOR’ da %25 İndirim! (servis yok)
+- Albaraka Türk · Sağlık Harcamalarına Vade Farksız 6 Taksit Kampanyası (başlık ilgisiz)
+- Albaraka Türk · Eğitim Harcamalarınıza Vade Farksız 6 Taksit Kampanyası (başlık ilgisiz)
+- Albaraka Türk · Kırtasiye Kampanyası (servis yok)
+- Albaraka Türk · Ücretsiz İSPARK Otopark Kampanyası (servis yok)
+- Albaraka Türk · HGS Talimatınıza 500 TL Worldpuan! (servis yok)
+- Albaraka Türk · Akaryakıt Kampanyası (başlık ilgisiz)
+- Albaraka Türk · TROY Kart ile Avansas.com'da İndirim Kampanyası (servis yok)
+- Albaraka Türk · TROY Kart Chippin Kampanyası (servis yok)
+- Albaraka Türk · TROY kartla D&R’da 1.000 TL indirim Kampanyası (servis yok)
+- Albaraka Türk · TROY Kartla idefix'te İndirim Kampanyası (servis yok)
+- Albaraka Türk · TROY Kartla Turkcell Pasaj’da İndirim Kampanyası (servis yok)
+- Albaraka Türk · Otopark ve Vale Harcamalarınıza %50 İade Albaraka’da! (servis yok)
+- Albaraka Türk · 8 Taksit Fırsatıyla KASKO Zamanı! (başlık ilgisiz)
+- Albaraka Türk · Limitsiz İMM Sigortasında Vade Farksız 3 Taksit! (başlık ilgisiz)
+- Albaraka Türk · Havalara Uçuran Kampanya! (servis yok)
+- Albaraka Türk · Park Sizden, Yarısı Bizden! (servis yok)
+- Albaraka Türk · Keyifli Konaklamanın Albaraka Hali! (servis yok)
+- Albaraka Türk · Restoran Harcamanızda Hesap Albaraka Usulü! (başlık ilgisiz)
+- Albaraka Türk · Kasko Sigortası Alımlarında Akaryakıt Harcamalarına 1000 TL İade! (başlık ilgisiz)
+- Albaraka Türk · Albaraka Mobil'de Şimdi "Seçkin Fırsatlar" Zamanı! (servis yok)
+- Albaraka Türk · Albaraka Kredi Kartınızla İGDAŞ Faturalarınızda 3 Taksit Fırsatı! (başlık ilgisiz)
+- Albaraka Türk · Dijital Katılma Hesabı’na Özel Paylaşım Oranları! (servis yok)
+- Albaraka Türk · Taksitlio.com Alışveriş Finansmanı (başlık ilgisiz)
+- Albaraka Türk · albaFX’te Karma Düzey 1 Ücretsiz! (servis yok)
+- Albaraka Türk · Dijitale Özel Konut ve Taşıt Finansmanı Kampanyası (servis yok)
+- Albaraka Türk · Trend Kredi Kart Kırtasiye Harcamaları İndirim Kampanyası! (servis yok)
+- Albaraka Türk · Trend Kredi Kart ile Sinema Harcamalarına %25 İndirim! (servis yok)
+- Albaraka Türk · Payını Sen Seç Finansmanı (servis yok)
+- Albaraka Türk · Hızlı Döviz İşlemleri Yanınızda! (servis yok)
+- Albaraka Türk · Enterprise Araç Kiralama Kampanyası (servis yok)
+- Albaraka Türk · Enterprise Araç Kiralama Kampanyası (servis yok)
+- Albaraka Türk · Business Kart ile Elektronik Ürün Harcamanıza 250 TL Worldpuan! (başlık ilgisiz)
+- Albaraka Türk · Togg Finansmanı (servis yok)
+- Albaraka Türk · Şubesiz Umre Finansmanı (servis yok)
+- Albaraka Türk · Eflatun Kredi Kart ile Kozmetik Harcamalarına 200 TL'ye Varan Worldpuan! (başlık ilgisiz)
+- Albaraka Türk · Restoran Harcamalarınıza Özel %10 İndirim Fırsatı! (başlık ilgisiz)
+- Albaraka Türk · Otopark Harcamalarınıza Özel %10 İndirim Fırsatı! (servis yok)
+- Albaraka Türk · Konaklamanın Ayrıcalıklı Hali! (servis yok)
+- Albaraka Türk · Ortak ATM İş Birlikleri (servis yok)
+- Albaraka Türk · Yolcu360 - Yurt Dışı Araç Kiralamalarında %20 İndirim! (servis yok)
+- Albaraka Türk · Yolcu360 - Yurt İçi Araç Kiralamada %10 İndirim! (servis yok)
+- Albaraka Türk · eSIMbooking'te %50 İndirim! (servis yok)
+- Vakıf Katılım · Tamamla Kazan (servis yalnız anılmış)
+- Vakıf Katılım · “VClub Dünyası” Artık Vakıf Katılım Mobil’de! (servis yok)
+- Vakıf Katılım · VKart’la Sağlıkta Vade Farksız 5 Taksit (başlık ilgisiz)
+- Vakıf Katılım · Etkinlik Biletlerinde 250 TL İndirim! (başlık ilgisiz)
+- Vakıf Katılım · Otel Rezervasyonlarında 2.500 TL İndirim! (başlık ilgisiz)
+- Vakıf Katılım · Sevimli Dostlarımızın Harcamalarına 5 Taksit! (başlık ilgisiz)
+- Vakıf Katılım · Nota Çiçek’te %20 İndirim! (servis yalnız anılmış)
+- Vakıf Katılım · Arzum’da %15 İndirim! (servis yalnız anılmış)
+- Vakıf Katılım · Taze Çiçek’te %15 İndirim! (servis yalnız anılmış)
+- Vakıf Katılım · Mastercard’la Eğitimde Vade Farksız 5 Taksit (başlık ilgisiz)
+- Vakıf Katılım · TROY’la Eğitimde Vade Farksız 5 Taksit (başlık ilgisiz)
+- Vakıf Katılım · Muhiku’da %20 İndirim! (servis yalnız anılmış)
+- Vakıf Katılım · Dijitalden Müşteri Ol, Hisse Senedi İşlemlerinde %75 Komisyon İndirimi Kazan! (servis yok)
+- Vakıf Katılım · Vakıf Katılım Taksit Sistemiyle Yamaha İçin Her Zaman Bir Yol Var! (başlık ilgisiz)
+- Vakıf Katılım · Espressolab Hediye Kahve Kampanyası (başlık ilgisiz)
+- Vakıf Katılım · Vakıf Katılım Taksit Sistemiyle Herkesin Aklı Honda! (başlık ilgisiz)
+- Vakıf Katılım · TROY’dan D&R’da 1.000 TL’ye Varan İndirim! (servis yok)
+- Vakıf Katılım · Evidea’da 300 TL İndirim! (servis yok)
+- Vakıf Katılım · Yemeksepeti’nde 150 TL İndirim! (servis yok)
+- Vakıf Katılım · AVVA’da Tüm İndirimlere Ek %10 İndirim! (servis yalnız anılmış)
+- Vakıf Katılım · Vakıf Katılımlı Olanlara BİM’den 500 TL Hediye Çeki! (servis yalnız anılmış)
+- Vakıf Katılım · Martı Süper Üye Paketi Alımlarında 200 TL İndirim! (servis yalnız anılmış)
+- Vakıf Katılım · Vakıf Katılımlı Olanlara Hepsiburada'dan 500 TL Hediye Çeki! (servis yalnız anılmış)
+- Vakıf Katılım · Kasım Harcamalarının Yarısı VClub’dan! (servis yok)
+- Vakıf Katılım · TROY’dan Chippin İşyerlerinde 1.500 TL’ye Varan ChipPuan! (servis yok)
+- Vakıf Katılım · Harrem'de Tüm İndirimlere Ek %10 İndirim! (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
+- Emlak Katılım · Emlak Katılım Debit Kart ile İlk Harcamanızın Yarısı Nakit İade! (servis yok)
+- Emlak Katılım · Emlak Katılım Paraf ve Emlak Katılım Debit Kart ile Tüm Harcamalarınızda 5.000 TL Hediye! (servis yok)
+- Emlak Katılım · Emlak Katılım Paraf ile İGDAŞ Fatura Ödemelerinizde Vade Farksız 3 Taksit Fırsatı! (başlık ilgisiz)
+- Emlak Katılım · Emlak Katılım Debit Kart ile İlk Harcamanızın Yarısı Nakit İade! (servis yok)
+- Emlak Katılım · Emlak Katılım Paraf Kartına Özel Lounge Hediye Fırsatı! (servis yok)
+- Emlak Katılım · Emlak Katılım Kartlarına Özel Aksuvital’de %30 İndirim! (servis yok)
+- Emlak Katılım · Emlak Katılım Paraf ve Emlak Katılım Debit Kart ile Akaryakıt Harcamalarınızda 5.000 TL Hediye! (başlık ilgisiz)
+- Emlak Katılım · Tüm Harcamalarınızın %10’u Emlak Katılım’dan! (servis yok)
+- Emlak Katılım · Emlak Katılım Paraf ile Doğum Gününüz Kutlu Olsun! (servis yok)
+- Emlak Katılım · Emlak Katılım Paraf 5.000 TL ve Üzeri Harcamanıza 2.500 TL Hediye! (servis yok)
+- Emlak Katılım · TROY ile Getir’de 1.000 TL’ye Varan İndirim! (servis yok)
+- Emlak Katılım · Emlak Katılım Paraf ve Emlak Katılım Debit Kart ile Market Harcamalarınızda 2.000 TL Hediye! (başlık ilgisiz)
+- Emlak Katılım · Enterprise Araç Kiralamalarında %35 İndirim Fırsatı! (servis yok)
+- Emlak Katılım · RentGo'da %40 İndirim Fırsatı! (servis yok)
+- Emlak Katılım · Emlak Katılım Paraf ve Emlak Katılım Debit ile Biletinial Etkinliklerinde %20 İndirim! (başlık ilgisiz)
+- Emlak Katılım · HediyeSepeti’nde Emlak Katılım Kartlarına Özel %20 İndirim Fırsatı! (servis yok)
+- Emlak Katılım · Hızlı Çiçek’te Tüm İndirimlere Ek %20 İndirim Fırsatı! (servis yok)
+- Emlak Katılım · Modanisa’da Tüm İndirimlere Ek %15 İndirim Fırsatı! (servis yok)
+- Emlak Katılım · Marina Mayo’da Tüm Ürünlerde %15 İndirim! (servis yok)
+- Emlak Katılım · Sachane’de %20 İndirim! (servis yok)
+- Emlak Katılım · Petidi.com’da Emlak Katılım Kartlarına Özel %10 İndirim Fırsatı! (servis yok)
+- Emlak Katılım · Dynoas’da Emlak Katılım Kartlarına Özel %40 İndirim Fırsatı! (servis yok)
+- Dünya Katılım · Birikimlerinize Güneş Açsın! (servis yok)
+- Dünya Katılım · Hediyeniz Altın Olsun, Fiziki Altın Alana Altın Hediye! (başlık ilgisiz)
+- Dünya Katılım · Altın Kazandıran Alışveriş Dünya Katılım’da ! (başlık ilgisiz)
+- Dünya Katılım · Davet Et, Altın Kazan! (başlık ilgisiz)
+- Dünya Katılım · Doğal Gaz Faturalarınıza Vade Farksız 3 Taksit Fırsatı! (başlık ilgisiz)
+- Dünya Katılım · Kur Farkıyla Öndesin! (servis yok)
+- Dünya Katılım · Dünya Katılım Paraf Aralık Ayı Kampanyaları (servis yok)
+- Dünya Katılım · ⏰ Kampanya Süresi Dolmuştur! Yeni Müşterilere Özel Altına Altın Hediye Kampanyası! (başlık ilgisiz)
+- HSBC · 3 ay boyunca komisyonsuz pay senedi işlemi imkânı! (servis yok)
+- HSBC · Çocuklarınızı Premier Junior’ın ayrıcalıklarla dolu dünyası ile tanıştırın, Modern Hesap’ta Hoş Geldin Faizinden Yararlanın! (servis yok)
+- HSBC · HSBC Premier’e Davet Et Kazan! (başlık ilgisiz)
+- HSBC · Zara, Massimo Dutti, Oysho, Bershka, Pull&Bear, Stradivarius, Lefties ve Zara Home mağazalarında 1,000 TL NakitPuan! (başlık ilgisiz)
+- HSBC · JACK&JONES mağazalarında 500 TL değerinde NakitPuan! (servis yok)
+- HSBC · Yurt Dışı Duty Free Harcamalarında %15 İndirim! (servis yok)
+- HSBC · Yurt Dışı Restoran Harcamalarında %15 İndirim! (başlık ilgisiz)
+- HSBC · Yurt dışı otel harcamalarında %10 İndirim! (başlık ilgisiz)
+- HSBC · Sabiha Gökçen İç Hatlar Terminali’nde Geçerli Ücretsiz ALLWAYS Fast Track/Hızlı Geçiş (servis yok)
+- HSBC · HSBC Premier kredi kartı sahiplerine Galataport Deniz Dolmuşları ile ulaşımda %50 indirim! (servis yalnız anılmış)
+- HSBC · HSBC Premier Mastercard Silver Logolu kredi kartınız ile Galataport Otopark 1TL! (servis yalnız anılmış)
+- Odeabank · Aylık %3,05’ten başlayan faiz oranı ile İhtiyaç Kredisi Odea'da! (servis yok)
+- Odeabank · Arkadaşını Davet Et, 37.500 TL Nakit Ödül Kazanma Şansını Yakala! (başlık ilgisiz)
+- Odeabank · Otomatik Fatura Talimatlarınıza Nakit İadeniz Odea'da! (servis yok)
+- Odeabank · 20 gram altın alımına 20 gram gümüş hediye! (başlık ilgisiz)
+- Odeabank · Odea’da TL Mevduatınıza %38,50'ye Varan Faiz Oranı Fırsatı (servis yalnız anılmış)
+- Anadolubank · Workhy’den Dünyada Dijital Şirketleşme Süreçlerinde %20 indirim fırsatı! (servis yok)
+- Anadolubank · Mükellef'ten Türkiye'de Dijital Şirketleşme Süreçlerinde %10 indirim fırsatı! (servis yok)
+- Anadolubank · Blueit Dijital Su Yönetimi ve Su Verimliliği Danışmanlık Hizmetlerinde %10 indirim ve 15 gün Ücretsiz Blueit Platform Erişimi fırsatı! (servis yok)
+- Anadolubank · Paperzero'dan Dijital İmzada %25 indirim fırsatı! (servis yok)
+- Alternatif Bank · GastroClub Ayrıcalıkları Alternatif Bank Mobil’de! (servis yalnız anılmış)
+- Alternatif Bank · %3,39 Faiz Oranı ile Yeni Müşterilere Özel Dijital İhtiyaç Kredisi Kampanyası (servis yok)
+- Alternatif Bank · VOV Hesap Bitmeyen Hoş Geldin Faizi Fırsatı! (servis yok)
+- Alternatif Bank · VOV Kart Nakit İade Kampanyası (servis yok)
+- Alternatif Bank · Giyim Alışverişlerinizde Toplam 1.000 TL Bonus! (başlık ilgisiz)
+- Alternatif Bank · Beyaz Eşya ve Elektronik Harcamalarına 1.750 TL’ye Varan Bonus! (başlık ilgisiz)
+- Alternatif Bank · Market Alışverişlerinize Toplam 1.200 TL Bonus! (başlık ilgisiz)
+- Alternatif Bank · Market Harcamalarınıza 1.000 TL’ye varan Bonus! (başlık ilgisiz)
+- Alternatif Bank · Mobilya Harcamalarınıza 2.000 TL’ye varan Bonus! (başlık ilgisiz)
+- Alternatif Bank · Hisse Virman Kampanyası (servis yok)
+- Alternatif Bank · Akaryakıt Harcamalarınıza Toplam 100 TL Bonus! (başlık ilgisiz)
+- Alternatif Bank · Market Harcamalarınıza 500 TL Bonus! (başlık ilgisiz)
+- Alternatif Bank · Trendyol Alışverişinize Toplam 500 TL Bonus! (servis yok)
+- Alternatif Bank · Ramazan Harcamalarınıza 1.500 TL’ye Varan Bonus! (servis yok)
+- Alternatif Bank · Opet İstasyonlarında 4 defa 1.300 TL ve Üzeri Harcamalarınıza 350 TL İndirim! (servis yok)
+- Alternatif Bank · Market Alışverişlerinize Toplam 1.000 TL Bonus! (başlık ilgisiz)
+- Alternatif Bank · Şubat ayında yapacağınız alışverişlerinize toplam 1.200 TL’ye varan Bonus! (servis yok)
+- Alternatif Bank · Total Energies İstasyonlarında tek seferde 4 defa 1.000 TL ve üzeri Harcamalarınıza 250 TL’ye varan İndirim! (servis yok)
+- Poca · Çetinkaya - Poca APP (servis yok)
+- Poca · Gencallar - Poca APP (servis yok)
+- Poca · Çağrı Market - Poca APP (başlık ilgisiz)
+- Poca · Kim Market - Poca APP (başlık ilgisiz)
+- Poca · Mudo Concept - Poca APP (servis yok)
+- Poca · Mudo - Poca APP (servis yok)
+- Poca · Özdilek - Poca APP (servis yok)
+- Poca · Toyzz Shop - Poca APP (servis yok)
+- Poca · Medipol İstanbul - Poca APP (servis yok)
+- Türk Telekom · Dijital Puan (servis yalnız anılmış)
+- Türk Telekom · Dijital Servisler Kampanyası (servis yalnız anılmış)
+- American Express · Yurt dışı harcamalarınıza 5.000 TL indirim! (başlık ilgisiz)
+- American Express · Yurt dışı harcamalarınıza 2.500 TL indirim! (başlık ilgisiz)
+- American Express · BonusFlaş'ın yeni yıl çekilişiyle Togg, Vespa veya iPhone 18 Pro Max kazanma şansını yakalayabilirsiniz! (servis yok)
+- Money Kart · Migroskop Dijital (servis yok)
+- Money Kart · 5M Migroskop Dijital (servis yok)
+- Money Kart · Migros Jet Dijital (servis yok)
+- Money Kart · MacroStyle Dijital (servis yok)
+- Money Kart · Piknik-Bahçe Dijital (servis yok)
+- Opet · Fasty Match Oyun Kampanyası (servis yok)

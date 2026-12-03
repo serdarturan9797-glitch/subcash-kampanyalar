@@ -120,7 +120,7 @@ def baglantilar(html: str, desen: str, kok: str) -> dict[str, str]:
     Ön süzgeç için: kampanyanın kartındaki başlık çoğu zaman bağlantının içindedir."""
     sonuc: dict[str, str] = {}
     for m in re.finditer(r'<a\s([^>]*)>(.*?)</a>', html, re.S | re.I):
-        h = re.search(r'href="(' + desen + r')(?:[?#][^"]*)?"', m.group(1))
+        h = re.search(r'href="\s*(' + desen + r')(?:[?#][^"]*)?\s*"', m.group(1))  # Vodafone: adresin sonunda boşluk
         if not h:
             continue
         u = h.group(1)

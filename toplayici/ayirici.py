@@ -99,6 +99,8 @@ def servisler(t: str) -> list[str]:
     bulunan, maske = [], _latin(t)
     # cihaz listesi ("Smart TV, Android TV, Apple TV ve Chromecast üzerinden izlenebilir"): Apple TV burada servis değil cihaz
     maske = re.sub(r"((?:smart|android) tv[^.\n]{0,40}?)apple tv", r"\1 ", maske)
+    # sayfa altındaki sosyal medya bağlantıları (tek başına satırda "Instagram", "YouTube"…) servis değil
+    maske = re.sub(r"(?m)^[•\s]*(?:instagram|youtube|facebook|twitter|x|linkedin|tiktok|whatsapp|telegram|spotify)[\s'’a-zçğıöşü]{0,12}$", " ", maske)
     for a, sid, d in _TAKMA_DESEN:
         if d.search(maske):
             if sid not in bulunan:
