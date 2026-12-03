@@ -3,6 +3,7 @@ name: Kampanyaları topla
 on:
   schedule:
     - cron: "0 3 * * 1"   # her pazartesi 06:00 (Türkiye)
+    - cron: "0 17 1 * *"  # her ayın 1'i 20:00 (Türkiye): cashback kampanyaları genelde ayın 1'inde yenilenir
   workflow_dispatch:       # GitHub'da "Run workflow" düğmesiyle elle
     inputs:
       kurumlar:
