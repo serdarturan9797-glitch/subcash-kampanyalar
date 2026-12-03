@@ -19,7 +19,8 @@ def topla(yalniz: set[str] | None = None) -> dict:
     sonuc = {"tarih": datetime.datetime.now().isoformat(timespec="seconds"), "kaynaklar": {}}
     try:
         for k in KAYNAKLAR:
-            if yalniz and not {k.kurum.lower(), k.kurum.lower().replace(" ", "")} & yalniz:  # "vodafonepay" ya da "vodafone pay"
+            ad = k.kurum.replace("İ", "i").replace("I", "ı").lower()
+            if yalniz and not {ad, ad.replace(" ", "")} & yalniz:  # "vodafonepay" ya da "vodafone pay"; "istanbulkart"
                 continue
             kayit = {"adresler": 0, "kampanyalar": [], "hatalar": []}
             try:

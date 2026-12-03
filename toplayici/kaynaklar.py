@@ -366,11 +366,112 @@ class Bankkart(Banka):
 
 
 class Paraf(Banka):
+    # Halkbank; kampanya bağlantıları JavaScript ile ve "DAHA FAZLA" düğmesiyle geliyor
+    son = ['\nPAYLAŞ\n', 'İlginizi Çeke']
     kurum = "Paraf"
     kok = "https://www.paraf.com.tr"
     liste_adresi = "https://www.paraf.com.tr/tr/kampanyalar.html"
-    kategori_deseni = r"https://www\.paraf\.com\.tr/tr/kampanyalar/[a-z0-9-]+\.html"
     desen = r"(?:https://www\.paraf\.com\.tr)?/tr/kampanyalar/[a-z0-9-]+/[a-z0-9-]+\.html"
+    liste_tarayiciyla = True
+    daha_fazla = r"^\s*DAHA FAZLA\s*$"
+
+
+class Hadi(Banka):
+    # TOM Bank → Hadi Katılım Bankası; kampanyalar ayrı sitede
+    son = ['\nİlginizi Çekebilir\n', '\nHadi Keşfet\n']
+    kurum = "Hadi"
+    kok = "https://tombankhadi.com"
+    liste_adresi = "https://tombankhadi.com/hadi-kazan/kampanyalar"
+    desen = r"(?:https://tombankhadi\.com)?/kampanyalar/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    daha_fazla = r"^\s*Daha fazla göster\s*$"
+    on_suzgec = False  # az kampanya: hepsi açılır
+    liste_basligi = r".*GEÇMİŞ KAMPANYA.*"  # bitmiş kampanyanın sayfası açık kalıyor, başlığa "(GEÇMİŞ KAMPANYA)" ekleniyor
+
+
+class Getirfinans(Banka):
+    son = ['\ngetirfinanslı ol\n', "\ngetirfinans'ı indir"]
+    kurum = "Getirfinans"
+    kok = "https://www.getirfinans.com"
+    liste_adresi = "https://www.getirfinans.com/kampanyalar/"
+    desen = r"(?:https://www\.getirfinans\.com)?/kampanyalar/[a-z0-9-]+/?"
+    liste_tarayiciyla = True
+    daha_fazla = r"^\s*daha fazla göster\s*$"
+    on_suzgec = False
+
+
+class Istanbulkart(Banka):
+    son = ['\n• Başvuru Merkezleri\n', "\nİstanbulkart Mobil'i İndir"]
+    kurum = "İstanbulkart"
+    kok = "https://www.istanbulkart.istanbul"
+    liste_adresi = "https://www.istanbulkart.istanbul/kampanyalar"
+    desen = r"/kampanyalar/detay\?id=\d+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+    on_suzgec = False
+
+
+class DenizBank(Banka):
+    # DenizBank kart kampanyaları DenizKartım sitesinde (bağlantılar göreli: "kampanyalar/…")
+    son = ['İLGİNİZİ ÇEKEBİLECEK DİĞER KAMPANYALAR', '\n• DENİZBANK KART DÜNYASI']
+    kurum = "DenizBank"
+    kok = "https://www.denizkartim.com"
+    liste_adresleri = ["https://www.denizkartim.com/kampanyalar", "https://www.denizkartim.com/denizbank-kampanyalari"]
+    desen = r"/?kampanyalar/[a-z0-9-]+"
+    haric = r"/kampanyalar/(?:biten-kampanyalar|denizbank-kampanyalari)$"
+
+
+class Turkcell(Banka):
+    # operatör: dijital servis (TV+, BiP, GAME+, lifebox) ve marka kampanyaları
+    son = ['\nİlginizi Çekebilecek', '\nDiğer Kampanyalar\n', '\nKampanyaya Katılmak İçin']
+    kurum = "Turkcell"
+    kok = "https://www.turkcell.com.tr"
+    liste_adresleri = [
+        "https://www.turkcell.com.tr/kampanyalar/dijital-servis-kampanyalari",
+        "https://www.turkcell.com.tr/kampanyalar/dijital-servis-kampanyalari/tv-plus",
+        "https://www.turkcell.com.tr/kampanyalar/dijital-servis-kampanyalari/bip",
+        "https://www.turkcell.com.tr/kampanyalar/dijital-servis-kampanyalari/game-plus",
+        "https://www.turkcell.com.tr/kampanyalar/dijital-servis-kampanyalari/lifebox",
+        "https://www.turkcell.com.tr/kampanyalar/marka-kampanyalari/marka-kampanyalari",
+    ]
+    desen = r"(?:https://www\.turkcell\.com\.tr)?/kampanyalar/(?:dijital-servis-kampanyalari|marka-kampanyalari)/[a-z0-9-]+/[a-z0-9-]+"
+    liste_tarayiciyla = True
+    tarayiciyla = True
+    # ön süzgeç açık: marka kampanyalarından (Mavi, Flo…) yalnız abonelik izi olanlar (fizy, YouTube…) açılır; BiP elenir
+
+    def oku(self, url: str, tarayici: Tarayici) -> dict:
+        # sayfa: menü + "• Başlık Başlık" yol satırı + asıl içerik + "Son Ziyaret Edilen Kampanyalar" + menü.
+        # Asıl içerik, başlığın TEK BAŞINA durduğu ilk satırdan başlar.
+        h = self.html(url, tarayici)
+        b = _baslik(h)
+        m = metne(h)
+        for s in ("\nSon Ziyaret Edilen Kampanyalar", "\nKurumsal\nHakkımızda"):
+            if s in m:
+                m = m[:m.index(s)]
+                break
+        satirlar = m.split("\n")
+        bas = next((i for i, x in enumerate(satirlar) if i > 0 and x.strip() == b.strip()), 0)
+        return {"kurum": self.kurum, "url": url, "baslik": b, "metin": "\n".join(satirlar[bas:]).strip()}
+
+
+class TrendyolPlus(Kaynak):
+    # Trendyol Plus üyelerine verilen abonelik avantajları; Trendyol'un sayfası JavaScript'le doluyor ve koşul yazmıyor,
+    # koşullar avantajı veren servisin kendi sayfasında (Spotify'ın Trendyol Plus teklif sayfası)
+    kurum = "Trendyol Plus"
+    kok = "https://www.spotify.com"
+    sayfalar = {"https://www.spotify.com/tr-tr/ppt/trendyol-plus": "Trendyol Plus üyelerine Spotify Premium ilk dört ay ücretsiz"}
+    tarayiciyla = True
+    son = ["\nNeden Premium?", "\nŞirket\n"]
+
+    def adresler(self, tarayici: Tarayici) -> list[str]:
+        self.listede = len(self.sayfalar)
+        return list(self.sayfalar)
+
+    def oku(self, url: str, tarayici: Tarayici) -> dict:
+        m = metne(self.html(url, tarayici))
+        b = self.sayfalar[url]
+        i = m.find("Spotify Premium'u edin")
+        return {"kurum": self.kurum, "url": url, "baslik": b, "metin": (b + "\n" + arasi(m[max(i, 0):], None, self.son)).strip()}
 
 
 class Pep(Banka):
@@ -464,5 +565,6 @@ class Nkolay(Banka):
 # sahibinin istediği kurumlar (Vodafone Pay: bilgisayardaki güvenlik yazılımı siteyi "kimlik avı" diye engelliyor, eklenmedi).
 # Kuveyt Türk, Fibabanka, Paraf sınıfları duruyor ama listede değil.
 BANKALAR = [Bonus(), Maximum(), World(), Axess(), Qnb(), VakifBank(), Enpara(), Bankkart(),
-            Pep(), OnDijital(), Iyzico(), Pokus(), HayatFinans(), CepteTeb(), Teb(), Nkolay()]
+            Pep(), OnDijital(), Iyzico(), Pokus(), HayatFinans(), CepteTeb(), Teb(), Nkolay(),
+            Hadi(), Getirfinans(), Istanbulkart(), Paraf(), DenizBank(), Turkcell(), TrendyolPlus()]
 KAYNAKLAR = [Papara(), Paycell(), Tami(), Uption(), Tkpay(), VodafonePay()] + BANKALAR

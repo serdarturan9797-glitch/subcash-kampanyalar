@@ -71,7 +71,7 @@
    "ad": "DenizBank",
    "tur": "banka",
    "kaynak": "https://www.denizbank.com/kredi-karti/bireysel-bankacilik",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "resmi"
   },
   {
@@ -111,7 +111,7 @@
    "ad": "Getirfinans",
    "tur": "dijital_banka",
    "kaynak": "https://getirfinans.com/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -119,7 +119,7 @@
    "ad": "Halkbank",
    "tur": "banka",
    "kaynak": "https://www.paraf.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -159,7 +159,7 @@
    "ad": "İstanbulkart",
    "tur": "cuzdan",
    "kaynak": "https://www.istanbulkart.istanbul/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -348,10 +348,10 @@
   },
   {
    "id": "tombank",
-   "ad": "TOM Bank",
-   "tur": "dijital_banka",
-   "kaynak": "https://www.tombank.com.tr/",
-   "kampanya_toplaniyor": false,
+   "ad": "Hadi (TOM Bank)",
+   "tur": "katilim",
+   "kaynak": "https://tombankhadi.com/",
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -367,7 +367,7 @@
    "ad": "Trendyol Plus",
    "tur": "sadakat",
    "kaynak": "https://www.trendyol.com/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -375,7 +375,7 @@
    "ad": "Turkcell",
    "tur": "operator",
    "kaynak": "https://www.turkcell.com.tr/",
-   "kampanya_toplaniyor": false,
+   "kampanya_toplaniyor": true,
    "dogrulama": "referans"
   },
   {
@@ -4460,7 +4460,7 @@
    "segment": "standart",
    "programlar": [
     {
-     "id": "TOM Bank"
+     "id": "Hadi"
     }
    ],
    "aktif": true,
@@ -4476,7 +4476,7 @@
    "segment": "premium",
    "programlar": [
     {
-     "id": "TOM Bank"
+     "id": "Hadi"
     }
    ],
    "aktif": true,

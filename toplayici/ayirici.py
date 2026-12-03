@@ -53,6 +53,8 @@ GENEL = ["oyun keyfi", "oyun harcama", "oyun platform", "dijital platform", "dij
 GUCLU = ["dijital platform", "dijital üyelik", "dijital yayın", "yapay zeka", "yapay zekâ", "oyun platform", "müzik platform"]
 # abonelik olmayan (oyun içi alım vb.) servisler: kampanyada yalnız bunlar varsa ilgisizdir
 ABONELIK_DEGIL = {"PUBG Mobile", "Riot Games"}
+# kampanyası kendi servis paketi olan kurumlar (operatör): servis yalnız başlıktan
+TEK_SERVIS_KURUMLARI = {"Turkcell", "Türk Telekom", "Vodafone"}
 # servis bulunamayan kampanyada bunlar varsa abonelikle ilgisizdir
 ILGISIZ = ["market", "akaryakıt", "kahve", "restoran", "giyim", "kozmetik", "elektronik", "beyaz eşya", "mobilya", "otel",
            "uçuş", "bilet", "taksit", "altın", "kıymetli maden", "eft", "havale", "para transfer", "para gönder", "harç",
@@ -95,6 +97,8 @@ _TAKMA_DESEN.append(("max", "Max", re.compile(
 
 def servisler(t: str) -> list[str]:
     bulunan, maske = [], _latin(t)
+    # cihaz listesi ("Smart TV, Android TV, Apple TV ve Chromecast üzerinden izlenebilir"): Apple TV burada servis değil cihaz
+    maske = re.sub(r"((?:smart|android) tv[^.\n]{0,40}?)apple tv", r"\1 ", maske)
     for a, sid, d in _TAKMA_DESEN:
         if d.search(maske):
             if sid not in bulunan:
@@ -163,6 +167,11 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     # --- servisler ve mağaza
     s, m = [x for x in servisler(t) if x not in ABONELIK_DEGIL], magazalar(t)
     k["servisler"] = s
+    # operatörün kendi servis paketi ("TV+ Aylık Paket"): metinde içerik olarak geçen servisler (HBO Max, S Sport…) kampanyanın
+    # servisi değil; başlıkta servis varsa yalnız o
+    sb = [x for x in servisler(kucuk(baslik)) if x not in ABONELIK_DEGIL]
+    if ham["kurum"] in TEK_SERVIS_KURUMLARI and sb:
+        k["servisler"] = s = sb
     # mağazanın kendisine verilen kampanya ("App Store'da 250 TL"): mağaza başlıkta geçiyorsa ya da hiç servis yoksa
     mb = magazalar(kucuk(baslik))
     k["magaza_kampanyasi"] = mb or (m if not s else [])
@@ -171,14 +180,19 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
 
     # --- ödül
     odul: dict = {"tur": None, "birim": "TL", "deger_tipi": None, "oran": None, "tutar": None}
-    if re.search(r"tk para|mil(?![a-zçğıöşü])|miles", t):
+    if re.search(r"(?:üyelik|üyeliği|abonelik|aboneliği|paket|paketi) hediye|ücretsiz izle|ilk (?:\d+ |bir |iki |üç |dört |altı )?ay(?:ı)? ücretsiz|(?:\d+|bir|iki|üç|dört|altı) ay(?:lık)? (?:ücretsiz|bedava)",
+                 kucuk(baslik)):
+        # başlık bir dönem bedava üyelik veriyor ("tabii Premium Üyeliği Hediye", "S Sport Plus'ı ilk ay ücretsiz izle")
+        odul["tur"] = "BEDAVA_DONEM"
+    elif re.search(r"tk para|mil(?![a-zçğıöşü])|miles", t):
         odul["tur"], odul["birim"] = "PUAN", ("TK Para" if "tk para" in t else "Mil")
     elif re.search(r"parapuan|chip-para|worldpuan|maxipuan|bonus|jest lira|puan", t) and "nakit iade" not in t:
         odul["tur"] = "PUAN"
         odul["birim"] = next((u for u in ["ParaPuan", "chip-para", "Worldpuan", "Maxipuan", "Jest Lira", "Bonus"] if kucuk(u) in t), "Puan")
     elif re.search(r"nakit iade|cashback|nakit olarak|hediye para|iade", t):
         odul["tur"] = "NAKIT"
-    elif "indirim" in t:
+    elif "indirim" in t or re.search(r"ilk \d+ (?:ay|fatura dönemi)[^\n]{0,20}?\s*\d+\s*tl", t):
+        # "İlk 3 ay 199 TL, kalan aylar 299 TL": tanıtım fiyatı = indirim
         odul["tur"] = "INDIRIM"
     elif re.search(r"(\d+|bir|iki|üç) ay(lık)? (ücretsiz|bedava|hediye)|ücretsiz|bedava", t):
         odul["tur"] = "BEDAVA_DONEM"
@@ -255,6 +269,7 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         bas = _tarih(m2.group(1), m2.group(2) or m2.group(5), m2.group(3) or y2, yil)
     m3 = re.search(r"son (?:geçerlilik|katılım) tarihi:?\s*(\d{1,2})\s+" + AY + r"\s+(\d{4})", t) \
         or re.search(r"son gün:?\s*(\d{2})\.(\d{2})\.(\d{4})", t) \
+        or re.search(r"son gün:?\s*(\d{1,2})\s+" + AY + r"\s+(\d{4})", t) \
         or re.search(r"(\d{2})\.(\d{2})\.(\d{4})\s*(?:tarihine|'?[ty]?[ae]) kadar", t) \
         or re.search(r"(\d{1,2})\s+" + AY + r"\s+(\d{4})(?:'?[a-zçğıöşü]*)?\s+(?:tarihine\s+)?kadar", t)
     if not son and m3:
@@ -347,7 +362,11 @@ def calistir(bugun: datetime.date | None = None) -> dict:
                 continue
             k = ayir(h, bugun)
             k["ilgi"] = neden
-            if not k["odul"]["tur"] and not k["odul"]["deger_tipi"]:  # ödülü olmayan tanıtım sayfası ("Tüm aboneliklerin tek ekranda")
+            # ödülü olmayan tanıtım sayfası ("Tüm aboneliklerin tek ekranda"); yalnız metinde abonelik geçen ve ödül değeri
+            # olmayan sayfa da tanıtımdır ("İstanbulkart Plus ile dijital platform üyeliklerini yönet")
+            # operatörün indirimsiz paket sayfası ("TV+ Aylık Paket: ayda 299 TL") kampanya değildir
+            if (not k["odul"]["tur"] and not k["odul"]["deger_tipi"]) or (neden == "metin" and not k["odul"]["deger_tipi"]) \
+                    or (kurum in TEK_SERVIS_KURUMLARI and not k["odul"]["tur"]):
                 elenen.append({"kurum": kurum, "baslik": h["baslik"], "neden": "ödül yok"})
                 continue
             secilen.append(k)
