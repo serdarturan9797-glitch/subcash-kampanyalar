@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-03T05:30:02",
+ "uretim": "2026-12-03T21:41:49",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -11824,6 +11824,261 @@
    ],
    "bitti": false,
    "ilgi": "servis"
+  },
+  {
+   "id": "pazarama:yeni-pluslilara-tvplus-premiumx-hbo-max-hediye",
+   "kurum": "Pazarama",
+   "baslik": "Yeni Plus'lıların İlk Siparişine Özel 1 Aylık TV+ Premium Ayrıcalığı Hediye!",
+   "kaynak": "https://www.pazarama.com/pazarama-plus/kampanya/detay/yeni-pluslilara-tvplus-premiumx-hbo-max-hediye",
+   "gorsel": null,
+   "servisler": [
+    "Max",
+    "TV+"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "BEDAVA_DONEM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-09"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Plus Kampanyalarım",
+    "Yeni Plus'lıların İlk Siparişine Özel 1 Aylık TV+ Premium Ayrıcalığı Hediye!",
+    "Kampanyadan yalnızca yeni Pazarama Plus üyesi olmuş ve ilk siparişini verenler faydalanabilir.",
+    "Kampanyadan faydalanmak için aşağıda yer alan ‘’Kampanyaya katıl’’ butonuna tıklanmış olması gerekmektedir.",
+    "İlk sipariş verildikten 15 gün sonra, kazanılan hediye kodu Pazarama Plus'a kayıtlı e-posta adresinize mail ile iletilecektir.",
+    "Kampanya 5.000 kod ile sınırlıdır.",
+    "Kampanya 1- 9 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Her kullanıcı kampanyadan 1 kez yararlanabilir.",
+    "Kampanyadan faydalanabilmek için kampanya kodunun https://tvplus.com.tr/promo adresine telefon numarası ve \"Hediye Kodu\" alanına girilerek aktive edilmesi gerekmektedir.",
+    "Her kod tek kullanımlıktır.",
+    "Mevcutta aktif TV+ üyeliği bulunan kullanıcılar kampanyadan yararlanamaz.",
+    "Üyeliğinizi iptal etmediğiniz takdirde kampanya döneminin ardından TV+ Premium aylık paket üyeliğiniz, otomatik yenileme özelliği ile takip eden dönem için güncel fiyatlar ile yenilenir.",
+    "Üyeliğiniz başladıktan sonra TV+’ı cep telefonunuzdan, tabletinizden, bilgisayarınızdan ya da akıllı televizyonunuzdan indirip hemen izlemeye başlayabilirsiniz.",
+    "HBO Max Standard plan, TV+ paketlerine dahildir. Bazı HBO Max içerikleri, dönemsel spor kanalları ve canlı etkinlikler TV+ üzerinden sunulan TV+ paketlerinde yer almayabilir. HBO Max üzerinden izleyebilmek için HBO Max hesabı oluşturulması gerekmektedir. HBO Max Kullanım Koşulları geçerlidir. 18+ Detaylar: https://tvplus.com.tr/destek/sss Her hakkı saklıdır.",
+    "Lifecell TV ve Pazarama kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "chippin:kampanyalar#O2LC1BE8UCJBFBUFOVVUA5YJNR49Z90Y",
+   "kurum": "Chippin",
+   "baslik": "Digiturk'ten, Chippin'e özel Yıldız Dolu Full Paket 199 TL/Ay",
+   "kaynak": "https://www.chippin.com/kampanyalar#O2LC1BE8UCJBFBUFOVVUA5YJNR49Z90Y",
+   "gorsel": "https://www.chippin.com/campaign/banner/Digiturkten_Chippine_ozel_Yildiz_Dolu_Full_Paket_199_TLAy_22102026_254_banner.png",
+   "servisler": [
+    "beIN CONNECT",
+    "Digiturk"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "INDIRIM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-06-05",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya 05 Haziran - 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Chippin'lilere özel üyelik fiyatları aşağıdaki gibidir:",
+    "Kutusuz Öğrenci Paketi (Cep & Tablet): Kredi kartıyla 199 TL/ay",
+    "Kutusuz Yıldız Dolu Paket (beIN CONNECT): Kredi kartıyla 589 TL/ay",
+    "Kutulu Yıldız Dolu Paket (Uydu Alıcısı + beIN CONNECT): Kredi kartıyla 669 TL/ay veya faturalı 769 TL/ay",
+    "Paket kapsamında Trendyol Süper Lig, Trendyol 1. Lig, İngiltere Premier Lig, Fransa Ligue 1 ve Ligue 2, Portekiz Ligi, Türkiye Basketbol Ligi, WTA ve Formula 1 yayınlarının yanı sıra film, dizi, belgesel, spor ve çocuk kanallarına erişim sağlanabilir.",
+    "Kampanya kapsamında kutulu ve kutusuz paket seçeneklerinden yararlanılabilir.",
+    "Chippin'lilere özel fiyatlar, kampanya sayfası üzerinden gerçekleştirilen üyelik başvurularında geçerlidir.",
+    "Kampanya yalnızca yeni üyeliklerde geçerlidir.",
+    "Kampanya kapsamında sunulan fiyatlar, 12 ay abonelik taahhüdü verilmesi durumunda geçerlidir.",
+    "beIN CONNECT paketleri web, cep telefonu, tablet ve Smart TV üzerinden izlenebilir. Kutusuz Öğrenci Paketi yalnızca cep telefonu ve tablet üzerinden izlenebilir.",
+    "Kampanya kapsamında aktivasyon ücretsizdir.",
+    "Aboneliğin taahhüt süresi sona ermeden iptal edilmesi veya kampanya koşullarına aykırı davranılması durumunda, iptal tarihine kadar sunulan ücretsiz veya indirimli hizmetlere ilişkin bedeller BTK düzenlemelerine uygun şekilde Digiturk tarafından faturalandırılır.",
+    "Chippin ve Digiturk, kampanya koşullarını değiştirme veya kampanyayı sonlandırma hakkını saklı tutar.",
+    "Son katılım tarihi: 2026-12-31"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "chippin:kampanyalar#5KAZNT31YB10XB6ZJTI2PHXHVPUWVLUK",
+   "kurum": "Chippin",
+   "baslik": "Digiturk'ten Chippin'e özel İnternet Paketi 719 TL/Ay",
+   "kaynak": "https://www.chippin.com/kampanyalar#5KAZNT31YB10XB6ZJTI2PHXHVPUWVLUK",
+   "gorsel": "https://www.chippin.com/campaign/banner/Digiturkten_Chippine_ozel_Internet_Paketi_719_TLAy_22102026_341_banner.png",
+   "servisler": [
+    "beIN CONNECT",
+    "Digiturk"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "INDIRIM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": "2026-09-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya 01 Eylül - 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Chippin'lilere özel İnternet + Kutusuz TV paketleri 719 TL/ay'dan, İnternet + Kutulu TV paketleri ise 889 TL/ay'dan başlayan fiyatlarla sunulmaktadır.",
+    "Paketlerde 35 Mbps'ten 1000 Mbps'e kadar farklı hız seçenekleri bulunmaktadır. Paket fiyatları tercih edilen internet hızına göre değişiklik göstermektedir.",
+    "Kampanya kapsamında 12 ay Taraftar Paketi hediye olarak sunulmaktadır.",
+    "Paket kapsamında İngiltere Premier Lig, Fransa Ligue 1 ve Ligue 2, Portekiz Ligi, Türkiye Basketbol Ligi, WTA ve Formula 1 yayınlarının yanı sıra film, dizi, belgesel, spor ve çocuk kanallarına erişim sağlanmaktadır.",
+    "Kampanya kapsamında sunulan internet paketlerinde 12 ay taahhüt bulunmaktadır.",
+    "Chippin'lilere özel kampanya, kampanya sayfası üzerinden gerçekleştirilen başvurularda geçerlidir.",
+    "beIN Connect paketleri web, cep telefonu, tablet ve Smart TV üzerinden izlenebilir.",
+    "Kampanya kapsamında aktivasyon ücretsizdir.",
+    "Aylık faturalı veya kredi kartına taksitli abonelik seçeneklerinden yararlanılabilir.",
+    "Aboneliğin taahhüt süresi dolmadan iptal edilmesi veya kampanya şartlarına aykırı davranılması durumunda, iptale kadar geçen süre boyunca sunulan ücretsiz veya indirimli hizmetler BTK'ya uygun şekilde Digiturk tarafından faturalandırılır.",
+    "Digiturk, kanal veya paket içeriğini değiştirme hakkını saklı tutar.",
+    "Chippin ve Digiturk, kampanya koşullarını değiştirme ve kampanyayı sonlandırma hakkını saklı tutar.",
+    "Son katılım tarihi: 2026-12-31"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
   }
  ],
  "bitenler": [
@@ -14636,6 +14891,96 @@
   {
    "kurum": "Opet",
    "baslik": "Fasty Match Oyun Kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Banka Puanlarını İlk Kez Pazarama’ya Aktar, Aktardığın Puanına Ek 3 Katı Bizden Hediye!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "VDFPAY200 Kupon Koduyla Vodafone Pay Ödemelerinde 200 TL İndirim Seni Bekliyor!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Vodafone Pay ile Faturana Yansıt ödeme seçeneği ile yapılacak 500 TL ve üzeri harcamalara özel 150 TL indirim!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Millerin Pazarama'da Alışverişe Dönüşsün",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "1-31 Aralık 2026 tarihleri arasında Pazarama'dan tek seferde yapacağınız 3.000 TL ve üzeri ilk alışverişinize 350 TL PazaramaPuan!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "3.500 TL ve üzeri alışverişe, harcamanın ertesi gününde 500 TL ekstre indirimi!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "PLUS200 Kupon Kodu ile Plus'lı İlk Siparişine Özel Alt Limitsiz 200 TL İndirim Seni Bekliyor!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "SELAM200 Kupon Kodu ile İlk Alışverişinde 500 TL ve üzeri alışverişe 200 TL İndirim Seni Bekliyor!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Bireysel emeklilik yaptırın, 10.000 TL’ye kadar katkı payı kazanın!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "BES'te Çifte Kazanç",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Puanlarını Aktarma Fırsatı",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Çocuğunun Geleceğini Planlayan BES Model Oluyor",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Pazarama'da Pluxee Yemek Kartıyla Alışveriş Fırsatı",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Pazarama Plus üyelerine özel binbin Scooter'da 150 TL İndirim",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Pluslılara Vizavis'te Vize Hazırlık Paketlerinde %40 İndirim",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Pluxee ile Ödeme Ayrıcalığı Pazarama’da!",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Chippin",
+   "baslik": "Beko'da seçili ürünlerde 2.900 TL'ye varan avantaj",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Chippin",
+   "baslik": "Arçelik'te seçili ürünlerde 2.900 TL'ye varan avantaj",
    "neden": "servis yok"
   }
  ],

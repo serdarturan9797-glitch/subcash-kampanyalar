@@ -1,6 +1,6 @@
-# Abonelik kampanyaları (133 etkin)
+# Abonelik kampanyaları (136 etkin)
 
-Toplama: 2026-12-03T05:30:02 · ⚠️ okunamadı, önceki veri: Axess, Opet, Papara, Türkiye Finans, Ziraat Katılım · biten: 14 · elenen (abonelikle ilgisiz): 559
+Toplama: 2026-12-03T21:41:49 · ⚠️ okunamadı, önceki veri: Axess, Opet, Papara, Türkiye Finans, Ziraat Katılım · biten: 14 · elenen (abonelikle ilgisiz): 577
 
 ### Anadolubank · Anadolubank Mastercard'ınız ile Google Play harcamalarınızda %50 indirim kazanın!
 - **Servisler:** — · mağaza: Google Play
@@ -78,6 +78,22 @@ Toplama: 2026-12-03T05:30:02 · ⚠️ okunamadı, önceki veri: Axess, Opet, Pa
 - **Kart:** Bonus Genç'le, oyun harcamalarından toplam 500 TL bonus kazan!
 - ⚠️ **Kontrol:** ödül değeri, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanyalari)
+
+### Chippin · Digiturk'ten Chippin'e özel İnternet Paketi 719 TL/Ay
+- **Servisler:** beIN CONNECT, Digiturk
+- **Ödül:** INDIRIM ? · sınır yok/okunamadı
+- **Dönem:** 2026-09-01 → 2026-12-31 · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- ⚠️ **Kontrol:** ödül değeri, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.chippin.com/kampanyalar#5KAZNT31YB10XB6ZJTI2PHXHVPUWVLUK)
+
+### Chippin · Digiturk'ten, Chippin'e özel Yıldız Dolu Full Paket 199 TL/Ay
+- **Servisler:** beIN CONNECT, Digiturk
+- **Ödül:** INDIRIM ? · sınır yok/okunamadı
+- **Dönem:** 2026-06-05 → 2026-12-31 · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- ⚠️ **Kontrol:** ödül değeri, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.chippin.com/kampanyalar#O2LC1BE8UCJBFBUFOVVUA5YJNR49Z90Y)
 
 ### Enpara · ChatGPT ve Gemini üyelik ücretlerinizin 250 TL’si bizden!
 - **Servisler:** ChatGPT, Gemini
@@ -623,6 +639,15 @@ Toplama: 2026-12-03T05:30:02 · ⚠️ okunamadı, önceki veri: Axess, Opet, Pa
 - **Kart:** Kampanya ödülü sanal ya da fiziksel Paycell Kart’lar ile Youtube Premium aylık aboneliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.
 - ⚠️ **Kontrol:** kanal (belirtilmemiş, üçü de varsayıldı)
 - [Kaynak](https://paycell.com.tr/kampanyalar/youtube-premium-aboneliginin-yarisi-bizden)
+
+### Pazarama · Yeni Plus'lıların İlk Siparişine Özel 1 Aylık TV+ Premium Ayrıcalığı Hediye!
+- **Servisler:** Max, TV+
+- **Ödül:** BEDAVA_DONEM ? · sınır yok/okunamadı
+- **Dönem:** 2026-12-01 → 2026-12-09 · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** önce katıl
+- ⚠️ **Kontrol:** ödül değeri, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://www.pazarama.com/pazarama-plus/kampanya/detay/yeni-pluslilara-tvplus-premiumx-hbo-max-hediye)
 
 ### Pep · App Store harcamalarına %10 nakit iade PeP’ten!
 - **Servisler:** — · mağaza: App Store
@@ -1746,3 +1771,21 @@ Toplama: 2026-12-03T05:30:02 · ⚠️ okunamadı, önceki veri: Axess, Opet, Pa
 - Money Kart · MacroStyle Dijital (servis yok)
 - Money Kart · Piknik-Bahçe Dijital (servis yok)
 - Opet · Fasty Match Oyun Kampanyası (servis yok)
+- Pazarama · Banka Puanlarını İlk Kez Pazarama’ya Aktar, Aktardığın Puanına Ek 3 Katı Bizden Hediye! (servis yalnız anılmış)
+- Pazarama · VDFPAY200 Kupon Koduyla Vodafone Pay Ödemelerinde 200 TL İndirim Seni Bekliyor! (servis yalnız anılmış)
+- Pazarama · Vodafone Pay ile Faturana Yansıt ödeme seçeneği ile yapılacak 500 TL ve üzeri harcamalara özel 150 TL indirim! (servis yalnız anılmış)
+- Pazarama · Millerin Pazarama'da Alışverişe Dönüşsün (servis yalnız anılmış)
+- Pazarama · 1-31 Aralık 2026 tarihleri arasında Pazarama'dan tek seferde yapacağınız 3.000 TL ve üzeri ilk alışverişinize 350 TL PazaramaPuan! (servis yalnız anılmış)
+- Pazarama · 3.500 TL ve üzeri alışverişe, harcamanın ertesi gününde 500 TL ekstre indirimi! (servis yalnız anılmış)
+- Pazarama · PLUS200 Kupon Kodu ile Plus'lı İlk Siparişine Özel Alt Limitsiz 200 TL İndirim Seni Bekliyor! (servis yalnız anılmış)
+- Pazarama · SELAM200 Kupon Kodu ile İlk Alışverişinde 500 TL ve üzeri alışverişe 200 TL İndirim Seni Bekliyor! (servis yalnız anılmış)
+- Pazarama · Bireysel emeklilik yaptırın, 10.000 TL’ye kadar katkı payı kazanın! (servis yok)
+- Pazarama · BES'te Çifte Kazanç (servis yalnız anılmış)
+- Pazarama · Puanlarını Aktarma Fırsatı (servis yalnız anılmış)
+- Pazarama · Çocuğunun Geleceğini Planlayan BES Model Oluyor (servis yalnız anılmış)
+- Pazarama · Pazarama'da Pluxee Yemek Kartıyla Alışveriş Fırsatı (servis yalnız anılmış)
+- Pazarama · Pazarama Plus üyelerine özel binbin Scooter'da 150 TL İndirim (servis yok)
+- Pazarama · Pluslılara Vizavis'te Vize Hazırlık Paketlerinde %40 İndirim (servis yok)
+- Pazarama · Pluxee ile Ödeme Ayrıcalığı Pazarama’da! (servis yalnız anılmış)
+- Chippin · Beko'da seçili ürünlerde 2.900 TL'ye varan avantaj (servis yok)
+- Chippin · Arçelik'te seçili ürünlerde 2.900 TL'ye varan avantaj (servis yok)

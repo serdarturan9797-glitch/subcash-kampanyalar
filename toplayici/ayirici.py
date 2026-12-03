@@ -183,7 +183,7 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
 
     # --- ödül
     odul: dict = {"tur": None, "birim": "TL", "deger_tipi": None, "oran": None, "tutar": None}
-    if re.search(r"(?:üyelik|üyeliği|abonelik|aboneliği|paket|paketi) hediye|ücretsiz izle|ilk (?:\d+ |bir |iki |üç |dört |altı )?ay(?:ı)? ücretsiz|(?:\d+|bir|iki|üç|dört|altı) ay(?:lık)? (?:ücretsiz|bedava)",
+    if re.search(r"(?:üyelik|üyeliği|abonelik|aboneliği|paket|paketi) hediye|ücretsiz izle|ilk (?:\d+ |bir |iki |üç |dört |altı )?ay(?:ı)? ücretsiz|(?:\d+|bir|iki|üç|dört|altı) ay(?:lık)? (?:ücretsiz|bedava)|(?:\d+|bir|iki|üç|dört|altı) aylık [^.!\n]{0,40}hediye",
                  kucuk(baslik)):
         # başlık bir dönem bedava üyelik veriyor ("tabii Premium Üyeliği Hediye", "S Sport Plus'ı ilk ay ücretsiz izle")
         odul["tur"] = "BEDAVA_DONEM"

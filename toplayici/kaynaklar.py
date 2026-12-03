@@ -822,10 +822,115 @@ class Nkolay(Banka):
 
 # sahibinin istediği kurumlar (Vodafone Pay: bilgisayardaki güvenlik yazılımı siteyi "kimlik avı" diye engelliyor, eklenmedi).
 # Kuveyt Türk, Fibabanka, Paraf sınıfları duruyor ama listede değil.
+
+
+class Hayhay(Banka):
+    kurum = "Hayhay"
+    kok = "https://www.hayhay.com"
+    liste_adresi = "https://www.hayhay.com/kampanyalar"   # eski hayhay.com.tr artık açılmıyor
+    desen = r"(?:https://www\.hayhay\.com)?/kampanyalar/[a-z0-9-]+"
+    bas = ["Anasayfa\nKampanyalar\n"]
+    son = ["\nİyi Hissetme Ekonomisi"]
+
+
+class Pazarama(Banka):
+    # Pazarama Plus üyelerine verilen avantajlar (ör. "Yeni Plus'lılara TV+ Premium hediye"); bağlantılar ana sayfada
+    kurum = "Pazarama"
+    kok = "https://www.pazarama.com"
+    liste_adresi = "https://www.pazarama.com/"
+    desen = r"(?:https://www\.pazarama\.com)?/(?:pazarama-plus/kampanya/detay|kampanya)/[a-z0-9-]+"
+    on_suzgec = False   # birkaç bağlantı; adında "tvplus" gibi yazımlar ön süzgeçten kaçmasın
+    bas = ["Plus Kampanyalarım\n", "Anasayfa\n"]
+    son = ["\nPlus'a Üye Ol", "\nGüvenli Alışveriş"]
+
+    def oku(self, url: str, tarayici: Tarayici) -> dict:
+        # sayfanın h1'i ve sekme adı yalnız "Pazarama": kampanyanın adı içerikteki ilk satır
+        d = super().oku(url, tarayici)
+        if d and d["baslik"] in ("", "Pazarama"):
+            satirlar = [x.strip("• ").strip() for x in d["metin"].split("\n") if x.strip() not in ("", "Pazarama", "Plus Kampanyalarım", "Anasayfa")]
+            if satirlar:
+                d["baslik"] = satirlar[0]
+        return d
+
+
+class Chippin(Kaynak):
+    # liste sayfası Next.js: kampanyaların hepsi (adı, koşul metni, bitişi) sayfanın içindeki __NEXT_DATA__ verisinde;
+    # ayrı ayrıntı sayfası yok, kaynak bağlantısı liste sayfası
+    kurum = "Chippin"
+    kok = "https://www.chippin.com"
+    liste_adresi = "https://www.chippin.com/kampanyalar"
+
+    def adresler(self, tarayici: Tarayici) -> list[str]:
+        import json
+        h = getir(self.liste_adresi)
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S)
+        kampanyalar = json.loads(m.group(1))["props"]["pageProps"]["campaigns"] if m else []
+        self._k = {f"{self.liste_adresi}#{c['id']}": c for c in kampanyalar}
+        self.listede = len(self._k)
+        secilen = [u for u, c in self._k.items() if aday(c.get("webName", "") + " " + c.get("webDescription", "")[:400])]
+        print(f"  {self.kurum}: listede {len(self._k)} kampanya, ön süzgeçten {len(secilen)} geçti", flush=True)
+        return secilen
+
+    def oku(self, url: str, tarayici: Tarayici) -> dict:
+        c = self._k[url]
+        ad = c.get("webName", "").strip()
+        bitis = (c.get("campaignEndDate") or "")[:10]
+        metin = ad + "\n" + c.get("webDescription", "") + (f"\nSon katılım tarihi: {bitis}" if bitis else "")
+        return {"kurum": self.kurum, "url": url, "baslik": ad, "metin": metin.strip(),
+                "gorsel": (self.kok + c["webBanner"]) if c.get("webBanner") else None}
+
+
+class TekSayfa(Kaynak):
+    """Kampanyaların ayrı sayfası olmayan site: hepsi tek sayfada, bölüm bölüm. Her bölüm bir kampanya; kaynak = sayfa#bölüm."""
+
+    def bolumler(self, m: str) -> list[tuple[str, str]]:
+        raise NotImplementedError
+
+    def adresler(self, tarayici: Tarayici) -> list[str]:
+        m = metne(self.html(self.liste_adresi, tarayici))
+        self._b = {}
+        for baslik, govde in self.bolumler(m):
+            parca = re.sub(r"[^a-z0-9]+", "-", _latin(kucuk(baslik)).translate(str.maketrans("çğöşü", "cgosu"))).strip("-")[:60]
+            self._b[f"{self.liste_adresi}#{parca}"] = (baslik, govde)
+        self.listede = len(self._b)
+        secilen = [u for u, (b, g) in self._b.items() if aday(b + " " + g[:400])]
+        print(f"  {self.kurum}: sayfada {len(self._b)} kampanya, ön süzgeçten {len(secilen)} geçti", flush=True)
+        return secilen
+
+    def oku(self, url: str, tarayici: Tarayici) -> dict:
+        b, g = self._b[url]
+        return {"kurum": self.kurum, "url": url, "baslik": b, "metin": (b + "\n" + g).strip(), "gorsel": None}
+
+
+class Passo(TekSayfa):
+    # bütün kampanya koşulları tek sayfada, her biri "… Kampanya Koşulları" başlığıyla; sayfa JavaScript'le doluyor
+    kurum = "Passo"
+    kok = "https://www.passo.com.tr"
+    liste_adresi = "https://www.passo.com.tr/tr/kampanyalar"
+    tarayiciyla = True
+
+    def bolumler(self, m: str) -> list[tuple[str, str]]:
+        parcalar = re.split(r"\n([^\n]{3,140}?Kampanya(?:sı)? Koşulları)\n", "\n" + m)
+        return [(re.sub(r"\s*Kampanya(?:sı)? Koşulları$", "", parcalar[i]).strip(), parcalar[i + 1][:6000])
+                for i in range(1, len(parcalar) - 1, 2)]
+
+
+class Rubikpara(TekSayfa):
+    # cüzdanın anında iade verdiği markalar tek listede ("English Home'da %8 Anında Cashback"); ayrıntı sayfası yok
+    kurum = "Rubikpara"
+    kok = "https://www.rubikpara.com"
+    liste_adresi = "https://www.rubikpara.com/kampanyalar"
+
+    def bolumler(self, m: str) -> list[tuple[str, str]]:
+        satirlar = dict.fromkeys(s.strip() for s in re.findall(r"(?m)^(.{2,80}?%\s?[\d,]+.{0,20}Cashback)\s*$", m))
+        return [(s, "Rubikpara Cüzdan ile ödemede " + s + ".") for s in satirlar]
+
+
 BANKALAR = [Bonus(), Maximum(), World(), Axess(), Qnb(), VakifBank(), Enpara(), Bankkart(),
             Pep(), OnDijital(), Iyzico(), Pokus(), HayatFinans(), CepteTeb(), Teb(), Nkolay(),
             Hadi(), Getirfinans(), Istanbulkart(), Paraf(), DenizBank(), Turkcell(), TrendyolPlus(),
             KuveytTurk2(), TurkiyeFinans(), Albaraka(), VakifKatilim(), ZiraatKatilim(), EmlakKatilim(), DunyaKatilim(),
             ZiraatDinamik(), Hsbc(), Odeabank(), Sekerbank(), Anadolubank(), AlternatifBank(), AhlPay(), Poca(), TurkTelekom(),
-            VodafoneHat(), AmericanExpress(), Hopi(), MoneyKart(), Zubizu(), Opet(), Shell(), PetrolOfisi()]
+            VodafoneHat(), AmericanExpress(), Hopi(), MoneyKart(), Zubizu(), Opet(), Shell(), PetrolOfisi(),
+            Hayhay(), Pazarama(), Chippin(), Passo(), Rubikpara()]
 KAYNAKLAR = [Papara(), Paycell(), Tami(), Uption(), Tkpay(), VodafonePay()] + BANKALAR

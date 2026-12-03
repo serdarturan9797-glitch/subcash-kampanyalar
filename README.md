@@ -13,9 +13,12 @@ Başka bir derleme sitesine bağlı değildir; yapay zekâ kullanmaz, emin olama
 - **Operatör / üyelik:** Turkcell (TV+, lifebox, fizy… kampanyaları), Türk Telekom, Vodafone (hat), Trendyol Plus (Spotify'ın teklif sayfasından)
 - **Katılım bankaları:** Kuveyt Türk, Türkiye Finans (Happy Card), Albaraka Türk, Vakıf Katılım, Ziraat Katılım, Emlak Katılım, Dünya Katılım
 - **Diğer bankalar:** Ziraat Dinamik, HSBC, Odeabank, Şekerbank, Anadolubank, Alternatif Bank, American Express
-- **Cüzdan / sadakat / akaryakıt:** AHL Pay, Poca, Hopi, Money Kart, Zubizu, Opet, Shell, Petrol Ofisi
-- **Kaynağı olmayan (kart havuzunda var, kampanyası toplanmıyor):** Visa (yalnız premium kartlara "my Visa"), Mastercard (bireysel liste yok),
-  Chippin (liste bağlantı vermiyor), Hayhay ve TotalEnergies (site bağlantıyı kesiyor), Rubikpara, Passo, Pazarama (kampanya sayfası yok / ürün indirimi)
+- **Cüzdan / sadakat / akaryakıt:** AHL Pay, Poca, Hopi, Money Kart, Zubizu, Opet, Shell, Petrol Ofisi, Hayhay (hayhay.com), Rubikpara
+- **Üyelik / bilet / iş yeri ağı:** Pazarama (Pazarama Plus avantajları; bağlantılar ana sayfada, ad sayfa içeriğinden), Chippin (liste
+  Next.js: kampanyalar sayfadaki `__NEXT_DATA__` verisinden), Passo (koşullar tek sayfada, "… Kampanya Koşulları" bölümleri; `TekSayfa`)
+- **Kaynağı olmayan (kart havuzunda var, kampanyası toplanmıyor):** Visa (visa.com.tr'de yalnız yurt dışı Visa Offers teklifleri var),
+  Mastercard (mastercard.com.tr küresel siteye yönleniyor, Türkiye bireysel kampanya listesi yok), TotalEnergies (site eski şifreleme
+  kullanıyor: Chrome da bağlanamıyor, ERR_SSL_VERSION_OR_CIPHER_MISMATCH)
 - Bitiş işareti (`son`) verilmeyen kaynakta asıl içerik, başlığın ardından en çok madde (•) gelen geçişten alınır (`_madde_yogun`).
 - Bankaların yüzlerce kampanyası var; listede adresinde/yazısında abonelik izi olanlar açılır (`aday()` ön süzgeci).
 - Vodafone Pay'in "Faturana Yansıt" kampanyaları kart adı **Vodafone Pay** ile kaydedilir (`odeme_yolu`: "Faturana Yansıt (Vodafone Pay)").
