@@ -1,5 +1,6 @@
 """2. aşama: ham kampanya metinlerinden (1) abonelikle ilgili olanları seçer, (2) koşulları alanlara ayırır.
 Yalnız kurallarla çalışır (yapay zekâ yok). Emin olunamayan her alan "kontrol" listesine yazılır; hiçbir değer uydurulmaz."""
+import collections
 import datetime
 import json
 import re
@@ -163,7 +164,7 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     kontrol: list[str] = []
     k: dict = {
         "id": ham["kurum"].lower() + ":" + ham["url"].rstrip("/").rsplit("/", 1)[-1],
-        "kurum": ham["kurum"], "baslik": baslik, "kaynak": ham["url"],
+        "kurum": ham["kurum"], "baslik": baslik, "kaynak": ham["url"], "gorsel": ham.get("gorsel"),
     }
 
     # --- servisler ve mağaza
@@ -357,7 +358,11 @@ def calistir(bugun: datetime.date | None = None) -> dict:
     ham = json.loads((KOK / "veri" / "ham.json").read_text(encoding="utf-8"))
     secilen, elenen = [], []
     for kurum, kayit in ham["kaynaklar"].items():
+        # aynı kurumun birden çok kampanyasında görünen resim kampanyanın değil sitenin resmidir (logo, genel afiş)
+        sayi_ = collections.Counter(h.get("gorsel") for h in kayit["kampanyalar"] if h.get("gorsel"))
         for h in kayit["kampanyalar"]:
+            if h.get("gorsel") and sayi_[h["gorsel"]] > 1:
+                h = {**h, "gorsel": None}
             ok, neden = ilgili(h["baslik"], kucuk(h["metin"]))
             if not ok:
                 elenen.append({"kurum": kurum, "baslik": h["baslik"], "neden": neden})

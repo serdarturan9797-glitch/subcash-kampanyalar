@@ -6,7 +6,7 @@ import traceback
 from pathlib import Path
 
 from .kaynaklar import KAYNAKLAR
-from .ortak import Tarayici
+from .ortak import SAYFALAR, Tarayici, gorsel
 
 KOK = Path(__file__).resolve().parent.parent
 
@@ -29,9 +29,13 @@ def topla(yalniz: set[str] | None = None) -> dict:
                 kayit["listede"] = getattr(k, "listede", None)  # bankalarda: ön süzgeçten önceki kampanya sayısı
                 for u in adresler:
                     try:
+                        SAYFALAR.clear()
                         d = k.oku(u, tarayici)
                         if d is None:  # sayfa artık kampanya göstermiyor
                             continue
+                        if "gorsel" not in d:
+                            h = SAYFALAR.get(d["url"]) or SAYFALAR.get(u)
+                            d["gorsel"] = gorsel(h, d["url"], k.kurum) if h else None
                         if any(e in d["metin"][:600] or e in d["baslik"] for e in ENGEL):
                             raise RuntimeError("site güvenlik kontrolü gösterdi (bot engeli)")
                         kayit["kampanyalar"].append(d)

@@ -7,6 +7,7 @@
    "kurum": "Papara",
    "baslik": "App Store",
    "kaynak": "https://www.papara.com/cashback/app-store",
+   "gorsel": null,
    "servisler": [],
    "magaza_kampanyasi": [
     "app_store"
@@ -75,6 +76,7 @@
    "kurum": "Papara",
    "baslik": "Play Store",
    "kaynak": "https://www.papara.com/cashback/play-store",
+   "gorsel": null,
    "servisler": [],
    "magaza_kampanyasi": [
     "google_play"
@@ -143,6 +145,7 @@
    "kurum": "Papara",
    "baslik": "Oyun Cashback",
    "kaynak": "https://www.papara.com/cashback/oyun-cashback",
+   "gorsel": null,
    "servisler": [
     "PlayStation",
     "Epic Games",
@@ -215,6 +218,7 @@
    "kurum": "Papara",
    "baslik": "Platform Cashback",
    "kaynak": "https://www.papara.com/cashback/platform-cashback",
+   "gorsel": null,
    "servisler": [
     "Amazon Prime",
     "Netflix",
@@ -292,6 +296,7 @@
    "kurum": "Papara",
    "baslik": "Yapay Zeka Cashback",
    "kaynak": "https://www.papara.com/cashback/yapay-zeka-cashback",
+   "gorsel": null,
    "servisler": [
     "Google One",
     "ChatGPT",
@@ -363,6 +368,7 @@
    "kurum": "Paycell",
    "baslik": "Ubisoft+ keyfini Paycell’le katla!",
    "kaynak": "https://paycell.com.tr/kampanyalar/ubisoft-keyfini-paycell-ile-katla",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/10/e172ad55-1391-464f-ae8f-ebcf2388f2c1.jpg",
    "servisler": [
     "Ubisoft+"
    ],
@@ -443,6 +449,7 @@
    "kurum": "Paycell",
    "baslik": "Frink üyeliğine 190 TL nakit iade!",
    "kaynak": "https://paycell.com.tr/kampanyalar/frink-uyeligine-190-tl-nakit-iade",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/10/600x600.jpg",
    "servisler": [
     "Frink"
    ],
@@ -529,6 +536,7 @@
    "kurum": "Paycell",
    "baslik": "Instagram Plus’ın bizden!",
    "kaynak": "https://paycell.com.tr/kampanyalar/instagram-plus-bizden-app",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/12/600x600-31d31245.jpg",
    "servisler": [
     "Instagram"
    ],
@@ -606,6 +614,7 @@
    "kurum": "Paycell",
    "baslik": "Instagram Plus’ın bizden!",
    "kaynak": "https://paycell.com.tr/kampanyalar/instagram-plus-bizden-google",
+   "gorsel": null,
    "servisler": [
     "Instagram"
    ],
@@ -683,6 +692,7 @@
    "kurum": "Paycell",
    "baslik": "Spotify Premium Aboneliğinin Yarısı Bizden!",
    "kaynak": "https://paycell.com.tr/kampanyalar/spotify-premium-aboneliginin-yarisi-bizden",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/10/600x600-3.jpg",
    "servisler": [
     "Spotify"
    ],
@@ -768,6 +778,7 @@
    "kurum": "Paycell",
    "baslik": "Google Play’de 250 TL Hediye Para!",
    "kaynak": "https://paycell.com.tr/kampanyalar/google-play-de-250tl-hediye-para",
+   "gorsel": null,
    "servisler": [],
    "magaza_kampanyasi": [
     "google_play"
@@ -845,6 +856,7 @@
    "kurum": "Paycell",
    "baslik": "Amazon Prime Üyeliğinin Yarısı Bizden!",
    "kaynak": "https://paycell.com.tr/kampanyalar/amazon-prime-uyeliginin-yarisi-bizden",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/06/600x600-15.jpg",
    "servisler": [
     "Amazon Prime"
    ],
@@ -929,6 +941,7 @@
    "kurum": "Paycell",
    "baslik": "Youtube Premium Aboneliğinin Yarısı Bizden!",
    "kaynak": "https://paycell.com.tr/kampanyalar/youtube-premium-aboneliginin-yarisi-bizden",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/06/600x600-14.jpg",
    "servisler": [
     "YouTube Premium"
    ],
@@ -1014,6 +1027,7 @@
    "kurum": "Paycell",
    "baslik": "App Store’da 250 TL Hediye Para!",
    "kaynak": "https://paycell.com.tr/kampanyalar/app-store-da-250-tl-hediye-para",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/11/840f1569-1a76-440c-b358-e4dbf0f59bf4.jpg",
    "servisler": [],
    "magaza_kampanyasi": [
     "app_store"
@@ -1091,6 +1105,7 @@
    "kurum": "Paycell",
    "baslik": "Instagram ve X’te anında %20 nakit iade!",
    "kaynak": "https://paycell.com.tr/kampanyalar/instagram-ve-x-te-aninda-yuzde-20-nakit-iade",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/06/600x600-1.jpg",
    "servisler": [
     "Instagram"
    ],
@@ -1174,6 +1189,7 @@
    "kurum": "Paycell",
    "baslik": "Yapay zeka ve tasarım uygulamalarında anında %20 nakit iade!",
    "kaynak": "https://paycell.com.tr/kampanyalar/yapay-zeka-ve-tasarim-uygulamalarinda-aninda-yuzde20-nakit-iade",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/03/600x600-27.jpg",
    "servisler": [
     "Perplexity",
     "Midjourney",
@@ -1262,6 +1278,7 @@
    "kurum": "Paycell",
    "baslik": "PlayStation Network’te anında %20 nakit iade!",
    "kaynak": "https://paycell.com.tr/kampanyalar/playstation-networkte-yuzde-20-nakit-iade",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/03/600x600-22.jpg",
    "servisler": [
     "PlayStation"
    ],
@@ -1345,6 +1362,7 @@
    "kurum": "Paycell",
    "baslik": "Spotify’ın 3 ay boyunca bizden!",
    "kaynak": "https://paycell.com.tr/kampanyalar/spotifyin-3-ay-boyunca-bizden",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/10/600x600-7.jpg",
    "servisler": [
     "Spotify"
    ],
@@ -1430,6 +1448,7 @@
    "kurum": "Paycell",
    "baslik": "XBOX Game Pass Aboneliğinin 225 TL’ si Paycell’den!",
    "kaynak": "https://paycell.com.tr/kampanyalar/xbox-game-pass-aboneliginizin-225-tl-si-paycellden",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2025/10/600x600-7.jpg",
    "servisler": [
     "Xbox Game Pass"
    ],
@@ -1509,6 +1528,7 @@
    "kurum": "Paycell",
    "baslik": "Paycell’liler Şimdi YouTube Premium’da!",
    "kaynak": "https://paycell.com.tr/kampanyalar/paycellliler-simdi-youtube-premiumda",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2025/09/600x600-6.jpg",
    "servisler": [
     "YouTube Premium",
     "YouTube Music",
@@ -1598,6 +1618,7 @@
    "kurum": "Paycell",
    "baslik": "2 Ay Ücretsiz YouTube Üyeliği!",
    "kaynak": "https://paycell.com.tr/kampanyalar/paycell-ile-youtube-premium-uyeligi-kazan",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2025/09/600x600-8.jpg",
    "servisler": [
     "YouTube Premium",
     "YouTube Music"
@@ -1684,6 +1705,7 @@
    "kurum": "Paycell",
    "baslik": "STEAM’de 200 TL Nakit İade!",
    "kaynak": "https://paycell.com.tr/kampanyalar/steamde-200-tlye-varan-nakit-iade",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/03/600x600-1.jpg",
    "servisler": [
     "Steam"
    ],
@@ -1767,6 +1789,7 @@
    "kurum": "Paycell",
    "baslik": "Epic Games Store’da 200 TL Nakit İade!",
    "kaynak": "https://paycell.com.tr/kampanyalar/paycell-kart-ile-epic-gamesde-200-tlye-varan-hediyeler",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/03/600x600.jpg",
    "servisler": [
     "Epic Games"
    ],
@@ -1850,6 +1873,7 @@
    "kurum": "Paycell",
    "baslik": "Netflix Aboneliğinin Yarısı Bizden!",
    "kaynak": "https://paycell.com.tr/kampanyalar/netflix-aboneliginin-yarisi-bizden",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2025/07/600x600-3.jpg",
    "servisler": [
     "Netflix"
    ],
@@ -1935,6 +1959,7 @@
    "kurum": "Paycell",
    "baslik": "Google Play’de 75 TL hediye para!",
    "kaynak": "https://paycell.com.tr/kampanyalar/google-playde-75-tl-hediye-para",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/05/600x600-1.jpg",
    "servisler": [],
    "magaza_kampanyasi": [
     "google_play"
@@ -2019,6 +2044,7 @@
    "kurum": "Paycell",
    "baslik": "App Store Harcamanıza 75 TL Hediye Para!",
    "kaynak": "https://paycell.com.tr/kampanyalar/app-store-harcamaniza-75-tl-hediye-para",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/05/600x600.jpg",
    "servisler": [],
    "magaza_kampanyasi": [
     "app_store"
@@ -2103,6 +2129,7 @@
    "kurum": "Tami",
    "baslik": "Playstation'da Toplam 100 TL Nakit İadeyi Kaçırma!",
    "kaynak": "https://www.tami.com.tr/kampanya/playstationda-10-oraninda-100-tlye-varan-nakit-iade-kazan-aralik-26",
+   "gorsel": null,
    "servisler": [
     "PlayStation"
    ],
@@ -2180,6 +2207,7 @@
    "kurum": "Tami",
    "baslik": "Steam'de Toplam 75 TL Nakit İadeyi Kaçırma!",
    "kaynak": "https://www.tami.com.tr/kampanya/steamde-10-oraninda-75-tlye-varan-nakit-iade-kazan-aralik-26",
+   "gorsel": null,
    "servisler": [
     "Steam"
    ],
@@ -2258,6 +2286,7 @@
    "kurum": "Tami",
    "baslik": "Netflix Üyeliğinde %50 Oranında Nakit İade!",
    "kaynak": "https://www.tami.com.tr/kampanya/netflix-uyeliginde-50-oraninda-nakit-iade-aralik-26",
+   "gorsel": null,
    "servisler": [
     "Netflix"
    ],
@@ -2337,6 +2366,7 @@
    "kurum": "Tami",
    "baslik": "Spotify Üyeliğinde %50 Oranında Nakit İade!",
    "kaynak": "https://www.tami.com.tr/kampanya/spotify-uyeliginde-50-oraninda-nakit-iade-aralik-26",
+   "gorsel": null,
    "servisler": [
     "Spotify"
    ],
@@ -2416,6 +2446,7 @@
    "kurum": "Tami",
    "baslik": "YouTube Premium Üyeliğinde %50 Oranında Nakit İade!",
    "kaynak": "https://www.tami.com.tr/kampanya/youtube-premium-uyeliginde-50-oraninda-nakit-iade-aralik-26",
+   "gorsel": null,
    "servisler": [
     "YouTube Premium"
    ],
@@ -2496,6 +2527,7 @@
    "kurum": "Tami",
    "baslik": "Netflix Üyeliğinde %10 Oranında Nakit İade!",
    "kaynak": "https://www.tami.com.tr/kampanya/netflix-uyeligini-tami-kartinla-tamamla-40-tlye-varan-iade-kazan-aralik-26",
+   "gorsel": null,
    "servisler": [
     "Netflix"
    ],
@@ -2574,6 +2606,7 @@
    "kurum": "Tami",
    "baslik": "Spotify Üyeliğinde Toplam 30 TL Nakit İade!",
    "kaynak": "https://www.tami.com.tr/kampanya/spotify-uyeliginde-toplam-30-tl-nakit-iade-aralik-26",
+   "gorsel": null,
    "servisler": [
     "Spotify"
    ],
@@ -2652,6 +2685,7 @@
    "kurum": "Tami",
    "baslik": "YouTube'ta %10 Oranında Nakit İade Kazan!",
    "kaynak": "https://www.tami.com.tr/kampanya/youtubeta-10-oraninda-nakit-iade-kazan-aralik-26",
+   "gorsel": null,
    "servisler": [
     "YouTube Premium"
    ],
@@ -2731,6 +2765,7 @@
    "kurum": "Tami",
    "baslik": "ChatGPT Aboneliğinde Toplam 50 TL Nakit İade!",
    "kaynak": "https://www.tami.com.tr/kampanya/chatgptde-50-tl-nakit-iade-kazan-aralik-26",
+   "gorsel": null,
    "servisler": [
     "ChatGPT"
    ],
@@ -2808,6 +2843,7 @@
    "kurum": "Uption",
    "baslik": "Gain'de 50 TL Nakit İade",
    "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/gain",
+   "gorsel": "https://cdn.prod.website-files.com/60423ce08bd7d3ce169059e4/6954c3fa60b20a0cc131aa77_1500x1000%20web%20Gain.png",
    "servisler": [
     "GAİN"
    ],
@@ -2882,6 +2918,7 @@
    "kurum": "Uption",
    "baslik": "ChatGPT’de 70 TL Nakit İade",
    "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/chatgpt",
+   "gorsel": "https://cdn.prod.website-files.com/60423ce08bd7d3ce169059e4/6954c32160b20a0cc1314898_1500x1000%20web%20ChatGPT.png",
    "servisler": [
     "ChatGPT"
    ],
@@ -2953,6 +2990,7 @@
    "kurum": "Uption",
    "baslik": "Disney Plus'ta 40 TL Nakit İade",
    "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/disney",
+   "gorsel": "https://cdn.prod.website-files.com/60423ce08bd7d3ce169059e4/6954c35cda38923316c74ac6_1500x1000%20web%20Disney.png",
    "servisler": [
     "Disney+"
    ],
@@ -3029,6 +3067,7 @@
    "kurum": "Uption",
    "baslik": "HBO Max'te 70 TL Nakit İade",
    "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/hbomax",
+   "gorsel": "https://cdn.prod.website-files.com/60423ce08bd7d3ce169059e4/688b82c640b28e1c65eb80a9_HBO-MAX-webb-.jpg",
    "servisler": [
     "Max"
    ],
@@ -3103,6 +3142,7 @@
    "kurum": "Uption",
    "baslik": "Shahid'de %100 Nakit İade",
    "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/shahid",
+   "gorsel": "https://cdn.prod.website-files.com/60423ce08bd7d3ce169059e4/6a43b374e027b4670d83fa69_Shahid%20WEB.png",
    "servisler": [
     "Shahid"
    ],
@@ -3178,6 +3218,7 @@
    "kurum": "Uption",
    "baslik": "Hepsiburada Premium'da %100 Nakit İade",
    "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/hepsiburada",
+   "gorsel": "https://cdn.prod.website-files.com/60423ce08bd7d3ce169059e4/6a43bdcaa3ecd18562f785d9_Hepsiburada%20WEB.png",
    "servisler": [
     "Hepsiburada"
    ],
@@ -3253,6 +3294,7 @@
    "kurum": "Uption",
    "baslik": "Spotify'da 30 TL Nakit İade",
    "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/spotify",
+   "gorsel": "https://cdn.prod.website-files.com/60423ce08bd7d3ce169059e4/6954c6f3da38923316c8cfb1_1500x1000%20web%20Spotify.png",
    "servisler": [
     "Spotify"
    ],
@@ -3328,6 +3370,7 @@
    "kurum": "Uption",
    "baslik": "YouTube Premium'da 30 TL Nakit İade",
    "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/youtube",
+   "gorsel": "https://cdn.prod.website-files.com/60423ce08bd7d3ce169059e4/6954c73eda38923316c8dcbc_1500x1000%20web%20youtube.png",
    "servisler": [
     "YouTube Premium"
    ],
@@ -3399,6 +3442,7 @@
    "kurum": "Uption",
    "baslik": "Netflix'te 40 TL Nakit İade",
    "kaynak": "https://www.uption.com.tr/en-son-kampanyalar/netflix",
+   "gorsel": "https://cdn.prod.website-files.com/60423ce08bd7d3ce169059e4/6954c5a1ffec9c83180d6a92_1500x1000%20web%20Netflix.png",
    "servisler": [
     "Netflix"
    ],
@@ -3473,6 +3517,7 @@
    "kurum": "TKPAY",
    "baslik": "Oyun platformu ödemelerinde %50 nakit iade!",
    "kaynak": "https://tkpay.com/tr/campaign/oyun-platformlarinda-nakit-iade",
+   "gorsel": "https://www.tkpay.com/api/image/6accd9db49af33153b5cc75b",
    "servisler": [
     "PlayStation",
     "Epic Games",
@@ -3554,6 +3599,7 @@
    "kurum": "TKPAY",
    "baslik": "Dijital platform ödemelerinde %50 nakit iade!",
    "kaynak": "https://tkpay.com/tr/campaign/dijital-platformlarda-nakit-iade",
+   "gorsel": "https://www.tkpay.com/api/image/6a674e781b512a0db5fc5b74",
    "servisler": [
     "YouTube Premium",
     "Amazon Prime",
@@ -3633,6 +3679,7 @@
    "kurum": "TKPAY",
    "baslik": "Yapay zeka harcamalarınızın 200 TL’si bizden!",
    "kaynak": "https://tkpay.com/tr/campaign/yapay-zeka-nakit-iade",
+   "gorsel": "https://www.tkpay.com/api/image/6a674e811b512a0db5fc5b7d",
    "servisler": [
     "ChatGPT",
     "Claude",
@@ -3709,6 +3756,7 @@
    "kurum": "Vodafone Pay",
    "baslik": "Yılbaşı Alışverişlerinize Özel 500 TL’ye Varan İndirim!",
    "kaynak": "https://www.vodafonepay.com.tr/kampanyalar/yilbasi-alisverislerinize-ozel-500-tlye-varan-indirim",
+   "gorsel": "https://cms.vodafone.com.tr/static/vpay/img/content/26-11/30/750x600.jpg",
    "servisler": [
     "Netflix",
     "Spotify"
@@ -3796,6 +3844,7 @@
    "kurum": "Vodafone Pay",
    "baslik": "Her Faturada Nakit İade Kazan!",
    "kaynak": "https://www.vodafonepay.com.tr/kampanyalar/her-faturada-nakit-iade-kazan",
+   "gorsel": "https://cms.vodafone.com.tr/static/vpay/img/content/26-12/01/1080x1080.jpg",
    "servisler": [
     "Turkcell",
     "Vodafone",
@@ -3886,6 +3935,7 @@
    "kurum": "Bonus",
    "baslik": "Bonus Genç'le, oyun harcamalarından toplam 500 TL bonus kazan!",
    "kaynak": "https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanyalari",
+   "gorsel": "https://www.bonus.com.tr/assets/images/imported/steam_300926.jpg",
    "servisler": [
     "Steam"
    ],
@@ -3976,6 +4026,7 @@
    "kurum": "Bonus",
    "baslik": "18 yaşından küçük çocuğunu ilk kez Ailem alanına ekleyenlere özel, Theatre Clıx platformunda 1 aylık abonelik hediye!",
    "kaynak": "https://www.bonus.com.tr/kampanyalar/bonus-theatre-clix-kampanyasi",
+   "gorsel": "https://www.bonus.com.tr/assets/images/imported/theatre__2_050626.jpg",
    "servisler": [
     "Theatre Clix"
    ],
@@ -4056,6 +4107,7 @@
    "kurum": "Maximum",
    "baslik": "S Sport Plus yıllık üyelikte fırsatlar!",
    "kaynak": "https://www.maximum.com.tr/kampanyalar/maximumdan-s-sport-plusta-ayricalik-firsati",
+   "gorsel": "https://www.maximum.com.tr/contentmanagement/PublishingImages/kampanyagorselleri/bireysel/2024/ekimsspr_580x460.jpg",
    "servisler": [
     "S Sport+"
    ],
@@ -4161,6 +4213,7 @@
    "kurum": "Maximum",
    "baslik": "​İş Bankası kart sahiplerine 12 aya varan Amazon Prime üyeliği!",
    "kaynak": "https://www.maximum.com.tr/kampanyalar/12-aya-varan-amazon-prime-uyeligi",
+   "gorsel": "https://www.maximum.com.tr/contentmanagement/PublishingImages/kampanyagorselleri/bireysel/BAN-12151_Maximum-Amazon-Prime_580x460.jpg",
    "servisler": [
     "Amazon Prime"
    ],
@@ -4269,6 +4322,7 @@
    "kurum": "Maximum",
    "baslik": "MACFit'lerde Maximum Kart'ınıza Yeni ve Yıllık Üyeliklerde İlk Aya Özel İndirim Ayrıcalığı!",
    "kaynak": "https://www.maximum.com.tr/kampanyalar/macfitlerde-maximum-kartiniza-yeni-ve-yillik-uyeliklerde-ilk-aya-ozel-indirim",
+   "gorsel": null,
    "servisler": [],
    "magaza_kampanyasi": [],
    "odul": {
@@ -4346,6 +4400,7 @@
    "kurum": "Maximum",
    "baslik": "İş Bankası Visa Logolu Kartlarınız ile Hepsiburada Premium Üyelerine Özel 50 TL İndirim Fırsatı!",
    "kaynak": "https://www.maximum.com.tr/kampanyalar/is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim",
+   "gorsel": null,
    "servisler": [
     "Hepsiburada"
    ],
@@ -4452,6 +4507,7 @@
    "kurum": "QNB",
    "baslik": "Seçili Yapay Zekâ Platformlarında 300 TL’ye Varan ParaPuan!",
    "kaynak": "https://www.qnbcard.com.tr/kampanyalar/secili-yapay-zeka-platformlarinda-300-tlye-varan-parapuan-43765",
+   "gorsel": "https://www.qnbcard.com.tr/medium/Campaign-DetailImage-11226.vsf",
    "servisler": [
     "Midjourney",
     "ChatGPT",
@@ -4545,6 +4601,7 @@
    "kurum": "VakıfBank",
    "baslik": "Dijital platformlarda 200 TL Worldpuan!",
    "kaynak": "https://www.vakifkart.com.tr/kampanyalar/dijital-platformlarda-200-tl-worldpuan-41292",
+   "gorsel": "https://www.vakifkart.com.tr/CampaignImages/639317443627856736-dijital-platformlarda-200-tl-worldpuan-detail.jpg",
    "servisler": [
     "Amazon Prime",
     "YouTube Premium",
@@ -4634,6 +4691,7 @@
    "kurum": "Enpara",
    "baslik": "ChatGPT ve Gemini üyelik ücretlerinizin 250 TL’si bizden!",
    "kaynak": "https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi",
+   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/gemini-chatgpt-%C3%B6deme.png?sfvrsn=1e716cff_2",
    "servisler": [
     "ChatGPT",
     "Gemini"
@@ -4722,6 +4780,7 @@
    "kurum": "Enpara",
    "baslik": "Dizi, film, müzik keyfinizin 150 TL’si bizden!",
    "kaynak": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
+   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/dizi-film.png?sfvrsn=113c69ff_1",
    "servisler": [
     "YouTube Premium",
     "Apple TV+",
@@ -4811,6 +4870,7 @@
    "kurum": "Enpara",
    "baslik": "Oyun keyfinizin 150 TL’si bizden!",
    "kaynak": "https://www.enpara.com/kampanyalar/oyun-kampanyasi",
+   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/oyun.png?sfvrsn=dea68eaa_1",
    "servisler": [
     "PlayStation",
     "Epic Games",
@@ -4899,6 +4959,7 @@
    "kurum": "Enpara",
    "baslik": "Trendyol Plus üyelik ücretiniz bizden :)",
    "kaynak": "https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden",
+   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/trendyolplus.png?sfvrsn=69fab7c3_1",
    "servisler": [
     "Trendyol Plus"
    ],
@@ -4984,6 +5045,7 @@
    "kurum": "Enpara",
    "baslik": "“Öğrenci” paketi üyelik ücretiniz + 500 TL bizden!",
    "kaynak": "https://www.enpara.com/kampanyalar/ogrenci-kampanyasi",
+   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/%C3%B6%C4%9Frenci-aboneli%C4%9Fi.png?sfvrsn=16d98efc_2",
    "servisler": [
     "YouTube Premium",
     "Apple TV+",
@@ -5070,6 +5132,7 @@
    "kurum": "Bankkart",
    "baslik": "Mastercard Logolu Bankkart'ınızla Google Play'de %50 İndirim",
    "kaynak": "https://www.bankkart.com.tr/kampanyalar/e-ticaret/mastercard-logolu-bankkartinizla-google-playde-50-indirim",
+   "gorsel": "https://bankkart.com.tr/medium/Campaign-DetailImage-17242.vsf",
    "servisler": [],
    "magaza_kampanyasi": [
     "google_play"
@@ -5145,6 +5208,7 @@
    "kurum": "Bankkart",
    "baslik": "Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira",
    "kaynak": "https://www.bankkart.com.tr/kampanyalar/hobi-ve-oyuncak/bankkart-genclilere-dijital-platform-odemelerinde-50-jest-lira",
+   "gorsel": "https://bankkart.com.tr/medium/Campaign-DetailImage-17914.vsf",
    "servisler": [
     "YouTube Premium",
     "Amazon Prime",
@@ -5256,6 +5320,7 @@
    "kurum": "Pep",
    "baslik": "Exxen üyeliğinin %50’si PeP’ten!",
    "kaynak": "https://www.peple.com.tr/kampanya/exxen-uyeliginin-psi-pepten/",
+   "gorsel": null,
    "servisler": [
     "Exxen"
    ],
@@ -5338,6 +5403,7 @@
    "kurum": "Pep",
    "baslik": "Max üyeliğinin %50’si PeP’ten!",
    "kaynak": "https://www.peple.com.tr/kampanya/blutv-uyeliginin-psi-pepten/",
+   "gorsel": null,
    "servisler": [
     "Max"
    ],
@@ -5420,6 +5486,7 @@
    "kurum": "Pep",
    "baslik": "Disney + üyeliğinin %50’si PeP’ten!",
    "kaynak": "https://www.peple.com.tr/kampanya/disney-uyeliginin-psi-pepten/",
+   "gorsel": null,
    "servisler": [
     "Disney+"
    ],
@@ -5502,6 +5569,7 @@
    "kurum": "Pep",
    "baslik": "Steam harcamalarına %20 nakit iade PeP’ten!",
    "kaynak": "https://www.peple.com.tr/kampanya/steam-harcamalarina-nakit-iade-pepten/",
+   "gorsel": null,
    "servisler": [
     "Steam"
    ],
@@ -5584,6 +5652,7 @@
    "kurum": "Pep",
    "baslik": "PlayStation harcamalarına %20 nakit iade PeP’ten!",
    "kaynak": "https://www.peple.com.tr/kampanya/playstation-harcamalarina-nakit-iade-pepten/",
+   "gorsel": null,
    "servisler": [
     "PlayStation"
    ],
@@ -5666,6 +5735,7 @@
    "kurum": "Pep",
    "baslik": "ChatGPT üyeliğinin %10’u PeP’ten!",
    "kaynak": "https://www.peple.com.tr/kampanya/chatgpt-uyeliginin-u-pepten/",
+   "gorsel": null,
    "servisler": [
     "ChatGPT"
    ],
@@ -5748,6 +5818,7 @@
    "kurum": "Pep",
    "baslik": "Netflix üyeliğinin %50’si PeP’ten!",
    "kaynak": "https://www.peple.com.tr/kampanya/netflix-uyeliginin-psi-pepten/",
+   "gorsel": null,
    "servisler": [
     "Netflix"
    ],
@@ -5830,6 +5901,7 @@
    "kurum": "Pep",
    "baslik": "App Store harcamalarına %10 nakit iade PeP’ten!",
    "kaynak": "https://www.peple.com.tr/kampanya/app-store-ve-play-store-harcamalarinda-nakit-iade-pepten/",
+   "gorsel": null,
    "servisler": [],
    "magaza_kampanyasi": [
     "app_store"
@@ -5909,6 +5981,7 @@
    "kurum": "Pep",
    "baslik": "Youtube üyeliğinin %50’si PeP’ten!",
    "kaynak": "https://www.peple.com.tr/kampanya/youtube-uyeliginin-psi-pepten/",
+   "gorsel": null,
    "servisler": [
     "YouTube Premium"
    ],
@@ -5992,6 +6065,7 @@
    "kurum": "Pep",
    "baslik": "Spotify üyeliğinin %50’si PeP’ten!",
    "kaynak": "https://www.peple.com.tr/kampanya/spotify-uyeliginin-psi-pepten/",
+   "gorsel": null,
    "servisler": [
     "Spotify"
    ],
@@ -6074,6 +6148,7 @@
    "kurum": "Pep",
    "baslik": "Play Store harcamalarına %10 nakit iade PeP’ten!",
    "kaynak": "https://www.peple.com.tr/kampanya/play-store-harcamalarina-nakit-iade-pepten/",
+   "gorsel": null,
    "servisler": [],
    "magaza_kampanyasi": [
     "google_play"
@@ -6153,6 +6228,7 @@
    "kurum": "ON Dijital",
    "baslik": "ON Kredi Kartı ChatGPT Kampanyası",
    "kaynak": "https://on.com.tr/kampanyalar/on-kredi-karti-chatgpt-kampanyasi",
+   "gorsel": null,
    "servisler": [
     "ChatGPT"
    ],
@@ -6236,6 +6312,7 @@
    "kurum": "Hayat Finans",
    "baslik": "Biz Kart ile Dijital Üyeliklerde %75 Nakit İade Fırsatı!",
    "kaynak": "https://hayatfinans.com.tr/kampanyalar/biz-kart-dijital-uyelikler-kampanyasi",
+   "gorsel": "https://hayatfinans.com.tr/getmedia/649fadfe-f26a-4a2a-905b-8b49fa3647de/Dijital-Uyelikler-888x567",
    "servisler": [
     "YouTube Premium",
     "Netflix",
@@ -6339,6 +6416,7 @@
    "kurum": "TEB",
    "baslik": "Dijital Platformlarda %50 Bonus Fırsatı!",
    "kaynak": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/dijital-uyelik",
+   "gorsel": "https://www.cepteteb.com.tr/Content/img/Marifetli.Hesap_40.50.DETAY.png",
    "servisler": [
     "YouTube Premium",
     "Amazon Prime",
@@ -6459,6 +6537,7 @@
    "kurum": "N Kolay",
    "baslik": "N Kolay banka kartınla beIN CONNECT paketlerinde 1.500 TL’ye varan avantaj!",
    "kaynak": "https://www.nkolay.com/kampanyalar/digiturk-bein-connect-kampanyasi",
+   "gorsel": "https://cdn.nkolay.com/Photos/3112-digiturk-slider.webp",
    "servisler": [
     "beIN CONNECT",
     "Digiturk"
@@ -6550,6 +6629,7 @@
    "kurum": "N Kolay",
    "baslik": "Passo Taraftar banka kartınla beIN CONNECT paketlerinde 1.500 TL’ye varan avantaj!",
    "kaynak": "https://www.nkolay.com/kampanyalar/taraftar-digiturk-bein-connect-kampanyasi",
+   "gorsel": "https://cdn.nkolay.com/Photos/3120-passotaraftar-bein-slider.webp",
    "servisler": [
     "beIN CONNECT"
    ],
@@ -6641,6 +6721,7 @@
    "kurum": "N Kolay",
    "baslik": "Dijital oyun harcamana 500 TL’ye varan iade!",
    "kaynak": "https://www.nkolay.com/kampanyalar/dijital-oyun-harcamalarina-500-tl-iade",
+   "gorsel": "https://cdn.nkolay.com/Photos/2922-dijitaloyunslider.webp",
    "servisler": [
     "PlayStation",
     "Epic Games",
@@ -6736,6 +6817,7 @@
    "kurum": "N Kolay",
    "baslik": "N Kolay dijital banka kartından Theatre Clix üyeliği hediye!",
    "kaynak": "https://www.nkolay.com/kampanyalar/theatre-clix-kampanyasi",
+   "gorsel": "https://cdn.nkolay.com/Photos/2941-theatre-clix-slider.webp",
    "servisler": [
     "Theatre Clix"
    ],
@@ -6832,6 +6914,7 @@
    "kurum": "N Kolay",
    "baslik": "“tabii” Premium Üyeliğin N Kolay Extra’dan!",
    "kaynak": "https://www.nkolay.com/kampanyalar/n-kolay-extra-tabii-kampanyasi",
+   "gorsel": "https://cdn.nkolay.com/Photos/2598-tabiislider.webp",
    "servisler": [
     "tabii"
    ],
@@ -6917,6 +7000,7 @@
    "kurum": "N Kolay",
    "baslik": "Passo Taraftar banka kartın ile yapacağın S Sport Plus üyeliğine 500 TL’ye varan hediye!",
    "kaynak": "https://www.nkolay.com/kampanyalar/s-sport-plus-uyelik-hediye",
+   "gorsel": "https://cdn.nkolay.com/Photos/1987-ssportplusslider.webp",
    "servisler": [
     "S Sport+"
    ],
@@ -7014,6 +7098,7 @@
    "kurum": "N Kolay",
    "baslik": "N Kolay Extra’dan, Yapay Zekâ Harcamana İade!",
    "kaynak": "https://www.nkolay.com/kampanyalar/n-kolay-extra-yapay-zeka-odeme-iadesi-kampanyasi",
+   "gorsel": "https://cdn.nkolay.com/Photos/2035-slider-kasim.webp",
    "servisler": [
     "Midjourney",
     "Claude",
@@ -7097,6 +7182,7 @@
    "kurum": "N Kolay",
    "baslik": "Passo Taraftar banka kartınla dijital yayın platformu harcamalarına %20 iade!",
    "kaynak": "https://www.nkolay.com/kampanyalar/passo-taraftar-dijital-platform-20-iade",
+   "gorsel": "https://cdn.nkolay.com/Photos/1992-ptdijitalslider.webp",
    "servisler": [
     "YouTube Premium",
     "Apple TV+",
@@ -7190,6 +7276,7 @@
    "kurum": "N Kolay",
    "baslik": "N Kolay kartınla S Sport Plus üyeliğinde 500 TL’ye varan hediye!",
    "kaynak": "https://www.nkolay.com/kampanyalar/n-kolay-s-sport-iade-firsati",
+   "gorsel": "https://cdn.nkolay.com/Photos/2988-ssportslider.webp",
    "servisler": [
     "S Sport+"
    ],
@@ -7286,6 +7373,7 @@
    "kurum": "N Kolay",
    "baslik": "Dijital yayın platformu harcamalarının %50'si N Kolay Extra'dan!",
    "kaynak": "https://www.nkolay.com/kampanyalar/dijital-platform-odemesi-iade-kampanyasi",
+   "gorsel": "https://cdn.nkolay.com/Photos/1750-dijitalplatformslider.webp",
    "servisler": [
     "Apple TV+",
     "Netflix",
@@ -7370,6 +7458,7 @@
    "kurum": "N Kolay",
    "baslik": "Mastercard® logolu N Kolay banka kartınla tek seferde yapacağın 5$ ve üzeri Google Play harcamalarında %50 indirim!",
    "kaynak": "https://www.nkolay.com/kampanyalar/google-play-kampanyasi",
+   "gorsel": "https://cdn.nkolay.com/Photos/3063-google-slider.webp",
    "servisler": [],
    "magaza_kampanyasi": [
     "google_play"
@@ -7450,6 +7539,7 @@
    "kurum": "N Kolay",
    "baslik": "N Kolay FX ile kıymetli maden ve döviz işlemlerin TOD Süper Lig paketi kazandırıyor!",
    "kaynak": "https://www.nkolay.com/kampanyalar/nkolay-fx-doviz-altin-kampanyasi",
+   "gorsel": "https://cdn.nkolay.com/Photos/2611-fxslider.webp",
    "servisler": [
     "Apple TV+",
     "TOD"
@@ -7540,6 +7630,7 @@
    "kurum": "Hadi",
    "baslik": "Dijital Platform ve Yapay Zeka Ödemelerinde %50'ye varan iade!",
    "kaynak": "https://tombankhadi.com/kampanyalar/dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade",
+   "gorsel": null,
    "servisler": [
     "YouTube Premium",
     "Disney+",
@@ -7634,6 +7725,7 @@
    "kurum": "Getirfinans",
    "baslik": "hesap kartınla amazon prime harcamana anında %20 nakit iade!",
    "kaynak": "https://www.getirfinans.com/kampanyalar/prime-video-nakit-iade/",
+   "gorsel": null,
    "servisler": [
     "Amazon Prime"
    ],
@@ -7706,6 +7798,7 @@
    "kurum": "Getirfinans",
    "baslik": "hesap kartınla spotify harcamana anında %20 nakit iade!",
    "kaynak": "https://www.getirfinans.com/kampanyalar/spotify-nakit-iade/",
+   "gorsel": null,
    "servisler": [
     "Spotify"
    ],
@@ -7778,6 +7871,7 @@
    "kurum": "Getirfinans",
    "baslik": "“ssplus” koduyla getirfinanslı ol, S SPORT PLUS’ı ilk ay ücretsiz izle!",
    "kaynak": "https://www.getirfinans.com/kampanyalar/ssport/",
+   "gorsel": null,
    "servisler": [
     "S Sport+"
    ],
@@ -7858,6 +7952,7 @@
    "kurum": "Getirfinans",
    "baslik": "hesap kartınla chatgpt veya claude harcamana anında %20 nakit iade!",
    "kaynak": "https://www.getirfinans.com/kampanyalar/chatgpt-claude-nakit-iade/",
+   "gorsel": null,
    "servisler": [
     "ChatGPT",
     "Claude"
@@ -7931,6 +8026,7 @@
    "kurum": "Getirfinans",
    "baslik": "'tod' kodu ile müşteri olanlara 3 aylık TOD Trendyol Süper Lig Paketi bedava!",
    "kaynak": "https://www.getirfinans.com/kampanyalar/tod/",
+   "gorsel": null,
    "servisler": [
     "Digiturk",
     "TOD"
@@ -8012,6 +8108,7 @@
    "kurum": "İstanbulkart",
    "baslik": "İstanbulkart Plus ile Dijital Platform Ödemelerine %50 İade!",
    "kaynak": "https://www.istanbulkart.istanbul/kampanyalar/detay?id=2760",
+   "gorsel": "https://media.istanbulkart.istanbul/bvmnd0lo/900x640.png",
    "servisler": [
     "Disney+",
     "Netflix",
@@ -8100,6 +8197,7 @@
    "kurum": "Paraf",
    "baslik": "Tek seferde yapılacak 50 TL ve üzeri App Store harcamanıza %25, toplamda 100 TL'ye varan ParafPara!",
    "kaynak": "https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/app-store-harcamalariniza-100-tl-parafpara2211.html",
+   "gorsel": "https://www.paraf.com.tr/content/dam/parafcard/images/campaigns/diger-firsatlar/2026/agustos/app-%20store%20600x960.jpg",
    "servisler": [],
    "magaza_kampanyasi": [
     "app_store"
@@ -8176,6 +8274,7 @@
    "kurum": "Paraf",
    "baslik": "Paraf Platinum ve Parafly Platinum’dan tabii Premium Üyeliği Hediye!",
    "kaynak": "https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/paraf-platinum-ve-parafly-platinumdan-tabii-premium-uyeligi-hediye.html",
+   "gorsel": "https://www.paraf.com.tr/content/dam/parafcard/images/campaigns/diger-firsatlar/2026/mayis/fly-tabii%20600x960.jpg",
    "servisler": [
     "tabii"
    ],
@@ -8252,6 +8351,7 @@
    "kurum": "Paraf",
    "baslik": "DIGITURK'te 1.000 TL ParafPara!",
    "kaynak": "https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/digiturkte-1000tl-parafpara.html",
+   "gorsel": "https://www.paraf.com.tr/content/dam/parafcard/images/campaigns/diger-firsatlar/2026/kasim/digiturk-600x960.jpg",
    "servisler": [
     "beIN CONNECT",
     "Digiturk"
@@ -8344,6 +8444,7 @@
    "kurum": "Paraf",
    "baslik": "Paraf Premium’dan Amazon Prime Üyeliği Hediye!",
    "kaynak": "https://www.paraf.com.tr/tr/kampanyalar/e-ticaret/paraf-premiumdan-amazon-prime-uyeligi-hediye.html",
+   "gorsel": "https://www.paraf.com.tr/content/dam/parafcard/images/campaigns/e-ticaret/2025/ekim/premium600x960.jpg",
    "servisler": [
     "Amazon Prime"
    ],
@@ -8420,6 +8521,7 @@
    "kurum": "Paraf",
    "baslik": "Paraf Premium’dan tabii Üyeliği Hediye!",
    "kaynak": "https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/paraf-premiumdan-tabii-uyeligi-hediye1.html",
+   "gorsel": "https://www.paraf.com.tr/content/dam/parafcard/images/campaigns/diger-firsatlar/2026/mayis/tabii-premium-04-600x960.jpg",
    "servisler": [
     "tabii"
    ],
@@ -8497,6 +8599,7 @@
    "kurum": "Paraf",
    "baslik": "Paraf Körfez Kredi Kart Sahibi ilk 10.000 müşteriye 1 yıl geçerli TOD Kocaelispor Taraftar Paketi hediye!",
    "kaynak": "https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/paraf-korfez-kredi-kart-sahibi-ilk-10000-musteriye-1-yil-gecerli-tod-kocaelispor-taraftar-paketi-hediye.html",
+   "gorsel": "https://www.paraf.com.tr/content/dam/parafcard/images/campaigns/diger-firsatlar/2026/agustos/k%C3%B6rfezz%20600x960.jpg",
    "servisler": [
     "TOD"
    ],
@@ -8594,6 +8697,7 @@
    "kurum": "Turkcell",
    "baslik": "TV+ Avantajlı Aylık Paket",
    "kaynak": "https://www.turkcell.com.tr/kampanyalar/dijital-servis-kampanyalari/tv-plus/tv-plus-avantajli-aylik-paket",
+   "gorsel": null,
    "servisler": [
     "TV+"
    ],
@@ -8700,6 +8804,7 @@
    "kurum": "Turkcell",
    "baslik": "TV+ Avantajlı Yıllık Paket",
    "kaynak": "https://www.turkcell.com.tr/kampanyalar/dijital-servis-kampanyalari/tv-plus/tv-plus-avantajli-yillik-paket",
+   "gorsel": null,
    "servisler": [
     "TV+"
    ],
@@ -8806,6 +8911,7 @@
    "kurum": "Turkcell",
    "baslik": "TV+’a Özel Ek İnternet Paketi",
    "kaynak": "https://www.turkcell.com.tr/kampanyalar/dijital-servis-kampanyalari/tv-plus/tv-plus-a-ozel-ek-internet-paketi",
+   "gorsel": null,
    "servisler": [
     "TV+"
    ],
@@ -8912,6 +9018,7 @@
    "kurum": "Turkcell",
    "baslik": "İlk 3 Ay Ücretsiz 250GB Premium lifebox Paketi",
    "kaynak": "https://www.turkcell.com.tr/kampanyalar/dijital-servis-kampanyalari/lifebox/ilk-3-ay-ucretsiz-250-gb-premium-lifebox-paketi",
+   "gorsel": null,
    "servisler": [
     "Lifebox"
    ],
@@ -9005,6 +9112,7 @@
    "kurum": "Turkcell",
    "baslik": "Fizy Kampanyası",
    "kaynak": "https://www.turkcell.com.tr/kampanyalar/marka-kampanyalari/marka-kampanyalari/fizy-kampanyasi",
+   "gorsel": null,
    "servisler": [
     "Fizy"
    ],
@@ -9110,6 +9218,7 @@
    "kurum": "Turkcell",
    "baslik": "Turkcell Çocuk Youtube Premium Kampanyası",
    "kaynak": "https://www.turkcell.com.tr/kampanyalar/marka-kampanyalari/marka-kampanyalari/turkcell-cocuk-youtube-premium-kampanyasi",
+   "gorsel": null,
    "servisler": [
     "YouTube Premium"
    ],
@@ -9211,6 +9320,7 @@
    "kurum": "Trendyol Plus",
    "baslik": "Trendyol Plus üyelerine Spotify Premium ilk dört ay ücretsiz",
    "kaynak": "https://www.spotify.com/tr-tr/ppt/trendyol-plus",
+   "gorsel": null,
    "servisler": [
     "Trendyol Plus",
     "Spotify"
@@ -9284,6 +9394,7 @@
    "kurum": "Vakıf Katılım",
    "baslik": "Vakıf Katılımlı Olanlara tabii’den Premium Üyelik!",
    "kaynak": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/vakif-katilimli-olanlara-tabiiden-premium-uyelik",
+   "gorsel": "https://www.vakifkatilim.com.tr/documents/Kampanyalar/tabii_ume_2.jpg",
    "servisler": [
     "tabii"
    ],
@@ -9392,6 +9503,7 @@
    "kurum": "Vakıf Katılım",
    "baslik": "Google Play Harcamalarında %50 İade!",
    "kaynak": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/google-play-harcamalarinda-50-iade",
+   "gorsel": "https://www.vakifkatilim.com.tr/documents/Kampanyalar/mc_google_play_2.jpg",
    "servisler": [],
    "magaza_kampanyasi": [
     "google_play"
@@ -9477,6 +9589,7 @@
    "kurum": "Ziraat Dinamik",
    "baslik": "Taraftarı olduğunuz takımın maç coşkusunu TOD Taraftar Paketiyle yakalayın.",
    "kaynak": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Taraftari-oldugunuz-takimin-mac-coskusunu-TOD-Taraftar-Paketiyle-yakalayin-",
+   "gorsel": "https://www.ziraatdinamik.com.tr/SiteAssets/compaigns/Taraftari-oldugunuz-takimin-mac-coskusunu-TOD-Taraftar-Paketiyle-yakalayin-_Detail.jpg",
    "servisler": [
     "beIN CONNECT",
     "Digiturk",
@@ -9586,6 +9699,7 @@
    "kurum": "Ziraat Dinamik",
    "baslik": "Lifebox ile Anılarını Güvenceye Al, Hayatına Yer Aç!",
    "kaynak": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Lifebox-ile-Anilarini-Guvenceye-Al--Hayatina-Yer-Ac-",
+   "gorsel": "https://www.ziraatdinamik.com.tr/SiteAssets/compaigns/Lifebox-ile-Anilarini-Guvenceye-Al--Hayatina-Yer-Ac-_Detail.jpg",
    "servisler": [
     "Lifebox"
    ],
@@ -9693,6 +9807,7 @@
    "kurum": "Ziraat Dinamik",
    "baslik": "Ziraat Dinamikli Spor Tutkunlarına Özel S Sport Plus Özel İndirimi!",
    "kaynak": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Ziraat-Dinamikli-Spor-Tutkunlarina-Ozel-S-Sport-Plus-Ozel-Indirimi-",
+   "gorsel": "https://www.ziraatdinamik.com.tr/SiteAssets/compaigns/Ziraat-Dinamikli-Spor-Tutkunlarina-Ozel-S-Sport-Plus-Ozel-Indirimi-_Detail.jpg",
    "servisler": [
     "S Sport+"
    ],
@@ -9799,6 +9914,7 @@
    "kurum": "Ziraat Dinamik",
    "baslik": "Fizy Premium Üyeliğinde Fırsat!",
    "kaynak": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Fizy-Premium-Uyeliginde-Firsat-",
+   "gorsel": "https://www.ziraatdinamik.com.tr/SiteAssets/compaigns/Fizy-Premium-Uyeliginde-Firsat-_Detail.jpg",
    "servisler": [
     "Fizy"
    ],
@@ -9904,6 +10020,7 @@
    "kurum": "Ziraat Dinamik",
    "baslik": "Sadakatinizin coşkusunu TOD Taraftar Paketi + Eğlence Paketi ile kutlayın !",
    "kaynak": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Sadakatinizin-coskusunu-TOD-Taraftar-Paketi---Eglence-Paketi-ile-kutlayin--",
+   "gorsel": "https://www.ziraatdinamik.com.tr/SiteAssets/compaigns/Sadakatinizin-coskusunu-TOD-Taraftar-Paketi---Eglence-Paketi-ile-kutlayin--_Detail.jpg",
    "servisler": [
     "beIN CONNECT",
     "Digiturk",
@@ -10013,6 +10130,7 @@
    "kurum": "Şekerbank",
    "baslik": "Şekerbank TROY Kartlılara TV+ Premium Yıllık Paketinde %50 özel fiyat uygulaması!",
    "kaynak": "https://www.sekerbank.com.tr/bireysel/kampanyalar/kart-kampanyalari/sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi",
+   "gorsel": null,
    "servisler": [
     "Max",
     "TV+"
@@ -10122,6 +10240,7 @@
    "kurum": "Anadolubank",
    "baslik": "Anadolubank Mastercard'ınız ile Google Play harcamalarınızda %50 indirim kazanın!",
    "kaynak": "https://www.anadolubank.com.tr/kampanya/anadolubank-mastercard-039-iniz-ile-google-play-harcamalarinizda-50-indirim-kazanin",
+   "gorsel": null,
    "servisler": [],
    "magaza_kampanyasi": [
     "google_play"
@@ -10226,6 +10345,7 @@
    "kurum": "Anadolubank",
    "baslik": "O'Wellness'dan Avantajlı Spor Üyelikleri!",
    "kaynak": "https://www.anadolubank.com.tr/kampanya/o-wellness-dan-avantajli-spor-uyelikleri",
+   "gorsel": null,
    "servisler": [],
    "magaza_kampanyasi": [],
    "odul": {
@@ -10332,6 +10452,7 @@
    "kurum": "Anadolubank",
    "baslik": "Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı!",
    "kaynak": "https://www.anadolubank.com.tr/kampanya/harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
+   "gorsel": null,
    "servisler": [],
    "magaza_kampanyasi": [
     "google_play"
@@ -10437,6 +10558,7 @@
    "kurum": "Anadolubank",
    "baslik": "Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı!",
    "kaynak": "https://www.anadolubank.com.tr/kampanya/gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati",
+   "gorsel": null,
    "servisler": [],
    "magaza_kampanyasi": [],
    "odul": {
@@ -10543,6 +10665,7 @@
    "kurum": "Anadolubank",
    "baslik": "Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı!",
    "kaynak": "https://www.anadolubank.com.tr/kampanya/studio-plus-dan-3-aylik-ucretsiz-abonelik-firsati",
+   "gorsel": null,
    "servisler": [],
    "magaza_kampanyasi": [],
    "odul": {
@@ -10649,6 +10772,7 @@
    "kurum": "Türk Telekom",
    "baslik": "Muud ve Tivibu GO’da Mobil Ödeme ile Harca, Kullanım Bedeli Ödeme!",
    "kaynak": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/muud-ve-tivibu-goda-mobil-odeme-ile-harca-kullanim-bedeli-odeme",
+   "gorsel": "https://bireysel.turktelekom.com.tr/tt-mobil/kampanyalar/PublishingImages/kampanya/muud_370x284.webp",
    "servisler": [
     "Tivibu",
     "Muud"
@@ -10757,6 +10881,7 @@
    "kurum": "Türk Telekom",
    "baslik": "Prime Netflix Tarifeleri Tivibu GO Kampanyası",
    "kaynak": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/prime-netflix-tarifeleri-tivibu-go-kampanyasi",
+   "gorsel": "https://bireysel.turktelekom.com.tr/tt-mobil/kampanyalar/PublishingImages/kampanya/prime-netflix-tivibugo.webp",
    "servisler": [
     "Tivibu",
     "Netflix"
@@ -10861,6 +10986,7 @@
    "kurum": "Türk Telekom",
    "baslik": "Türk Telekom Prime’la 3 Ay Boyunca Ücretsiz YouTube Premium",
    "kaynak": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/turk-telekom-primela-3-ay-boyunca-ucretsiz-youtube-premium",
+   "gorsel": "https://bireysel.turktelekom.com.tr/tt-mobil/kampanyalar/PublishingImages/kampanya/45g_kampanya_kart_370x284.webp",
    "servisler": [
     "YouTube Premium"
    ],
@@ -10968,6 +11094,7 @@
    "kurum": "Vodafone",
    "baslik": "Storytel üyeliğinizin 2. ayı Vodafone’dan hediye!",
    "kaynak": "https://www.vodafone.com.tr/kampanyalar/storytel-firsati",
+   "gorsel": "https://cms.vodafone.com.tr/static/img/content/26-11/16/3.png",
    "servisler": [
     "Storytel"
    ],
@@ -11064,6 +11191,7 @@
    "kurum": "Vodafone",
    "baslik": "Sınırsız ChatGPT Paketi",
    "kaynak": "https://www.vodafone.com.tr/kampanyalar/chatgpt-kampanyasi",
+   "gorsel": "https://cms.vodafone.com.tr/static/img/content/26-06/10/aishatactical_640x427-1-1781076284.jpg",
    "servisler": [
     "ChatGPT"
    ],
@@ -11160,6 +11288,7 @@
    "kurum": "Vodafone",
    "baslik": "Storytel’de ilk 90 gün sadece 90 TL",
    "kaynak": "https://www.vodafone.com.tr/kampanyalar/storytel-indirim-firsati",
+   "gorsel": "https://cms.vodafone.com.tr/static/img/content/26-10/20/storytel_640x427_.jpg",
    "servisler": [
     "Storytel"
    ],
@@ -11267,6 +11396,7 @@
    "kurum": "Vodafone",
    "baslik": "3 Ay Amazon Prime Üyeliği Vodafone'dan",
    "kaynak": "https://www.vodafone.com.tr/kampanyalar/amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan",
+   "gorsel": "https://cms.vodafone.com.tr/static/img/content/26-01/16/web-sitesi-kampanya-karti_640x427_.jpg",
    "servisler": [
     "Amazon Prime"
    ],
@@ -11375,6 +11505,7 @@
    "kurum": "Vodafone",
    "baslik": "FindMyKids'de 12 ay hediye abonelik",
    "kaynak": "https://www.vodafone.com.tr/kampanyalar/findmykids-kampanyasi",
+   "gorsel": "https://cms.vodafone.com.tr/static/img/content/25-10/22/_640x427_.jpg",
    "servisler": [
     "ChatGPT"
    ],
@@ -11483,6 +11614,7 @@
    "kurum": "Shell",
    "baslik": "Shell ClubSmart ile Trendyol Plus’lılara Özel 75 TL Değerinde Smart Puan Hediye!",
    "kaynak": "https://www.shell.com.tr/suruculer/shellden-avantajli-kampanyalar/shell-clubsmart-trendyol-plus-is-birligi.html",
+   "gorsel": "https://www.shell.com.tr/motorists/offers-and-competitions/shell-clubsmart-trendyol-plus-collaboration/_jcr_content/root/metadata.shellimg.jpeg/1795533735540/shell-app-campaigns-trendyol.jpeg",
    "servisler": [
     "Trendyol Plus"
    ],
@@ -11590,6 +11722,7 @@
    "kurum": "Petrol Ofisi",
    "baslik": "LPG Müşterilerine Özel TOD Süper Lig Paketi Hediye!",
    "kaynak": "https://www.petrolofisi.com.tr/kampanyalar/lpg-musterilerine-ozel-tod-super-lig-paketi-hediye",
+   "gorsel": null,
    "servisler": [
     "TOD"
    ],

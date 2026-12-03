@@ -2,12 +2,16 @@
 import html as _html
 import re
 import time
+import urllib.parse
 import urllib.request
 
 KIMLIK = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36 SubCashKampanya/0.1"
 BEKLEME = 1.0  # iki istek arası saniye: sitelere yük bindirmemek için
 
 _son_istek = 0.0
+
+# bu toplamada okunan sayfaların HTML'i, adresiyle (kampanyanın resmi için); topla her kampanyadan önce boşaltır
+SAYFALAR: dict[str, str] = {}
 
 
 def getir(url: str, deneme: int = 4) -> str:
@@ -21,7 +25,9 @@ def getir(url: str, deneme: int = 4) -> str:
             istek = urllib.request.Request(url, headers={"User-Agent": KIMLIK, "Accept-Language": "tr-TR,tr;q=0.9"})
             with urllib.request.urlopen(istek, timeout=40) as yanit:
                 _son_istek = time.time()
-                return yanit.read().decode("utf-8", "replace")
+                metin = yanit.read().decode("utf-8", "replace")
+                SAYFALAR[url] = metin
+                return metin
         except Exception:
             _son_istek = time.time()
             if n == deneme - 1:
@@ -54,7 +60,9 @@ class Tarayici:
             self._sekme = self.sayfa()
         self._sekme.goto(url, wait_until="domcontentloaded", timeout=60000)
         self._sekme.wait_for_timeout(bekle_ms)
-        return self._sekme.content()
+        h = self._sekme.content()
+        SAYFALAR[url] = h
+        return h
 
     def kapat(self):
         if self._b is not None:
@@ -130,3 +138,46 @@ def baglantilar(html: str, desen: str, kok: str) -> dict[str, str]:
         yazi = _html.unescape(re.sub(r"<[^>]+>", " ", m.group(2)) + " " + ek)
         sonuc[u] = (sonuc.get(u, "") + " " + re.sub(r"\s+", " ", yazi)).strip()
     return sonuc
+
+
+# --- kampanyanın resmi (yalnız ADRESİ; resim GitHub'a konmaz, uygulama kurumun sitesinden indirir)
+_OG = [
+    re.compile(r"""<meta[^>]+(?:property|name)=["'](?:og:image|twitter:image)(?::src)?["'][^>]*content=["']([^"']+)""", re.I),
+    re.compile(r"""<meta[^>]+content=["']([^"']+)["'][^>]*(?:property|name)=["'](?:og:image|twitter:image)""", re.I),
+]
+# her sayfada aynı olan genel resimler (logo, paylaşım görseli): kampanya resmi sayılmaz
+GENEL = re.compile(r"logo|favicon|og-default|og-image|share|social|qr|^/banner\.png$|^/$", re.I)
+# paylaşım resmi vermeyen (ya da genel logo veren) sitelerde sayfadaki kampanya resminin yeri; 1. grup = adres
+DESEN = {
+    "QNB": r"""["'](/medium/Campaign-DetailImage-\d+\.vsf)""",
+    "Enpara": r"""["']((?:https://www\.enpara\.com)?/images/default-source/kampanyalar/[^"']+)""",
+    "Vodafone Pay": r"""["'](https://cms\.vodafone\.com\.tr/static/vpay/img/content/[^"']+)""",
+    "Hayat Finans": r"""["'](https://hayatfinans\.com\.tr/getmedia/[^"']+-\d+x\d+)["']""",
+    "TEB": r"""["']([^"']*/Content/img/[^"']*DETAY[^"']*)""",
+    "N Kolay": r"""(https(?:%3A|:)(?:%2F%2F|//)cdn\.nkolay\.com(?:%2F|/)Photos(?:%2F|/)[^"'&]+)""",
+    "İstanbulkart": r"""["'](https://media\.istanbulkart\.istanbul/[^"']+)""",
+    "Ziraat Dinamik": r"""["']([^"']*/SiteAssets/compaigns/[^"']+)""",
+    "Vakıf Katılım": r"""["']([^"']*/documents/Kampanyalar/[^"']+)""",
+    "Türk Telekom": r"""["']([^"']*/kampanyalar/PublishingImages/kampanya/[^"']+)""",
+}
+
+
+def gorsel(html: str, url: str, kurum: str = "") -> str | None:
+    """Kampanya sayfasının resminin tam adresi (https); bulunamazsa ya da genel bir logoysa None."""
+    adaylar = []
+    d = DESEN.get(kurum)
+    if d:
+        adaylar += [m.group(1) for m in re.finditer(d, html)]  # ilk uygun olan (QR, logo atlanır)
+    adaylar += [m.group(1) for r in _OG for m in [r.search(html)] if m]
+    for a in adaylar:
+        a = _html.unescape(a.strip())
+        if "%2F" in a and "://" not in a:
+            a = urllib.parse.unquote(a)
+        a = re.sub(r"\s+\d+(?:\.\d+)?[xw](?:\s*,.*)?$", "", a)  # srcset: "a.jpg 1x, a@2x.jpg 2x" -> ilk adres
+        a = urllib.parse.quote(urllib.parse.urljoin(url, a), safe=":/?&=%#+,;@~!$'()*[]")  # Türkçe harf, boşluk
+        if a.startswith("http://"):
+            a = "https://" + a[7:]
+        yol = urllib.parse.urlparse(a)
+        if yol.scheme == "https" and yol.netloc and not GENEL.search(yol.path or "/"):
+            return a
+    return None

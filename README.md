@@ -20,6 +20,13 @@ Başka bir derleme sitesine bağlı değildir; yapay zekâ kullanmaz, emin olama
 - Bankaların yüzlerce kampanyası var; listede adresinde/yazısında abonelik izi olanlar açılır (`aday()` ön süzgeci).
 - Vodafone Pay'in "Faturana Yansıt" kampanyaları kart adı **Vodafone Pay** ile kaydedilir (`odeme_yolu`: "Faturana Yansıt (Vodafone Pay)").
 
+## Kampanya resmi (`gorsel`)
+
+Her kampanyaya sayfasındaki resmin **adresi** yazılır (paylaşım resmi `og:image`, yoksa `ortak.DESEN`'deki kuruma özel yer).
+Resmin kendisi bu depoya konmaz; uygulama kurumun sitesinden indirir. Logo, QR, genel paylaşım resmi ve aynı kurumun birden çok
+kampanyasında tekrar eden resim kampanya resmi sayılmaz (`null`). Eski ham veriyi siteleri baştan okumadan doldurmak:
+`python -m toplayici.gorseller` sonra `python -m toplayici.yaz`.
+
 ## Çalıştırma
 
 ```
