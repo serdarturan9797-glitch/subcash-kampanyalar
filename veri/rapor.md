@@ -1,6 +1,6 @@
-# Abonelik kampanyaları (132 etkin)
+# Abonelik kampanyaları (133 etkin)
 
-Toplama: 2026-12-03T05:03:23 · ⚠️ okunamadı, önceki veri: Papara · biten: 14 · elenen (abonelikle ilgisiz): 560
+Toplama: 2026-12-03T05:30:02 · ⚠️ okunamadı, önceki veri: Axess, Opet, Papara, Türkiye Finans, Ziraat Katılım · biten: 14 · elenen (abonelikle ilgisiz): 559
 
 ### Anadolubank · Anadolubank Mastercard'ınız ile Google Play harcamalarınızda %50 indirim kazanın!
 - **Servisler:** — · mağaza: Google Play
@@ -932,6 +932,15 @@ Toplama: 2026-12-03T05:03:23 · ⚠️ okunamadı, önceki veri: Papara · biten
 - ⚠️ **Kontrol:** ödül değeri, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
 - [Kaynak](https://bireysel.turktelekom.com.tr/mobil/kampanyalar/prime-netflix-tarifeleri-tivibu-go-kampanyasi)
 
+### Türk Telekom · Türk Telekom Prime’la 3 Ay Boyunca Ücretsiz YouTube Premium
+- **Servisler:** YouTube Premium
+- **Ödül:** PUAN ? (Puan) · sınır yok/okunamadı
+- **Dönem:** ? → 2027-08-30 · **İade:** ?
+- **Kanal:** web/uygulama, Google Play, App Store
+- **Şartlar:** servise ilk kez abone olana, önce katıl
+- ⚠️ **Kontrol:** ödül değeri, kanal (belirtilmemiş, üçü de varsayıldı), iade zamanı
+- [Kaynak](https://bireysel.turktelekom.com.tr/mobil/kampanyalar/turk-telekom-primela-3-ay-boyunca-ucretsiz-youtube-premium)
+
 ### Uption · ChatGPT’de 70 TL Nakit İade
 - **Servisler:** ChatGPT
 - **Ödül:** NAKIT 70 TL · ayda en çok 70 TL · yenilenme: aylik
@@ -1312,7 +1321,6 @@ Toplama: 2026-12-03T05:03:23 · ⚠️ okunamadı, önceki veri: Papara · biten
 - Maximum · Mobil Temassız ve TR Karekod Ödemelerinize Toplam 600 TL MaxiPuan! (başlık ilgisiz)
 - Maximum · Maximum'dan MACFit’te 1000 TL İndirim Fırsatı! (servis yok)
 - Maximum · Maximum Eğlence Günleri (servis yok)
-- World · Yapı Kredi Yayınları’nda peşin fiyatına 4 aya varan taksit! (başlık ilgisiz)
 - Axess · CarrefourSA’nın dijital cüzdanı Payfour’dan tek seferde yapacağınız 3.000 TL ve üzeri ilk yüklemenize 150 TL chip-para! (servis yok)
 - Axess · Kampanyalar (servis yok)
 - QNB · Yılbaşı kampanyalarımız ile 10.000 TL’ye varan ParaPuan kazanın! (servis yok)

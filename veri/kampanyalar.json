@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-03T05:03:23",
+ "uretim": "2026-12-03T05:30:02",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -6222,8 +6222,8 @@
     "İadenin yüklenebilmesi için Kredi Kartının açık statüde olması gerekmektedir.",
     "ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
     "Benzer İçerikler",
-    "Kasko Akaryakıt Kampanyası",
-    "ON KASKO ayrıcalığıyla bir depo yakıt ON’dan! 01 Temmuz 2026 - 31 Aralık 2026 tarihleri arasında ON Dijital’den kaskonu yaptır, Petrol Ofisi’nden 2.500 TL değerinde yakıt kazanma fırsatını yakala."
+    "Modalife Kampanyası",
+    "ON'lulara özel avantajlı alışveriş kredisi Modalife mağazalarında! Modalife mağazalarından yapacağın alışverişe özel %0 faizli, ilk taksiti 3 ay ertelemeli Alışveriş Kredisi ON'da!"
    ],
    "kontrol": [
     "iade zamanı"
@@ -10857,6 +10857,113 @@
    "ilgi": "servis"
   },
   {
+   "id": "türk telekom:turk-telekom-primela-3-ay-boyunca-ucretsiz-youtube-premium",
+   "kurum": "Türk Telekom",
+   "baslik": "Türk Telekom Prime’la 3 Ay Boyunca Ücretsiz YouTube Premium",
+   "kaynak": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/turk-telekom-primela-3-ay-boyunca-ucretsiz-youtube-premium",
+   "servisler": [
+    "YouTube Premium"
+   ],
+   "magaza_kampanyasi": [],
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Puan",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2027-08-30"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct",
+     "google_play",
+     "app_store"
+    ],
+    "yalniz_web": false,
+    "not": null
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": true,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Sayfa Açıklaması",
+    "Türk Telekom Prime’lı olun, YouTube ve YouTube Music uygulamasının kesintisiz keyfini çıkarın!",
+    "Mobil Prime tarifelere gelerek 3 ay ücretsiz YouTube Premium’la arka planda, çevrim dışı ve reklamsız bir deneyim yaşayın!",
+    "Kampanyadan faydalanmak için",
+    "YOUTUBE yazıp 5555’e gönderin.",
+    "*YouTube Music Premium, YouTube Premium veya Google Play Müzik yeni üyelerine özeldir.",
+    "PageID: 556 - PageWeb: /tt-mobil/kampanyalar - PageLib: /tt-mobil/kampanyalar/Sayfalar",
+    "Hemen Başvur",
+    "Sayfa Detay",
+    "Kampanya kapsamında seçili Prime tarifeleri faydalanabilmektedir.",
+    "Kampanya kapsamında 3 ay ücretsiz YouTube Premium aboneliği sunulacaktır.",
+    "Kampanya 20 Ekim 2022 ile 30 Ağustos 2027 tarihleri arasında geçerlidir.",
+    "Kampanyaya katılım için gelen linkin aktif edilme süresi 30 Ağustos 2027 tarihine kadardır.",
+    "Kampanyadan şu anda YouTube Music Premium veya YouTube Premium abonesi olmayan, daha önce YouTube Music Premium, YouTube Premium veya Google Play Müzik abonesi olmamış olan veya daha önce bir YouTube Music Premium, YouTube Premium veya Google Play Müzik promosyonuna katılmamış olan müşteriler yararlanabilir.",
+    "YouTube ve Türk Telekom kampanya koşullarını ve tarihini değiştirme hakkını saklı tutar.",
+    "Belirtilen koşulları sağlayan müşteriler tarifeye geldikleri",
+    "ilk 30 gün içerisinde",
+    "YOUTUBE yazıp 5555’e göndererek kampanyaya katılım başvurusunda bulunabilecektir. 3 ay ücretsiz YouTube Premium aboneliği oluşturmak için gerekli link SMS ile gönderilecektir.",
+    "SMS ile gelen linke tıklayarak açılan YouTube Premium sayfasında “Ücretsiz Deneyin” butonuna tıklayabilirsiniz. Eğer kayıtlı bir ödeme yönteminiz yoksa ödeme yönteminizi ekleyerek veya mevcut ödeme yöntemlerinizden birini seçerek kullanmaya başlayabilirsiniz.",
+    "Kampanyadan yararlanabilmek için Google hesabı gereklidir.",
+    "Kampanyadan her müşteri en fazla 1 kez yararlanabilir.",
+    "YouTube Premium abonelik şartlarına ulaşmak için",
+    "tıklayınız .",
+    "Ücretlendirme Detayları",
+    "Kampanyaya katılım ücretsizdir.",
+    "Kampanya kapsamında YouTube Premium aboneliği 3 ay boyunca ücretsizdir.",
+    "YouTube Premium'a kayıt sırasında geçerli bir ödeme şekli belirtilmesi gereklidir ancak ücretsiz kullanım süresi sona erene kadar ücret alınmayacaktır. Bu süre sonunda, şu anda aylık ₺119,99 olan standart abonelik ücreti sizden otomatik olarak alınacaktır. Ücretsiz kullanım süresi içerisinde Youtube Premium üyeliğinizi süre dolmadan istediğiniz zaman ücretsiz olarak sonlandırabilirsiniz.",
+    "YouTube Premium abonelik şartlarına ulaşmak için",
+    "tıklayınız .",
+    "Popüler Yeni Müşteri Kampanyaları",
+    "4.5 G yazısı altında 20 GB hediye internet yazısı",
+    "4.5G 20 GB Kampanyası",
+    "4.5'e Geçin, 20 GB Hediye Kazanın",
+    "İncele",
+    "Türk Telekom’dan Yaay ve BİP’te Ücretsiz İnternet Kampanyası",
+    "Tüm Türk Telekom’lulara Yaay ve BİP’te ücretsiz internet!",
+    "İncele",
+    "Dijital Puan",
+    "Puanlarınız hediyeye dönüşsün!"
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal (belirtilmemiş, üçü de varsayıldı)",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
    "id": "vodafone:storytel-firsati",
    "kurum": "Vodafone",
    "baslik": "Storytel üyeliğinizin 2. ayı Vodafone’dan hediye!",
@@ -12272,11 +12379,6 @@
    "kurum": "Maximum",
    "baslik": "Maximum Eğlence Günleri",
    "neden": "servis yok"
-  },
-  {
-   "kurum": "World",
-   "baslik": "Yapı Kredi Yayınları’nda peşin fiyatına 4 aya varan taksit!",
-   "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Axess",
@@ -14405,6 +14507,10 @@
   }
  ],
  "eski_veri": [
-  "Papara"
+  "Axess",
+  "Opet",
+  "Papara",
+  "Türkiye Finans",
+  "Ziraat Katılım"
  ]
 }
