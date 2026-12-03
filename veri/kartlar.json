@@ -3,154 +3,1624 @@
  "uretim": "2026-12-03",
  "kurumlar": [
   {
-   "id": "garanti",
-   "ad": "Garanti BBVA",
-   "tur": "banka",
-   "kaynak": "https://www.garantibbva.com.tr/kartlar/kredi-kartlari",
-   "kampanya_toplaniyor": true
-  },
-  {
-   "id": "isbank",
-   "ad": "İş Bankası",
-   "tur": "banka",
-   "kaynak": "https://www.maximum.com.tr/kartlar",
-   "kampanya_toplaniyor": true
-  },
-  {
-   "id": "yapikredi",
-   "ad": "Yapı Kredi",
-   "tur": "banka",
-   "kaynak": "https://www.yapikredi.com.tr/kartlar/kredi-kartlari",
-   "kampanya_toplaniyor": true
+   "id": "ahlpay",
+   "ad": "AHL Pay",
+   "tur": "cuzdan",
+   "kaynak": "https://www.ahlpay.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
   },
   {
    "id": "akbank",
    "ad": "Akbank",
    "tur": "banka",
    "kaynak": "https://www.akbank.com/kartlar/kredi-kartlari",
-   "kampanya_toplaniyor": true
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
   },
   {
-   "id": "vakifbank",
-   "ad": "VakıfBank",
-   "tur": "banka",
-   "kaynak": "https://www.vakifkart.com.tr/kartlarimiz",
-   "kampanya_toplaniyor": true
+   "id": "albaraka",
+   "ad": "Albaraka Türk",
+   "tur": "katilim",
+   "kaynak": "https://www.albaraka.com.tr/tr/bireysel/kartlar",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "resmi"
   },
   {
-   "id": "ziraat",
-   "ad": "Ziraat Bankası",
+   "id": "alternatif",
+   "ad": "Alternatif Bank",
    "tur": "banka",
-   "kaynak": "https://www.bankkart.com.tr/kartlar",
-   "kampanya_toplaniyor": true
+   "kaynak": "https://www.alternatifbank.com.tr/bireysel/kartlar",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "resmi"
   },
   {
-   "id": "qnb",
-   "ad": "QNB",
-   "tur": "banka",
-   "kaynak": "https://www.qnbcard.com.tr/kartlar",
-   "kampanya_toplaniyor": true
+   "id": "amex",
+   "ad": "American Express",
+   "tur": "odeme_agi",
+   "kaynak": "https://www.americanexpress.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
   },
   {
-   "id": "teb",
-   "ad": "TEB",
+   "id": "anadolubank",
+   "ad": "Anadolubank",
    "tur": "banka",
-   "kaynak": "https://www.teb.com.tr/kartlar/",
-   "kampanya_toplaniyor": true
+   "kaynak": "https://www.anadolubank.com.tr/bireysel/kartlar",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "burgan",
+   "ad": "Burgan Bank (ON Dijital)",
+   "tur": "dijital_banka",
+   "kaynak": "https://on.com.tr/",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "chippin",
+   "ad": "Chippin",
+   "tur": "cuzdan",
+   "kaynak": "https://www.chippin.com/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "denizbank",
+   "ad": "DenizBank",
+   "tur": "banka",
+   "kaynak": "https://www.denizbank.com/kredi-karti/bireysel-bankacilik",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "dunyakatilim",
+   "ad": "Dünya Katılım",
+   "tur": "katilim",
+   "kaynak": "https://www.dunyakatilim.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "emlakkatilim",
+   "ad": "Emlak Katılım",
+   "tur": "katilim",
+   "kaynak": "https://www.emlakkatilim.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "resmi"
   },
   {
    "id": "enpara",
    "ad": "Enpara",
    "tur": "dijital_banka",
    "kaynak": "https://www.enpara.com/kredi-karti",
-   "kampanya_toplaniyor": true
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
   },
   {
-   "id": "nkolay",
-   "ad": "N Kolay",
-   "tur": "dijital_banka",
-   "kaynak": "https://www.nkolay.com/kartlar",
-   "kampanya_toplaniyor": true
+   "id": "garanti",
+   "ad": "Garanti BBVA",
+   "tur": "banka",
+   "kaynak": "https://www.garantibbva.com.tr/kartlar/kredi-kartlari",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
   },
   {
-   "id": "burgan",
-   "ad": "ON Dijital (Burgan Bank)",
+   "id": "getirfinans",
+   "ad": "Getirfinans",
    "tur": "dijital_banka",
-   "kaynak": "https://on.com.tr/",
-   "kampanya_toplaniyor": true
+   "kaynak": "https://getirfinans.com/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "halkbank",
+   "ad": "Halkbank",
+   "tur": "banka",
+   "kaynak": "https://www.paraf.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
   },
   {
    "id": "hayatfinans",
    "ad": "Hayat Finans",
    "tur": "katilim",
    "kaynak": "https://hayatfinans.com.tr/kartlar",
-   "kampanya_toplaniyor": true
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
   },
   {
-   "id": "papara",
-   "ad": "Papara",
+   "id": "hayhay",
+   "ad": "Hayhay",
    "tur": "cuzdan",
-   "kaynak": "https://www.papara.com/",
-   "kampanya_toplaniyor": true
+   "kaynak": "https://www.hayhay.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
   },
   {
-   "id": "paycell",
-   "ad": "Paycell",
-   "tur": "cuzdan",
-   "kaynak": "https://paycell.com.tr/paycell-kart",
-   "kampanya_toplaniyor": true
+   "id": "hopi",
+   "ad": "Hopi",
+   "tur": "sadakat",
+   "kaynak": "https://www.hopi.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
   },
   {
-   "id": "tami",
-   "ad": "Tami",
-   "tur": "cuzdan",
-   "kaynak": "https://www.tami.com.tr/tami-kart",
-   "kampanya_toplaniyor": true
+   "id": "hsbc",
+   "ad": "HSBC",
+   "tur": "banka",
+   "kaynak": "https://www.hsbc.com.tr/kredi-kartlari",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
   },
   {
-   "id": "uption",
-   "ad": "Uption",
+   "id": "istanbulkart",
+   "ad": "İstanbulkart",
    "tur": "cuzdan",
-   "kaynak": "https://www.uption.com.tr/uption-kart",
-   "kampanya_toplaniyor": true
+   "kaynak": "https://www.istanbulkart.istanbul/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
   },
   {
-   "id": "tkpay",
-   "ad": "TKPAY",
-   "tur": "cuzdan",
-   "kaynak": "https://tkpay.com/tr",
-   "kampanya_toplaniyor": true
-  },
-  {
-   "id": "vodafonepay",
-   "ad": "Vodafone Pay",
-   "tur": "cuzdan",
-   "kaynak": "https://www.vodafonepay.com.tr/vodafone-pay-kart",
-   "kampanya_toplaniyor": true
-  },
-  {
-   "id": "pep",
-   "ad": "PeP",
-   "tur": "cuzdan",
-   "kaynak": "https://www.peple.com.tr/",
-   "kampanya_toplaniyor": true
+   "id": "isbank",
+   "ad": "İş Bankası",
+   "tur": "banka",
+   "kaynak": "https://www.maximum.com.tr/kartlar",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
   },
   {
    "id": "iyzico",
    "ad": "iyzico",
    "tur": "cuzdan",
    "kaynak": "https://www.iyzico.com/",
-   "kampanya_toplaniyor": true
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "kuveytturk",
+   "ad": "Kuveyt Türk",
+   "tur": "katilim",
+   "kaynak": "https://www.kuveytturk.com.tr/kartlar",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "mastercard",
+   "ad": "Mastercard",
+   "tur": "odeme_agi",
+   "kaynak": "https://www.mastercard.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "moneykart",
+   "ad": "Money Kart",
+   "tur": "sadakat",
+   "kaynak": "https://www.money.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "nkolay",
+   "ad": "N Kolay",
+   "tur": "dijital_banka",
+   "kaynak": "https://www.nkolay.com/kartlar",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "odeabank",
+   "ad": "Odeabank",
+   "tur": "banka",
+   "kaynak": "https://www.odeabank.com.tr/bireysel/kartlar",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "opet",
+   "ad": "Opet",
+   "tur": "akaryakit",
+   "kaynak": "https://www.opet.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "papara",
+   "ad": "Papara",
+   "tur": "cuzdan",
+   "kaynak": "https://www.papara.com/",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "passo",
+   "ad": "Passo",
+   "tur": "sadakat",
+   "kaynak": "https://www.passo.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "paycell",
+   "ad": "Paycell",
+   "tur": "cuzdan",
+   "kaynak": "https://paycell.com.tr/paycell-kart",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "pazarama",
+   "ad": "Pazarama",
+   "tur": "sadakat",
+   "kaynak": "https://www.pazarama.com/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "pep",
+   "ad": "PeP",
+   "tur": "cuzdan",
+   "kaynak": "https://www.peple.com.tr/",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "petrolofisi",
+   "ad": "Petrol Ofisi",
+   "tur": "akaryakit",
+   "kaynak": "https://www.petrolofisi.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "poca",
+   "ad": "Poca",
+   "tur": "cuzdan",
+   "kaynak": "https://www.poca.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
   },
   {
    "id": "pokus",
    "ad": "Pokus",
    "tur": "cuzdan",
    "kaynak": "https://pokus.com.tr/pokus-kart",
-   "kampanya_toplaniyor": true
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "qnb",
+   "ad": "QNB",
+   "tur": "banka",
+   "kaynak": "https://www.qnbcard.com.tr/kartlar",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "rubikpara",
+   "ad": "Rubikpara",
+   "tur": "cuzdan",
+   "kaynak": "https://www.rubikpara.com/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "shell",
+   "ad": "Shell",
+   "tur": "akaryakit",
+   "kaynak": "https://www.shell.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "sekerbank",
+   "ad": "Şekerbank",
+   "tur": "banka",
+   "kaynak": "https://www.sekerbank.com.tr/bireysel/kartlar",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "tami",
+   "ad": "Tami",
+   "tur": "cuzdan",
+   "kaynak": "https://www.tami.com.tr/tami-kart",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "teb",
+   "ad": "TEB",
+   "tur": "banka",
+   "kaynak": "https://www.teb.com.tr/kartlar/",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "tkpay",
+   "ad": "TKPAY",
+   "tur": "cuzdan",
+   "kaynak": "https://tkpay.com/tr",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "tombank",
+   "ad": "TOM Bank",
+   "tur": "dijital_banka",
+   "kaynak": "https://www.tombank.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "totalenergies",
+   "ad": "TotalEnergies",
+   "tur": "akaryakit",
+   "kaynak": "https://www.totalenergies.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "trendyolplus",
+   "ad": "Trendyol Plus",
+   "tur": "sadakat",
+   "kaynak": "https://www.trendyol.com/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "turkcell",
+   "ad": "Turkcell",
+   "tur": "operator",
+   "kaynak": "https://www.turkcell.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "turktelekom",
+   "ad": "Türk Telekom",
+   "tur": "operator",
+   "kaynak": "https://www.turktelekom.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "turkiyefinans",
+   "ad": "Türkiye Finans",
+   "tur": "katilim",
+   "kaynak": "https://www.turkiyefinans.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "uption",
+   "ad": "Uption",
+   "tur": "cuzdan",
+   "kaynak": "https://www.uption.com.tr/uption-kart",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "vakifkatilim",
+   "ad": "Vakıf Katılım",
+   "tur": "katilim",
+   "kaynak": "https://www.vakifkatilim.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "vakifbank",
+   "ad": "VakıfBank",
+   "tur": "banka",
+   "kaynak": "https://www.vakifkart.com.tr/kartlarimiz",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "visa",
+   "ad": "Visa",
+   "tur": "odeme_agi",
+   "kaynak": "https://www.visa.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "vodafone",
+   "ad": "Vodafone",
+   "tur": "operator",
+   "kaynak": "https://www.vodafonepay.com.tr/vodafone-pay-kart",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "yapikredi",
+   "ad": "Yapı Kredi",
+   "tur": "banka",
+   "kaynak": "https://www.yapikredi.com.tr/kartlar/kredi-kartlari",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "ziraat",
+   "ad": "Ziraat Bankası",
+   "tur": "banka",
+   "kaynak": "https://www.bankkart.com.tr/kartlar",
+   "kampanya_toplaniyor": true,
+   "dogrulama": "resmi"
+  },
+  {
+   "id": "ziraatdinamik",
+   "ad": "Ziraat Dinamik",
+   "tur": "dijital_banka",
+   "kaynak": "https://www.ziraatdinamik.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "ziraatkatilim",
+   "ad": "Ziraat Katılım",
+   "tur": "katilim",
+   "kaynak": "https://www.ziraatkatilim.com.tr/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
+  },
+  {
+   "id": "zubizu",
+   "ad": "Zubizu",
+   "tur": "sadakat",
+   "kaynak": "https://www.zubizu.com/",
+   "kampanya_toplaniyor": false,
+   "dogrulama": "referans"
   }
  ],
  "kartlar": [
+  {
+   "id": "ahlpay-ahl-card",
+   "kurum": "ahlpay",
+   "ad": "AHL Card",
+   "tur": "on_odemeli",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "AHL Pay"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "akbank-axess",
+   "kurum": "akbank",
+   "ad": "Axess",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Axess"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#D7141A"
+  },
+  {
+   "id": "akbank-axess-gold",
+   "kurum": "akbank",
+   "ad": "Axess Gold",
+   "tur": "kredi",
+   "segment": "gold",
+   "programlar": [
+    {
+     "id": "Axess"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#D7141A"
+  },
+  {
+   "id": "akbank-axess-platinum",
+   "kurum": "akbank",
+   "ad": "Axess Platinum",
+   "tur": "kredi",
+   "segment": "platinum",
+   "programlar": [
+    {
+     "id": "Axess"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#D7141A"
+  },
+  {
+   "id": "akbank-axess-ogrenci",
+   "kurum": "akbank",
+   "ad": "Axess Öğrenci",
+   "tur": "kredi",
+   "segment": "genc",
+   "programlar": [
+    {
+     "id": "Axess"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#D7141A"
+  },
+  {
+   "id": "akbank-free-kart",
+   "kurum": "akbank",
+   "ad": "Free Kart",
+   "tur": "kredi",
+   "segment": "aidatsiz",
+   "programlar": [
+    {
+     "id": "Axess"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#D7141A"
+  },
+  {
+   "id": "akbank-wings",
+   "kurum": "akbank",
+   "ad": "Wings",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Axess"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#D7141A"
+  },
+  {
+   "id": "akbank-wings-black",
+   "kurum": "akbank",
+   "ad": "Wings Black",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "Axess"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#D7141A"
+  },
+  {
+   "id": "akbank-wings-private-kart",
+   "kurum": "akbank",
+   "ad": "Wings Private Kart",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "Axess"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#D7141A"
+  },
+  {
+   "id": "akbank-wings-privus-kart",
+   "kurum": "akbank",
+   "ad": "Wings Privus Kart",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "Axess"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#D7141A"
+  },
+  {
+   "id": "akbank-axess-business",
+   "kurum": "akbank",
+   "ad": "Axess Business",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Axess"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#D7141A"
+  },
+  {
+   "id": "akbank-wings-business",
+   "kurum": "akbank",
+   "ad": "Wings Business",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Axess"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#D7141A"
+  },
+  {
+   "id": "akbank-wings-sanal-kart",
+   "kurum": "akbank",
+   "ad": "Wings Sanal Kart",
+   "tur": "sanal_kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Axess"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#D7141A"
+  },
+  {
+   "id": "akbank-akbank-kart",
+   "kurum": "akbank",
+   "ad": "Akbank Kart",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Axess"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#D7141A"
+  },
+  {
+   "id": "albaraka-albaraka-world",
+   "kurum": "albaraka",
+   "ad": "Albaraka World",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Albaraka Türk"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "albaraka-albaraka-world-troy",
+   "kurum": "albaraka",
+   "ad": "Albaraka World Troy",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Albaraka Türk"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "albaraka-albaraka-eflatun-kredi-karti",
+   "kurum": "albaraka",
+   "ad": "Albaraka Eflatun Kredi Kartı",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Albaraka Türk"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "albaraka-albaraka-ozel-bankacilik-karti",
+   "kurum": "albaraka",
+   "ad": "Albaraka Özel Bankacılık Kartı",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "Albaraka Türk"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "albaraka-albaraka-business",
+   "kurum": "albaraka",
+   "ad": "Albaraka Business",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Albaraka Türk"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "albaraka-albaraka-banka-karti",
+   "kurum": "albaraka",
+   "ad": "Albaraka Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Albaraka Türk"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "albaraka-hicaz-kart",
+   "kurum": "albaraka",
+   "ad": "Hicaz Kart",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Albaraka Türk"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "alternatif-alternatif-bank-bonus",
+   "kurum": "alternatif",
+   "ad": "Alternatif Bank Bonus",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Alternatif Bank"
+    },
+    {
+     "id": "Bonus",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "alternatif-alternatif-bank-bonus-business",
+   "kurum": "alternatif",
+   "ad": "Alternatif Bank Bonus Business",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Alternatif Bank"
+    },
+    {
+     "id": "Bonus",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "alternatif-alternatif-bank-uygunkart",
+   "kurum": "alternatif",
+   "ad": "Alternatif Bank UygunKart",
+   "tur": "kredi",
+   "segment": "aidatsiz",
+   "programlar": [
+    {
+     "id": "Alternatif Bank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "alternatif-alternatif-bank-world-elite-exclusive",
+   "kurum": "alternatif",
+   "ad": "Alternatif Bank World Elite Exclusive",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "Alternatif Bank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "alternatif-vov-kart",
+   "kurum": "alternatif",
+   "ad": "VOV Kart",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Alternatif Bank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "amex-american-express-card",
+   "kurum": "amex",
+   "ad": "American Express Card",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "American Express"
+    },
+    {
+     "id": "Bonus",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "not": "Türkiye'de American Express kartlarını Garanti BBVA çıkarır; Bonus kampanyalarına girer",
+   "renk": "#3A3F4B",
+   "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/American_Express_Bireysel_Green_Metal_Olmayan_720x454px.png",
+   "ag": "amex"
+  },
+  {
+   "id": "amex-american-express-gold-card",
+   "kurum": "amex",
+   "ad": "American Express Gold Card",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "American Express"
+    },
+    {
+     "id": "Bonus",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "amex-american-express-the-platinum-card",
+   "kurum": "amex",
+   "ad": "American Express The Platinum Card",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "American Express"
+    },
+    {
+     "id": "Bonus",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "amex-american-express-metal-the-platinum-card",
+   "kurum": "amex",
+   "ad": "American Express Metal The Platinum Card",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "American Express"
+    },
+    {
+     "id": "Bonus",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "amex-american-express-the-centurion-card",
+   "kurum": "amex",
+   "ad": "American Express The Centurion Card",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "American Express"
+    },
+    {
+     "id": "Bonus",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "amex-american-express-business-card",
+   "kurum": "amex",
+   "ad": "American Express Business Card",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "American Express"
+    },
+    {
+     "id": "Bonus",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "amex-american-express-corporate-card",
+   "kurum": "amex",
+   "ad": "American Express Corporate Card",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "American Express"
+    },
+    {
+     "id": "Bonus",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "anadolubank-anadolubank-worldcard",
+   "kurum": "anadolubank",
+   "ad": "Anadolubank Worldcard",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Anadolubank"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "anadolubank-anadolubank-platinum-worldcard",
+   "kurum": "anadolubank",
+   "ad": "Anadolubank Platinum Worldcard",
+   "tur": "kredi",
+   "segment": "platinum",
+   "programlar": [
+    {
+     "id": "Anadolubank"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "anadolubank-anadolubank-ozel-bankacilik-worldcard",
+   "kurum": "anadolubank",
+   "ad": "Anadolubank Özel Bankacılık Worldcard",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "Anadolubank"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "anadolubank-anadolubank-business-worldcard",
+   "kurum": "anadolubank",
+   "ad": "Anadolubank Business Worldcard",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Anadolubank"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "anadolubank-anadolubank-sanal-worldcard",
+   "kurum": "anadolubank",
+   "ad": "Anadolubank Sanal Worldcard",
+   "tur": "sanal_kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Anadolubank"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "anadolubank-anadolubank-banka-karti",
+   "kurum": "anadolubank",
+   "ad": "Anadolubank Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Anadolubank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "burgan-on-maximum-kredi-karti",
+   "kurum": "burgan",
+   "ad": "ON Maximum Kredi Kartı",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "ON Dijital"
+    },
+    {
+     "id": "Maximum",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "not": "ON Kredi Kartı Maximum özellikli (on.com.tr kampanyaları)",
+   "renk": "#0B2341"
+  },
+  {
+   "id": "burgan-on-banka-karti",
+   "kurum": "burgan",
+   "ad": "ON Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "ON Dijital"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#0B2341"
+  },
+  {
+   "id": "chippin-chippin",
+   "kurum": "chippin",
+   "ad": "Chippin",
+   "tur": "cuzdan",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Chippin"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "denizbank-denizbank-kredi-karti",
+   "kurum": "denizbank",
+   "ad": "DenizBank Kredi Kartı",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "DenizBank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "not": "DenizBank kartları kendi DenizKartım programında; referanstaki 'DenizBonus' resmi sitede yok",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "denizbank-denizbank-gold",
+   "kurum": "denizbank",
+   "ad": "DenizBank Gold",
+   "tur": "kredi",
+   "segment": "gold",
+   "programlar": [
+    {
+     "id": "DenizBank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "denizbank-denizbank-platinum",
+   "kurum": "denizbank",
+   "ad": "DenizBank Platinum",
+   "tur": "kredi",
+   "segment": "platinum",
+   "programlar": [
+    {
+     "id": "DenizBank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "denizbank-denizbank-black",
+   "kurum": "denizbank",
+   "ad": "DenizBank Black",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "DenizBank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "denizbank-deniz-private",
+   "kurum": "denizbank",
+   "ad": "Deniz Private",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "DenizBank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "denizbank-denizbank-emekli",
+   "kurum": "denizbank",
+   "ad": "DenizBank Emekli",
+   "tur": "kredi",
+   "segment": "emekli",
+   "programlar": [
+    {
+     "id": "DenizBank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "denizbank-denizbank-taraftar-karti",
+   "kurum": "denizbank",
+   "ad": "DenizBank Taraftar Kartı",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "DenizBank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "denizbank-net-kart",
+   "kurum": "denizbank",
+   "ad": "Net Kart",
+   "tur": "kredi",
+   "segment": "aidatsiz",
+   "programlar": [
+    {
+     "id": "DenizBank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "denizbank-denizbank-ticari-kart",
+   "kurum": "denizbank",
+   "ad": "DenizBank Ticari Kart",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "DenizBank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "denizbank-denizbank-sanal-kart",
+   "kurum": "denizbank",
+   "ad": "DenizBank Sanal Kart",
+   "tur": "sanal_kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "DenizBank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "denizbank-denizbank-banka-karti",
+   "kurum": "denizbank",
+   "ad": "DenizBank Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "DenizBank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "dunyakatilim-dunya-katilim-paraf",
+   "kurum": "dunyakatilim",
+   "ad": "Dünya Katılım Paraf",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Dünya Katılım"
+    },
+    {
+     "id": "Paraf",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "dunyakatilim-dunya-katilim-paraf-platinum",
+   "kurum": "dunyakatilim",
+   "ad": "Dünya Katılım Paraf Platinum",
+   "tur": "kredi",
+   "segment": "platinum",
+   "programlar": [
+    {
+     "id": "Dünya Katılım"
+    },
+    {
+     "id": "Paraf",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "dunyakatilim-dunya-katilim-paraf-business",
+   "kurum": "dunyakatilim",
+   "ad": "Dünya Katılım Paraf Business",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Dünya Katılım"
+    },
+    {
+     "id": "Paraf",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "dunyakatilim-dkart",
+   "kurum": "dunyakatilim",
+   "ad": "DKart",
+   "tur": "kredi_banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Dünya Katılım"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "emlakkatilim-emlak-katilim-paraf",
+   "kurum": "emlakkatilim",
+   "ad": "Emlak Katılım Paraf",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Emlak Katılım"
+    },
+    {
+     "id": "Paraf",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "emlakkatilim-emlak-katilim-paraf-premium",
+   "kurum": "emlakkatilim",
+   "ad": "Emlak Katılım Paraf Premium",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "Emlak Katılım"
+    },
+    {
+     "id": "Paraf",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "emlakkatilim-emlak-katilim-banka-karti",
+   "kurum": "emlakkatilim",
+   "ad": "Emlak Katılım Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Emlak Katılım"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "enpara-enpara-kredi-karti",
+   "kurum": "enpara",
+   "ad": "Enpara Kredi Kartı",
+   "tur": "kredi",
+   "segment": "aidatsiz",
+   "programlar": [
+    {
+     "id": "Enpara"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#5C2D91"
+  },
+  {
+   "id": "enpara-enpara-sanal-kredi-karti",
+   "kurum": "enpara",
+   "ad": "Enpara Sanal Kredi Kartı",
+   "tur": "sanal_kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Enpara"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#5C2D91"
+  },
+  {
+   "id": "enpara-enpara-sirketim-kredi-karti",
+   "kurum": "enpara",
+   "ad": "Enpara Şirketim Kredi Kartı",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Enpara"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#5C2D91"
+  },
+  {
+   "id": "enpara-encard",
+   "kurum": "enpara",
+   "ad": "Encard",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Enpara"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#5C2D91"
+  },
+  {
+   "id": "enpara-encard-genc",
+   "kurum": "enpara",
+   "ad": "Encard Genç",
+   "tur": "banka",
+   "segment": "genc",
+   "programlar": [
+    {
+     "id": "Enpara"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#5C2D91"
+  },
   {
    "id": "garanti-bonus-card",
    "kurum": "garanti",
@@ -164,6 +1634,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Classic_MC_720x454px.png",
    "ag": "mastercard"
@@ -181,6 +1652,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Gold_MC_720x454px.png",
    "ag": "mastercard"
@@ -198,6 +1670,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Platinum_MC_720x454px_720x454px.png",
    "ag": "mastercard"
@@ -215,6 +1688,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Classic_TROY_720x454px.png",
    "ag": "troy",
@@ -233,6 +1707,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Gold_TROY_720x454px.png",
    "ag": "troy",
@@ -251,6 +1726,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Platinum_TROY_720x454px.png",
    "ag": "troy",
@@ -269,6 +1745,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Platinum_Biyometrik_MC_720x454px.png",
    "ag": "mastercard",
@@ -287,6 +1764,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Platinum_Dinamik_MC_720x454px.png",
    "ag": "mastercard",
@@ -305,6 +1783,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Diji_MC_720x454px.png",
    "ag": "mastercard"
@@ -322,6 +1801,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Genc_MC_720x454px.png",
    "ag": "mastercard"
@@ -339,6 +1819,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Cool_MC_ON_2_720x454px.png",
    "ag": "mastercard"
@@ -356,9 +1837,26 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Emeklilere_Bonus_TROY_720x454px.png",
    "ag": "troy"
+  },
+  {
+   "id": "garanti-flexi",
+   "kurum": "garanti",
+   "ad": "Flexi",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Bonus"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#1B7F4F"
   },
   {
    "id": "garanti-bonus-flexi",
@@ -373,6 +1871,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Flexi_MC_720x454px.png",
    "ag": "mastercard"
@@ -390,6 +1889,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Flexi_TROY_720x454px.png",
    "ag": "troy",
@@ -408,6 +1908,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Money_Bonus_VISA_720x454px.png",
    "ag": "visa"
@@ -425,6 +1926,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_American_Express_720x454px.png",
    "ag": "amex"
@@ -442,6 +1944,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Seffaf_Bonus_MC_720x454px.png",
    "ag": "mastercard"
@@ -459,6 +1962,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Aynali_Bonus_MC_720x454px.png",
    "ag": "mastercard"
@@ -476,6 +1980,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Altin_Bonus_VISA_720x454px.png",
    "ag": "visa"
@@ -493,6 +1998,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Cevreci_Bonus_MC_720x454px.png",
    "ag": "mastercard"
@@ -510,6 +2016,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/BJK_Bonus_MC_720x454px.png",
    "ag": "mastercard"
@@ -527,6 +2034,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/FB_Bonus_VISA_720x454px.png",
    "ag": "visa"
@@ -544,6 +2052,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/TS_Bonus_MC_720x454px.png",
    "ag": "mastercard"
@@ -561,9 +2070,74 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/MS_Platinum_MC_720x454px.png",
    "ag": "mastercard"
+  },
+  {
+   "id": "garanti-miles-and-smiles-garanti-bbva-platinum",
+   "kurum": "garanti",
+   "ad": "Miles&Smiles Garanti BBVA Platinum",
+   "tur": "kredi",
+   "segment": "platinum",
+   "programlar": [
+    {
+     "id": "Bonus"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#1B7F4F"
+  },
+  {
+   "id": "garanti-miles-and-smiles-garanti-bbva-diamond-american-express",
+   "kurum": "garanti",
+   "ad": "Miles&Smiles Garanti BBVA Diamond American Express",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "Bonus"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#1B7F4F"
+  },
+  {
+   "id": "garanti-miles-and-smiles-garanti-bbva-prive",
+   "kurum": "garanti",
+   "ad": "Miles&Smiles Garanti BBVA Privé",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "Bonus"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#1B7F4F"
+  },
+  {
+   "id": "garanti-miles-and-smiles-garanti-bbva-business",
+   "kurum": "garanti",
+   "ad": "Miles&Smiles Garanti BBVA Business",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Bonus"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#1B7F4F"
   },
   {
    "id": "garanti-shop-and-fly",
@@ -578,16 +2152,17 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/SF_Platinum_MC_720x454px.png",
    "ag": "mastercard"
   },
   {
-   "id": "garanti-garanti-bbva-american-express-card",
+   "id": "garanti-shop-and-fly-platinum",
    "kurum": "garanti",
-   "ad": "Garanti BBVA American Express Card",
+   "ad": "Shop&Fly Platinum",
    "tur": "kredi",
-   "segment": "standart",
+   "segment": "platinum",
    "programlar": [
     {
      "id": "Bonus"
@@ -595,10 +2170,40 @@
    ],
    "aktif": true,
    "eski_idler": [],
-   "not": "Bonus programına dahil olduğu sayfada açık yazmıyor",
-   "renk": "#1B7F4F",
-   "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/American_Express_Bireysel_Green_Metal_Olmayan_720x454px.png",
-   "ag": "amex"
+   "dogrulama": "referans",
+   "renk": "#1B7F4F"
+  },
+  {
+   "id": "garanti-shop-and-fly-business",
+   "kurum": "garanti",
+   "ad": "Shop&Fly Business",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Bonus"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#1B7F4F"
+  },
+  {
+   "id": "garanti-bonus-business",
+   "kurum": "garanti",
+   "ad": "Bonus Business",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Bonus"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#1B7F4F"
   },
   {
    "id": "garanti-bonus-sanal-kart",
@@ -613,6 +2218,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Sanal_TROY_720x454px.png",
    "ag": "troy"
@@ -630,6 +2236,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Paracard_Bonus_MC_720x454px.png",
    "ag": "mastercard"
@@ -647,6 +2254,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Paracard_Bonus_Platinum_VISA_720x454px.png",
    "ag": "visa"
@@ -664,6 +2272,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Paracard_Bonus_TROY_720x454px.png",
    "ag": "troy",
@@ -682,6 +2291,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Paracard_Bonus_Genc_MC_720x454px.png",
    "ag": "mastercard"
@@ -699,9 +2309,26 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Bonus_Cool_Paracard_MC_ON_2_720x454px.png",
    "ag": "mastercard"
+  },
+  {
+   "id": "garanti-paracard-business",
+   "kurum": "garanti",
+   "ad": "Paracard Business",
+   "tur": "banka",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Bonus"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#1B7F4F"
   },
   {
    "id": "garanti-paracard-bonus-sanal",
@@ -716,8 +2343,345 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#1B7F4F",
    "gorsel": "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/Paracard_Bonus_SANAL_720x454px.png"
+  },
+  {
+   "id": "getirfinans-getirfinans-kredi-karti",
+   "kurum": "getirfinans",
+   "ad": "GetirFinans Kredi Kartı",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Getirfinans"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "getirfinans-getirfinans-hesap-karti",
+   "kurum": "getirfinans",
+   "ad": "GetirFinans Hesap Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Getirfinans"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "halkbank-paraf",
+   "kurum": "halkbank",
+   "ad": "Paraf",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Paraf"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "halkbank-paraf-kadin",
+   "kurum": "halkbank",
+   "ad": "Paraf Kadın",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Paraf"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "halkbank-parafree",
+   "kurum": "halkbank",
+   "ad": "Parafree",
+   "tur": "kredi",
+   "segment": "aidatsiz",
+   "programlar": [
+    {
+     "id": "Paraf"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "halkbank-paraf-platinum",
+   "kurum": "halkbank",
+   "ad": "Paraf Platinum",
+   "tur": "kredi",
+   "segment": "platinum",
+   "programlar": [
+    {
+     "id": "Paraf"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "halkbank-paraf-premium",
+   "kurum": "halkbank",
+   "ad": "Paraf Premium",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "Paraf"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "halkbank-paraf-genc",
+   "kurum": "halkbank",
+   "ad": "Paraf Genç",
+   "tur": "kredi",
+   "segment": "genc",
+   "programlar": [
+    {
+     "id": "Paraf"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "halkbank-parafly",
+   "kurum": "halkbank",
+   "ad": "Parafly",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Paraf"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "halkbank-parafly-platinum",
+   "kurum": "halkbank",
+   "ad": "Parafly Platinum",
+   "tur": "kredi",
+   "segment": "platinum",
+   "programlar": [
+    {
+     "id": "Paraf"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "halkbank-paraf-business",
+   "kurum": "halkbank",
+   "ad": "Paraf Business",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Paraf"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "halkbank-halkcard",
+   "kurum": "halkbank",
+   "ad": "HalkCard",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Paraf"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "hayatfinans-hayat-finans-banka-karti",
+   "kurum": "hayatfinans",
+   "ad": "Hayat Finans Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Hayat Finans"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#0E7C55"
+  },
+  {
+   "id": "hayatfinans-biz-kart",
+   "kurum": "hayatfinans",
+   "ad": "Biz Kart",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Hayat Finans"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#0E7C55"
+  },
+  {
+   "id": "hayatfinans-hayat-pay-kart",
+   "kurum": "hayatfinans",
+   "ad": "Hayat Pay Kart",
+   "tur": "on_odemeli",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Hayat Finans"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#0E7C55"
+  },
+  {
+   "id": "hayhay-hayhay-kart",
+   "kurum": "hayhay",
+   "ad": "Hayhay Kart",
+   "tur": "on_odemeli",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Hayhay"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "hopi-hopi",
+   "kurum": "hopi",
+   "ad": "Hopi",
+   "tur": "sadakat",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Hopi"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "hsbc-hsbc-advantage",
+   "kurum": "hsbc",
+   "ad": "HSBC Advantage",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "HSBC"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "hsbc-hsbc-premier",
+   "kurum": "hsbc",
+   "ad": "HSBC Premier",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "HSBC"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "hsbc-hsbc-banka-karti",
+   "kurum": "hsbc",
+   "ad": "HSBC Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "HSBC"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "istanbulkart-istanbulkart-plus",
+   "kurum": "istanbulkart",
+   "ad": "İstanbulkart Plus",
+   "tur": "on_odemeli",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "İstanbulkart"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
   },
   {
    "id": "isbank-maximum-kart",
@@ -732,6 +2696,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B",
    "gorsel": "https://www.maximum.com.tr/contentmanagement/PublishingImages/kartgorselleri/maximum-kart_527x331.png"
   },
@@ -748,6 +2713,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B",
    "gorsel": "https://www.maximum.com.tr/contentmanagement/PublishingImages/kartgorselleri/maximum-gold_527x331.png"
   },
@@ -764,6 +2730,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B",
    "gorsel": "https://www.maximum.com.tr/contentmanagement/PublishingImages/kartgorselleri/maximum-platinum-kart_527x331.png"
   },
@@ -780,6 +2747,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B",
    "gorsel": "https://www.maximum.com.tr/contentmanagement/PublishingImages/kartgorselleri/maximum_genc.jpg"
   },
@@ -796,6 +2764,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B",
    "gorsel": "https://www.maximum.com.tr/contentmanagement/PublishingImages/kartgorselleri/maximum-aidatsiz-kart_527x331.png"
   },
@@ -812,6 +2781,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B",
    "gorsel": "https://www.maximum.com.tr/contentmanagement/PublishingImages/kartgorselleri/maximum-pati-kart_527x331.png"
   },
@@ -828,6 +2798,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B",
    "gorsel": "https://www.maximum.com.tr/contentmanagement/PublishingImages/kartgorselleri/BAN-12485_MaxSticker_527x331.png"
   },
@@ -844,6 +2815,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B",
    "gorsel": "https://www.maximum.com.tr/contentmanagement/PublishingImages/kartgorselleri/maximumtemakart_agac_527x331.png"
   },
@@ -860,6 +2832,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B"
   },
   {
@@ -875,6 +2848,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B"
   },
   {
@@ -890,6 +2864,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B"
   },
   {
@@ -905,6 +2880,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B"
   },
   {
@@ -920,6 +2896,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B"
   },
   {
@@ -935,6 +2912,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B"
   },
   {
@@ -950,6 +2928,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B"
   },
   {
@@ -965,6 +2944,23 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#16206B"
+  },
+  {
+   "id": "isbank-privia-kredi-karti",
+   "kurum": "isbank",
+   "ad": "Privia Kredi Kartı",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "Maximum"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
    "renk": "#16206B"
   },
   {
@@ -980,6 +2976,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B"
   },
   {
@@ -995,6 +2992,55 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#16206B"
+  },
+  {
+   "id": "isbank-maximum-business-kart",
+   "kurum": "isbank",
+   "ad": "Maximum Business Kart",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Maximum"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#16206B"
+  },
+  {
+   "id": "isbank-maximiles-business-kart",
+   "kurum": "isbank",
+   "ad": "Maximiles Business Kart",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Maximum"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#16206B"
+  },
+  {
+   "id": "isbank-maximiles-business-startup-kart",
+   "kurum": "isbank",
+   "ad": "Maximiles Business Startup Kart",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Maximum"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
    "renk": "#16206B"
   },
   {
@@ -1010,6 +3056,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B",
    "gorsel": "https://www.maximum.com.tr/contentmanagement/PublishingImages/kartgorselleri/maximum-sanal-kart_527x331.png"
   },
@@ -1026,6 +3073,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B",
    "gorsel": "https://www.maximum.com.tr/contentmanagement/PublishingImages/kartgorselleri/maximumgaming_240x151.png"
   },
@@ -1042,6 +3090,23 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#16206B"
+  },
+  {
+   "id": "isbank-maxipara-genclik-kart",
+   "kurum": "isbank",
+   "ad": "MaxiPara Gençlik Kart",
+   "tur": "on_odemeli",
+   "segment": "genc",
+   "programlar": [
+    {
+     "id": "Maximum"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
    "renk": "#16206B"
   },
   {
@@ -1057,6 +3122,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B"
   },
   {
@@ -1072,6 +3138,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B"
   },
   {
@@ -1087,8 +3154,41 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B",
    "gorsel": "https://www.maximum.com.tr/contentmanagement/PublishingImages/kartgorselleri/bankamatikkart_240x151.png"
+  },
+  {
+   "id": "isbank-is-bankasi-standart-bankamatik-karti",
+   "kurum": "isbank",
+   "ad": "İş Bankası Standart Bankamatik Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Maximum"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#16206B"
+  },
+  {
+   "id": "isbank-is-bankasi-ticari-bankamatik-karti",
+   "kurum": "isbank",
+   "ad": "İş Bankası Ticari Bankamatik Kartı",
+   "tur": "banka",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Maximum"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#16206B"
   },
   {
    "id": "isbank-dijital-bankamatik-karti",
@@ -1103,331 +3203,1516 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#16206B"
   },
   {
-   "id": "yapikredi-worldcard",
-   "kurum": "yapikredi",
-   "ad": "Worldcard",
-   "tur": "kredi",
+   "id": "iyzico-iyzico-kart",
+   "kurum": "iyzico",
+   "ad": "iyzico Kart",
+   "tur": "cuzdan",
    "segment": "standart",
    "programlar": [
     {
-     "id": "World"
+     "id": "iyzico"
     }
    ],
    "aktif": true,
    "eski_idler": [],
-   "renk": "#4B2A87",
-   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_classic.png"
+   "dogrulama": "resmi",
+   "renk": "#1E64FF"
   },
   {
-   "id": "yapikredi-world-gold",
-   "kurum": "yapikredi",
-   "ad": "World Gold",
+   "id": "kuveytturk-saglam-kart",
+   "kurum": "kuveytturk",
+   "ad": "Sağlam Kart",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Kuveyt Türk"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "kuveytturk-saglam-kart-gold",
+   "kurum": "kuveytturk",
+   "ad": "Sağlam Kart Gold",
    "tur": "kredi",
    "segment": "gold",
    "programlar": [
     {
-     "id": "World"
+     "id": "Kuveyt Türk"
     }
    ],
    "aktif": true,
    "eski_idler": [],
-   "renk": "#4B2A87",
-   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_gold.png"
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
   },
   {
-   "id": "yapikredi-world-platinum",
-   "kurum": "yapikredi",
-   "ad": "World Platinum",
+   "id": "kuveytturk-saglam-kart-platinum",
+   "kurum": "kuveytturk",
+   "ad": "Sağlam Kart Platinum",
    "tur": "kredi",
    "segment": "platinum",
    "programlar": [
     {
-     "id": "World"
+     "id": "Kuveyt Türk"
     }
    ],
    "aktif": true,
    "eski_idler": [],
-   "renk": "#4B2A87",
-   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_platinium.png"
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
   },
   {
-   "id": "yapikredi-adios",
-   "kurum": "yapikredi",
-   "ad": "adios",
-   "tur": "kredi",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "World"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#4B2A87",
-   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_adios.png"
-  },
-  {
-   "id": "yapikredi-adios-premium",
-   "kurum": "yapikredi",
-   "ad": "adios Premium",
-   "tur": "kredi",
-   "segment": "premium",
-   "programlar": [
-    {
-     "id": "World"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#4B2A87",
-   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_adios_premium.png"
-  },
-  {
-   "id": "yapikredi-crystal",
-   "kurum": "yapikredi",
-   "ad": "Crystal",
-   "tur": "kredi",
-   "segment": "premium",
-   "programlar": [
-    {
-     "id": "World"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#4B2A87",
-   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_cyrastal.png"
-  },
-  {
-   "id": "yapikredi-hepsiburada-premium-worldcard",
-   "kurum": "yapikredi",
-   "ad": "Hepsiburada Premium Worldcard",
-   "tur": "kredi",
-   "segment": "premium",
-   "programlar": [
-    {
-     "id": "World"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#4B2A87",
-   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_hespiburada.png"
-  },
-  {
-   "id": "yapikredi-play",
-   "kurum": "yapikredi",
-   "ad": "Play",
-   "tur": "kredi",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "World"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#4B2A87",
-   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_play.png"
-  },
-  {
-   "id": "yapikredi-opet-worldcard",
-   "kurum": "yapikredi",
-   "ad": "Opet Worldcard",
-   "tur": "kredi",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "World"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#4B2A87",
-   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_opet.png"
-  },
-  {
-   "id": "yapikredi-fenerbahce-worldcard",
-   "kurum": "yapikredi",
-   "ad": "Fenerbahçe Worldcard",
-   "tur": "kredi",
-   "segment": "taraftar",
-   "programlar": [
-    {
-     "id": "World"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#4B2A87"
-  },
-  {
-   "id": "yapikredi-world-dijital-kart",
-   "kurum": "yapikredi",
-   "ad": "World Dijital Kart",
-   "tur": "sanal_kredi",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "World"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#4B2A87"
-  },
-  {
-   "id": "yapikredi-tlcard",
-   "kurum": "yapikredi",
-   "ad": "TLcard",
-   "tur": "banka",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "World"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#4B2A87"
-  },
-  {
-   "id": "yapikredi-play-tlcard",
-   "kurum": "yapikredi",
-   "ad": "Play TLcard",
-   "tur": "banka",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "World"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#4B2A87"
-  },
-  {
-   "id": "akbank-axess",
-   "kurum": "akbank",
-   "ad": "Axess",
-   "tur": "kredi",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Axess"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#D7141A"
-  },
-  {
-   "id": "akbank-axess-ogrenci",
-   "kurum": "akbank",
-   "ad": "Axess Öğrenci",
+   "id": "kuveytturk-saglam-kart-genc",
+   "kurum": "kuveytturk",
+   "ad": "Sağlam Kart Genç",
    "tur": "kredi",
    "segment": "genc",
    "programlar": [
     {
-     "id": "Axess"
+     "id": "Kuveyt Türk"
     }
    ],
    "aktif": true,
    "eski_idler": [],
-   "renk": "#D7141A"
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
   },
   {
-   "id": "akbank-free-kart",
-   "kurum": "akbank",
-   "ad": "Free Kart",
-   "tur": "kredi",
-   "segment": "aidatsiz",
-   "programlar": [
-    {
-     "id": "Axess"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#D7141A"
-  },
-  {
-   "id": "akbank-wings",
-   "kurum": "akbank",
-   "ad": "Wings",
-   "tur": "kredi",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Axess"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#D7141A"
-  },
-  {
-   "id": "akbank-wings-private-kart",
-   "kurum": "akbank",
-   "ad": "Wings Private Kart",
+   "id": "kuveytturk-kuveyt-turk-ozel-bankacilik-world-elite",
+   "kurum": "kuveytturk",
+   "ad": "Kuveyt Türk Özel Bankacılık World Elite",
    "tur": "kredi",
    "segment": "premium",
    "programlar": [
     {
-     "id": "Axess"
+     "id": "Kuveyt Türk"
     }
    ],
    "aktif": true,
    "eski_idler": [],
-   "renk": "#D7141A"
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
   },
   {
-   "id": "akbank-wings-privus-kart",
-   "kurum": "akbank",
-   "ad": "Wings Privus Kart",
+   "id": "kuveytturk-miles-and-smiles-kuveyt-turk",
+   "kurum": "kuveytturk",
+   "ad": "Miles&Smiles Kuveyt Türk",
    "tur": "kredi",
-   "segment": "premium",
-   "programlar": [
-    {
-     "id": "Axess"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#D7141A"
-  },
-  {
-   "id": "akbank-wings-sanal-kart",
-   "kurum": "akbank",
-   "ad": "Wings Sanal Kart",
-   "tur": "sanal_kredi",
    "segment": "standart",
    "programlar": [
     {
-     "id": "Axess"
+     "id": "Kuveyt Türk"
     }
    ],
    "aktif": true,
    "eski_idler": [],
-   "renk": "#D7141A"
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
   },
   {
-   "id": "akbank-akbank-kart",
-   "kurum": "akbank",
-   "ad": "Akbank Kart",
+   "id": "kuveytturk-saglam-business",
+   "kurum": "kuveytturk",
+   "ad": "Sağlam Business",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Kuveyt Türk"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "kuveytturk-saglam-nakit-kart",
+   "kurum": "kuveytturk",
+   "ad": "Sağlam Nakit Kart",
    "tur": "banka",
    "segment": "standart",
    "programlar": [
     {
-     "id": "Axess"
+     "id": "Kuveyt Türk"
     }
    ],
    "aktif": true,
    "eski_idler": [],
-   "renk": "#D7141A"
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "mastercard-mastercard",
+   "kurum": "mastercard",
+   "ad": "Mastercard",
+   "tur": "odeme_agi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Mastercard"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "moneykart-money-kart",
+   "kurum": "moneykart",
+   "ad": "Money Kart",
+   "tur": "sadakat",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Money Kart"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "nkolay-n-kolay-banka-karti",
+   "kurum": "nkolay",
+   "ad": "N Kolay Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "N Kolay"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#2D3BE6"
+  },
+  {
+   "id": "nkolay-n-kolay-sanal-kart",
+   "kurum": "nkolay",
+   "ad": "N Kolay Sanal Kart",
+   "tur": "sanal_banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "N Kolay"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#2D3BE6"
+  },
+  {
+   "id": "nkolay-passo-taraftar-dijital-banka-karti",
+   "kurum": "nkolay",
+   "ad": "Passo Taraftar Dijital Banka Kartı",
+   "tur": "banka",
+   "segment": "taraftar",
+   "programlar": [
+    {
+     "id": "N Kolay"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#2D3BE6"
+  },
+  {
+   "id": "nkolay-passo-taraftar-kart",
+   "kurum": "nkolay",
+   "ad": "Passo Taraftar Kart",
+   "tur": "on_odemeli",
+   "segment": "taraftar",
+   "programlar": [
+    {
+     "id": "N Kolay"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#2D3BE6"
+  },
+  {
+   "id": "odeabank-odea-axess-card",
+   "kurum": "odeabank",
+   "ad": "Odea Axess Card",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Odeabank"
+    },
+    {
+     "id": "Axess",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "odeabank-odeabank-private-card",
+   "kurum": "odeabank",
+   "ad": "Odeabank Private Card",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "Odeabank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "odeabank-odeabank-banka-karti",
+   "kurum": "odeabank",
+   "ad": "Odeabank Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Odeabank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "opet-opet-kart-opet-pay",
+   "kurum": "opet",
+   "ad": "Opet Kart / Opet Pay",
+   "tur": "akaryakit",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Opet"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "papara-papara-card",
+   "kurum": "papara",
+   "ad": "Papara Card",
+   "tur": "cuzdan",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Papara"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "not": "Papara sitesi güvenlik kontrolü gösterdi; ad kampanya metinlerinden",
+   "renk": "#141414"
+  },
+  {
+   "id": "passo-passo",
+   "kurum": "passo",
+   "ad": "Passo",
+   "tur": "sadakat",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Passo"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "paycell-paycell",
+   "kurum": "paycell",
+   "ad": "Paycell",
+   "tur": "cuzdan",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Paycell"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "odeme_yollari": [
+    "kart",
+    "faturana_yansit"
+   ],
+   "renk": "#1E1E1E"
+  },
+  {
+   "id": "paycell-paycell-pubg-kart",
+   "kurum": "paycell",
+   "ad": "Paycell PUBG Kart",
+   "tur": "cuzdan",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Paycell"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#1E1E1E"
+  },
+  {
+   "id": "paycell-paycell-okulyo-kart",
+   "kurum": "paycell",
+   "ad": "Paycell Okulyo Kart",
+   "tur": "cuzdan",
+   "segment": "genc",
+   "programlar": [
+    {
+     "id": "Paycell"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#1E1E1E"
+  },
+  {
+   "id": "pazarama-pazarama-plus",
+   "kurum": "pazarama",
+   "ad": "Pazarama Plus",
+   "tur": "sadakat",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Pazarama"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "pep-pep-visa-kart",
+   "kurum": "pep",
+   "ad": "PeP Visa Kart",
+   "tur": "cuzdan",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Pep"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2C83"
+  },
+  {
+   "id": "pep-pep-visa-sanal-kart",
+   "kurum": "pep",
+   "ad": "PeP Visa Sanal Kart",
+   "tur": "cuzdan",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Pep"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2C83"
+  },
+  {
+   "id": "pep-pep-pegasus-bolbol-kart",
+   "kurum": "pep",
+   "ad": "PeP Pegasus BolBol Kart",
+   "tur": "cuzdan",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Pep"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2C83"
+  },
+  {
+   "id": "pep-pep-troy-kart",
+   "kurum": "pep",
+   "ad": "PeP Troy Kart",
+   "tur": "cuzdan",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Pep"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2C83"
+  },
+  {
+   "id": "petrolofisi-positive-card",
+   "kurum": "petrolofisi",
+   "ad": "Positive Card",
+   "tur": "akaryakit",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Petrol Ofisi"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "poca-poca-kart",
+   "kurum": "poca",
+   "ad": "Poca Kart",
+   "tur": "on_odemeli",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Poca"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "pokus-pokus-kart",
+   "kurum": "pokus",
+   "ad": "Pokus Kart",
+   "tur": "cuzdan",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Pokus"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#2B2B2B"
+  },
+  {
+   "id": "qnb-qnb-kredi-karti",
+   "kurum": "qnb",
+   "ad": "QNB Kredi Kartı",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "QNB"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#6E1E6E"
+  },
+  {
+   "id": "qnb-qnb-fix",
+   "kurum": "qnb",
+   "ad": "QNB Fix",
+   "tur": "kredi",
+   "segment": "aidatsiz",
+   "programlar": [
+    {
+     "id": "QNB"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#6E1E6E"
+  },
+  {
+   "id": "qnb-qnb-first",
+   "kurum": "qnb",
+   "ad": "QNB First",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "QNB"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#6E1E6E"
+  },
+  {
+   "id": "qnb-qnb-private",
+   "kurum": "qnb",
+   "ad": "QNB Private",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "QNB"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#6E1E6E"
+  },
+  {
+   "id": "qnb-cardfinans-go",
+   "kurum": "qnb",
+   "ad": "CardFinans GO",
+   "tur": "kredi",
+   "segment": "genc",
+   "programlar": [
+    {
+     "id": "QNB"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#6E1E6E"
+  },
+  {
+   "id": "qnb-qnb-trendyol-kredi-karti",
+   "kurum": "qnb",
+   "ad": "QNB Trendyol Kredi Kartı",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "QNB"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#6E1E6E"
+  },
+  {
+   "id": "qnb-qnb-trabzonspor-kredi-karti",
+   "kurum": "qnb",
+   "ad": "QNB Trabzonspor Kredi Kartı",
+   "tur": "kredi",
+   "segment": "taraftar",
+   "programlar": [
+    {
+     "id": "QNB"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#6E1E6E"
+  },
+  {
+   "id": "qnb-miles-and-smiles-qnb-kredi-karti",
+   "kurum": "qnb",
+   "ad": "Miles&Smiles QNB Kredi Kartı",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "QNB"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#6E1E6E"
+  },
+  {
+   "id": "qnb-fenerpara",
+   "kurum": "qnb",
+   "ad": "Fenerpara",
+   "tur": "kredi",
+   "segment": "taraftar",
+   "programlar": [
+    {
+     "id": "QNB"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#6E1E6E"
+  },
+  {
+   "id": "qnb-gspara",
+   "kurum": "qnb",
+   "ad": "GSPara",
+   "tur": "kredi",
+   "segment": "taraftar",
+   "programlar": [
+    {
+     "id": "QNB"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#6E1E6E"
+  },
+  {
+   "id": "qnb-qnb-kredi-karti-sanal-kart",
+   "kurum": "qnb",
+   "ad": "QNB Kredi Kartı Sanal Kart",
+   "tur": "sanal_kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "QNB"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#6E1E6E"
+  },
+  {
+   "id": "qnb-qnb-nakit-banka-karti",
+   "kurum": "qnb",
+   "ad": "QNB Nakit Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "QNB"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#6E1E6E"
+  },
+  {
+   "id": "rubikpara-rubikpara-cuzdan",
+   "kurum": "rubikpara",
+   "ad": "Rubikpara Cüzdan",
+   "tur": "on_odemeli",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Rubikpara"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "shell-shell-clubsmart",
+   "kurum": "shell",
+   "ad": "Shell ClubSmart",
+   "tur": "akaryakit",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Shell"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "sekerbank-seker-bonus-kart",
+   "kurum": "sekerbank",
+   "ad": "Şeker Bonus Kart",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Şekerbank"
+    },
+    {
+     "id": "Bonus",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "sekerbank-seker-bonus-business",
+   "kurum": "sekerbank",
+   "ad": "Şeker Bonus Business",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Şekerbank"
+    },
+    {
+     "id": "Bonus",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "sekerbank-sekerbank-diamond-visa-signature",
+   "kurum": "sekerbank",
+   "ad": "Şekerbank Diamond Visa Signature",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "Şekerbank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "sekerbank-sekerbank-banka-karti",
+   "kurum": "sekerbank",
+   "ad": "Şekerbank Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Şekerbank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "tami-tami-kart",
+   "kurum": "tami",
+   "ad": "Tami Kart",
+   "tur": "cuzdan",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Tami"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#9BE15D"
+  },
+  {
+   "id": "teb-teb-classic-card",
+   "kurum": "teb",
+   "ad": "TEB Classic Card",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "TEB"
+    },
+    {
+     "id": "Bonus",
+     "bitis": "2027-01-09",
+     "ortak": true
+    },
+    {
+     "id": "Maximum",
+     "baslangic": "2027-01-10",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "not": "TEB kredi kartları 10 Ocak 2027'de Bonus'tan Maximum'a geçiyor (teb.com.tr/maximum-sss)",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-teb-she-card",
+   "kurum": "teb",
+   "ad": "TEB She Card",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "TEB"
+    },
+    {
+     "id": "Bonus",
+     "bitis": "2027-01-09",
+     "ortak": true
+    },
+    {
+     "id": "Maximum",
+     "baslangic": "2027-01-10",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-teb-platinum-card",
+   "kurum": "teb",
+   "ad": "TEB Platinum Card",
+   "tur": "kredi",
+   "segment": "platinum",
+   "programlar": [
+    {
+     "id": "TEB"
+    },
+    {
+     "id": "Bonus",
+     "bitis": "2027-01-09",
+     "ortak": true
+    },
+    {
+     "id": "Maximum",
+     "baslangic": "2027-01-10",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-teb-marifetli-card",
+   "kurum": "teb",
+   "ad": "TEB Marifetli Card",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "TEB"
+    },
+    {
+     "id": "Bonus",
+     "bitis": "2027-01-09",
+     "ortak": true
+    },
+    {
+     "id": "Maximum",
+     "baslangic": "2027-01-10",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-teb-infinite-card",
+   "kurum": "teb",
+   "ad": "TEB Infinite Card",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "TEB"
+    },
+    {
+     "id": "Bonus",
+     "bitis": "2027-01-09",
+     "ortak": true
+    },
+    {
+     "id": "Maximum",
+     "baslangic": "2027-01-10",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-teb-emekli-card",
+   "kurum": "teb",
+   "ad": "TEB Emekli Card",
+   "tur": "kredi",
+   "segment": "emekli",
+   "programlar": [
+    {
+     "id": "TEB"
+    },
+    {
+     "id": "Bonus",
+     "bitis": "2027-01-09",
+     "ortak": true
+    },
+    {
+     "id": "Maximum",
+     "baslangic": "2027-01-10",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-teb-sade-kart",
+   "kurum": "teb",
+   "ad": "TEB Sade Kart",
+   "tur": "kredi",
+   "segment": "aidatsiz",
+   "programlar": [
+    {
+     "id": "TEB"
+    },
+    {
+     "id": "Bonus",
+     "bitis": "2027-01-09",
+     "ortak": true
+    },
+    {
+     "id": "Maximum",
+     "baslangic": "2027-01-10",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-teb-signature-card",
+   "kurum": "teb",
+   "ad": "TEB Signature Card",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "TEB"
+    },
+    {
+     "id": "Bonus",
+     "bitis": "2027-01-09",
+     "ortak": true
+    },
+    {
+     "id": "Maximum",
+     "baslangic": "2027-01-10",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-teb-yildiz-priority-card",
+   "kurum": "teb",
+   "ad": "TEB Yıldız Priority Card",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "TEB"
+    },
+    {
+     "id": "Bonus",
+     "bitis": "2027-01-09",
+     "ortak": true
+    },
+    {
+     "id": "Maximum",
+     "baslangic": "2027-01-10",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-teb-ozel-world-elite-card",
+   "kurum": "teb",
+   "ad": "TEB Özel World Elite Card",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "TEB"
+    },
+    {
+     "id": "Bonus",
+     "bitis": "2027-01-09",
+     "ortak": true
+    },
+    {
+     "id": "Maximum",
+     "baslangic": "2027-01-10",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-universiteb-card",
+   "kurum": "teb",
+   "ad": "ÜniversiTEB Card",
+   "tur": "kredi",
+   "segment": "genc",
+   "programlar": [
+    {
+     "id": "TEB"
+    },
+    {
+     "id": "Bonus",
+     "bitis": "2027-01-09",
+     "ortak": true
+    },
+    {
+     "id": "Maximum",
+     "baslangic": "2027-01-10",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-cepteteb-dijital-kredi-karti",
+   "kurum": "teb",
+   "ad": "CEPTETEB Dijital Kredi Kartı",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "TEB"
+    },
+    {
+     "id": "Bonus",
+     "bitis": "2027-01-09",
+     "ortak": true
+    },
+    {
+     "id": "Maximum",
+     "baslangic": "2027-01-10",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-teb-bonus-business",
+   "kurum": "teb",
+   "ad": "TEB Bonus Business",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "TEB"
+    },
+    {
+     "id": "Bonus",
+     "bitis": "2027-01-09",
+     "ortak": true
+    },
+    {
+     "id": "Maximum",
+     "baslangic": "2027-01-10",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-teb-sanal-kart",
+   "kurum": "teb",
+   "ad": "TEB Sanal Kart",
+   "tur": "sanal_kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "TEB"
+    },
+    {
+     "id": "Bonus",
+     "bitis": "2027-01-09",
+     "ortak": true
+    },
+    {
+     "id": "Maximum",
+     "baslangic": "2027-01-10",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-teb-banka-karti",
+   "kurum": "teb",
+   "ad": "TEB Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "TEB"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#00843D"
+  },
+  {
+   "id": "teb-cepteteb-banka-karti",
+   "kurum": "teb",
+   "ad": "CEPTETEB Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "TEB"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#00843D"
+  },
+  {
+   "id": "tkpay-tkpay-kart",
+   "kurum": "tkpay",
+   "ad": "TKPAY Kart",
+   "tur": "cuzdan",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "TKPAY"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#121212"
+  },
+  {
+   "id": "tombank-hadi-kart",
+   "kurum": "tombank",
+   "ad": "Hadi Kart",
+   "tur": "on_odemeli",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "TOM Bank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "tombank-hadi-black-kredi-karti",
+   "kurum": "tombank",
+   "ad": "Hadi Black Kredi Kartı",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "TOM Bank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "totalenergies-club-totalenergies",
+   "kurum": "totalenergies",
+   "ad": "Club TotalEnergies",
+   "tur": "akaryakit",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "TotalEnergies"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "trendyolplus-trendyol-plus",
+   "kurum": "trendyolplus",
+   "ad": "Trendyol Plus",
+   "tur": "sadakat",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Trendyol Plus"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "turkcell-turkcell",
+   "kurum": "turkcell",
+   "ad": "Turkcell",
+   "tur": "operator",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Turkcell"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "odeme_yollari": [
+    "faturana_yansit"
+   ],
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "turktelekom-turk-telekom",
+   "kurum": "turktelekom",
+   "ad": "Türk Telekom",
+   "tur": "operator",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Türk Telekom"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "odeme_yollari": [
+    "faturana_yansit"
+   ],
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "turkiyefinans-happy-card",
+   "kurum": "turkiyefinans",
+   "ad": "Happy Card",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Türkiye Finans"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "turkiyefinans-happy-gold",
+   "kurum": "turkiyefinans",
+   "ad": "Happy Gold",
+   "tur": "kredi",
+   "segment": "gold",
+   "programlar": [
+    {
+     "id": "Türkiye Finans"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "turkiyefinans-happy-platinum",
+   "kurum": "turkiyefinans",
+   "ad": "Happy Platinum",
+   "tur": "kredi",
+   "segment": "platinum",
+   "programlar": [
+    {
+     "id": "Türkiye Finans"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "turkiyefinans-happy-zero",
+   "kurum": "turkiyefinans",
+   "ad": "Happy Zero",
+   "tur": "kredi",
+   "segment": "aidatsiz",
+   "programlar": [
+    {
+     "id": "Türkiye Finans"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "turkiyefinans-ala-kart",
+   "kurum": "turkiyefinans",
+   "ad": "Âlâ Kart",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "Türkiye Finans"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "turkiyefinans-happy-business-card",
+   "kurum": "turkiyefinans",
+   "ad": "Happy Business Card",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Türkiye Finans"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "turkiyefinans-paratik-banka-karti",
+   "kurum": "turkiyefinans",
+   "ad": "Paratik Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Türkiye Finans"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "uption-uption-kart",
+   "kurum": "uption",
+   "ad": "UPTION Kart",
+   "tur": "cuzdan",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Uption"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#F0502B"
+  },
+  {
+   "id": "vakifkatilim-vkart-kredi-karti",
+   "kurum": "vakifkatilim",
+   "ad": "VKart Kredi Kartı",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Vakıf Katılım"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "vakifkatilim-vkart-banka-karti",
+   "kurum": "vakifkatilim",
+   "ad": "VKart Banka Kartı",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Vakıf Katılım"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
   },
   {
    "id": "vakifbank-vakifbank-klasik-kart",
@@ -1438,10 +4723,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/klasik-kart.png"
   },
@@ -1454,10 +4744,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/gold-kart.png"
   },
@@ -1470,10 +4765,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/platinum-kart.png"
   },
@@ -1486,10 +4786,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/platinum-plus.png"
   },
@@ -1502,10 +4807,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/platinum-plus-metal.png",
    "grup": "vakifbank-vakifbank-platinum-plus"
@@ -1519,10 +4829,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/platinum-one.png"
   },
@@ -1535,12 +4850,37 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/reserve-card.png"
+  },
+  {
+   "id": "vakifbank-vakifbank-private-card",
+   "kurum": "vakifbank",
+   "ad": "VakıfBank Private Card",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#2BA6DE"
   },
   {
    "id": "vakifbank-vakifbank-milplus-platinum",
@@ -1551,12 +4891,37 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/milplus-platinum.png"
+  },
+  {
+   "id": "vakifbank-vakifbank-milplus-sky",
+   "kurum": "vakifbank",
+   "ad": "VakıfBank MilPlus SKY",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#2BA6DE"
   },
   {
    "id": "vakifbank-vakifbank-rail-and-miles-kredi-karti",
@@ -1567,10 +4932,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/railmiles-kredi-karti.png"
   },
@@ -1583,10 +4953,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/click-kart.png"
   },
@@ -1599,10 +4974,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/like-card.png"
   },
@@ -1615,10 +4995,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/ace-card.png"
   },
@@ -1631,10 +5016,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/express-card.png"
   },
@@ -1647,10 +5037,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/recycle-card.png"
   },
@@ -1663,10 +5058,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/emekli-kart.png"
   },
@@ -1679,10 +5079,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/ogretmenim-kredi-karti.png"
   },
@@ -1695,10 +5100,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE"
   },
   {
@@ -1710,10 +5120,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/besiktas-kart.png"
   },
@@ -1726,10 +5141,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/fenerbahce-kart.png"
   },
@@ -1742,10 +5162,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/galatasaray-kart.png"
   },
@@ -1758,12 +5183,77 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/trabzonspor-kart.png"
+  },
+  {
+   "id": "vakifbank-vakifbank-businesscard",
+   "kurum": "vakifbank",
+   "ad": "VakıfBank BusinessCard",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#2BA6DE"
+  },
+  {
+   "id": "vakifbank-vakifbank-pro-card",
+   "kurum": "vakifbank",
+   "ad": "VakıfBank Pro Card",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#2BA6DE"
+  },
+  {
+   "id": "vakifbank-vakifbank-tarimkart",
+   "kurum": "vakifbank",
+   "ad": "VakıfBank TarımKart",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#2BA6DE"
   },
   {
    "id": "vakifbank-vakifbank-sanal-kart",
@@ -1774,10 +5264,15 @@
    "programlar": [
     {
      "id": "VakıfBank"
+    },
+    {
+     "id": "World",
+     "ortak": true
     }
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/sanal-kart.png"
   },
@@ -1794,6 +5289,23 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#2BA6DE"
+  },
+  {
+   "id": "vakifbank-vakifbank-ace-card-bankomat",
+   "kurum": "vakifbank",
+   "ad": "VakıfBank Ace Card Bankomat",
+   "tur": "banka",
+   "segment": "genc",
+   "programlar": [
+    {
+     "id": "VakıfBank"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
    "renk": "#2BA6DE"
   },
   {
@@ -1809,14 +5321,384 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#2BA6DE",
    "gorsel": "https://kampanyaimages.vakifbank.com.tr/WebImages/Assets/Uploads/CardImages/sanal-bankomat-kart.png"
+  },
+  {
+   "id": "visa-visa",
+   "kurum": "visa",
+   "ad": "Visa",
+   "tur": "odeme_agi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Visa"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "vodafone-vodafone-pay",
+   "kurum": "vodafone",
+   "ad": "Vodafone Pay",
+   "tur": "cuzdan",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Vodafone Pay"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "odeme_yollari": [
+    "kart",
+    "faturana_yansit"
+   ],
+   "not": "Faturana Yansıt kampanyalarında kart adı Vodafone Pay (sahibinin kararı)",
+   "renk": "#E60000"
+  },
+  {
+   "id": "vodafone-vodafone-hat-red-faturasiz",
+   "kurum": "vodafone",
+   "ad": "Vodafone Hat (Red / Faturasız)",
+   "tur": "operator",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Vodafone"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "odeme_yollari": [
+    "faturana_yansit"
+   ],
+   "renk": "#E60000"
+  },
+  {
+   "id": "yapikredi-worldcard",
+   "kurum": "yapikredi",
+   "ad": "Worldcard",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87",
+   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_classic.png"
+  },
+  {
+   "id": "yapikredi-world-gold",
+   "kurum": "yapikredi",
+   "ad": "World Gold",
+   "tur": "kredi",
+   "segment": "gold",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87",
+   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_gold.png"
+  },
+  {
+   "id": "yapikredi-world-platinum",
+   "kurum": "yapikredi",
+   "ad": "World Platinum",
+   "tur": "kredi",
+   "segment": "platinum",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87",
+   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_platinium.png"
+  },
+  {
+   "id": "yapikredi-world-eko",
+   "kurum": "yapikredi",
+   "ad": "World Eko",
+   "tur": "kredi",
+   "segment": "aidatsiz",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#4B2A87"
+  },
+  {
+   "id": "yapikredi-adios",
+   "kurum": "yapikredi",
+   "ad": "adios",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87",
+   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_adios.png"
+  },
+  {
+   "id": "yapikredi-adios-premium",
+   "kurum": "yapikredi",
+   "ad": "adios Premium",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87",
+   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_adios_premium.png"
+  },
+  {
+   "id": "yapikredi-crystal",
+   "kurum": "yapikredi",
+   "ad": "Crystal",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87",
+   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_cyrastal.png"
+  },
+  {
+   "id": "yapikredi-metal-crystal",
+   "kurum": "yapikredi",
+   "ad": "Metal Crystal",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#4B2A87"
+  },
+  {
+   "id": "yapikredi-hepsiburada-premium-worldcard",
+   "kurum": "yapikredi",
+   "ad": "Hepsiburada Premium Worldcard",
+   "tur": "kredi",
+   "segment": "premium",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87",
+   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_hespiburada.png"
+  },
+  {
+   "id": "yapikredi-play",
+   "kurum": "yapikredi",
+   "ad": "Play",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87",
+   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_play.png"
+  },
+  {
+   "id": "yapikredi-opet-worldcard",
+   "kurum": "yapikredi",
+   "ad": "Opet Worldcard",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87",
+   "gorsel": "https://assets.yapikredi.com.tr/WebSite/_assets/img/cards/world_opet.png"
+  },
+  {
+   "id": "yapikredi-koctas-ustabilir-worldcard",
+   "kurum": "yapikredi",
+   "ad": "Koçtaş Ustabilir Worldcard",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#4B2A87"
+  },
+  {
+   "id": "yapikredi-fenerbahce-worldcard",
+   "kurum": "yapikredi",
+   "ad": "Fenerbahçe Worldcard",
+   "tur": "kredi",
+   "segment": "taraftar",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87"
+  },
+  {
+   "id": "yapikredi-world-business",
+   "kurum": "yapikredi",
+   "ad": "World Business",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87"
+  },
+  {
+   "id": "yapikredi-verimli-kart",
+   "kurum": "yapikredi",
+   "ad": "Verimli Kart",
+   "tur": "kredi",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87"
+  },
+  {
+   "id": "yapikredi-world-dijital-kart",
+   "kurum": "yapikredi",
+   "ad": "World Dijital Kart",
+   "tur": "sanal_kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87"
+  },
+  {
+   "id": "yapikredi-tlcard",
+   "kurum": "yapikredi",
+   "ad": "TLcard",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87"
+  },
+  {
+   "id": "yapikredi-play-tlcard",
+   "kurum": "yapikredi",
+   "ad": "Play TLcard",
+   "tur": "banka",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87"
+  },
+  {
+   "id": "yapikredi-business-tlcard",
+   "kurum": "yapikredi",
+   "ad": "Business TLcard",
+   "tur": "banka",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "World"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#4B2A87"
   },
   {
    "id": "ziraat-bankkart",
    "kurum": "ziraat",
    "ad": "Bankkart",
-   "tur": "kredi",
+   "tur": "kredi_banka",
    "segment": "standart",
    "programlar": [
     {
@@ -1825,13 +5707,14 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#D0101B"
   },
   {
    "id": "ziraat-bankkart-genc",
    "kurum": "ziraat",
    "ad": "Bankkart Genç",
-   "tur": "kredi",
+   "tur": "kredi_banka",
    "segment": "genc",
    "programlar": [
     {
@@ -1840,6 +5723,39 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#D0101B"
+  },
+  {
+   "id": "ziraat-bankkart-emekli",
+   "kurum": "ziraat",
+   "ad": "Bankkart Emekli",
+   "tur": "kredi_banka",
+   "segment": "emekli",
+   "programlar": [
+    {
+     "id": "Bankkart"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
+   "renk": "#D0101B"
+  },
+  {
+   "id": "ziraat-bankkart-basak",
+   "kurum": "ziraat",
+   "ad": "Bankkart Başak",
+   "tur": "kredi_banka",
+   "segment": "ticari",
+   "programlar": [
+    {
+     "id": "Bankkart"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#D0101B"
   },
   {
@@ -1855,6 +5771,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#D0101B"
   },
   {
@@ -1870,6 +5787,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#D0101B",
    "grup": "ziraat-bankkart-prestij"
   },
@@ -1886,6 +5804,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#D0101B"
   },
   {
@@ -1901,6 +5820,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#D0101B",
    "grup": "ziraat-bankkart-jest"
   },
@@ -1917,15 +5837,16 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#D0101B",
    "grup": "ziraat-bankkart-jest"
   },
   {
-   "id": "ziraat-bankkart-emekli",
+   "id": "ziraat-bankkart-business",
    "kurum": "ziraat",
-   "ad": "Bankkart Emekli",
+   "ad": "Bankkart Business",
    "tur": "kredi",
-   "segment": "emekli",
+   "segment": "ticari",
    "programlar": [
     {
      "id": "Bankkart"
@@ -1933,21 +5854,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
-   "renk": "#D0101B"
-  },
-  {
-   "id": "ziraat-bankkart-basak",
-   "kurum": "ziraat",
-   "ad": "Bankkart Başak",
-   "tur": "kredi",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Bankkart"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
+   "dogrulama": "referans",
    "renk": "#D0101B"
   },
   {
@@ -1963,6 +5870,7 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#D0101B"
   },
   {
@@ -1978,766 +5886,104 @@
    ],
    "aktif": true,
    "eski_idler": [],
+   "dogrulama": "resmi",
    "renk": "#D0101B"
   },
   {
-   "id": "qnb-qnb-kredi-karti",
-   "kurum": "qnb",
-   "ad": "QNB Kredi Kartı",
-   "tur": "kredi",
+   "id": "ziraatdinamik-dinamik-bankkart",
+   "kurum": "ziraatdinamik",
+   "ad": "Dinamik Bankkart",
+   "tur": "kredi_banka",
    "segment": "standart",
    "programlar": [
     {
-     "id": "QNB"
+     "id": "Ziraat Dinamik"
     }
    ],
    "aktif": true,
    "eski_idler": [],
-   "renk": "#6E1E6E"
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
   },
   {
-   "id": "qnb-qnb-kredi-karti-sanal-kart",
-   "kurum": "qnb",
-   "ad": "QNB Kredi Kartı Sanal Kart",
+   "id": "ziraatdinamik-ziraat-dinamik-kredi-karti",
+   "kurum": "ziraatdinamik",
+   "ad": "Ziraat Dinamik Kredi Kartı",
+   "tur": "kredi",
+   "segment": "standart",
+   "programlar": [
+    {
+     "id": "Ziraat Dinamik"
+    }
+   ],
+   "aktif": true,
+   "eski_idler": [],
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
+  },
+  {
+   "id": "ziraatdinamik-ziraat-dinamik-dijital-kredi-karti",
+   "kurum": "ziraatdinamik",
+   "ad": "Ziraat Dinamik Dijital Kredi Kartı",
    "tur": "sanal_kredi",
    "segment": "standart",
    "programlar": [
     {
-     "id": "QNB"
+     "id": "Ziraat Dinamik"
     }
    ],
    "aktif": true,
    "eski_idler": [],
-   "renk": "#6E1E6E"
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
   },
   {
-   "id": "qnb-miles-and-smiles-qnb-kredi-karti",
-   "kurum": "qnb",
-   "ad": "Miles&Smiles QNB Kredi Kartı",
-   "tur": "kredi",
+   "id": "ziraatkatilim-katilim-bankkart",
+   "kurum": "ziraatkatilim",
+   "ad": "Katılım Bankkart",
+   "tur": "kredi_banka",
    "segment": "standart",
    "programlar": [
     {
-     "id": "QNB"
+     "id": "Ziraat Katılım"
     }
    ],
    "aktif": true,
    "eski_idler": [],
-   "renk": "#6E1E6E"
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
   },
   {
-   "id": "qnb-qnb-trabzonspor-kredi-karti",
-   "kurum": "qnb",
-   "ad": "QNB Trabzonspor Kredi Kartı",
-   "tur": "kredi",
-   "segment": "taraftar",
+   "id": "ziraatkatilim-katilim-bankkart-ticari",
+   "kurum": "ziraatkatilim",
+   "ad": "Katılım Bankkart Ticari",
+   "tur": "kredi_banka",
+   "segment": "ticari",
    "programlar": [
     {
-     "id": "QNB"
+     "id": "Ziraat Katılım"
     }
    ],
    "aktif": true,
    "eski_idler": [],
-   "renk": "#6E1E6E"
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
   },
   {
-   "id": "qnb-qnb-nakit-banka-karti",
-   "kurum": "qnb",
-   "ad": "QNB Nakit Banka Kartı",
-   "tur": "banka",
+   "id": "zubizu-zubizu",
+   "kurum": "zubizu",
+   "ad": "Zubizu",
+   "tur": "sadakat",
    "segment": "standart",
    "programlar": [
     {
-     "id": "QNB"
+     "id": "Zubizu"
     }
    ],
    "aktif": true,
    "eski_idler": [],
-   "renk": "#6E1E6E"
-  },
-  {
-   "id": "teb-teb-classic-card",
-   "kurum": "teb",
-   "ad": "TEB Classic Card",
-   "tur": "kredi",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "TEB"
-    },
-    {
-     "id": "Bonus",
-     "bitis": "2027-01-09"
-    },
-    {
-     "id": "Maximum",
-     "baslangic": "2027-01-10"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "not": "TEB kredi kartları 10 Ocak 2027'de Bonus'tan Maximum'a geçiyor (teb.com.tr/maximum-sss)",
-   "renk": "#00843D"
-  },
-  {
-   "id": "teb-teb-she-card",
-   "kurum": "teb",
-   "ad": "TEB She Card",
-   "tur": "kredi",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "TEB"
-    },
-    {
-     "id": "Bonus",
-     "bitis": "2027-01-09"
-    },
-    {
-     "id": "Maximum",
-     "baslangic": "2027-01-10"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#00843D"
-  },
-  {
-   "id": "teb-teb-platinum-card",
-   "kurum": "teb",
-   "ad": "TEB Platinum Card",
-   "tur": "kredi",
-   "segment": "platinum",
-   "programlar": [
-    {
-     "id": "TEB"
-    },
-    {
-     "id": "Bonus",
-     "bitis": "2027-01-09"
-    },
-    {
-     "id": "Maximum",
-     "baslangic": "2027-01-10"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#00843D"
-  },
-  {
-   "id": "teb-teb-marifetli-card",
-   "kurum": "teb",
-   "ad": "TEB Marifetli Card",
-   "tur": "kredi",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "TEB"
-    },
-    {
-     "id": "Bonus",
-     "bitis": "2027-01-09"
-    },
-    {
-     "id": "Maximum",
-     "baslangic": "2027-01-10"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#00843D"
-  },
-  {
-   "id": "teb-teb-infinite-card",
-   "kurum": "teb",
-   "ad": "TEB Infinite Card",
-   "tur": "kredi",
-   "segment": "premium",
-   "programlar": [
-    {
-     "id": "TEB"
-    },
-    {
-     "id": "Bonus",
-     "bitis": "2027-01-09"
-    },
-    {
-     "id": "Maximum",
-     "baslangic": "2027-01-10"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#00843D"
-  },
-  {
-   "id": "teb-teb-emekli-card",
-   "kurum": "teb",
-   "ad": "TEB Emekli Card",
-   "tur": "kredi",
-   "segment": "emekli",
-   "programlar": [
-    {
-     "id": "TEB"
-    },
-    {
-     "id": "Bonus",
-     "bitis": "2027-01-09"
-    },
-    {
-     "id": "Maximum",
-     "baslangic": "2027-01-10"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#00843D"
-  },
-  {
-   "id": "teb-teb-sade-kart",
-   "kurum": "teb",
-   "ad": "TEB Sade Kart",
-   "tur": "kredi",
-   "segment": "aidatsiz",
-   "programlar": [
-    {
-     "id": "TEB"
-    },
-    {
-     "id": "Bonus",
-     "bitis": "2027-01-09"
-    },
-    {
-     "id": "Maximum",
-     "baslangic": "2027-01-10"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#00843D"
-  },
-  {
-   "id": "teb-teb-signature-card",
-   "kurum": "teb",
-   "ad": "TEB Signature Card",
-   "tur": "kredi",
-   "segment": "premium",
-   "programlar": [
-    {
-     "id": "TEB"
-    },
-    {
-     "id": "Bonus",
-     "bitis": "2027-01-09"
-    },
-    {
-     "id": "Maximum",
-     "baslangic": "2027-01-10"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#00843D"
-  },
-  {
-   "id": "teb-teb-yildiz-priority-card",
-   "kurum": "teb",
-   "ad": "TEB Yıldız Priority Card",
-   "tur": "kredi",
-   "segment": "premium",
-   "programlar": [
-    {
-     "id": "TEB"
-    },
-    {
-     "id": "Bonus",
-     "bitis": "2027-01-09"
-    },
-    {
-     "id": "Maximum",
-     "baslangic": "2027-01-10"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#00843D"
-  },
-  {
-   "id": "teb-teb-ozel-world-elite-card",
-   "kurum": "teb",
-   "ad": "TEB Özel World Elite Card",
-   "tur": "kredi",
-   "segment": "premium",
-   "programlar": [
-    {
-     "id": "TEB"
-    },
-    {
-     "id": "Bonus",
-     "bitis": "2027-01-09"
-    },
-    {
-     "id": "Maximum",
-     "baslangic": "2027-01-10"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#00843D"
-  },
-  {
-   "id": "teb-universiteb-card",
-   "kurum": "teb",
-   "ad": "ÜniversiTEB Card",
-   "tur": "kredi",
-   "segment": "genc",
-   "programlar": [
-    {
-     "id": "TEB"
-    },
-    {
-     "id": "Bonus",
-     "bitis": "2027-01-09"
-    },
-    {
-     "id": "Maximum",
-     "baslangic": "2027-01-10"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#00843D"
-  },
-  {
-   "id": "teb-cepteteb-dijital-kredi-karti",
-   "kurum": "teb",
-   "ad": "CEPTETEB Dijital Kredi Kartı",
-   "tur": "kredi",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "TEB"
-    },
-    {
-     "id": "Bonus",
-     "bitis": "2027-01-09"
-    },
-    {
-     "id": "Maximum",
-     "baslangic": "2027-01-10"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#00843D"
-  },
-  {
-   "id": "teb-teb-sanal-kart",
-   "kurum": "teb",
-   "ad": "TEB Sanal Kart",
-   "tur": "sanal_kredi",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "TEB"
-    },
-    {
-     "id": "Bonus",
-     "bitis": "2027-01-09"
-    },
-    {
-     "id": "Maximum",
-     "baslangic": "2027-01-10"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#00843D"
-  },
-  {
-   "id": "teb-teb-banka-karti",
-   "kurum": "teb",
-   "ad": "TEB Banka Kartı",
-   "tur": "banka",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "TEB"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#00843D"
-  },
-  {
-   "id": "teb-cepteteb-banka-karti",
-   "kurum": "teb",
-   "ad": "CEPTETEB Banka Kartı",
-   "tur": "banka",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "TEB"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#00843D"
-  },
-  {
-   "id": "enpara-enpara-kredi-karti",
-   "kurum": "enpara",
-   "ad": "Enpara Kredi Kartı",
-   "tur": "kredi",
-   "segment": "aidatsiz",
-   "programlar": [
-    {
-     "id": "Enpara"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#5C2D91"
-  },
-  {
-   "id": "enpara-enpara-sanal-kredi-karti",
-   "kurum": "enpara",
-   "ad": "Enpara Sanal Kredi Kartı",
-   "tur": "sanal_kredi",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Enpara"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#5C2D91"
-  },
-  {
-   "id": "enpara-encard",
-   "kurum": "enpara",
-   "ad": "Encard",
-   "tur": "banka",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Enpara"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#5C2D91"
-  },
-  {
-   "id": "enpara-encard-genc",
-   "kurum": "enpara",
-   "ad": "Encard Genç",
-   "tur": "banka",
-   "segment": "genc",
-   "programlar": [
-    {
-     "id": "Enpara"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#5C2D91"
-  },
-  {
-   "id": "nkolay-n-kolay-banka-karti",
-   "kurum": "nkolay",
-   "ad": "N Kolay Banka Kartı",
-   "tur": "banka",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "N Kolay"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#2D3BE6"
-  },
-  {
-   "id": "nkolay-n-kolay-sanal-kart",
-   "kurum": "nkolay",
-   "ad": "N Kolay Sanal Kart",
-   "tur": "sanal_banka",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "N Kolay"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#2D3BE6"
-  },
-  {
-   "id": "nkolay-passo-taraftar-kart",
-   "kurum": "nkolay",
-   "ad": "Passo Taraftar Kart",
-   "tur": "on_odemeli",
-   "segment": "taraftar",
-   "programlar": [
-    {
-     "id": "N Kolay"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#2D3BE6"
-  },
-  {
-   "id": "burgan-on-kredi-karti",
-   "kurum": "burgan",
-   "ad": "ON Kredi Kartı",
-   "tur": "kredi",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "ON Dijital"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#0B2341"
-  },
-  {
-   "id": "burgan-on-banka-karti",
-   "kurum": "burgan",
-   "ad": "ON Banka Kartı",
-   "tur": "banka",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "ON Dijital"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#0B2341"
-  },
-  {
-   "id": "hayatfinans-hayat-finans-banka-karti",
-   "kurum": "hayatfinans",
-   "ad": "Hayat Finans Banka Kartı",
-   "tur": "banka",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Hayat Finans"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#0E7C55"
-  },
-  {
-   "id": "hayatfinans-biz-kart",
-   "kurum": "hayatfinans",
-   "ad": "Biz Kart",
-   "tur": "banka",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Hayat Finans"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#0E7C55"
-  },
-  {
-   "id": "papara-papara-card",
-   "kurum": "papara",
-   "ad": "Papara Card",
-   "tur": "cuzdan",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Papara"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "not": "Papara sitesi güvenlik kontrolü gösterdi; ad kampanya metinlerinden",
-   "renk": "#141414"
-  },
-  {
-   "id": "paycell-paycell",
-   "kurum": "paycell",
-   "ad": "Paycell",
-   "tur": "cuzdan",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Paycell"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "odeme_yollari": [
-    "kart",
-    "faturana_yansit"
-   ],
-   "renk": "#1E1E1E"
-  },
-  {
-   "id": "tami-tami-kart",
-   "kurum": "tami",
-   "ad": "Tami Kart",
-   "tur": "cuzdan",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Tami"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#9BE15D"
-  },
-  {
-   "id": "uption-uption-kart",
-   "kurum": "uption",
-   "ad": "UPTION Kart",
-   "tur": "cuzdan",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Uption"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#F0502B"
-  },
-  {
-   "id": "tkpay-tkpay-kart",
-   "kurum": "tkpay",
-   "ad": "TKPAY Kart",
-   "tur": "cuzdan",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "TKPAY"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#121212"
-  },
-  {
-   "id": "vodafonepay-vodafone-pay",
-   "kurum": "vodafonepay",
-   "ad": "Vodafone Pay",
-   "tur": "cuzdan",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Vodafone Pay"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "odeme_yollari": [
-    "kart",
-    "faturana_yansit"
-   ],
-   "renk": "#E60000"
-  },
-  {
-   "id": "pep-pep-visa-kart",
-   "kurum": "pep",
-   "ad": "PeP Visa Kart",
-   "tur": "cuzdan",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Pep"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#4B2C83"
-  },
-  {
-   "id": "pep-pep-visa-sanal-kart",
-   "kurum": "pep",
-   "ad": "PeP Visa Sanal Kart",
-   "tur": "cuzdan",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Pep"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#4B2C83"
-  },
-  {
-   "id": "pep-pep-pegasus-bolbol-kart",
-   "kurum": "pep",
-   "ad": "PeP Pegasus BolBol Kart",
-   "tur": "cuzdan",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Pep"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#4B2C83"
-  },
-  {
-   "id": "pep-pep-troy-kart",
-   "kurum": "pep",
-   "ad": "PeP Troy Kart",
-   "tur": "cuzdan",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Pep"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#4B2C83"
-  },
-  {
-   "id": "iyzico-iyzico-kart",
-   "kurum": "iyzico",
-   "ad": "iyzico Kart",
-   "tur": "cuzdan",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "iyzico"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#1E64FF"
-  },
-  {
-   "id": "pokus-pokus-kart",
-   "kurum": "pokus",
-   "ad": "Pokus Kart",
-   "tur": "cuzdan",
-   "segment": "standart",
-   "programlar": [
-    {
-     "id": "Pokus"
-    }
-   ],
-   "aktif": true,
-   "eski_idler": [],
-   "renk": "#2B2B2B"
+   "dogrulama": "referans",
+   "renk": "#3A3F4B"
   }
  ]
 }

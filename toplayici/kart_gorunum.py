@@ -12,7 +12,7 @@ RENK = {
     "garanti": "#1B7F4F", "isbank": "#16206B", "yapikredi": "#4B2A87", "akbank": "#D7141A", "vakifbank": "#2BA6DE",
     "ziraat": "#D0101B", "qnb": "#6E1E6E", "teb": "#00843D", "enpara": "#5C2D91", "nkolay": "#2D3BE6", "burgan": "#0B2341",
     "hayatfinans": "#0E7C55", "papara": "#141414", "paycell": "#1E1E1E", "tami": "#9BE15D", "uption": "#F0502B",
-    "tkpay": "#121212", "vodafonepay": "#E60000", "pep": "#4B2C83", "iyzico": "#1E64FF", "pokus": "#2B2B2B",
+    "tkpay": "#121212", "vodafone": "#E60000", "pep": "#4B2C83", "iyzico": "#1E64FF", "pokus": "#2B2B2B",
 }
 
 _G = "https://www.garantibbva.com.tr/content/dam/public-website/kendim-icin/urun-sayfalar-banner/kartlar/kartlar-2026/"
@@ -47,7 +47,7 @@ GORSEL = {
     "garanti-trabzonspor-bonus": (_G + "TS_Bonus_MC_720x454px.png", "mastercard"),
     "garanti-miles-and-smiles-garanti-bbva": (_G + "MS_Platinum_MC_720x454px.png", "mastercard"),
     "garanti-shop-and-fly": (_G + "SF_Platinum_MC_720x454px.png", "mastercard"),
-    "garanti-garanti-bbva-american-express-card": (_G + "American_Express_Bireysel_Green_Metal_Olmayan_720x454px.png", "amex"),
+    "amex-american-express-card": (_G + "American_Express_Bireysel_Green_Metal_Olmayan_720x454px.png", "amex"),
     "garanti-bonus-sanal-kart": (_G + "Bonus_Sanal_TROY_720x454px.png", "troy"),
     "garanti-paracard-bonus": (_G + "Paracard_Bonus_MC_720x454px.png", "mastercard"),
     "garanti-paracard-bonus-platinum": (_G + "Paracard_Bonus_Platinum_VISA_720x454px.png", "visa"),

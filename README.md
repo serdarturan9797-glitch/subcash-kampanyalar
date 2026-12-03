@@ -48,13 +48,15 @@ python -m toplayici.yaz             # siteleri okumadan, son ham veriden yeniden
 `python -m toplayici.kartlar` yazar (kaynak: `toplayici/kartlar.py`, görünüm: `toplayici/kart_gorunum.py`).
 Uygulama kart eklerken bu listeden seçtirir: kurum → kart.
 
-- `kurumlar[]`: `id`, `ad`, `tur` (banka / katilim / dijital_banka / cuzdan), `kaynak`, `kampanya_toplaniyor`
-- `kartlar[]`: `id` (asla yeniden kullanılmaz, silinmez), `kurum`, `ad`, `tur` (kredi / sanal_kredi / banka / sanal_banka / on_odemeli / cuzdan),
-  `segment` (standart / gold / platinum / premium / genc / aidatsiz / emekli / taraftar), `aktif`, `eski_idler`,
-  `programlar[]` (`id` = kampanyalar.json'daki `kurum`; isteğe bağlı `baslangic` / `bitis`: TEB kredi kartları 10 Ocak 2027'de Bonus'tan Maximum'a geçer),
+- `kurumlar[]`: `id`, `ad`, `tur` (banka / katilim / dijital_banka / cuzdan / operator / odeme_agi / sadakat / akaryakit), `kaynak`, `kampanya_toplaniyor`,
+  `dogrulama` (resmi = bankanın sitesinden; referans = yalnız referans uygulamanın kart listesinde görüldü)
+- `kartlar[]`: `id` (asla yeniden kullanılmaz, silinmez), `kurum`, `ad`, `tur` (kredi / sanal_kredi / banka / sanal_banka / kredi_banka / on_odemeli / cuzdan / operator / odeme_agi / sadakat / akaryakit), `dogrulama`,
+  `segment` (standart / gold / platinum / premium / genc / aidatsiz / emekli / taraftar / ticari), `aktif`, `eski_idler`,
+  `programlar[]` (`id` = kampanyalar.json'daki `kurum`; isteğe bağlı `baslangic` / `bitis`: TEB kredi kartları 10 Ocak 2027'de Bonus'tan Maximum'a geçer; `ortak: true` = başka bankanın programı: Şeker Bonus, Odea Axess, ON Maximum, Anadolubank / Albaraka / VakıfBank World, Dünya / Emlak Katılım Paraf — o programın kampanyası karta geçebilir, koşullarına bakılmalı),
   `odeme_yollari` (cüzdanlarda: kart, faturana_yansit), `renk` (çizilmiş kartın zemini), `gorsel` (bankanın sitesindeki **resmi görselin adresi**;
   görsel buraya konmaz, uygulama indirir), `ag` (mastercard / visa / troy / amex), `grup` (kart eklerken tek satırda toplanan varyantın ana kartı), `not`
 - Kampanya kartlara programla eşlenir: Bonus kampanyası bütün Bonus kartlarına.
+- 59 kurum (referans uygulamanın kart ekleme listesindeki kurumların hepsi); kampanyası toplananlar `kampanya_toplaniyor: true`.
 - `python -m toplayici.kart_gorunum` bütün görsel adreslerini yoklar.
 
 ## Yeni kurum eklemek
