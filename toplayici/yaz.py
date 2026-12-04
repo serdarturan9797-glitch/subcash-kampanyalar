@@ -35,7 +35,10 @@ def satir(k: dict) -> str:
     u = k["uygunluk"]
     rozet = [r for r, v in [("yeni müşteri", u["yeni_musteri"]), ("servise ilk kez abone olana", u["servise_yeni"]),
                             ("önce katıl", u["katilim_gerekli"]), ("kimlik doğrulama", u["kimlik_dogrulama"]),
-                            (f"ödeme: {u['odeme_yolu']}", u["odeme_yolu"]), (f"{u['operator']} müşterisi", u["operator"])] if v]
+                            (f"ödeme: {u['odeme_yolu']}", u["odeme_yolu"]), (f"{u['operator']} müşterisi", u["operator"]),
+                            ("ödeme yolunu ilk kez kullanana", u.get("odeme_yoluna_yeni")), ("yalnız ilk ödeme", l.get("ilk_harcama")),
+                            ({"HAT": "telefon numarası başına", "KART": "kart başına", "KISI": "kişi başına"}.get(l.get("limit_kime") or ""), l.get("limit_kime")),
+                            ("kartlar için ortak limit", l.get("ortak_limit"))] if v]
     od = k["odeme"]
     odeme = {"HEMEN": "hemen", "SABIT_TARIH": f"{od['tarih']} tarihinde", "ERTESI_AY_GUNU": f"ertesi ayın {od['gun']}. {'iş ' if od['is_gunu'] else ''}günü",
              "HARCAMADAN_SONRA": f"harcamadan {od['gun']} {'iş ' if od['is_gunu'] else ''}gün sonra"}.get(od["tip"], "?")
@@ -44,7 +47,9 @@ def satir(k: dict) -> str:
             f"- **Ödül:** {o['tur'] or '?'} {deger}{' (' + o['birim'] + ')' if o['birim'] != 'TL' else ''} · {'; '.join(tavan) or 'sınır yok/okunamadı'}"
             f"{' · yenilenme: ' + l['yenilenme'].lower() if l['yenilenme'] else ''}\n"
             f"- **Dönem:** {d['baslangic'] or '?'} → {d['bitis'] or '?'} · **İade:** {odeme}\n"
-            f"- **Kanal:** {', '.join(KANAL[c] for c in k['kanal']['kanallar'])}{' — ' + k['kanal']['not'] if k['kanal']['not'] else ''}\n"
+            f"- **Kanal:** {', '.join(KANAL[c] for c in k['kanal']['kanallar']) or 'belirsiz'}{' — ' + k['kanal']['not'] if k['kanal']['not'] else ''}\n"
+            + ("".join(f"- **Kademe:** {x['satir']}\n" for x in k["odul"].get("kademeler") or []))
+            + (f"- **Sorulacak:** {'; '.join(s['soru'] for s in k.get('sorulacak') or [])}\n" if k.get("sorulacak") else "")
             + (f"- **Şartlar:** {', '.join(rozet)}\n" if rozet else "")
             + (f"- **Ön koşul:** {u['on_kosul']}\n" if u["on_kosul"] else "")
             + (f"- **Kart:** {u['kart_notu']}\n" if u["kart_notu"] else "")

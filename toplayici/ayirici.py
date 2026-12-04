@@ -158,6 +158,59 @@ def cumleler(metin: str) -> list[str]:
     return out
 
 
+def _tl(satir: str) -> float | None:
+    """Bir kademenin tutarı: "en fazla X TL" varsa o, yoksa satırdaki ilk "X TL"."""
+    m = re.search(r"(?:en fazla|maksimum)\s+" + SAYI + r"\s*(?:tl|₺)", satir) or re.search(SAYI + r"\s*(?:tl|₺)", satir)
+    return sayi(m.group(1)) if m else None
+
+
+def kademeler(t: str, metin: str = "") -> list[dict]:
+    """Ödülü kime / hangi ödemeye göre değişen kampanyalar (sahibinin örneği: Vodafone Pay yılbaşı).
+    (1) ödeme yolunu ilk kez kullanana / daha önce kullanmış olana: "İlk kez Faturana Yansıt ile harcama yapacak kullanıcılar … en
+        fazla 500 TL", "Daha önce Faturana Yansıt ile harcama yapmış kullanıcılar … en fazla 250 TL";
+    (2) ödemenin sırasına göre: "ilk ödemeye 500 TL, sonraki ödemelere 250 TL".
+    Her kademe: kosul (ODEME_YOLUNA_YENI / ODEME_YOLUNU_KULLANMIS / ILK_ODEME / SONRAKI_ODEMELER), tutar, yuzde_yuz (harcama
+    tutarı kadar), satir (kaynaktaki cümle). Bulunamazsa boş liste."""
+    out = []
+    asil = metin.split("\n")
+    for i, satir in enumerate(t.split("\n")):
+        yeni = re.search(r"(?:ilk kez|ilk defa) [a-zçğıöşü ]{3,40}? ile (?:ilk )?(?:harcama|ödeme|alışveriş)[a-zçğıöşü]* yap", satir)
+        eski = re.search(r"daha önce [a-zçğıöşü ]{3,40}? ile (?:harcama|ödeme|alışveriş)[a-zçğıöşü]* yapmış", satir)
+        if (yeni or eski) and (tutar := _tl(satir)) is not None:
+            kosul = "ODEME_YOLUNA_YENI" if yeni else "ODEME_YOLUNU_KULLANMIS"
+            if all(k["kosul"] != kosul for k in out):
+                yazi = asil[i] if i < len(asil) else satir   # kaynaktaki hâli (büyük harfler korunur)
+                out.append({"kosul": kosul, "tutar": tutar, "yuzde_yuz": "harcama tutarı kadar" in satir, "satir": yazi.strip(" •·-\t")[:240]})
+    if len(out) == 2:
+        return out
+    m = re.search(r"ilk (?:ödeme|harcama|fatura)[a-zçğıöşü]*\s+(?:için\s+)?" + SAYI + r"\s*(?:tl|₺)[^\n]{0,80}?sonraki (?:ödeme|harcama|fatura|ay)[a-zçğıöşü]*\s+(?:için\s+)?" + SAYI + r"\s*(?:tl|₺)", t)
+    if m:
+        satir = m.group(0)[:240]
+        return [{"kosul": "ILK_ODEME", "tutar": sayi(m.group(1)), "yuzde_yuz": False, "satir": satir},
+                {"kosul": "SONRAKI_ODEMELER", "tutar": sayi(m.group(2)), "yuzde_yuz": False, "satir": satir}]
+    return []
+
+
+def limit_kime(t: str) -> str | None:
+    """Limit / "bir kez" kime ait: HAT (telefon numarası), KART (her kart ayrı), KISI (müşteri, kartlardan bağımsız)."""
+    if re.search(r"telefon numarası üzerinden|hat başına|her hat(?:tan)? (?:yalnızca|sadece|en fazla)|gsm numarası (?:başına|bazında)", t):
+        return "HAT"
+    if re.search(r"(?:her|bir) kart(?:tan)? (?:yalnızca|sadece|en fazla|bir kez)|kart başına|kart bazında(?! değil)", t):
+        return "KART"
+    if re.search(r"kart sayısından bağımsız|kart tipinden bağımsız|müşteri bazında|müşteri başına|kişi başı|her kullanıcı|her müşteri|bir müşteri|bir kişi|kullanıcı(?:lar)? kampanyadan (?:yalnızca|sadece|en fazla)", t):
+        return "KISI"
+    return None
+
+
+SORU = {
+    "kanal": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)",
+    "katilim": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)",
+    "ilk_odeme": "Bu servise ilk kez mi abone oluyorsun?",
+    "yeni_musteri": "Bu kurumun yeni müşterisi misin?",
+    "odul": "Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)",
+}
+
+
 def ayir(ham: dict, bugun: datetime.date) -> dict:
     baslik, metin = ham["baslik"], ham["metin"]
     t = kucuk(metin)
@@ -209,6 +262,17 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         or re.search(r"₺\s?" + SAYI + r"\s+kazan", t)
     if m_tutar and not m_oran:
         odul["deger_tipi"], odul["tutar"] = "SABIT", sayi(m_tutar.group(1))
+    # kademeler: ödül kişiye / ödemenin sırasına göre değişiyor. Uygulama hangisinin geçerli olduğunu sorana kadar AZ olanı sayar
+    # (sahibinin isteği: Vodafone Pay yılbaşı "500 TL" diye okunuyordu; ödeme yolunu daha önce kullanmış olana 250 TL)
+    kd = kademeler(t, metin)
+    odul["kademeler"] = kd
+    if kd:
+        az = min(kd, key=lambda x: x["tutar"])
+        if all(x["yuzde_yuz"] for x in kd) or az["yuzde_yuz"]:
+            odul["deger_tipi"], odul["oran"], odul["tutar"] = "YUZDE", 100.0, None   # "harcama tutarı kadar" (tavana kadar)
+        else:
+            odul["deger_tipi"], odul["oran"], odul["tutar"] = "SABIT", None, az["tutar"]
+        kontrol.append("kademe (hangisi geçerli sorulacak; şimdilik az olan sayıldı)")
     if not odul["deger_tipi"]:
         kontrol.append("ödül değeri")
     k["odul"] = odul
@@ -253,6 +317,15 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         lim["yenilenme"] = "AYLIK"
     elif re.search(r"kampanya (?:süresince|boyunca|dönemi boyunca)|kampanya döneminde|müşteri bazında", t):
         lim["yenilenme"] = "KAMPANYA"
+    # yalnız ilk ödeme sayılır ("kampanya döneminde yapılan ilk harcama dikkate alınacaktır", "yalnızca ilk ödemede geçerli")
+    lim["ilk_harcama"] = lim["ilk_harcama"] or bool(re.search(
+        r"(?:yalnızca|sadece) ilk (?:harcama|ödeme|işlem)|ilk (?:harcama|ödeme|işlem)[a-zçğıöşü]* (?:için )?geçerli", t))
+    lim["limit_kime"] = limit_kime(t)
+    # bir limit kişinin bütün kartları (ya da aynı programın kartları) için ortak mı
+    lim["ortak_limit"] = bool(re.search(r"kart sayısından bağımsız|kart tipinden bağımsız|kart bazında değil|tüm kartlar[a-zçğıöşü]* (?:için )?toplam|kartlar[a-zçğıöşü]* toplamında|ortak limit", t))
+    if kd:
+        # kademeli kampanyada tavan, sayılan (az olan) kademenin tutarıdır
+        lim["toplam_tavan"] = min(x["tutar"] for x in kd)
     if odul["deger_tipi"] == "YUZDE" and not (lim["toplam_tavan"] or lim["aylik_tavan"] or lim["islem_tavani"]):
         kontrol.append("üst sınır")
     k["limitler"] = lim
@@ -285,7 +358,7 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         kontrol.append("bitiş tarihi")
 
     # --- ödeme kanalı
-    kanal = {"kanallar": None, "yalniz_web": False, "not": None}
+    kanal = {"kanallar": None, "yalniz_web": False, "not": None, "belirsiz": False}
     if re.search(r"(uygulama )?market(?:ler)?(?:i|ı)?(?:nden)? (?:üzerinden )?yapılan (?:harcama|ödeme)[a-zçğıöşü]* (?:geçersiz|kampanya kapsamında değerlendirilmez|dahil değil)|uygulama marketler[a-zçğıöşü]* (?:üzerinden )?yapılan ödemeler [a-zçğıöşü ]*değerlendirilmez", t) \
             or re.search(r"doğrudan ilgili platform tarafından tahsil|kendi sistemi üzerinden doğrudan|aracı firmalar", t):
         kanal["kanallar"], kanal["not"] = ["direct"], "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz"
@@ -302,8 +375,11 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         # ödeme bir mağaza üzerinden tarif ediliyor ("App Store üzerinden Faturana Yansıt ile ilk üyelik ödemesi")
         kanal["kanallar"], kanal["not"] = m, "Ödeme " + " / ".join({"app_store": "App Store", "google_play": "Google Play"}[x] for x in m) + " üzerinden"
     if kanal["kanallar"] is None:
-        kanal["kanallar"] = ["direct", "google_play", "app_store"]
-        kontrol.append("kanal (belirtilmemiş, üçü de varsayıldı)")
+        # sahibinin kuralı: kaynak ödeme yerini söylemiyorsa üçü birden yazılmaz; "belirsiz" denir, uygulama sorar
+        # (uygulama boş listeyi "her yer, doğrulama gerekir" diye okur)
+        kanal["kanallar"], kanal["belirsiz"] = [], True
+        kanal["not"] = "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor"
+        kontrol.append("kanal belirsiz")
     k["kanal"] = kanal
 
     # --- kimler yararlanabilir
@@ -318,6 +394,10 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
                                             r"|kampanyaya katıl\W{0,3}\s*buton|sms", t))
                              and not re.search(r"katılım koşulu bulunmamaktadır", t),
           "kimlik_dogrulama": "kimlik doğrula" in t,
+          # ödeme yolunu ilk kez kullanana ("Faturana Yansıt ile ilk harcamasını yapanlara", "ilk kez Paycell Kart ile")
+          "odeme_yoluna_yeni": any(x["kosul"] == "ODEME_YOLUNA_YENI" for x in kd) and not any(x["kosul"] == "ODEME_YOLUNU_KULLANMIS" for x in kd)
+                               or bool(re.search(r"(?:ilk kez|ilk defa) (?:faturana yansıt|paycell|vodafone pay|[a-zçğıöşü]+ kart)[a-zçğıöşü]* ile (?:ilk )?(?:harcama|ödeme)", t)
+                                       and not any(x["kosul"] == "ODEME_YOLUNU_KULLANMIS" for x in kd)),
           "on_kosul": None, "kart_notu": None, "birlesmez": "birleştirilemez" in t}
     on = [c for c in cumleler(metin) if re.search(r"son \d+ gün|en az [\d.]+ tl harcama yapman|yararlanabilmek için [a-zçğıöşü ]+ olması", kucuk(c))]
     if on:
@@ -348,6 +428,26 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     k["odeme"] = od
 
     k["kosullar"] = cumleler(metin)[1:40]
+    # okunamayan / kişiye bağlı şartlar uygulamada kullanıcıya sorulur ("Kullan" derken): kod + soru
+    sor = []
+    if kanal["belirsiz"]:
+        sor.append("kanal")
+    if uy["katilim_gerekli"]:
+        sor.append("katilim")
+    if uy["servise_yeni"]:
+        sor.append("ilk_odeme")
+    if uy["yeni_musteri"]:
+        sor.append("yeni_musteri")
+    if not odul["deger_tipi"]:
+        sor.append("odul")
+    k["sorulacak"] = [{"kod": s, "soru": SORU[s]} for s in sor]
+    if kd and kd[0]["kosul"].startswith("ODEME_YOLU"):
+        yol = (uy["odeme_yolu"] or "bu ödeme yolu").split(" (")[0]
+        k["sorulacak"].append({"kod": "kademe", "soru": f"{yol} ile daha önce ödeme yaptın mı?",
+                               "secenekler": [{"cevap": "Hayır, ilk kez", "kosul": "ODEME_YOLUNA_YENI"}, {"cevap": "Evet", "kosul": "ODEME_YOLUNU_KULLANMIS"}]})
+    elif kd:
+        k["sorulacak"].append({"kod": "kademe", "soru": "Bu kampanyada ilk ödemen mi?",
+                               "secenekler": [{"cevap": "Evet, ilk ödeme", "kosul": "ILK_ODEME"}, {"cevap": "Hayır", "kosul": "SONRAKI_ODEMELER"}]})
     k["kontrol"] = kontrol
     k["bitti"] = bool(son and son < bugun.isoformat())
     return k

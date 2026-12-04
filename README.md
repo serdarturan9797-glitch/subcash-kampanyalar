@@ -52,14 +52,22 @@ python -m toplayici.yaz             # siteleri okumadan, son ham veriden yeniden
 
 - `id` (kurum:sayfa), `kurum`, `baslik`, `kaynak` (resmi sayfa)
 - `servisler`: katalog kimlikleri (Netflix, Amazon Prime, ChatGPT…); `magaza_kampanyasi`: mağazanın kendisine verilen kampanya (`app_store` / `google_play`)
-- `odul`: `tur` (NAKIT / PUAN / INDIRIM / BEDAVA_DONEM), `birim`, `deger_tipi` (YUZDE / SABIT), `oran`, `tutar`
+- `odul`: `tur` (NAKIT / PUAN / INDIRIM / BEDAVA_DONEM), `birim`, `deger_tipi` (YUZDE / SABIT), `oran`, `tutar`,
+  `kademeler`: ödül kişiye ya da ödemenin sırasına göre değişiyorsa her kademe (`kosul`: ODEME_YOLUNA_YENI / ODEME_YOLUNU_KULLANMIS /
+  ILK_ODEME / SONRAKI_ODEMELER, `tutar`, `yuzde_yuz`: "harcama tutarı kadar", `satir`: kaynaktaki cümle). Kademeli kampanyada
+  `tutar` / `toplam_tavan` **az olan** kademedir; uygulama hangisinin geçerli olduğunu sorar
 - `limitler`: `toplam_tavan`, `aylik_tavan`, `islem_tavani`, `harcama_tabani` ("300 TL'ye kadar harcamanın %50'si"), `en_az_harcama`, `tek_islemde`,
-  `aylik_islem_siniri`, `musteri_basina_bir_kez`, `ilk_harcama`, `yenilenme` (AYLIK / KAMPANYA)
+  `aylik_islem_siniri`, `musteri_basina_bir_kez`, `ilk_harcama` (yalnız ilk ödeme sayılır), `yenilenme` (AYLIK / KAMPANYA),
+  `limit_kime` (HAT: telefon numarası / KART: her kart ayrı / KISI: müşteri), `ortak_limit` (kişinin kartları için tek limit)
 - `donem`: `baslangic`, `bitis`
-- `kanal`: `kanallar` (direct / google_play / app_store), `yalniz_web`, `not`
-- `uygunluk`: `yeni_musteri`, `servise_yeni`, `katilim_gerekli`, `kimlik_dogrulama`, `odeme_yolu` (örn. Faturana Yansıt), `operator`, `on_kosul`, `kart_notu`, `birlesmez`
+- `kanal`: `kanallar` (direct / google_play / app_store), `yalniz_web`, `not`, `belirsiz`: kaynak ödeme yerini söylemiyor
+  (`kanallar` boş kalır, üçü birden **yazılmaz**; uygulama sorar)
+- `uygunluk`: `yeni_musteri`, `servise_yeni`, `odeme_yoluna_yeni` (ödeme yolunu ilk kez kullanana), `katilim_gerekli`, `kimlik_dogrulama`,
+  `odeme_yolu` (örn. Faturana Yansıt), `operator`, `on_kosul`, `kart_notu`, `birlesmez`
 - `odeme` (iade ne zaman gelir): `tip` (HEMEN / HARCAMADAN_SONRA / ERTESI_AY_GUNU / SABIT_TARIH), `gun`, `is_gunu`, `tarih`
 - `kosullar`: koşul cümleleri (ekranda madde madde gösterilir); `kontrol`: emin olunamayan alanlar
+- `sorulacak`: uygulamanın "Kullan" derken kullanıcıya soracakları (`kod`: kanal / katilim / ilk_odeme / yeni_musteri / odul / kademe,
+  `soru`; kademe sorusunda `secenekler`: cevap → kademenin `kosul`u)
 
 ## Kart havuzu (`veri/kartlar.json`)
 
