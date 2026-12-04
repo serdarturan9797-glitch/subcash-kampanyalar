@@ -22,10 +22,10 @@ TAKMA = {
     "YouTube Premium": ["youtube premium", "youtube"],
     "Spotify": ["spotify"], "Apple Music": ["apple music"], "Deezer": ["deezer"], "Fizy": ["fizy"], "Storytel": ["storytel"],
     "Disney+": ["disney+", "disney plus", "disney"],
-    "Max": ["hbo max", "hbomax"],  # yalın "Max" aşağıda: yalnız "Max üyeliği / aboneliği / paketi" gibi ("iPhone Pro Max" değil)
+    "Max": ["hbo max", "hbomax", "blutv"],  # yalın "Max" aşağıda: yalnız "Max üyeliği / aboneliği / paketi" gibi ("iPhone Pro Max" değil)
     "TV+": ["tv+", "tv plus", "tvplus"],
     "tabii": ["tabii"], "TOD": ["tod tv", "tod"], "Exxen": ["exxen"], "MUBI": ["mubi"], "S Sport+": ["s sport"],
-    "GAİN": ["gain"], "BluTV": ["blutv"], "Shahid": ["shahid"], "Muud": ["muud"],
+    "GAİN": ["gain"], "Shahid": ["shahid"], "Muud": ["muud"],
     "D-Smart": ["d-smart go", "dsmart go", "d smart go", "d-smart", "dsmart", "d smart"],
     "Tivibu": ["tivibu go", "tivibu"],
     "beIN CONNECT": ["bein connect", "beinconnect"], "Digiturk": ["digiturk"], "Theatre Clix": ["theatre clix"],
@@ -47,7 +47,33 @@ TAKMA = {
     "Uber One": ["uber one"], "Lifebox": ["lifebox"],
     "Riot Games": ["riot games"], "PUBG Mobile": ["pubg"], "Frink": ["frink"],
 }
-MAGAZALAR = {"app_store": ["app store", "apple store"], "google_play": ["google play", "play store"]}
+# Uygulamanın eş ad sözlüğünün kopyası (SubCash CashbackCatalog.aliases): toplayıcının yazdığı servis adı uygulamada bu kimliğe gider.
+UYGULAMA_ESADLARI = {
+    "hbo max": "Max", "max / hbo max": "Max", "blutv": "Max", "google gemini": "Gemini",
+    "digiturk": "TOD", "digiturk / bein connect": "TOD", "bein connect": "TOD", "tod tv": "TOD",
+    "gain": "GAİN", "youtube": "YouTube Premium", "google one": "Gemini",
+    "prime video": "Amazon Prime", "amazon prime video": "Amazon Prime", "amazon prime": "Amazon Prime",
+    "tivibu go": "Tivibu", "youtube premium": "YouTube Premium", "youtube music premium": "YouTube Music",
+}
+
+
+def uygulamada_olmayanlar(kampanyalar: list[dict]) -> dict[str, list[str]]:
+    """Sahibinin isteği (madde 7): her çalışmada, kampanyaların servis adlarından uygulamanın kataloğunda (veri/servisler.json)
+    karşılığı olmayanlar: ad → o adı taşıyan kampanyalar. Rapor ve çalışma çıktısı bunu yazar; uygulamaya servis ya da eş ad
+    eklemek gerekir."""
+    yol = KOK / "veri" / "servisler.json"
+    if not yol.is_file():
+        return {}
+    katalog = {s["id"] for s in json.loads(yol.read_text(encoding="utf-8"))}
+    out: dict[str, list[str]] = collections.defaultdict(list)
+    for k in kampanyalar:
+        for s in k["servisler"]:
+            if UYGULAMA_ESADLARI.get(s.strip().lower(), s.strip()) not in katalog:
+                out[s].append(k["id"])
+    return dict(sorted(out.items()))
+
+
+MAGAZALAR = {"app_store":["app store", "apple store"], "google_play": ["google play", "play store"]}
 # başlıkta geçmesi yeten genel sözcükler; metnin içinde geçmesi ise yalnız GUCLU olanlar için yeter ("üyelik" her yerde geçebilir)
 GENEL = ["oyun keyfi", "oyun harcama", "oyun platform", "dijital platform", "dijital üyelik", "dijital yayın", "yapay zeka", "yapay zekâ", "abonelik", "üyelik",
          "oyun platform", "film, dizi", "dizi, film", "müzik platform"]

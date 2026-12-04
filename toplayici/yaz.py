@@ -3,7 +3,7 @@ import json
 import sys
 
 from . import bildirimler
-from .ayirici import KOK, calistir
+from .ayirici import KOK, calistir, uygulamada_olmayanlar
 
 KANAL = {"direct": "web/uygulama", "google_play": "Google Play", "app_store": "App Store"}
 
@@ -70,6 +70,11 @@ if __name__ == "__main__":
     rapor = [f"# Abonelik kampanyaları ({len(ks)} etkin)\n", f"Toplama: {sonuc['uretim']}"
              + (f" · ⚠️ okunamadı, önceki veri: {', '.join(sonuc['eski_veri'])}" if sonuc["eski_veri"] else "")
              + f" · biten: {len(sonuc['bitenler'])} · elenen (abonelikle ilgisiz): {len(sonuc['elenenler'])}\n"]
+    # madde 7: uygulamada karşılığı olmayan servis adları (uygulamaya servis ya da eş ad eklenmeli)
+    olmayan = uygulamada_olmayanlar(ks)
+    rapor.append("## Uygulamada karşılığı olmayan servis adları\n")
+    rapor += [f"- **{ad}** ({len(ids)} kampanya): {', '.join(ids[:5])}" for ad, ids in olmayan.items()] or ["- yok, hepsi eşleşti"]
+    rapor.append("")
     for k in sorted(ks, key=lambda x: (x["kurum"], x["baslik"])):
         rapor.append(satir(k))
     rapor.append("\n## Elenenler\n")
@@ -77,3 +82,5 @@ if __name__ == "__main__":
     (KOK / "veri" / "rapor.md").write_text("\n".join(rapor), encoding="utf-8")
     print(f"{len(ks)} etkin kampanya, {len(sonuc['bitenler'])} biten, {len(sonuc['elenenler'])} elenen; "
           f"kontrol isteyen: {sum(1 for k in ks if k['kontrol'])}")
+    if olmayan:
+        print("Uygulamada karşılığı olmayan servis adları: " + ", ".join(f"{ad} ({len(ids)})" for ad, ids in olmayan.items()))

@@ -1318,5 +1318,23 @@
   "name": "Hava Durumu Radar",
   "category": "Hava Durumu",
   "domain": "wetteronline.de"
+ },
+ {
+  "id": "Shahid",
+  "name": "Shahid",
+  "category": "Film / Dizi",
+  "domain": "shahid.mbc.net"
+ },
+ {
+  "id": "Theatre Clix",
+  "name": "Theatre Clix",
+  "category": "Film / Dizi",
+  "domain": "theatreclix.com"
+ },
+ {
+  "id": "Frink",
+  "name": "Frink",
+  "category": "Yemek / Ulaşım",
+  "domain": "apps.apple.com/tr/app/id1538561803"
  }
 ]
