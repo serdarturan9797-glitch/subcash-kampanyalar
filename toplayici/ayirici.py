@@ -453,6 +453,49 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     return k
 
 
+MAGAZA_ADI = {"app_store": "App Store", "google_play": "Google Play", "direct": "servisin sitesi"}
+
+
+def _imza(k: dict) -> str:
+    """Kanalı dışında her şeyi aynı olan kampanyalar aynı imzayı taşır."""
+    return json.dumps([k["kurum"], sorted(k["servisler"]), k["odul"], k["limitler"], k["donem"], k["odeme"], k["uygunluk"]["katilim_gerekli"]],
+                      sort_keys=True, ensure_ascii=False)
+
+
+def kopyalari_birlestir(kampanyalar: list[dict]) -> list[dict]:
+    """Sahibinin isteği: aynı kurumun yalnız ödeme yeri farklı kopyaları (Paycell "Instagram Plus" App Store / Google Play,
+    "App Store'da 250 TL" / "Google Play'de 250 TL") tek kampanya olur. Kanallar birleşir, öbür sayfalar `kopyalar` ve `kaynaklar`da
+    kalır. Kanalı boş (belirsiz) olanlar ya da kanalları çakışanlar birleşmez (ayrı kampanyalardır)."""
+    gruplar: dict[str, list[dict]] = collections.defaultdict(list)
+    for k in kampanyalar:
+        gruplar[_imza(k)].append(k)
+    out, atla = [], set()
+    for k in kampanyalar:
+        if k["id"] in atla:
+            continue
+        grup = [x for x in gruplar[_imza(k)] if x["kanal"]["kanallar"]]
+        kanallar = [c for x in grup for c in x["kanal"]["kanallar"]]
+        if len(grup) < 2 or k not in grup or len(kanallar) != len(set(kanallar)):
+            out.append(k)
+            continue
+        grup.sort(key=lambda x: x["id"])
+        ana = dict(grup[0])
+        basliklar = list(dict.fromkeys(x["baslik"] for x in grup))
+        if len(basliklar) > 1:
+            ana["baslik"] = " / ".join(basliklar) if sum(len(b) for b in basliklar) <= 60 else \
+                basliklar[0] + " (" + " / ".join(MAGAZA_ADI.get(c, c) for c in sorted(set(kanallar))) + ")"
+        ana["kanal"] = {**ana["kanal"], "kanallar": sorted(set(kanallar)), "belirsiz": False,
+                        "not": "Kampanyanın " + " ve ".join(MAGAZA_ADI.get(c, c) for c in sorted(set(kanallar))) + " için ayrı sayfaları var; burada birleştirildi"}
+        ana["magaza_kampanyasi"] = sorted({m for x in grup for m in x.get("magaza_kampanyasi") or []})
+        ana["kopyalar"] = [x["id"] for x in grup[1:]]
+        ana["kaynaklar"] = [x["kaynak"] for x in grup]
+        ana["kontrol"] = list(dict.fromkeys(c for x in grup for c in x["kontrol"]))
+        ana["sorulacak"] = [s for s in ana["sorulacak"] if s["kod"] != "kanal"]
+        atla.update(x["id"] for x in grup)
+        out.append(ana)
+    return out
+
+
 def calistir(bugun: datetime.date | None = None) -> dict:
     bugun = bugun or datetime.date.today()
     ham = json.loads((KOK / "veri" / "ham.json").read_text(encoding="utf-8"))
@@ -477,5 +520,6 @@ def calistir(bugun: datetime.date | None = None) -> dict:
                 elenen.append({"kurum": kurum, "baslik": h["baslik"], "neden": "ödül yok"})
                 continue
             secilen.append(k)
+    secilen = kopyalari_birlestir(secilen)
     return {"surum": 1, "uretim": ham["tarih"], "kampanyalar": [k for k in secilen if not k["bitti"]],
             "bitenler": [k["id"] for k in secilen if k["bitti"]], "elenenler": elenen}

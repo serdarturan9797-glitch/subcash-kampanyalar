@@ -66,6 +66,8 @@ python -m toplayici.yaz             # siteleri okumadan, son ham veriden yeniden
   `odeme_yolu` (örn. Faturana Yansıt), `operator`, `on_kosul`, `kart_notu`, `birlesmez`
 - `odeme` (iade ne zaman gelir): `tip` (HEMEN / HARCAMADAN_SONRA / ERTESI_AY_GUNU / SABIT_TARIH), `gun`, `is_gunu`, `tarih`
 - `kosullar`: koşul cümleleri (ekranda madde madde gösterilir); `kontrol`: emin olunamayan alanlar
+- `kopyalar`, `kaynaklar`: yalnız ödeme yeri farklı kopyalar (aynı kurumun App Store / Google Play sayfaları) tek kampanyada
+  birleşir; kanallar birleşir, öbür sayfaların kimlikleri ve adresleri burada kalır
 - `sorulacak`: uygulamanın "Kullan" derken kullanıcıya soracakları (`kod`: kanal / katilim / ilk_odeme / yeni_musteri / odul / kademe,
   `soru`; kademe sorusunda `secenekler`: cevap → kademenin `kosul`u)
 
