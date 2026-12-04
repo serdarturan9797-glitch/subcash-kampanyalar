@@ -346,6 +346,9 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     # yalnız ilk ödeme sayılır ("kampanya döneminde yapılan ilk harcama dikkate alınacaktır", "yalnızca ilk ödemede geçerli")
     lim["ilk_harcama"] = lim["ilk_harcama"] or bool(re.search(
         r"(?:yalnızca|sadece) ilk (?:harcama|ödeme|işlem)|ilk (?:harcama|ödeme|işlem)[a-zçğıöşü]* (?:için )?geçerli", t))
+    # "aylık olarak yenilenecektir" / "kampanya boyunca her ay": "bir kez faydalanabilir" her ay için geçerlidir, tek seferlik değil
+    if lim["yenilenme"] == "AYLIK" and re.search(r"aylık olarak yenilen|kampanya boyunca her ay|kampanya süresince.{0,100}her ay", t):
+        lim["musteri_basina_bir_kez"] = False
     lim["limit_kime"] = limit_kime(t)
     # bir limit kişinin bütün kartları (ya da aynı programın kartları) için ortak mı
     lim["ortak_limit"] = bool(re.search(r"kart sayısından bağımsız|kart tipinden bağımsız|kart bazında değil|tüm kartlar[a-zçğıöşü]* (?:için )?toplam|kartlar[a-zçğıöşü]* toplamında|ortak limit", t))
