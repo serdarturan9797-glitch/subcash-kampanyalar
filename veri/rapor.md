@@ -1,6 +1,6 @@
 # Abonelik kampanyaları (131 etkin)
 
-Toplama: 2026-12-04T13:52:00 · ⚠️ okunamadı, önceki veri: Axess, Papara, Pazarama, Pep, Türkiye Finans, Vodafone, Ziraat Katılım · biten: 14 · elenen (abonelikle ilgisiz): 573
+Toplama: 2026-12-04T14:59:01 · ⚠️ okunamadı, önceki veri: Pazarama, Türkiye Finans, Vodafone · biten: 14 · elenen (abonelikle ilgisiz): 572
 
 ## Uygulamada karşılığı olmayan servis adları
 
@@ -1293,15 +1293,15 @@ Toplama: 2026-12-04T13:52:00 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 
 ## Elenenler
 
-- Papara · YouTube (servis yalnız anılmış)
-- Papara · Starbucks (servis yok)
 - Papara · CarrefourSA (servis yok)
 - Papara · Market Cashback (başlık ilgisiz)
 - Papara · Kahve Cashback (başlık ilgisiz)
-- Papara · İnternet & TV Faturası (servis yok)
 - Papara · Su Faturası (servis yok)
 - Papara · Doğal Gaz Faturası (servis yok)
 - Papara · Elektrik Faturası (servis yok)
+- Papara · YouTube (servis yalnız anılmış)
+- Papara · Starbucks (servis yok)
+- Papara · İnternet & TV Faturası (servis yok)
 - Paycell · Sticker Kart’ını aktive edene kart ücreti iade! (başlık ilgisiz)
 - Paycell · Fatura Talimatlarına 300 TL’ye varan nakit iade! (servis yok)
 - Paycell · Paycell uygulamasından kartını sipariş ver, cüzdana ekle, kart ücreti iade olsun! (başlık ilgisiz)
@@ -1752,7 +1752,6 @@ Toplama: 2026-12-04T13:52:00 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - Vakıf Katılım · Kasım Harcamalarının Yarısı VClub’dan! (servis yok)
 - Vakıf Katılım · TROY’dan Chippin İşyerlerinde 1.500 TL’ye Varan ChipPuan! (servis yok)
 - Vakıf Katılım · Harrem'de Tüm İndirimlere Ek %10 İndirim! (servis yok)
-- Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
 - Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
 - Ziraat Katılım · Ziraat Katılım Bankası (servis yok)
 - Ziraat Katılım · Ziraat Katılım Bankası (servis yok)

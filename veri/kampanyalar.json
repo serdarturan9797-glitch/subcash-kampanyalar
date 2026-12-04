@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-04T13:52:00",
+ "uretim": "2026-12-04T14:59:01",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -13119,16 +13119,6 @@
  "elenenler": [
   {
    "kurum": "Papara",
-   "baslik": "YouTube",
-   "neden": "servis yalnız anılmış"
-  },
-  {
-   "kurum": "Papara",
-   "baslik": "Starbucks",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Papara",
    "baslik": "CarrefourSA",
    "neden": "servis yok"
   },
@@ -13144,11 +13134,6 @@
   },
   {
    "kurum": "Papara",
-   "baslik": "İnternet & TV Faturası",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Papara",
    "baslik": "Su Faturası",
    "neden": "servis yok"
   },
@@ -13160,6 +13145,21 @@
   {
    "kurum": "Papara",
    "baslik": "Elektrik Faturası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Papara",
+   "baslik": "YouTube",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Papara",
+   "baslik": "Starbucks",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Papara",
+   "baslik": "İnternet & TV Faturası",
    "neden": "servis yok"
   },
   {
@@ -15488,11 +15488,6 @@
    "neden": "servis yok"
   },
   {
-   "kurum": "Ziraat Katılım",
-   "baslik": "Ziraat Katılım Bankası",
-   "neden": "servis yok"
-  },
-  {
    "kurum": "Emlak Katılım",
    "baslik": "Emlak Katılım Debit Kart ile İlk Harcamanızın Yarısı Nakit İade!",
    "neden": "servis yok"
@@ -15984,12 +15979,8 @@
   }
  ],
  "eski_veri": [
-  "Axess",
-  "Papara",
   "Pazarama",
-  "Pep",
   "Türkiye Finans",
-  "Vodafone",
-  "Ziraat Katılım"
+  "Vodafone"
  ]
 }
