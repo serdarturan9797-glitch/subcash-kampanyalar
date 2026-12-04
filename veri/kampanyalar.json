@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-04T14:59:01",
+ "uretim": "2026-12-04T15:25:31",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -14984,6 +14984,11 @@
   },
   {
    "kurum": "Türkiye Finans",
+   "baslik": "Türkiye Finans Happy Kredi Kartları Kampanyalar",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Türkiye Finans",
    "baslik": "Kampanyalar",
    "neden": "servis yok"
   },
@@ -15980,7 +15985,6 @@
  ],
  "eski_veri": [
   "Pazarama",
-  "Türkiye Finans",
   "Vodafone"
  ]
 }

@@ -497,6 +497,9 @@ class TurkiyeFinans(Banka):
     liste_adresi = "https://www.happycard.com.tr/Pages/Ana-Sayfa.aspx"
     desen = r"/kampanyalar/Sayfalar/[A-Za-z0-9-]+\.aspx"
     on_suzgec = False
+    # site ara sertifikayı göndermiyor: urllib doğrulayamıyor, Chrome tamamlayıp açıyor
+    liste_tarayiciyla = True
+    tarayiciyla = True
 
 
 class Albaraka(Banka):

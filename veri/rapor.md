@@ -1,6 +1,6 @@
 # Abonelik kampanyaları (131 etkin)
 
-Toplama: 2026-12-04T14:59:01 · ⚠️ okunamadı, önceki veri: Pazarama, Türkiye Finans, Vodafone · biten: 14 · elenen (abonelikle ilgisiz): 572
+Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodafone · biten: 14 · elenen (abonelikle ilgisiz): 573
 
 ## Uygulamada karşılığı olmayan servis adları
 
@@ -1666,6 +1666,7 @@ Toplama: 2026-12-04T14:59:01 · ⚠️ okunamadı, önceki veri: Pazarama, Türk
 - Kuveyt Türk · Sağlık Harcamalarınıza 5 Taksit İmkanı (başlık ilgisiz)
 - Kuveyt Türk · Eğitim Harcamalarınıza 5 Taksit İmkanı (başlık ilgisiz)
 - Kuveyt Türk · Doğalgazın En Güzeli 3 Taksitle Ödeneni! (başlık ilgisiz)
+- Türkiye Finans · Türkiye Finans Happy Kredi Kartları Kampanyalar (servis yok)
 - Türkiye Finans · Kampanyalar (servis yok)
 - Türkiye Finans · Kampanyalar (servis yok)
 - Türkiye Finans · Kampanyalar (servis yok)
