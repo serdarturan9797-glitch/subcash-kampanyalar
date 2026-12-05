@@ -316,10 +316,11 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     m_ay = re.search(r"(?<!bedeli )(?:aylık|her ay)(?: en fazla| maksimum| toplam)?\s+" + SAYI + r"\s*tl", t) \
         or re.search(r"her ay(?: [a-zçğıöşü]+){0,4} maksimum " + SAYI + r"\s*tl", t) \
         or re.search(r"aylık\s+" + SAYI + r"\s*tl'?(?:ye|ya)? (?:kadar|varan)", t) \
-        or re.search(r"(?:bir )?takvim ayı içerisinde (?:en fazla|maksimum|toplam) " + SAYI + r"\s*tl", t)
+        or re.search(r"(?:bir )?takvim ayı içerisinde (?:en fazla|maksimum|toplam) " + SAYI + r"\s*tl", t)         or re.search(r"(?:bir )?takvim ayı içerisinde [a-zçğıöşü ]{0,40}?(?:en fazla|maksimum|toplam) (?:iade |ödül |kazanç )?" + SAYI + r"\s*tl", t)   # Hadi: "...kazanılabilecek maksimum iade 500 TL"
     if m_ay:
         lim["aylik_tavan"] = sayi(m_ay.group(1))
-    m_islem = re.search(r"işlem başına (?:en fazla |maksimum )?" + SAYI + r"\s*tl", t)
+    # "işlem başına", Hadi: "platform ödemesi başına en fazla 50 TL"
+    m_islem = re.search(r"(?:işlem|ödemesi|ödeme|harcama) başına (?:en fazla |maksimum )?(?:iade |ödül )?" + SAYI + r"\s*tl", t)
     if m_islem:
         lim["islem_tavani"] = sayi(m_islem.group(1))
     tavanlar = [sayi(x) for x in re.findall(r"(?:en fazla|maksimum|toplamda en fazla|toplam)\s+" + SAYI + r"\s*tl", t)]
@@ -420,7 +421,7 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
                          .get(ham["kurum"], "Faturana Yansıt") if "faturana yansıt" in t else None),
           "operator": next((o for o in ["Turkcell", "Vodafone", "Türk Telekom"] if re.search(kucuk(o) + r" (?:müşteri|hat sahibi)", t)), None),
           "katilim_gerekli": bool(re.search(r"hemen katıl|katılmanız gerek|katılım sağlanması gerek|kampanyaya katıl(?:ıp|arak|man)"
-                                            r"|kampanyaya katıl\W{0,3}\s*buton|sms", t))
+                                            r"|kampanyaya katıl\W{0,3}\s*buton|[\"“'‘]katıl[\"”'’]\s*buton|sms", t))
                              and not re.search(r"katılım koşulu bulunmamaktadır", t),
           "kimlik_dogrulama": "kimlik doğrula" in t,
           # ödeme yolunu ilk kez kullanana ("Faturana Yansıt ile ilk harcamasını yapanlara", "ilk kez Paycell Kart ile")
@@ -439,9 +440,10 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     # --- iade ne zaman gelir
     od = {"tip": None, "gun": None, "is_gunu": False, "tarih": None}
     # yalnız iadenin yatışını anlatan cümlelere bak ("son 90 gün içinde transfer" gibi ön koşullar karışmasın)
-    ty = " ".join(c for c in (kucuk(x) for x in cumleler(metin)) if re.search(r"yatırıl|yüklen|hesab[ıa] geç|aktarıl|tanımlan|iade edil", c))
+    ty = " ".join(c for c in (kucuk(x) for x in cumleler(metin)) if re.search(r"yatırıl|yüklen|(?:iade|ödül|puan|bonus)[a-zçğıöşü ]{0,20}yükleme|hesab[ıa] geç|aktarıl|tanımlan|iade edil", c)
+                  and not re.search(r"katılım talebi", c))   # a join sentence ("katılım talebin anında iletilir") is not about the payout
     mt = re.search(r"(\d{1,2})\s+" + AY + r"\s+(\d{4}) tarihinde [a-zçğıöşü ]*yüklen", ty)
-    mn = re.search(r"takip eden ayın (?:en geç )?(\d+)\.?\s*(iş )?gün", ty)
+    mn = re.search(r"(?:takip eden ayın|takiben (?:her )?ayın) (?:en geç )?(\d+)\.?\s*(iş )?gün", ty)
     mg = re.search(r"(\d+)\s*(iş )?gün(?:ü)? içerisinde|(\d+)\s*(iş )?gün içinde", ty)
     if mt:
         od["tip"], od["tarih"] = "SABIT_TARIH", _tarih(mt.group(1), mt.group(2), mt.group(3), yil)
