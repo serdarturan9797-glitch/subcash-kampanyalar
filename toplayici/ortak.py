@@ -158,6 +158,8 @@ DESEN = {
     "İstanbulkart": r"""["'](https://media\.istanbulkart\.istanbul/[^"']+)""",
     "Ziraat Dinamik": r"""["']([^"']*/SiteAssets/compaigns/[^"']+)""",
     "Vakıf Katılım": r"""["']([^"']*/documents/Kampanyalar/[^"']+)""",
+    # VakıfBank: the page's og:image is an old address that gives 404; the campaign's own picture is on its image server (the first one)
+    "VakıfBank": r"""["'](https://kampanyaimages\.vakifbank\.com\.tr/[^"']+)""",
     "Türk Telekom": r"""["']([^"']*/kampanyalar/PublishingImages/kampanya/[^"']+)""",
 }
 

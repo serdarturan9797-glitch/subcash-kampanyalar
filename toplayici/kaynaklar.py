@@ -880,7 +880,8 @@ class Chippin(Kaynak):
         bitis = (c.get("campaignEndDate") or "")[:10]
         metin = ad + "\n" + c.get("webDescription", "") + (f"\nSon katılım tarihi: {bitis}" if bitis else "")
         return {"kurum": self.kurum, "url": url, "baslik": ad, "metin": metin.strip(),
-                "gorsel": (self.kok + c["webBanner"]) if c.get("webBanner") else None}
+                # the banners are on the asset server (on www.chippin.com they gave 404)
+                "gorsel": ("https://asset.chippin.com" + c["webBanner"]) if c.get("webBanner") else None}
 
 
 class TekSayfa(Kaynak):
