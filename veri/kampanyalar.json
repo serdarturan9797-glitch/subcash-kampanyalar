@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-04T15:25:31",
+ "uretim": "2026-12-07T15:29:49",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -4355,7 +4355,7 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": "SON 27 GÜN",
+    "on_kosul": "SON 24 GÜN",
     "kart_notu": "Maximum Genç Kart",
     "birlesmez": true
    },
@@ -4473,7 +4473,7 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": "SON 147 GÜN",
+    "on_kosul": "SON 144 GÜN",
     "kart_notu": "Maximum Genç Kart",
     "birlesmez": true
    },
@@ -6602,7 +6602,7 @@
     "tur": "NAKIT",
     "birim": "TL",
     "deger_tipi": "YUZDE",
-    "oran": 15.0,
+    "oran": 0.0,
     "tutar": null,
     "kademeler": []
    },
@@ -6668,8 +6668,8 @@
     "İadenin yüklenebilmesi için Kredi Kartının açık statüde olması gerekmektedir.",
     "ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
     "Benzer İçerikler",
-    "Nota Çiçek Kampanyası",
-    "ON’lulara özel Nota Çiçek'te %15 İndirim!"
+    "Obilet Kampanyası",
+    "ON’lulara özel Yunan Adaları Feribot biletlerine 300TL indirim!"
    ],
    "sorulacak": [
     {
@@ -8151,9 +8151,9 @@
     "kademeler": []
    },
    "limitler": {
-    "toplam_tavan": 50.0,
-    "aylik_tavan": null,
-    "islem_tavani": null,
+    "toplam_tavan": null,
+    "aylik_tavan": 500.0,
+    "islem_tavani": 50.0,
     "harcama_tabani": null,
     "en_az_harcama": null,
     "tek_islemde": false,
@@ -8179,7 +8179,7 @@
     "servise_yeni": false,
     "odeme_yolu": null,
     "operator": null,
-    "katilim_gerekli": false,
+    "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
@@ -8187,9 +8187,9 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": "HEMEN",
-    "gun": null,
-    "is_gunu": false,
+    "tip": "ERTESI_AY_GUNU",
+    "gun": 15,
+    "is_gunu": true,
     "tarih": null
    },
    "kosullar": [
@@ -8215,6 +8215,10 @@
     {
      "kod": "kanal",
      "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
+    },
+    {
+     "kod": "katilim",
+     "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
     }
    ],
    "kontrol": [
@@ -11017,12 +11021,12 @@
     "Şube ve ATM'ler",
     "Dijital Bankacılık",
     "Basın Bültenleri ve Duyurular",
-    "Şekerbank’tan Ahilik Haftası’nda esnafa özel finansman imkanı",
+    "Şekerbank’tan Sivasspor taraftarlarına özel ‘Taraftar POS’",
+    "Planlı Sistem Çalışması",
+    "CDP’den Şekerbank’a bu yıl da üç kategoride ‘A’ notu",
     "Şekerbank records 44% growth in the first nine months of the year",
     "Şekerbank’tan yılın ilk dokuz ayında yüzde 44 büyüme",
-    "Şekerbank’a 7 uluslararası finans kuruluşundan 170 milyon dolarlık kaynak",
-    "Şekerbank’tan Dünya Kadın Çiftçiler Günü’ne özel masrafsız kredi",
-    "Şekerbank’tan Sivasspor taraftarlarına özel ‘Taraftar POS’"
+    "Şekerbank’a 7 uluslararası finans kuruluşundan 170 milyon dolarlık kaynak"
    ],
    "sorulacak": [
     {
@@ -12736,7 +12740,7 @@
     "servise_yeni": false,
     "odeme_yolu": null,
     "operator": null,
-    "katilim_gerekli": false,
+    "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
@@ -12794,6 +12798,10 @@
     {
      "kod": "kanal",
      "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
+    },
+    {
+     "kod": "katilim",
+     "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
     },
     {
      "kod": "yeni_musteri",
@@ -13174,6 +13182,11 @@
   },
   {
    "kurum": "Paycell",
+   "baslik": "Haftalık 5 GB Hediye",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Paycell",
    "baslik": "Paycell uygulamasından kartını sipariş ver, cüzdana ekle, kart ücreti iade olsun!",
    "neden": "başlık ilgisiz"
   },
@@ -13191,11 +13204,6 @@
    "kurum": "Paycell",
    "baslik": "Harcadıkça Puan Kazan!",
    "neden": "servis yalnız anılmış"
-  },
-  {
-   "kurum": "Paycell",
-   "baslik": "Evidea’da Paycell TROY karta 1.500 TL’ye 300 TL İndirim Fırsatı!",
-   "neden": "servis yok"
   },
   {
    "kurum": "Paycell",
@@ -13809,11 +13817,6 @@
   },
   {
    "kurum": "QNB",
-   "baslik": "Yılbaşı kampanyalarımız ile 10.000 TL’ye varan ParaPuan kazanın!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "QNB",
    "baslik": "Trendyol'da peşin fiyatına 6 taksit!",
    "neden": "başlık ilgisiz"
   },
@@ -13840,7 +13843,7 @@
   {
    "kurum": "ON Dijital",
    "baslik": "ON Dijital’de Yeni Müşterilere Özel Vadeli Hesap Faizi!",
-   "neden": "servis yok"
+   "neden": "servis yalnız anılmış"
   },
   {
    "kurum": "N Kolay",
@@ -14010,6 +14013,11 @@
   {
    "kurum": "Hadi",
    "baslik": "Kahvelerin Hadi Kartı’ndan! (GEÇMŞİ KAMPANYA)",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺500'ye kadar getirpara kazan!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -14694,11 +14702,6 @@
   },
   {
    "kurum": "Kuveyt Türk",
-   "baslik": "Troy ile Emlak Vergisi’nde 3 Taksit!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Kuveyt Türk",
    "baslik": "Daikin Harcamalarınıza 2.000 Mil Kazanma Fırsatı!",
    "neden": "servis yok"
   },
@@ -15374,12 +15377,12 @@
   },
   {
    "kurum": "Vakıf Katılım",
-   "baslik": "Evidea’da 300 TL İndirim!",
+   "baslik": "Yemeksepeti’nde 150 TL İndirim!",
    "neden": "servis yok"
   },
   {
    "kurum": "Vakıf Katılım",
-   "baslik": "Yemeksepeti’nde 150 TL İndirim!",
+   "baslik": "TROY’dan getir’de 500 TL’ye Varan İndirim!",
    "neden": "servis yok"
   },
   {
@@ -15394,6 +15397,11 @@
   },
   {
    "kurum": "Vakıf Katılım",
+   "baslik": "TROY’dan Turkcell Pasaj’da 500 TL İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vakıf Katılım",
    "baslik": "Martı Süper Üye Paketi Alımlarında 200 TL İndirim!",
    "neden": "servis yalnız anılmış"
   },
@@ -15401,6 +15409,11 @@
    "kurum": "Vakıf Katılım",
    "baslik": "Vakıf Katılımlı Olanlara Hepsiburada'dan 500 TL Hediye Çeki!",
    "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Vakıf Katılım",
+   "baslik": "TROY’dan idefix’te 500 TL İndirim!",
+   "neden": "servis yok"
   },
   {
    "kurum": "Vakıf Katılım",
@@ -15659,7 +15672,7 @@
   },
   {
    "kurum": "Odeabank",
-   "baslik": "Aylık %3,05’ten başlayan faiz oranı ile İhtiyaç Kredisi Odea'da!",
+   "baslik": "Aylık %4,99’dan başlayan faiz oranı ile İhtiyaç Kredisi Odea'da!",
    "neden": "servis yok"
   },
   {
@@ -15863,31 +15876,6 @@
    "neden": "servis yok"
   },
   {
-   "kurum": "Money Kart",
-   "baslik": "Migroskop Dijital",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Money Kart",
-   "baslik": "5M Migroskop Dijital",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Money Kart",
-   "baslik": "Migros Jet Dijital",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Money Kart",
-   "baslik": "MacroStyle Dijital",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Money Kart",
-   "baslik": "Piknik-Bahçe Dijital",
-   "neden": "servis yok"
-  },
-  {
    "kurum": "Opet",
    "baslik": "Fasty Match Oyun Kampanyası",
    "neden": "servis yok"
@@ -15984,7 +15972,10 @@
   }
  ],
  "eski_veri": [
+  "Axess",
+  "Papara",
   "Pazarama",
-  "Vodafone"
+  "Pep",
+  "Ziraat Katılım"
  ]
 }

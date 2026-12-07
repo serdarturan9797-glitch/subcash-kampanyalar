@@ -1,6 +1,6 @@
 # Abonelik kampanyaları (131 etkin)
 
-Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodafone · biten: 14 · elenen (abonelikle ilgisiz): 573
+Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, Pazarama, Pep, Ziraat Katılım · biten: 14 · elenen (abonelikle ilgisiz): 569
 
 ## Uygulamada karşılığı olmayan servis adları
 
@@ -195,10 +195,11 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 
 ### Hadi · Dijital Platform ve Yapay Zeka Ödemelerinde %50'ye varan iade!
 - **Servisler:** YouTube Premium, Disney+, Netflix, Spotify, Max, ChatGPT, Gemini, tabii, Exxen, MUBI, GAİN, TOD
-- **Ödül:** NAKIT %50 · toplam en çok 50 TL · yenilenme: aylik
-- **Dönem:** 2025-12-03 → 2026-12-31 · **İade:** hemen
+- **Ödül:** NAKIT %50 · ayda en çok 500 TL; işlem başı en çok 50 TL · yenilenme: aylik
+- **Dönem:** 2025-12-03 → 2026-12-31 · **İade:** ertesi ayın 15. iş günü
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
-- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)
+- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
+- **Şartlar:** önce katıl
 - ⚠️ **Kontrol:** kanal belirsiz
 - [Kaynak](https://tombankhadi.com/kampanyalar/dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade)
 
@@ -227,7 +228,7 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 - **Kanal:** App Store, Google Play — Ödeme App Store / Google Play üzerinden
 - **Sorulacak:** Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** önce katıl, kişi başına
-- **Ön koşul:** SON 27 GÜN
+- **Ön koşul:** SON 24 GÜN
 - **Kart:** Maximum Genç Kart
 - ⚠️ **Kontrol:** ödül değeri, iade zamanı
 - [Kaynak](https://www.maximum.com.tr/kampanyalar/maximumdan-s-sport-plusta-ayricalik-firsati)
@@ -250,7 +251,7 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** önce katıl, kişi başına, kartlar için ortak limit
-- **Ön koşul:** SON 147 GÜN
+- **Ön koşul:** SON 144 GÜN
 - **Kart:** Maximum Genç Kart
 - ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı
 - [Kaynak](https://www.maximum.com.tr/kampanyalar/12-aya-varan-amazon-prime-uyeligi)
@@ -375,7 +376,7 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 
 ### ON Dijital · ON Kredi Kartı ChatGPT Kampanyası
 - **Servisler:** ChatGPT
-- **Ödül:** NAKIT %15 · toplam en çok 250 TL
+- **Ödül:** NAKIT %0 · toplam en çok 250 TL
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** App Store, Google Play — Ödeme App Store / Google Play üzerinden
 - **Sorulacak:** Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
@@ -493,7 +494,7 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 
 ### Paycell · Amazon Prime Üyeliğinin Yarısı Bizden!
 - **Servisler:** Amazon Prime
-- **Ödül:** NAKIT %50 · toplam en çok 34,95 TL; en az 69,90 TL; kişi başı bir kez · yenilenme: aylik
+- **Ödül:** NAKIT %50 · toplam en çok 34,95 TL; en az 69,90 TL · yenilenme: aylik
 - **Dönem:** 2026-10-01 → 2026-12-31 · **İade:** hemen
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
@@ -565,7 +566,7 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 
 ### Paycell · Netflix Aboneliğinin Yarısı Bizden!
 - **Servisler:** Netflix
-- **Ödül:** NAKIT %50 · toplam en çok 129,99 TL; kişi başı bir kez · yenilenme: aylik
+- **Ödül:** NAKIT %50 · toplam en çok 129,99 TL · yenilenme: aylik
 - **Dönem:** 2026-10-01 → 2026-12-31 · **İade:** hemen
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
@@ -608,7 +609,7 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 
 ### Paycell · Spotify Premium Aboneliğinin Yarısı Bizden!
 - **Servisler:** Spotify
-- **Ödül:** NAKIT %50 · toplam en çok 57,50 TL; kişi başı bir kez · yenilenme: aylik
+- **Ödül:** NAKIT %50 · toplam en çok 57,50 TL · yenilenme: aylik
 - **Dönem:** 2026-10-01 → 2026-12-31 · **İade:** hemen
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
@@ -659,7 +660,7 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 
 ### Paycell · Youtube Premium Aboneliğinin Yarısı Bizden!
 - **Servisler:** YouTube Premium
-- **Ödül:** NAKIT %50 · toplam en çok 59,99 TL; kişi başı bir kez · yenilenme: aylik
+- **Ödül:** NAKIT %50 · toplam en çok 59,99 TL · yenilenme: aylik
 - **Dönem:** 2026-10-01 → 2026-12-31 · **İade:** hemen
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
@@ -783,8 +784,8 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 - **Ödül:** BEDAVA_DONEM %5 · tek işlemde en az 1.000 TL; kişi başı bir kez
 - **Dönem:** 2026-11-02 → 2026-12-31 · **İade:** hemen
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
-- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Bu kurumun yeni müşterisi misin?
-- **Şartlar:** yeni müşteri
+- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Bu kurumun yeni müşterisi misin?
+- **Şartlar:** yeni müşteri, önce katıl
 - ⚠️ **Kontrol:** üst sınır, kanal belirsiz
 - [Kaynak](https://www.petrolofisi.com.tr/kampanyalar/lpg-musterilerine-ozel-tod-super-lig-paketi-hediye)
 
@@ -1304,11 +1305,11 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 - Papara · İnternet & TV Faturası (servis yok)
 - Paycell · Sticker Kart’ını aktive edene kart ücreti iade! (başlık ilgisiz)
 - Paycell · Fatura Talimatlarına 300 TL’ye varan nakit iade! (servis yok)
+- Paycell · Haftalık 5 GB Hediye (başlık ilgisiz)
 - Paycell · Paycell uygulamasından kartını sipariş ver, cüzdana ekle, kart ücreti iade olsun! (başlık ilgisiz)
 - Paycell · Paycell Kart’la store harcamana 100 TL nakit iade! (servis yok)
 - Paycell · TROY Kartla D&R’da 1.000 TL indirim! (servis yok)
 - Paycell · Harcadıkça Puan Kazan! (servis yalnız anılmış)
-- Paycell · Evidea’da Paycell TROY karta 1.500 TL’ye 300 TL İndirim Fırsatı! (servis yok)
 - Paycell · Tüm Aboneliklerin Tek Ekranda! (ödül yok)
 - Paycell · Sticker Kart ile 300 TL nakit iade! (servis yok)
 - Paycell · Okulyo Kart ile 150 TL nakit iade! (servis yok)
@@ -1431,13 +1432,12 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 - World · Yapı Kredi Yayınları’nda peşin fiyatına 4 aya varan taksit! (başlık ilgisiz)
 - Axess · CarrefourSA’nın dijital cüzdanı Payfour’dan tek seferde yapacağınız 3.000 TL ve üzeri ilk yüklemenize 150 TL chip-para! (servis yok)
 - Axess · Kampanyalar (servis yok)
-- QNB · Yılbaşı kampanyalarımız ile 10.000 TL’ye varan ParaPuan kazanın! (servis yok)
 - QNB · Trendyol'da peşin fiyatına 6 taksit! (başlık ilgisiz)
 - QNB · n11’de peşin fiyatına 3 taksit! (başlık ilgisiz)
 - QNB · Yargıcı'da Peşin Fiyatına 5 Taksit! (başlık ilgisiz)
 - VakıfBank · Dijital Ekstre ile doğayı birlikte koruyalım! (servis yok)
 - Bankkart · EBSCOhost'ta Ücretsiz Dijital Kütüphane (servis yok)
-- ON Dijital · ON Dijital’de Yeni Müşterilere Özel Vadeli Hesap Faizi! (servis yok)
+- ON Dijital · ON Dijital’de Yeni Müşterilere Özel Vadeli Hesap Faizi! (servis yalnız anılmış)
 - N Kolay · N Kolay’la ayın 20’sinde harca, 250 TL iade kazan! (servis yok)
 - N Kolay · N Kolay Extra’dan, Passo Taraftar dijital banka kart başvurularına iade! (servis yok)
 - N Kolay · İKSV film festival biletinin 200 TL’si N Kolay kartından hediye! (başlık ilgisiz)
@@ -1472,6 +1472,7 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 - Hadi · English Home alışverişlerinde %10 nakit iade! (servis yok)
 - Hadi · Eve alışverişlerinde %10 nakit iade! (servis yok)
 - Hadi · Kahvelerin Hadi Kartı’ndan! (GEÇMŞİ KAMPANYA) (başlık ilgisiz)
+- Getirfinans · arkadaşını getir ₺500'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · Samsonite’ta peşin fiyatına 6 taksit (başlık ilgisiz)
 - Getirfinans · Under Armour’da peşin fiyatına 6 taksit (başlık ilgisiz)
 - Getirfinans · Mavi’de peşin fiyatına 6 taksit (başlık ilgisiz)
@@ -1608,7 +1609,6 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 - Kuveyt Türk · Troy'a Özel 2.49 Kâr Payı Fırsatı! (servis yok)
 - Kuveyt Türk · QR Harcamalarınıza Ekstra Mil Fırsatı! (başlık ilgisiz)
 - Kuveyt Türk · D&R'da Troy Kartla 1.000 TL'ye Varan İndirim! (servis yok)
-- Kuveyt Türk · Troy ile Emlak Vergisi’nde 3 Taksit! (başlık ilgisiz)
 - Kuveyt Türk · Daikin Harcamalarınıza 2.000 Mil Kazanma Fırsatı! (servis yok)
 - Kuveyt Türk · Vatan'da 10.000 TL'ye Varan İndirim Fırsatı! (servis yok)
 - Kuveyt Türk · BabyMall’da Vade Farksız 5 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
@@ -1744,12 +1744,14 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 - Vakıf Katılım · Espressolab Hediye Kahve Kampanyası (başlık ilgisiz)
 - Vakıf Katılım · Vakıf Katılım Taksit Sistemiyle Herkesin Aklı Honda! (başlık ilgisiz)
 - Vakıf Katılım · TROY’dan D&R’da 1.000 TL’ye Varan İndirim! (servis yok)
-- Vakıf Katılım · Evidea’da 300 TL İndirim! (servis yok)
 - Vakıf Katılım · Yemeksepeti’nde 150 TL İndirim! (servis yok)
+- Vakıf Katılım · TROY’dan getir’de 500 TL’ye Varan İndirim! (servis yok)
 - Vakıf Katılım · AVVA’da Tüm İndirimlere Ek %10 İndirim! (servis yalnız anılmış)
 - Vakıf Katılım · Vakıf Katılımlı Olanlara BİM’den 500 TL Hediye Çeki! (servis yalnız anılmış)
+- Vakıf Katılım · TROY’dan Turkcell Pasaj’da 500 TL İndirim! (servis yok)
 - Vakıf Katılım · Martı Süper Üye Paketi Alımlarında 200 TL İndirim! (servis yalnız anılmış)
 - Vakıf Katılım · Vakıf Katılımlı Olanlara Hepsiburada'dan 500 TL Hediye Çeki! (servis yalnız anılmış)
+- Vakıf Katılım · TROY’dan idefix’te 500 TL İndirim! (servis yok)
 - Vakıf Katılım · Kasım Harcamalarının Yarısı VClub’dan! (servis yok)
 - Vakıf Katılım · TROY’dan Chippin İşyerlerinde 1.500 TL’ye Varan ChipPuan! (servis yok)
 - Vakıf Katılım · Harrem'de Tüm İndirimlere Ek %10 İndirim! (servis yok)
@@ -1801,7 +1803,7 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 - HSBC · Sabiha Gökçen İç Hatlar Terminali’nde Geçerli Ücretsiz ALLWAYS Fast Track/Hızlı Geçiş (servis yok)
 - HSBC · HSBC Premier kredi kartı sahiplerine Galataport Deniz Dolmuşları ile ulaşımda %50 indirim! (servis yalnız anılmış)
 - HSBC · HSBC Premier Mastercard Silver Logolu kredi kartınız ile Galataport Otopark 1TL! (servis yalnız anılmış)
-- Odeabank · Aylık %3,05’ten başlayan faiz oranı ile İhtiyaç Kredisi Odea'da! (servis yok)
+- Odeabank · Aylık %4,99’dan başlayan faiz oranı ile İhtiyaç Kredisi Odea'da! (servis yok)
 - Odeabank · Arkadaşını Davet Et, 37.500 TL Nakit Ödül Kazanma Şansını Yakala! (başlık ilgisiz)
 - Odeabank · Yeni Odea kredi kartınızla yapacağınız toplam 5.000 TL harcamanıza 1.000 TL indirim! (servis yalnız anılmış)
 - Odeabank · Sevdikleriniz için ek kredi kartına başvurun, 250 TL indirim kazanın! (servis yalnız anılmış)
@@ -1842,11 +1844,6 @@ Toplama: 2026-12-04T15:25:31 · ⚠️ okunamadı, önceki veri: Pazarama, Vodaf
 - American Express · Yurt dışı harcamalarınıza 5.000 TL indirim! (başlık ilgisiz)
 - American Express · Yurt dışı harcamalarınıza 2.500 TL indirim! (başlık ilgisiz)
 - American Express · BonusFlaş'ın yeni yıl çekilişiyle Togg, Vespa veya iPhone 18 Pro Max kazanma şansını yakalayabilirsiniz! (servis yok)
-- Money Kart · Migroskop Dijital (servis yok)
-- Money Kart · 5M Migroskop Dijital (servis yok)
-- Money Kart · Migros Jet Dijital (servis yok)
-- Money Kart · MacroStyle Dijital (servis yok)
-- Money Kart · Piknik-Bahçe Dijital (servis yok)
 - Opet · Fasty Match Oyun Kampanyası (servis yok)
 - Pazarama · Banka Puanlarını İlk Kez Pazarama’ya Aktar, Aktardığın Puanına Ek 3 Katı Bizden Hediye! (servis yalnız anılmış)
 - Pazarama · VDFPAY200 Kupon Koduyla Vodafone Pay Ödemelerinde 200 TL İndirim Seni Bekliyor! (servis yalnız anılmış)
