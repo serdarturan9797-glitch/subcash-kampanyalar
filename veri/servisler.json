@@ -1,1340 +1,7464 @@
-[
- {
-  "id": "Netflix",
-  "name": "Netflix",
-  "category": "Film / Dizi",
-  "domain": "netflix.com"
- },
- {
-  "id": "TV+",
-  "name": "TV+",
-  "category": "Film / Dizi",
-  "domain": "tvplus.com.tr"
- },
- {
-  "id": "Spotify",
-  "name": "Spotify",
-  "category": "Müzik",
-  "domain": "spotify.com"
- },
- {
-  "id": "YouTube Premium",
-  "name": "YouTube",
-  "category": "Video",
-  "domain": "youtube.com"
- },
- {
-  "id": "Apple TV+",
-  "name": "Apple TV+",
-  "category": "Film / Dizi",
-  "domain": "tv.apple.com"
- },
- {
-  "id": "Gemini",
-  "name": "Gemini",
-  "category": "Yapay zekâ",
-  "domain": "gemini.google.com"
- },
- {
-  "id": "TorBox",
-  "name": "TorBox",
-  "category": "Depolama",
-  "domain": "torbox.app"
- },
- {
-  "id": "Amazon Prime",
-  "name": "Prime Video",
-  "category": "Film / Dizi",
-  "domain": "primevideo.com"
- },
- {
-  "id": "Apple Music",
-  "name": "Apple Music",
-  "category": "Müzik",
-  "domain": "music.apple.com"
- },
- {
-  "id": "ESET",
-  "name": "ESET",
-  "category": "Güvenlik",
-  "domain": "eset.com"
- },
- {
-  "id": "Perplexity",
-  "name": "Perplexity",
-  "category": "Yapay zekâ",
-  "domain": "perplexity.ai"
- },
- {
-  "id": "Avast",
-  "name": "Avast",
-  "category": "Güvenlik",
-  "domain": "avast.com"
- },
- {
-  "id": "AVG",
-  "name": "AVG",
-  "category": "Güvenlik",
-  "domain": "avg.com"
- },
- {
-  "id": "Microsoft 365",
-  "name": "Microsoft 365",
-  "category": "İş",
-  "domain": "microsoft.com"
- },
- {
-  "id": "Moviebase",
-  "name": "Moviebase",
-  "category": "Film / Dizi",
-  "domain": "moviebase.app"
- },
- {
-  "id": "Norton",
-  "name": "Norton",
-  "category": "Güvenlik",
-  "domain": "norton.com"
- },
- {
-  "id": "Norton Cleaner",
-  "name": "Norton Cleaner",
-  "category": "Güvenlik",
-  "domain": "norton.com"
- },
- {
-  "id": "CapCut",
-  "name": "CapCut",
-  "category": "Fotoğraf / Video",
-  "domain": "capcut.com"
- },
- {
-  "id": "Disney+",
-  "name": "Disney+",
-  "category": "Film / Dizi",
-  "domain": "disneyplus.com"
- },
- {
-  "id": "Picsart",
-  "name": "Picsart",
-  "category": "Fotoğraf / Video",
-  "domain": "picsart.com"
- },
- {
-  "id": "Magnific",
-  "name": "Magnific",
-  "category": "Yapay zekâ",
-  "domain": "magnific.com"
- },
- {
-  "id": "Hepsiburada",
-  "name": "Hepsiburada",
-  "category": "Alışveriş",
-  "domain": "hepsiburada.com"
- },
- {
-  "id": "Pazarama",
-  "name": "Pazarama",
-  "category": "Alışveriş",
-  "domain": "pazarama.com"
- },
- {
-  "id": "Google One",
-  "name": "Google One",
-  "category": "Depolama",
-  "domain": "one.google.com"
- },
- {
-  "id": "ChatGPT",
-  "name": "ChatGPT",
-  "category": "Yapay zekâ",
-  "domain": "chatgpt.com"
- },
- {
-  "id": "Higgsfield",
-  "name": "Higgsfield",
-  "category": "Yapay zekâ",
-  "domain": "higgsfield.ai"
- },
- {
-  "id": "Max",
-  "name": "Max",
-  "category": "Film / Dizi",
-  "domain": "max.com"
- },
- {
-  "id": "Exxen",
-  "name": "Exxen",
-  "category": "Film / Dizi",
-  "domain": "exxen.com"
- },
- {
-  "id": "GAİN",
-  "name": "GAİN",
-  "category": "Film / Dizi",
-  "domain": "gain.tv"
- },
- {
-  "id": "TOD",
-  "name": "TOD",
-  "category": "Film / Dizi",
-  "domain": "tod.tv"
- },
- {
-  "id": "MUBI",
-  "name": "MUBI",
-  "category": "Film / Dizi",
-  "domain": "mubi.com"
- },
- {
-  "id": "beIN CONNECT",
-  "name": "beIN CONNECT",
-  "category": "Film / Dizi",
-  "domain": "beinconnect.com.tr"
- },
- {
-  "id": "Deezer",
-  "name": "Deezer",
-  "category": "Müzik",
-  "domain": "deezer.com"
- },
- {
-  "id": "Fizy",
-  "name": "Fizy",
-  "category": "Müzik",
-  "domain": "fizy.com"
- },
- {
-  "id": "Storytel",
-  "name": "Storytel",
-  "category": "Müzik",
-  "domain": "storytel.com"
- },
- {
-  "id": "S Sport+",
-  "name": "S Sport+",
-  "category": "Spor",
-  "domain": "ssportplus.com"
- },
- {
-  "id": "Claude",
-  "name": "Claude",
-  "category": "Yapay zekâ",
-  "domain": "claude.ai"
- },
- {
-  "id": "Midjourney",
-  "name": "Midjourney",
-  "category": "Yapay zekâ",
-  "domain": "midjourney.com"
- },
- {
-  "id": "Canva",
-  "name": "Canva",
-  "category": "Fotoğraf / Video",
-  "domain": "canva.com"
- },
- {
-  "id": "Runway",
-  "name": "Runway",
-  "category": "Fotoğraf / Video",
-  "domain": "runwayml.com"
- },
- {
-  "id": "VEED",
-  "name": "VEED",
-  "category": "Fotoğraf / Video",
-  "domain": "veed.io"
- },
- {
-  "id": "Google Workspace",
-  "name": "Google Workspace",
-  "category": "İş",
-  "domain": "workspace.google.com"
- },
- {
-  "id": "Google Cloud",
-  "name": "Google Cloud",
-  "category": "İş",
-  "domain": "cloud.google.com"
- },
- {
-  "id": "Google Ads",
-  "name": "Google Ads",
-  "category": "İş",
-  "domain": "ads.google.com"
- },
- {
-  "id": "Google Drive",
-  "name": "Google Drive",
-  "category": "Depolama",
-  "domain": "drive.google.com"
- },
- {
-  "id": "Steam",
-  "name": "Steam",
-  "category": "Oyun",
-  "domain": "store.steampowered.com"
- },
- {
-  "id": "Epic Games",
-  "name": "Epic Games",
-  "category": "Oyun",
-  "domain": "store.epicgames.com"
- },
- {
-  "id": "PlayStation",
-  "name": "PlayStation",
-  "category": "Oyun",
-  "domain": "playstation.com"
- },
- {
-  "id": "Lightroom",
-  "name": "Lightroom",
-  "category": "Fotoğraf / Video",
-  "domain": "lightroom.adobe.com"
- },
- {
-  "id": "Prequel",
-  "name": "Prequel",
-  "category": "Fotoğraf / Video",
-  "domain": "prequel.app"
- },
- {
-  "id": "Paramount+",
-  "name": "Paramount+",
-  "category": "Film / Dizi",
-  "domain": "paramountplus.com"
- },
- {
-  "id": "tabii",
-  "name": "tabii",
-  "category": "Film / Dizi",
-  "domain": "tabii.com"
- },
- {
-  "id": "Puhu TV",
-  "name": "Puhu TV",
-  "category": "Film / Dizi",
-  "domain": "puhutv.com"
- },
- {
-  "id": "Crunchyroll",
-  "name": "Crunchyroll",
-  "category": "Film / Dizi",
-  "domain": "crunchyroll.com"
- },
- {
-  "id": "Tivibu",
-  "name": "Tivibu Go",
-  "category": "Telekom / TV",
-  "domain": "tivibu.com.tr"
- },
- {
-  "id": "D-Smart",
-  "name": "D-Smart Go",
-  "category": "Telekom / TV",
-  "domain": "dsmart.com.tr"
- },
- {
-  "id": "Digiturk",
-  "name": "Digiturk",
-  "category": "Telekom / TV",
-  "domain": "digiturk.com.tr"
- },
- {
-  "id": "F1 TV",
-  "name": "F1 TV",
-  "category": "Spor",
-  "domain": "f1tv.formula1.com"
- },
- {
-  "id": "Strava",
-  "name": "Strava",
-  "category": "Sağlık / Fitness",
-  "domain": "strava.com"
- },
- {
-  "id": "YouTube Music",
-  "name": "YouTube Music",
-  "category": "Müzik",
-  "domain": "music.youtube.com"
- },
- {
-  "id": "Tidal",
-  "name": "Tidal",
-  "category": "Müzik",
-  "domain": "tidal.com"
- },
- {
-  "id": "SoundCloud",
-  "name": "SoundCloud",
-  "category": "Müzik",
-  "domain": "soundcloud.com"
- },
- {
-  "id": "Microsoft Copilot",
-  "name": "Microsoft Copilot",
-  "category": "Yapay zekâ",
-  "domain": "copilot.microsoft.com"
- },
- {
-  "id": "GitHub Copilot",
-  "name": "GitHub Copilot",
-  "category": "Yapay zekâ",
-  "domain": "github.com"
- },
- {
-  "id": "Cursor",
-  "name": "Cursor",
-  "category": "Yapay zekâ",
-  "domain": "cursor.com"
- },
- {
-  "id": "Grok",
-  "name": "Grok",
-  "category": "Yapay zekâ",
-  "domain": "grok.com"
- },
- {
-  "id": "Poe",
-  "name": "Poe",
-  "category": "Yapay zekâ",
-  "domain": "poe.com"
- },
- {
-  "id": "Suno",
-  "name": "Suno",
-  "category": "Yapay zekâ",
-  "domain": "suno.com"
- },
- {
-  "id": "ElevenLabs",
-  "name": "ElevenLabs",
-  "category": "Yapay zekâ",
-  "domain": "elevenlabs.io"
- },
- {
-  "id": "Leonardo AI",
-  "name": "Leonardo AI",
-  "category": "Yapay zekâ",
-  "domain": "leonardo.ai"
- },
- {
-  "id": "DeepL",
-  "name": "DeepL",
-  "category": "Yapay zekâ",
-  "domain": "deepl.com"
- },
- {
-  "id": "Grammarly",
-  "name": "Grammarly",
-  "category": "Yapay zekâ",
-  "domain": "grammarly.com"
- },
- {
-  "id": "Character.AI",
-  "name": "Character.AI",
-  "category": "Yapay zekâ",
-  "domain": "character.ai"
- },
- {
-  "id": "Lovable",
-  "name": "Lovable",
-  "category": "Yapay zekâ",
-  "domain": "lovable.dev"
- },
- {
-  "id": "Kling AI",
-  "name": "Kling AI",
-  "category": "Yapay zekâ",
-  "domain": "klingai.com"
- },
- {
-  "id": "Pika",
-  "name": "Pika",
-  "category": "Yapay zekâ",
-  "domain": "pika.art"
- },
- {
-  "id": "iCloud+",
-  "name": "iCloud+",
-  "category": "Depolama",
-  "domain": "icloud.com"
- },
- {
-  "id": "Dropbox",
-  "name": "Dropbox",
-  "category": "Depolama",
-  "domain": "dropbox.com"
- },
- {
-  "id": "MEGA",
-  "name": "MEGA",
-  "category": "Depolama",
-  "domain": "mega.io"
- },
- {
-  "id": "pCloud",
-  "name": "pCloud",
-  "category": "Depolama",
-  "domain": "pcloud.com"
- },
- {
-  "id": "Proton Drive",
-  "name": "Proton Drive",
-  "category": "Depolama",
-  "domain": "proton.me"
- },
- {
-  "id": "OneDrive",
-  "name": "OneDrive",
-  "category": "Depolama",
-  "domain": "onedrive.live.com"
- },
- {
-  "id": "Box",
-  "name": "Box",
-  "category": "Depolama",
-  "domain": "box.com"
- },
- {
-  "id": "Kaspersky",
-  "name": "Kaspersky",
-  "category": "Güvenlik",
-  "domain": "kaspersky.com.tr"
- },
- {
-  "id": "Bitdefender",
-  "name": "Bitdefender",
-  "category": "Güvenlik",
-  "domain": "bitdefender.com"
- },
- {
-  "id": "McAfee",
-  "name": "McAfee",
-  "category": "Güvenlik",
-  "domain": "mcafee.com"
- },
- {
-  "id": "Malwarebytes",
-  "name": "Malwarebytes",
-  "category": "Güvenlik",
-  "domain": "malwarebytes.com"
- },
- {
-  "id": "Trend Micro",
-  "name": "Trend Micro",
-  "category": "Güvenlik",
-  "domain": "trendmicro.com"
- },
- {
-  "id": "F-Secure",
-  "name": "F-Secure",
-  "category": "Güvenlik",
-  "domain": "f-secure.com"
- },
- {
-  "id": "1Password",
-  "name": "1Password",
-  "category": "Güvenlik",
-  "domain": "1password.com"
- },
- {
-  "id": "Bitwarden",
-  "name": "Bitwarden",
-  "category": "Güvenlik",
-  "domain": "bitwarden.com"
- },
- {
-  "id": "LastPass",
-  "name": "LastPass",
-  "category": "Güvenlik",
-  "domain": "lastpass.com"
- },
- {
-  "id": "Proton Pass",
-  "name": "Proton Pass",
-  "category": "Güvenlik",
-  "domain": "proton.me"
- },
- {
-  "id": "NordVPN",
-  "name": "NordVPN",
-  "category": "VPN / Gizlilik",
-  "domain": "nordvpn.com"
- },
- {
-  "id": "ExpressVPN",
-  "name": "ExpressVPN",
-  "category": "VPN / Gizlilik",
-  "domain": "expressvpn.com"
- },
- {
-  "id": "Surfshark",
-  "name": "Surfshark",
-  "category": "VPN / Gizlilik",
-  "domain": "surfshark.com"
- },
- {
-  "id": "Proton VPN",
-  "name": "Proton VPN",
-  "category": "VPN / Gizlilik",
-  "domain": "protonvpn.com"
- },
- {
-  "id": "CyberGhost",
-  "name": "CyberGhost",
-  "category": "VPN / Gizlilik",
-  "domain": "cyberghostvpn.com"
- },
- {
-  "id": "Mullvad",
-  "name": "Mullvad",
-  "category": "VPN / Gizlilik",
-  "domain": "mullvad.net"
- },
- {
-  "id": "IPVanish",
-  "name": "IPVanish",
-  "category": "VPN / Gizlilik",
-  "domain": "ipvanish.com"
- },
- {
-  "id": "Windscribe",
-  "name": "Windscribe",
-  "category": "VPN / Gizlilik",
-  "domain": "windscribe.com"
- },
- {
-  "id": "TunnelBear",
-  "name": "TunnelBear",
-  "category": "VPN / Gizlilik",
-  "domain": "tunnelbear.com"
- },
- {
-  "id": "Notion",
-  "name": "Notion",
-  "category": "İş",
-  "domain": "notion.com"
- },
- {
-  "id": "Evernote",
-  "name": "Evernote",
-  "category": "İş",
-  "domain": "evernote.com"
- },
- {
-  "id": "Todoist",
-  "name": "Todoist",
-  "category": "İş",
-  "domain": "todoist.com"
- },
- {
-  "id": "Zoom",
-  "name": "Zoom",
-  "category": "İş",
-  "domain": "zoom.us"
- },
- {
-  "id": "Adobe Creative Cloud",
-  "name": "Adobe Creative Cloud",
-  "category": "Fotoğraf / Video",
-  "domain": "adobe.com"
- },
- {
-  "id": "Adobe Acrobat",
-  "name": "Adobe Acrobat",
-  "category": "İş",
-  "domain": "acrobat.adobe.com"
- },
- {
-  "id": "Adobe Photoshop",
-  "name": "Adobe Photoshop",
-  "category": "Fotoğraf / Video",
-  "domain": "photoshop.adobe.com"
- },
- {
-  "id": "Adobe Premiere Pro",
-  "name": "Adobe Premiere Pro",
-  "category": "Fotoğraf / Video",
-  "domain": "adobe.com"
- },
- {
-  "id": "Adobe Express",
-  "name": "Adobe Express",
-  "category": "Fotoğraf / Video",
-  "domain": "express.adobe.com"
- },
- {
-  "id": "Figma",
-  "name": "Figma",
-  "category": "İş",
-  "domain": "figma.com"
- },
- {
-  "id": "Trello",
-  "name": "Trello",
-  "category": "İş",
-  "domain": "trello.com"
- },
- {
-  "id": "Miro",
-  "name": "Miro",
-  "category": "İş",
-  "domain": "miro.com"
- },
- {
-  "id": "Zapier",
-  "name": "Zapier",
-  "category": "İş",
-  "domain": "zapier.com"
- },
- {
-  "id": "Zoho",
-  "name": "Zoho",
-  "category": "İş",
-  "domain": "zoho.com"
- },
- {
-  "id": "LinkedIn Premium",
-  "name": "LinkedIn Premium",
-  "category": "Sosyal / Mesaj",
-  "domain": "linkedin.com"
- },
- {
-  "id": "Videoleap",
-  "name": "Videoleap",
-  "category": "Fotoğraf / Video",
-  "domain": "videoleapapp.com"
- },
- {
-  "id": "Remini",
-  "name": "Remini",
-  "category": "Fotoğraf / Video",
-  "domain": "remini.ai"
- },
- {
-  "id": "FaceApp",
-  "name": "FaceApp",
-  "category": "Fotoğraf / Video",
-  "domain": "faceapp.com"
- },
- {
-  "id": "Facetune",
-  "name": "Facetune",
-  "category": "Fotoğraf / Video",
-  "domain": "facetuneapp.com"
- },
- {
-  "id": "VSCO",
-  "name": "VSCO",
-  "category": "Fotoğraf / Video",
-  "domain": "vsco.co"
- },
- {
-  "id": "Photoroom",
-  "name": "Photoroom",
-  "category": "Fotoğraf / Video",
-  "domain": "photoroom.com"
- },
- {
-  "id": "Epidemic Sound",
-  "name": "Epidemic Sound",
-  "category": "Fotoğraf / Video",
-  "domain": "epidemicsound.com"
- },
- {
-  "id": "Artlist",
-  "name": "Artlist",
-  "category": "Fotoğraf / Video",
-  "domain": "artlist.io"
- },
- {
-  "id": "Envato Elements",
-  "name": "Envato Elements",
-  "category": "Fotoğraf / Video",
-  "domain": "elements.envato.com"
- },
- {
-  "id": "Trendyol Plus",
-  "name": "Trendyol Plus",
-  "category": "Alışveriş",
-  "domain": "trendyol.com"
- },
- {
-  "id": "Yemeksepeti Pro",
-  "name": "Yemeksepeti Pro",
-  "category": "Yemek / Ulaşım",
-  "domain": "yemeksepeti.com"
- },
- {
-  "id": "Getir",
-  "name": "Getir",
-  "category": "Yemek / Ulaşım",
-  "domain": "getir.com"
- },
- {
-  "id": "Uber One",
-  "name": "Uber One",
-  "category": "Yemek / Ulaşım",
-  "domain": "uber.com"
- },
- {
-  "id": "Xbox Game Pass",
-  "name": "Xbox Game Pass",
-  "category": "Oyun",
-  "domain": "xbox.com"
- },
- {
-  "id": "Nintendo Switch Online",
-  "name": "Nintendo Switch Online",
-  "category": "Oyun",
-  "domain": "nintendo.com"
- },
- {
-  "id": "EA Play",
-  "name": "EA Play",
-  "category": "Oyun",
-  "domain": "ea.com"
- },
- {
-  "id": "Ubisoft+",
-  "name": "Ubisoft+",
-  "category": "Oyun",
-  "domain": "ubisoft.com"
- },
- {
-  "id": "Apple Arcade",
-  "name": "Apple Arcade",
-  "category": "Oyun",
-  "domain": "apple.com"
- },
- {
-  "id": "GeForce NOW",
-  "name": "GeForce NOW",
-  "category": "Oyun",
-  "domain": "nvidia.com"
- },
- {
-  "id": "Discord Nitro",
-  "name": "Discord Nitro",
-  "category": "Sosyal / Mesaj",
-  "domain": "discord.com"
- },
- {
-  "id": "Roblox Premium",
-  "name": "Roblox Premium",
-  "category": "Oyun",
-  "domain": "roblox.com"
- },
- {
-  "id": "Twitch",
-  "name": "Twitch",
-  "category": "Video",
-  "domain": "twitch.tv"
- },
- {
-  "id": "Apple One",
-  "name": "Apple One",
-  "category": "Depolama",
-  "domain": "apple.com"
- },
- {
-  "id": "Duolingo",
-  "name": "Duolingo",
-  "category": "Eğitim / Dil",
-  "domain": "duolingo.com"
- },
- {
-  "id": "Coursera Plus",
-  "name": "Coursera Plus",
-  "category": "Eğitim / Dil",
-  "domain": "coursera.org"
- },
- {
-  "id": "Udemy",
-  "name": "Udemy",
-  "category": "Eğitim / Dil",
-  "domain": "udemy.com"
- },
- {
-  "id": "MasterClass",
-  "name": "MasterClass",
-  "category": "Eğitim / Dil",
-  "domain": "masterclass.com"
- },
- {
-  "id": "Busuu",
-  "name": "Busuu",
-  "category": "Eğitim / Dil",
-  "domain": "busuu.com"
- },
- {
-  "id": "Memrise",
-  "name": "Memrise",
-  "category": "Eğitim / Dil",
-  "domain": "memrise.com"
- },
- {
-  "id": "Quizlet",
-  "name": "Quizlet",
-  "category": "Eğitim / Dil",
-  "domain": "quizlet.com"
- },
- {
-  "id": "Codecademy",
-  "name": "Codecademy",
-  "category": "Eğitim / Dil",
-  "domain": "codecademy.com"
- },
- {
-  "id": "Fitbit Premium",
-  "name": "Fitbit Premium",
-  "category": "Sağlık / Fitness",
-  "domain": "fitbit.com"
- },
- {
-  "id": "Calm",
-  "name": "Calm",
-  "category": "Sağlık / Fitness",
-  "domain": "calm.com"
- },
- {
-  "id": "MyFitnessPal",
-  "name": "MyFitnessPal",
-  "category": "Sağlık / Fitness",
-  "domain": "myfitnesspal.com"
- },
- {
-  "id": "GitHub",
-  "name": "GitHub",
-  "category": "Yazılım / Bulut",
-  "domain": "github.com"
- },
- {
-  "id": "JetBrains",
-  "name": "JetBrains",
-  "category": "Yazılım / Bulut",
-  "domain": "jetbrains.com"
- },
- {
-  "id": "Cloudflare",
-  "name": "Cloudflare",
-  "category": "Yazılım / Bulut",
-  "domain": "cloudflare.com"
- },
- {
-  "id": "Hostinger",
-  "name": "Hostinger",
-  "category": "Yazılım / Bulut",
-  "domain": "hostinger.com.tr"
- },
- {
-  "id": "Telegram Premium",
-  "name": "Telegram Premium",
-  "category": "Sosyal / Mesaj",
-  "domain": "telegram.org"
- },
- {
-  "id": "X Premium",
-  "name": "X Premium",
-  "category": "Sosyal / Mesaj",
-  "domain": "x.com"
- },
- {
-  "id": "Snapchat+",
-  "name": "Snapchat+",
-  "category": "Sosyal / Mesaj",
-  "domain": "snapchat.com"
- },
- {
-  "id": "Tinder",
-  "name": "Tinder",
-  "category": "Sosyal / Mesaj",
-  "domain": "tinder.com"
- },
- {
-  "id": "Bumble",
-  "name": "Bumble",
-  "category": "Sosyal / Mesaj",
-  "domain": "bumble.com"
- },
- {
-  "id": "Hinge",
-  "name": "Hinge",
-  "category": "Sosyal / Mesaj",
-  "domain": "hinge.co"
- },
- {
-  "id": "Reddit Premium",
-  "name": "Reddit Premium",
-  "category": "Sosyal / Mesaj",
-  "domain": "reddit.com"
- },
- {
-  "id": "Truecaller",
-  "name": "Truecaller",
-  "category": "Sosyal / Mesaj",
-  "domain": "truecaller.com"
- },
- {
-  "id": "Turkcell",
-  "name": "Turkcell",
-  "category": "Telekom / TV",
-  "domain": "turkcell.com.tr"
- },
- {
-  "id": "Vodafone",
-  "name": "Vodafone",
-  "category": "Telekom / TV",
-  "domain": "vodafone.com.tr"
- },
- {
-  "id": "Türk Telekom",
-  "name": "Türk Telekom",
-  "category": "Telekom / TV",
-  "domain": "turktelekom.com.tr"
- },
- {
-  "id": "Superonline",
-  "name": "Superonline",
-  "category": "Telekom / TV",
-  "domain": "superonline.net"
- },
- {
-  "id": "TurkNet",
-  "name": "TurkNet",
-  "category": "Telekom / TV",
-  "domain": "turk.net"
- },
- {
-  "id": "Google Play",
-  "name": "Google Play",
-  "category": "Yazılım / Bulut",
-  "domain": "play.google.com"
- },
- {
-  "id": "Instagram",
-  "name": "Instagram",
-  "category": "Sosyal / Mesaj",
-  "domain": "instagram.com"
- },
- {
-  "id": "Facebook",
-  "name": "Facebook",
-  "category": "Sosyal / Mesaj",
-  "domain": "facebook.com"
- },
- {
-  "id": "WhatsApp",
-  "name": "WhatsApp",
-  "category": "Sosyal / Mesaj",
-  "domain": "whatsapp.com"
- },
- {
-  "id": "Meta One",
-  "name": "Meta One",
-  "category": "Sosyal / Mesaj",
-  "domain": "meta.com"
- },
- {
-  "id": "TopView",
-  "name": "TopView",
-  "category": "Yapay zekâ",
-  "domain": "topview.ai"
- },
- {
-  "id": "Audible",
-  "name": "Audible",
-  "category": "Kitap",
-  "domain": "audible.com"
- },
- {
-  "id": "Muud",
-  "name": "Muud",
-  "category": "Müzik",
-  "domain": "muud.com.tr"
- },
- {
-  "id": "Lifebox",
-  "name": "Lifebox",
-  "category": "Depolama",
-  "domain": "mylifebox.com"
- },
- {
-  "id": "Getcontact",
-  "name": "Getcontact",
-  "category": "Güvenlik",
-  "domain": "getcontact.com"
- },
- {
-  "id": "Babbel",
-  "name": "Babbel",
-  "category": "Eğitim / Dil",
-  "domain": "babbel.com"
- },
- {
-  "id": "Headspace",
-  "name": "Headspace",
-  "category": "Sağlık / Fitness",
-  "domain": "headspace.com"
- },
- {
-  "id": "Meditopia",
-  "name": "Meditopia",
-  "category": "Sağlık / Fitness",
-  "domain": "meditopia.com"
- },
- {
-  "id": "CamScanner",
-  "name": "CamScanner",
-  "category": "İş",
-  "domain": "camscanner.com"
- },
- {
-  "id": "HeyGen",
-  "name": "HeyGen",
-  "category": "Yapay zekâ",
-  "domain": "heygen.com"
- },
- {
-  "id": "Manus",
-  "name": "Manus",
-  "category": "Yapay zekâ",
-  "domain": "manus.im"
- },
- {
-  "id": "ChatOn",
-  "name": "ChatOn",
-  "category": "Yapay zekâ",
-  "domain": "chaton.ai"
- },
- {
-  "id": "Captions",
-  "name": "Captions",
-  "category": "Fotoğraf / Video",
-  "domain": "captions.ai"
- },
- {
-  "id": "InShot",
-  "name": "InShot",
-  "category": "Fotoğraf / Video",
-  "domain": "inshot.cc"
- },
- {
-  "id": "Meitu",
-  "name": "Meitu",
-  "category": "Fotoğraf / Video",
-  "domain": "meitu.com"
- },
- {
-  "id": "BeautyPlus",
-  "name": "BeautyPlus",
-  "category": "Fotoğraf / Video",
-  "domain": "beautyplus.com"
- },
- {
-  "id": "WeTransfer",
-  "name": "WeTransfer",
-  "category": "Depolama",
-  "domain": "wetransfer.com"
- },
- {
-  "id": "WPS Office",
-  "name": "WPS Office",
-  "category": "İş",
-  "domain": "wps.com"
- },
- {
-  "id": "VeePN",
-  "name": "VeePN",
-  "category": "VPN / Gizlilik",
-  "domain": "veepn.com"
- },
- {
-  "id": "Blinkist",
-  "name": "Blinkist",
-  "category": "Kitap",
-  "domain": "blinkist.com"
- },
- {
-  "id": "Smule",
-  "name": "Smule",
-  "category": "Müzik",
-  "domain": "smule.com"
- },
- {
-  "id": "Praktika",
-  "name": "Praktika",
-  "category": "Eğitim / Dil",
-  "domain": "praktika.ai"
- },
- {
-  "id": "Speak",
-  "name": "Speak",
-  "category": "Eğitim / Dil",
-  "domain": "speak.com"
- },
- {
-  "id": "HelloTalk",
-  "name": "HelloTalk",
-  "category": "Eğitim / Dil",
-  "domain": "hellotalk.com"
- },
- {
-  "id": "YAZIO",
-  "name": "YAZIO",
-  "category": "Sağlık / Fitness",
-  "domain": "yazio.com"
- },
- {
-  "id": "Badoo",
-  "name": "Badoo",
-  "category": "Sosyal / Mesaj",
-  "domain": "badoo.com"
- },
- {
-  "id": "Transkriptor",
-  "name": "Transkriptor",
-  "category": "İş",
-  "domain": "transkriptor.com"
- },
- {
-  "id": "Gamma",
-  "name": "Gamma",
-  "category": "Yapay zekâ",
-  "domain": "gamma.app"
- },
- {
-  "id": "Speechify",
-  "name": "Speechify",
-  "category": "Eğitim / Dil",
-  "domain": "speechify.com"
- },
- {
-  "id": "Lingokids",
-  "name": "Lingokids",
-  "category": "Eğitim / Dil",
-  "domain": "lingokids.com"
- },
- {
-  "id": "Bundle",
-  "name": "Bundle",
-  "category": "Haber / Dergi",
-  "domain": "bundle.app"
- },
- {
-  "id": "idefix",
-  "name": "idefix",
-  "category": "Alışveriş",
-  "domain": "idefix.com"
- },
- {
-  "id": "Adobe Audition",
-  "name": "Adobe Audition",
-  "category": "Fotoğraf / Video",
-  "domain": "adobe.com"
- },
- {
-  "id": "Adobe Animate",
-  "name": "Adobe Animate",
-  "category": "Fotoğraf / Video",
-  "domain": "adobe.com"
- },
- {
-  "id": "Adobe Dreamweaver",
-  "name": "Adobe Dreamweaver",
-  "category": "Fotoğraf / Video",
-  "domain": "adobe.com"
- },
- {
-  "id": "Adobe InCopy",
-  "name": "Adobe InCopy",
-  "category": "Fotoğraf / Video",
-  "domain": "adobe.com"
- },
- {
-  "id": "Adobe Illustrator (iPad)",
-  "name": "Adobe Illustrator (iPad)",
-  "category": "Fotoğraf / Video",
-  "domain": "adobe.com"
- },
- {
-  "id": "Adobe Substance 3D",
-  "name": "Adobe Substance 3D",
-  "category": "Fotoğraf / Video",
-  "domain": "adobe.com"
- },
- {
-  "id": "Adobe Stock",
-  "name": "Adobe Stock",
-  "category": "Fotoğraf / Video",
-  "domain": "stock.adobe.com"
- },
- {
-  "id": "Adobe Firefly",
-  "name": "Adobe Firefly",
-  "category": "Fotoğraf / Video",
-  "domain": "adobe.com/tr/products/firefly"
- },
- {
-  "id": "Photoshop Express",
-  "name": "Photoshop Express",
-  "category": "Fotoğraf / Video",
-  "domain": "adobe.com/products/photoshop-express"
- },
- {
-  "id": "Adobe Scan",
-  "name": "Adobe Scan",
-  "category": "İş",
-  "domain": "adobe.com/acrobat/mobile/scanner-app.html"
- },
- {
-  "id": "Windy",
-  "name": "Windy",
-  "category": "Hava Durumu",
-  "domain": "windy.com"
- },
- {
-  "id": "The Weather Channel",
-  "name": "The Weather Channel",
-  "category": "Hava Durumu",
-  "domain": "weather.com"
- },
- {
-  "id": "Windy.app",
-  "name": "Windy.app",
-  "category": "Hava Durumu",
-  "domain": "windy.app"
- },
- {
-  "id": "AccuWeather",
-  "name": "AccuWeather",
-  "category": "Hava Durumu",
-  "domain": "accuweather.com"
- },
- {
-  "id": "Hava Durumu Radar",
-  "name": "Hava Durumu Radar",
-  "category": "Hava Durumu",
-  "domain": "wetteronline.de"
- },
- {
-  "id": "Shahid",
-  "name": "Shahid",
-  "category": "Film / Dizi",
-  "domain": "shahid.mbc.net"
- },
- {
-  "id": "Theatre Clix",
-  "name": "Theatre Clix",
-  "category": "Film / Dizi",
-  "domain": "theatreclix.com"
- },
- {
-  "id": "Frink",
-  "name": "Frink",
-  "category": "Yemek / Ulaşım",
-  "domain": "apps.apple.com/tr/app/id1538561803"
- }
-]
+{
+ "surum": 1,
+ "olusturma": "2026-12-12",
+ "servisler": [
+  {
+   "id": "Netflix",
+   "ad": "Netflix",
+   "kategori": "Film \/ Dizi",
+   "site": "netflix.com",
+   "populer": 1,
+   "renk": "#B40C24",
+   "paketler": [
+    {
+     "ad": "Temel",
+     "donem": "month",
+     "fiyat": 25999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Standart",
+     "donem": "month",
+     "fiyat": 38999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Özel (Premium)",
+     "donem": "month",
+     "fiyat": 49999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "TV+",
+   "ad": "TV+",
+   "kategori": "Film \/ Dizi",
+   "site": "tvplus.com.tr",
+   "populer": 24,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "TV+ Premium x HBO Max",
+     "donem": "month",
+     "fiyat": 22999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Yıllık TV+ Premium x HBO Max",
+     "donem": "year",
+     "fiyat": 239999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Spotify",
+   "ad": "Spotify",
+   "kategori": "Müzik",
+   "site": "spotify.com",
+   "populer": 2,
+   "renk": "#24CC6C",
+   "paketler": [
+    {
+     "ad": "Premium Öğrenci",
+     "donem": "month",
+     "fiyat": 6000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premium Bireysel",
+     "donem": "month",
+     "fiyat": 11500,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premium Duo",
+     "donem": "month",
+     "fiyat": 15900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premium Aile",
+     "donem": "month",
+     "fiyat": 19900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "YouTube Premium",
+   "ad": "YouTube",
+   "kategori": "Video",
+   "site": "youtube.com",
+   "populer": 3,
+   "renk": "#FC0C3C",
+   "paketler": [
+    {
+     "ad": "Premium Lite",
+     "donem": "month",
+     "fiyat": 7999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premium Öğrenci",
+     "donem": "month",
+     "fiyat": 7999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premium Bireysel",
+     "donem": "month",
+     "fiyat": 11999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premium Aile",
+     "donem": "month",
+     "fiyat": 23999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premium Bireysel Yıllık",
+     "donem": "year",
+     "fiyat": 119999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Apple TV+",
+   "ad": "Apple TV+",
+   "kategori": "Film \/ Dizi",
+   "site": "tv.apple.com",
+   "populer": 12,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "iCloud+ 50 GB (Apple TV + Arcade dahil)",
+     "donem": "month",
+     "fiyat": 4999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "iCloud+ 200 GB (Apple TV + Arcade dahil)",
+     "donem": "month",
+     "fiyat": 16999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "iCloud+ 2 TB (Apple TV + Arcade dahil)",
+     "donem": "month",
+     "fiyat": 54999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "iCloud+ 6 TB (Apple TV + Arcade dahil)",
+     "donem": "month",
+     "fiyat": 169999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "iCloud+ 12 TB (Apple TV + Arcade dahil)",
+     "donem": "month",
+     "fiyat": 339999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Gemini",
+   "ad": "Gemini",
+   "kategori": "Yapay zekâ",
+   "site": "gemini.google.com",
+   "populer": 10,
+   "renk": "#3C84FC",
+   "paketler": [
+    {
+     "ad": "Google AI Pro (5 TB)",
+     "donem": "month",
+     "fiyat": 86999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Google AI Ultra (5x)",
+     "donem": "month",
+     "fiyat": 147999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Google AI Ultra (20x)",
+     "donem": "month",
+     "fiyat": 899999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Google AI Plus",
+     "donem": "month",
+     "fiyat": 19999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Google AI Plus (2 TB)",
+     "donem": "month",
+     "fiyat": 35999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "TorBox",
+   "ad": "TorBox",
+   "kategori": "Depolama",
+   "site": "torbox.app",
+   "populer": 0,
+   "renk": "#549C54",
+   "paketler": [
+    {
+     "ad": "Essential",
+     "donem": "month",
+     "fiyat": 15000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Standart",
+     "donem": "month",
+     "fiyat": 25000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": 50000,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Amazon Prime",
+   "ad": "Prime Video",
+   "kategori": "Film \/ Dizi",
+   "site": "primevideo.com",
+   "populer": 4,
+   "renk": "#0C84FC",
+   "paketler": [
+    {
+     "ad": "Reklamlı",
+     "donem": "month",
+     "fiyat": 6990,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Reklamsız",
+     "donem": "month",
+     "fiyat": 13890,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Apple Music",
+   "ad": "Apple Music",
+   "kategori": "Müzik",
+   "site": "music.apple.com",
+   "populer": 11,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Öğrenci",
+     "donem": "month",
+     "fiyat": 4999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Bireysel",
+     "donem": "month",
+     "fiyat": 8999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Aile",
+     "donem": "month",
+     "fiyat": 14999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "ESET",
+   "ad": "ESET",
+   "kategori": "Güvenlik",
+   "site": "eset.com",
+   "populer": 0,
+   "renk": "#0C9C9C",
+   "paketler": [
+    {
+     "ad": "Essential",
+     "donem": "year",
+     "fiyat": 183060,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premium",
+     "donem": "year",
+     "fiyat": 230340,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Ultimate",
+     "donem": "year",
+     "fiyat": 459300,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Perplexity",
+   "ad": "Perplexity",
+   "kategori": "Yapay zekâ",
+   "site": "perplexity.ai",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Max",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Avast",
+   "ad": "Avast",
+   "kategori": "Güvenlik",
+   "site": "avast.com",
+   "populer": 0,
+   "renk": "#0C0C54",
+   "paketler": [
+    {
+     "ad": "Premium Security (1 PC + 1 mobil)",
+     "donem": "year",
+     "fiyat": 44900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premium Security (10 cihaz)",
+     "donem": "year",
+     "fiyat": 59900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Ultimate (1 PC + 1 mobil)",
+     "donem": "year",
+     "fiyat": 69900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Ultimate (10 cihaz)",
+     "donem": "year",
+     "fiyat": 89900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Avast SecureLine VPN – 10 cihaz",
+     "donem": "year",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Avast SecureLine VPN – Mobile-Only (iOS)",
+     "donem": "month",
+     "fiyat": 1999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Avast SecureLine VPN – Multi-Device (iOS)",
+     "donem": "month",
+     "fiyat": 3099,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Avast SecureLine VPN – Mobile-Only (iOS, yıllık)",
+     "donem": "year",
+     "fiyat": 11799,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Avast SecureLine VPN – Multi-Device (iOS, yıllık)",
+     "donem": "year",
+     "fiyat": 23499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "AVG",
+   "ad": "AVG",
+   "kategori": "Güvenlik",
+   "site": "avg.com",
+   "populer": 0,
+   "renk": "#E40C24",
+   "paketler": [
+    {
+     "ad": "Internet Security (1 PC)",
+     "donem": "year",
+     "fiyat": 24900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Internet Security (10 cihaz)",
+     "donem": "year",
+     "fiyat": 29900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Ultimate",
+     "donem": "year",
+     "fiyat": 47900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Microsoft 365",
+   "ad": "Microsoft 365",
+   "kategori": "İş",
+   "site": "microsoft.com",
+   "populer": 15,
+   "renk": "#54CCFC",
+   "paketler": [
+    {
+     "ad": "Microsoft 365 Bireysel",
+     "donem": "month",
+     "fiyat": 32999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Microsoft 365 Aile (1-6 kişi)",
+     "donem": "month",
+     "fiyat": 40999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Microsoft 365 Premium",
+     "donem": "month",
+     "fiyat": 71999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Microsoft 365 Bireysel (yıllık)",
+     "donem": "year",
+     "fiyat": 329999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Microsoft 365 Aile (1-6 kişi) (yıllık)",
+     "donem": "year",
+     "fiyat": 409999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Microsoft 365 Premium (yıllık)",
+     "donem": "year",
+     "fiyat": 719999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Moviebase",
+   "ad": "Moviebase",
+   "kategori": "Film \/ Dizi",
+   "site": "moviebase.app",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Moviebase Premium",
+     "donem": "month",
+     "fiyat": 13900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Moviebase Premium (yıllık)",
+     "donem": "year",
+     "fiyat": 48900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Moviebase Premium (haftalık)",
+     "donem": "week",
+     "fiyat": 9999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Norton",
+   "ad": "Norton",
+   "kategori": "Güvenlik",
+   "site": "norton.com",
+   "populer": 0,
+   "renk": "#FCE40C",
+   "paketler": [
+    {
+     "ad": "Norton AntiVirus Plus (1 cihaz)",
+     "donem": "year",
+     "fiyat": 29900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Norton 360 Mobile (1 cihaz)",
+     "donem": "year",
+     "fiyat": 43900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Norton 360 Standart (1 cihaz)",
+     "donem": "year",
+     "fiyat": 54900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Norton 360 for Gamers (3 cihaz)",
+     "donem": "year",
+     "fiyat": 67900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Norton 360 Deluxe (5 cihaz)",
+     "donem": "year",
+     "fiyat": 84900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Norton 360 Premium (10 cihaz)",
+     "donem": "year",
+     "fiyat": 104900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Norton Cleaner",
+   "ad": "Norton Cleaner",
+   "kategori": "Güvenlik",
+   "site": "norton.com",
+   "populer": 0,
+   "renk": "#FCE424",
+   "paketler": []
+  },
+  {
+   "id": "CapCut",
+   "ad": "CapCut",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "capcut.com",
+   "populer": 0,
+   "renk": "#3C3C3C",
+   "paketler": [
+    {
+     "ad": "CapCut Standard",
+     "donem": "month",
+     "fiyat": 19999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "CapCut Pro",
+     "donem": "month",
+     "fiyat": 39999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Capcut Ultra",
+     "donem": "month",
+     "fiyat": 374999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "CapCut Standard (yıllık)",
+     "donem": "year",
+     "fiyat": 119999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Capcut Pro (yıllık)",
+     "donem": "year",
+     "fiyat": 229999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Disney+",
+   "ad": "Disney+",
+   "kategori": "Film \/ Dizi",
+   "site": "disneyplus.com",
+   "populer": 5,
+   "renk": "#0C3C54",
+   "paketler": [
+    {
+     "ad": "Disney+ Reklamlı",
+     "donem": "month",
+     "fiyat": 24990,
+     "tarih": "2026-02",
+     "not": ""
+    },
+    {
+     "ad": "Disney+ Reklamsız",
+     "donem": "month",
+     "fiyat": 44990,
+     "tarih": "2026-02",
+     "not": ""
+    },
+    {
+     "ad": "Disney+ Reklamlı (yıllık)",
+     "donem": "year",
+     "fiyat": 249900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Disney+ Reklamsız (yıllık)",
+     "donem": "year",
+     "fiyat": 449900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Picsart",
+   "ad": "Picsart",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "picsart.com",
+   "populer": 0,
+   "renk": "#CC0CCC",
+   "paketler": [
+    {
+     "ad": "Ultra (aylık)",
+     "donem": "month",
+     "fiyat": 119499,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Pro (yıllık)",
+     "donem": "year",
+     "fiyat": 23999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Ultra (yıllık)",
+     "donem": "year",
+     "fiyat": 1140200,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Pro (haftalık)",
+     "donem": "week",
+     "fiyat": 4999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Magnific",
+   "ad": "Magnific",
+   "kategori": "Yapay zekâ",
+   "site": "magnific.com",
+   "populer": 0,
+   "renk": "#2F6FE0",
+   "paketler": [
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": 67500,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Plus",
+     "donem": "month",
+     "fiyat": 151800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": 371000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premium (yıllık)",
+     "donem": "year",
+     "fiyat": 648000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Plus (yıllık)",
+     "donem": "year",
+     "fiyat": 1620000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Pro (yıllık)",
+     "donem": "year",
+     "fiyat": 3960000,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Hepsiburada",
+   "ad": "Hepsiburada",
+   "kategori": "Alışveriş",
+   "site": "hepsiburada.com",
+   "populer": 26,
+   "renk": "#FC540C",
+   "paketler": [
+    {
+     "ad": "Hepsiburada Premium",
+     "donem": "month",
+     "fiyat": 6990,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Hepsiburada Premium (yıllık)",
+     "donem": "year",
+     "fiyat": 53800,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Pazarama",
+   "ad": "Pazarama",
+   "kategori": "Alışveriş",
+   "site": "pazarama.com",
+   "populer": 0,
+   "renk": "#0C3CFC",
+   "paketler": [
+    {
+     "ad": "Pazarama Plus",
+     "donem": "month",
+     "fiyat": 6490,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Pazarama Plus (yıllık)",
+     "donem": "year",
+     "fiyat": 46500,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Google One",
+   "ad": "Google One",
+   "kategori": "Depolama",
+   "site": "one.google.com",
+   "populer": 14,
+   "renk": "#FCB40C",
+   "paketler": [
+    {
+     "ad": "Lite 30 GB",
+     "donem": "month",
+     "fiyat": 3799,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Basic 100 GB",
+     "donem": "month",
+     "fiyat": 8499,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Standard 200 GB",
+     "donem": "month",
+     "fiyat": 12999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Google AI Plus (400 GB veya 2 TB)",
+     "donem": "month",
+     "fiyat": 19999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Google AI Pro 5 TB",
+     "donem": "month",
+     "fiyat": 86999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Google AI Ultra 5x 20 TB",
+     "donem": "month",
+     "fiyat": 147999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Google AI Ultra 20x 30 TB",
+     "donem": "month",
+     "fiyat": 899999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Basic 100 GB (yıllık)",
+     "donem": "year",
+     "fiyat": 83999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Google AI Plus 2 TB",
+     "donem": "month",
+     "fiyat": 35999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Google AI Plus 2 TB (yıllık)",
+     "donem": "year",
+     "fiyat": 364999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Google AI Pro 5 TB (yıllık)",
+     "donem": "year",
+     "fiyat": 869999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "ChatGPT",
+   "ad": "ChatGPT",
+   "kategori": "Yapay zekâ",
+   "site": "chatgpt.com",
+   "populer": 6,
+   "renk": "#B4B4B4",
+   "paketler": [
+    {
+     "ad": "Go",
+     "donem": "month",
+     "fiyat": 24999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Plus",
+     "donem": "month",
+     "fiyat": 99999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro 100",
+     "donem": "month",
+     "fiyat": 529999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro 200",
+     "donem": "month",
+     "fiyat": 999999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro 500",
+     "donem": "month",
+     "fiyat": 2649900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Higgsfield",
+   "ad": "Higgsfield",
+   "kategori": "Yapay zekâ",
+   "site": "higgsfield.ai",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Basic",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Ultimate",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Max",
+   "ad": "Max",
+   "kategori": "Film \/ Dizi",
+   "site": "max.com",
+   "populer": 7,
+   "renk": "#0C0C24",
+   "paketler": [
+    {
+     "ad": "Standart",
+     "donem": "month",
+     "fiyat": 22990,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Özel",
+     "donem": "month",
+     "fiyat": 29990,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Standart (yıllık)",
+     "donem": "year",
+     "fiyat": 229900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Özel (yıllık)",
+     "donem": "year",
+     "fiyat": 299900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Exxen",
+   "ad": "Exxen",
+   "kategori": "Film \/ Dizi",
+   "site": "exxen.com",
+   "populer": 8,
+   "renk": "#FCCC0C",
+   "paketler": [
+    {
+     "ad": "Exxen Reklamlı",
+     "donem": "month",
+     "fiyat": 27500,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Exxen Reklamsız",
+     "donem": "month",
+     "fiyat": 38800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "ExxenSpor Reklamlı",
+     "donem": "month",
+     "fiyat": 48600,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "ExxenSpor Reklamsız",
+     "donem": "month",
+     "fiyat": 59900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "GAİN",
+   "ad": "GAİN",
+   "kategori": "Film \/ Dizi",
+   "site": "gain.tv",
+   "populer": 9,
+   "renk": "#0C0C24",
+   "paketler": [
+    {
+     "ad": "GAİN Aylık Abonelik",
+     "donem": "month",
+     "fiyat": 24900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "TOD",
+   "ad": "TOD",
+   "kategori": "Film \/ Dizi",
+   "site": "tod.tv",
+   "populer": 22,
+   "renk": "#FCB40C",
+   "paketler": [
+    {
+     "ad": "Eğlence",
+     "donem": "month",
+     "fiyat": 16900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Spor Dünyası",
+     "donem": "month",
+     "fiyat": 35000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Taraftar",
+     "donem": "month",
+     "fiyat": 41900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Süper Dolu",
+     "donem": "month",
+     "fiyat": 52900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Süper Lig",
+     "donem": "month",
+     "fiyat": 159000,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "MUBI",
+   "ad": "MUBI",
+   "kategori": "Film \/ Dizi",
+   "site": "mubi.com",
+   "populer": 0,
+   "renk": "#0C0C84",
+   "paketler": [
+    {
+     "ad": "Aylık",
+     "donem": "month",
+     "fiyat": 22900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Yıllık",
+     "donem": "year",
+     "fiyat": 198000,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "beIN CONNECT",
+   "ad": "beIN CONNECT",
+   "kategori": "Film \/ Dizi",
+   "site": "beinconnect.com.tr",
+   "populer": 21,
+   "renk": "#542484",
+   "paketler": [
+    {
+     "ad": "Spor",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Süper Lig",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Tüm Paket",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Deezer",
+   "ad": "Deezer",
+   "kategori": "Müzik",
+   "site": "deezer.com",
+   "populer": 23,
+   "renk": "#9C3CFC",
+   "paketler": [
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": 5999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Aile",
+     "donem": "month",
+     "fiyat": 9999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Öğrenci",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Duo",
+     "donem": "month",
+     "fiyat": 7999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premium (yıllık)",
+     "donem": "year",
+     "fiyat": 53999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Duo (yıllık)",
+     "donem": "year",
+     "fiyat": 71999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Family (yıllık)",
+     "donem": "year",
+     "fiyat": 89999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Fizy",
+   "ad": "Fizy",
+   "kategori": "Müzik",
+   "site": "fizy.com",
+   "populer": 0,
+   "renk": "#CCCCCC",
+   "paketler": [
+    {
+     "ad": "fizy Öğrenci",
+     "donem": "month",
+     "fiyat": 3499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "fizy Bireysel",
+     "donem": "month",
+     "fiyat": 6999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "fizy Duo",
+     "donem": "month",
+     "fiyat": 8999,
+     "tarih": "2026-11",
+     "not": "12 ay taahhütlü"
+    },
+    {
+     "ad": "fizy Bireysel Sesli Kitap",
+     "donem": "month",
+     "fiyat": 8999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "fizy Aile",
+     "donem": "month",
+     "fiyat": 11499,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "fizy Premium +",
+     "donem": "month",
+     "fiyat": 14999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "fizy Premium (yıllık)",
+     "donem": "year",
+     "fiyat": 49990,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Storytel",
+   "ad": "Storytel",
+   "kategori": "Müzik",
+   "site": "storytel.com",
+   "populer": 0,
+   "renk": "#FC5424",
+   "paketler": [
+    {
+     "ad": "Sınırsız",
+     "donem": "month",
+     "fiyat": 32999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Aile (2 hesap)",
+     "donem": "month",
+     "fiyat": 49999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Aile (3 hesap)",
+     "donem": "month",
+     "fiyat": 62699,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Sınırsız Yıllık",
+     "donem": "year",
+     "fiyat": 197999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "S Sport+",
+   "ad": "S Sport+",
+   "kategori": "Spor",
+   "site": "ssportplus.com",
+   "populer": 25,
+   "renk": "#243C9C",
+   "paketler": [
+    {
+     "ad": "S Sport Plus",
+     "donem": "month",
+     "fiyat": 39900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "S Sport Plus (yıllık)",
+     "donem": "year",
+     "fiyat": 279900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Claude",
+   "ad": "Claude",
+   "kategori": "Yapay zekâ",
+   "site": "claude.ai",
+   "populer": 29,
+   "renk": "#E46C54",
+   "paketler": [
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": 99999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Max 5x",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Max 20x",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Pro (yıllık)",
+     "donem": "year",
+     "fiyat": 1199999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Midjourney",
+   "ad": "Midjourney",
+   "kategori": "Yapay zekâ",
+   "site": "midjourney.com",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Basic",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Standard",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Mega",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Canva",
+   "ad": "Canva",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "canva.com",
+   "populer": 19,
+   "renk": "#0CB4CC",
+   "paketler": [
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": 9999,
+     "tarih": "2025",
+     "not": "dogrula"
+    },
+    {
+     "ad": "Teams",
+     "donem": "month",
+     "fiyat": 23999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Pro (yıllık)",
+     "donem": "year",
+     "fiyat": 84999,
+     "tarih": "2025",
+     "not": "dogrula"
+    }
+   ]
+  },
+  {
+   "id": "Runway",
+   "ad": "Runway",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "runwayml.com",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Standard",
+     "donem": "month",
+     "fiyat": 79999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": 199999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Unlimited",
+     "donem": "month",
+     "fiyat": 229999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Standard (yıllık)",
+     "donem": "year",
+     "fiyat": 799999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "VEED",
+   "ad": "VEED",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "veed.io",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Lite",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": 249999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Creator",
+     "donem": "month",
+     "fiyat": 129999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Studio",
+     "donem": "month",
+     "fiyat": 399999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Creator (yıllık)",
+     "donem": "year",
+     "fiyat": 799999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro (yıllık)",
+     "donem": "year",
+     "fiyat": 1499999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Studio (yıllık)",
+     "donem": "year",
+     "fiyat": 2499999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Google Workspace",
+   "ad": "Google Workspace",
+   "kategori": "İş",
+   "site": "workspace.google.com",
+   "populer": 0,
+   "renk": "#3C84FC",
+   "paketler": [
+    {
+     "ad": "Business Starter",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Business Standard",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Business Plus",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Google Cloud",
+   "ad": "Google Cloud",
+   "kategori": "İş",
+   "site": "cloud.google.com",
+   "populer": 0,
+   "renk": "#0C84FC",
+   "paketler": []
+  },
+  {
+   "id": "Google Ads",
+   "ad": "Google Ads",
+   "kategori": "İş",
+   "site": "ads.google.com",
+   "populer": 0,
+   "renk": "#3C84FC",
+   "paketler": []
+  },
+  {
+   "id": "Google Drive",
+   "ad": "Google Drive",
+   "kategori": "Depolama",
+   "site": "drive.google.com",
+   "populer": 0,
+   "renk": "#FCB40C",
+   "paketler": [
+    {
+     "ad": "Google One Basic 100 GB",
+     "donem": "month",
+     "fiyat": 8499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "200 GB (eski plan)",
+     "donem": "month",
+     "fiyat": 12999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Google AI Plus 2 TB",
+     "donem": "month",
+     "fiyat": 35999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Google One Basic 100 GB (yıllık)",
+     "donem": "year",
+     "fiyat": 83999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Steam",
+   "ad": "Steam",
+   "kategori": "Oyun",
+   "site": "store.steampowered.com",
+   "populer": 0,
+   "renk": "#0C243C",
+   "paketler": []
+  },
+  {
+   "id": "Epic Games",
+   "ad": "Epic Games",
+   "kategori": "Oyun",
+   "site": "store.epicgames.com",
+   "populer": 0,
+   "renk": "#3C3C3C",
+   "paketler": [
+    {
+     "ad": "Fortnite Tayfası (Fortnite Crew) – iOS",
+     "donem": "month",
+     "fiyat": 7900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "PlayStation",
+   "ad": "PlayStation",
+   "kategori": "Oyun",
+   "site": "playstation.com",
+   "populer": 18,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "PS Plus Essential",
+     "donem": "month",
+     "fiyat": 40000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "PS Plus Extra",
+     "donem": "month",
+     "fiyat": 60000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "PS Plus Deluxe",
+     "donem": "month",
+     "fiyat": 71000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "PS Plus Essential (yıllık)",
+     "donem": "year",
+     "fiyat": 289000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "PS Plus Extra (yıllık)",
+     "donem": "year",
+     "fiyat": 481000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "PS Plus Deluxe (yıllık)",
+     "donem": "year",
+     "fiyat": 556000,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Lightroom",
+   "ad": "Lightroom",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "lightroom.adobe.com",
+   "populer": 0,
+   "renk": "#0C243C",
+   "paketler": [
+    {
+     "ad": "Lightroom (1 TB)",
+     "donem": "month",
+     "fiyat": 40900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Creative Cloud Pro (Lightroom dahil)…",
+     "donem": "month",
+     "fiyat": 66900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Fotoğrafçılık planı (Lightroom + Photoshop)",
+     "donem": "month",
+     "fiyat": 66900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Lightroom (1 TB) (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 406800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Lightroom (1 TB) (aylık, taahhütsüz)",
+     "donem": "month",
+     "fiyat": 60900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Fotoğrafçılık planı (1 TB) (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 802800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Fotoğrafçılık planı (1 TB) (aylık, taahhütsüz)",
+     "donem": "month",
+     "fiyat": 99900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Lightroom mobil Premium yearly 100GB (iOS)",
+     "donem": "year",
+     "fiyat": 49900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Prequel",
+   "ad": "Prequel",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "prequel.app",
+   "populer": 0,
+   "renk": "#FCB40C",
+   "paketler": [
+    {
+     "ad": "Yıllık",
+     "donem": "year",
+     "fiyat": 138999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Paramount+",
+   "ad": "Paramount+",
+   "kategori": "Film \/ Dizi",
+   "site": "paramountplus.com",
+   "populer": 0,
+   "renk": "#0C6CFC",
+   "paketler": [
+    {
+     "ad": "Temel",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "tabii",
+   "ad": "tabii",
+   "kategori": "Film \/ Dizi",
+   "site": "tabii.com",
+   "populer": 13,
+   "renk": "#0CFC9C",
+   "paketler": [
+    {
+     "ad": "tabii Premium",
+     "donem": "month",
+     "fiyat": 9900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Puhu TV",
+   "ad": "Puhu TV",
+   "kategori": "Film \/ Dizi",
+   "site": "puhutv.com",
+   "populer": 0,
+   "renk": "#FCCC24",
+   "paketler": [
+    {
+     "ad": "Aylık",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Crunchyroll",
+   "ad": "Crunchyroll",
+   "kategori": "Film \/ Dizi",
+   "site": "crunchyroll.com",
+   "populer": 0,
+   "renk": "#FC540C",
+   "paketler": [
+    {
+     "ad": "Fan",
+     "donem": "month",
+     "fiyat": 6990,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Mega Fan",
+     "donem": "month",
+     "fiyat": 8990,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Mega Fan (yıllık)",
+     "donem": "year",
+     "fiyat": 74900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Tivibu",
+   "ad": "Tivibu Go",
+   "kategori": "Telekom \/ TV",
+   "site": "tivibu.com.tr",
+   "populer": 0,
+   "renk": "#24243C",
+   "paketler": [
+    {
+     "ad": "Tivibu GO Sinema Paketi",
+     "donem": "month",
+     "fiyat": 13990,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Tivibu GO Süper Paket",
+     "donem": "month",
+     "fiyat": 15990,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Tivibu GO Sinema Paketi (yıllık)",
+     "donem": "year",
+     "fiyat": 119900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Tivibu GO Süper Paket (yıllık)",
+     "donem": "year",
+     "fiyat": 139900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "D-Smart",
+   "ad": "D-Smart Go",
+   "kategori": "Telekom \/ TV",
+   "site": "dsmart.com.tr",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "D-Smart GO Film-Dizi Paketi",
+     "donem": "month",
+     "fiyat": 7999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "D-Smart GO Mega Paket",
+     "donem": "month",
+     "fiyat": 9999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "D-Smart GO Film-Dizi Paketi (yıllık)",
+     "donem": "year",
+     "fiyat": 59999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "D-Smart GO Mega Paket (yıllık)",
+     "donem": "year",
+     "fiyat": 69999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Digiturk",
+   "ad": "Digiturk",
+   "kategori": "Telekom \/ TV",
+   "site": "digiturk.com.tr",
+   "populer": 0,
+   "renk": "#B4243C",
+   "paketler": []
+  },
+  {
+   "id": "F1 TV",
+   "ad": "F1 TV",
+   "kategori": "Spor",
+   "site": "f1tv.formula1.com",
+   "populer": 0,
+   "renk": "#E40C0C",
+   "paketler": [
+    {
+     "ad": "F1 TV Access",
+     "donem": "month",
+     "fiyat": 10999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "F1 TV Pro",
+     "donem": "month",
+     "fiyat": 28499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "F1 TV Premium",
+     "donem": "month",
+     "fiyat": 44900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "F1 TV Access (yıllık)",
+     "donem": "year",
+     "fiyat": 95000,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "F1 TV Pro (yıllık)",
+     "donem": "year",
+     "fiyat": 234999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "F1 TV Premium (yıllık)",
+     "donem": "year",
+     "fiyat": 379900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Strava",
+   "ad": "Strava",
+   "kategori": "Sağlık \/ Fitness",
+   "site": "strava.com",
+   "populer": 0,
+   "renk": "#E4540C",
+   "paketler": [
+    {
+     "ad": "Strava Abonelik",
+     "donem": "month",
+     "fiyat": 12999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Strava Abonelik (yıllık)",
+     "donem": "year",
+     "fiyat": 79999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "YouTube Music",
+   "ad": "YouTube Music",
+   "kategori": "Müzik",
+   "site": "music.youtube.com",
+   "populer": 0,
+   "renk": "#FC0C3C",
+   "paketler": [
+    {
+     "ad": "YouTube Music Premium Bireysel (iOS)",
+     "donem": "month",
+     "fiyat": 11999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "YouTube Premium (Music dahil) Bireysel (iOS)",
+     "donem": "month",
+     "fiyat": 15999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "YouTube Music Premium Aile (iOS)",
+     "donem": "month",
+     "fiyat": 19999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "YouTube Premium Aile (iOS)",
+     "donem": "month",
+     "fiyat": 31999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Music Premium Bireysel (web)",
+     "donem": "month",
+     "fiyat": 8999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Music Premium Aile (web)",
+     "donem": "month",
+     "fiyat": 14999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Music Premium Öğrenci (web)",
+     "donem": "month",
+     "fiyat": 4999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Music Premium 1 yıllık bireysel (web)",
+     "donem": "year",
+     "fiyat": 89999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Tidal",
+   "ad": "Tidal",
+   "kategori": "Müzik",
+   "site": "tidal.com",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Bireysel",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Aile",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Öğrenci",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "SoundCloud",
+   "ad": "SoundCloud",
+   "kategori": "Müzik",
+   "site": "soundcloud.com",
+   "populer": 0,
+   "renk": "#FC3C0C",
+   "paketler": [
+    {
+     "ad": "SoundCloud Go",
+     "donem": "month",
+     "fiyat": 1799,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Artist (içerik üreticisi)",
+     "donem": "month",
+     "fiyat": 12999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Artist Pro (içerik üreticisi)",
+     "donem": "month",
+     "fiyat": 31999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Artist Pro (içerik üreticisi) (yıllık)",
+     "donem": "year",
+     "fiyat": 224999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Microsoft Copilot",
+   "ad": "Microsoft Copilot",
+   "kategori": "Yapay zekâ",
+   "site": "copilot.microsoft.com",
+   "populer": 0,
+   "renk": "#0C9CE4",
+   "paketler": [
+    {
+     "ad": "Microsoft 365 Bireysel (Copilot sınırlı)",
+     "donem": "year",
+     "fiyat": 329999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Microsoft 365 Premium (Copilot dahil)",
+     "donem": "year",
+     "fiyat": 719999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "GitHub Copilot",
+   "ad": "GitHub Copilot",
+   "kategori": "Yapay zekâ",
+   "site": "github.com",
+   "populer": 0,
+   "renk": "#24292F",
+   "paketler": [
+    {
+     "ad": "Copilot Pro (iOS)",
+     "donem": "month",
+     "fiyat": 29999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Copilot Pro+ (iOS)",
+     "donem": "month",
+     "fiyat": 179999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Copilot Max (iOS)",
+     "donem": "month",
+     "fiyat": 399999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Cursor",
+   "ad": "Cursor",
+   "kategori": "Yapay zekâ",
+   "site": "cursor.com",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Ultra",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Grok",
+   "ad": "Grok",
+   "kategori": "Yapay zekâ",
+   "site": "grok.com",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "SuperGrok",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Plus",
+     "donem": "month",
+     "fiyat": 37999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Plus (yıllık)",
+     "donem": "year",
+     "fiyat": 379990,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Premium (yıllık)",
+     "donem": "year",
+     "fiyat": 1749990,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Super",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Super (yıllık)",
+     "donem": "year",
+     "fiyat": 5899990,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Ultra",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Ultra (yıllık)",
+     "donem": "year",
+     "fiyat": 11499990,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Poe",
+   "ad": "Poe",
+   "kategori": "Yapay zekâ",
+   "site": "poe.com",
+   "populer": 0,
+   "renk": "#6C84FC",
+   "paketler": [
+    {
+     "ad": "Poe Basic",
+     "donem": "month",
+     "fiyat": 24999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Poe (standart abonelik)",
+     "donem": "month",
+     "fiyat": 79999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Poe Plus",
+     "donem": "month",
+     "fiyat": 99999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Poe Basic (yıllık)",
+     "donem": "year",
+     "fiyat": 249999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Poe (standart abonelik) (yıllık)",
+     "donem": "year",
+     "fiyat": 799999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Poe Plus (yıllık)",
+     "donem": "year",
+     "fiyat": 999999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Suno",
+   "ad": "Suno",
+   "kategori": "Yapay zekâ",
+   "site": "suno.com",
+   "populer": 0,
+   "renk": "#FC5424",
+   "paketler": [
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": 32000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premier",
+     "donem": "month",
+     "fiyat": 95000,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "ElevenLabs",
+   "ad": "ElevenLabs",
+   "kategori": "Yapay zekâ",
+   "site": "elevenlabs.io",
+   "populer": 0,
+   "renk": "#CCCCCC",
+   "paketler": [
+    {
+     "ad": "Creator",
+     "donem": "month",
+     "fiyat": 99999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Creator (ikinci aylık SKU)",
+     "donem": "month",
+     "fiyat": 119999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Creator (yıllık)",
+     "donem": "year",
+     "fiyat": 999999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Leonardo AI",
+   "ad": "Leonardo AI",
+   "kategori": "Yapay zekâ",
+   "site": "leonardo.ai",
+   "populer": 0,
+   "renk": "#E4E4E4",
+   "paketler": [
+    {
+     "ad": "Essential",
+     "donem": "year",
+     "fiyat": 399999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Premium",
+     "donem": "year",
+     "fiyat": 999999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Ultimate",
+     "donem": "year",
+     "fiyat": 1999999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "DeepL",
+   "ad": "DeepL",
+   "kategori": "Yapay zekâ",
+   "site": "deepl.com",
+   "populer": 0,
+   "renk": "#0C243C",
+   "paketler": [
+    {
+     "ad": "Starter",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Advanced",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Ultimate",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Grammarly",
+   "ad": "Grammarly",
+   "kategori": "Yapay zekâ",
+   "site": "grammarly.com",
+   "populer": 0,
+   "renk": "#0C846C",
+   "paketler": [
+    {
+     "ad": "Grammarly Pro (kademe adı mağazada yok)",
+     "donem": "month",
+     "fiyat": 18499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Grammarly Pro (ikinci aylık SKU)",
+     "donem": "month",
+     "fiyat": 30999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Grammarly Pro (kademe adı mağazada yok) (yıllık)",
+     "donem": "year",
+     "fiyat": 89999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Grammarly Pro (ikinci yıllık SKU)",
+     "donem": "year",
+     "fiyat": 149999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Character.AI",
+   "ad": "Character.AI",
+   "kategori": "Yapay zekâ",
+   "site": "character.ai",
+   "populer": 0,
+   "renk": "#E4E4E4",
+   "paketler": [
+    {
+     "ad": "c.ai+",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Lovable",
+   "ad": "Lovable",
+   "kategori": "Yapay zekâ",
+   "site": "lovable.dev",
+   "populer": 0,
+   "renk": "#FC6C0C",
+   "paketler": [
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Business",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Kling AI",
+   "ad": "Kling AI",
+   "kategori": "Yapay zekâ",
+   "site": "klingai.com",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Standard plan",
+     "donem": "month",
+     "fiyat": 44999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro plan",
+     "donem": "month",
+     "fiyat": 149999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Premier plan",
+     "donem": "month",
+     "fiyat": 399999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Standard Membership (ikinci SKU)",
+     "donem": "week",
+     "fiyat": 5999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Standard Membership",
+     "donem": "week",
+     "fiyat": 7999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Pika",
+   "ad": "Pika",
+   "kategori": "Yapay zekâ",
+   "site": "pika.art",
+   "populer": 0,
+   "renk": "#B4B4B4",
+   "paketler": [
+    {
+     "ad": "Standard",
+     "donem": "month",
+     "fiyat": 59999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": 129999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Fancy",
+     "donem": "month",
+     "fiyat": 499999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Standard (yıllık)",
+     "donem": "year",
+     "fiyat": 399999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro (yıllık)",
+     "donem": "year",
+     "fiyat": 799999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro (ikinci yıllık SKU)",
+     "donem": "year",
+     "fiyat": 899999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Standard (haftalık)",
+     "donem": "week",
+     "fiyat": 34999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro (haftalık)",
+     "donem": "week",
+     "fiyat": 59999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "iCloud+",
+   "ad": "iCloud+",
+   "kategori": "Depolama",
+   "site": "icloud.com",
+   "populer": 16,
+   "renk": "#3CB4FC",
+   "paketler": [
+    {
+     "ad": "iCloud+ 50 GB",
+     "donem": "month",
+     "fiyat": 4999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "iCloud+ 200 GB",
+     "donem": "month",
+     "fiyat": 16999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "iCloud+ 2 TB",
+     "donem": "month",
+     "fiyat": 54999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "iCloud+ 6 TB",
+     "donem": "month",
+     "fiyat": 169999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "iCloud+ 12 TB",
+     "donem": "month",
+     "fiyat": 339999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Dropbox",
+   "ad": "Dropbox",
+   "kategori": "Depolama",
+   "site": "dropbox.com",
+   "populer": 0,
+   "renk": "#0C6CFC",
+   "paketler": [
+    {
+     "ad": "Dropbox Professional",
+     "donem": "month",
+     "fiyat": 7099,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Dropbox Plus",
+     "donem": "month",
+     "fiyat": 7999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Dropbox Family",
+     "donem": "month",
+     "fiyat": 13499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Dropbox Simple",
+     "donem": "month",
+     "fiyat": 17999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Dropbox Professional (yıllık)",
+     "donem": "year",
+     "fiyat": 69999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Dropbox Plus (yıllık)",
+     "donem": "year",
+     "fiyat": 79999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "MEGA",
+   "ad": "MEGA",
+   "kategori": "Depolama",
+   "site": "mega.io",
+   "populer": 0,
+   "renk": "#E40C0C",
+   "paketler": [
+    {
+     "ad": "PRO LITE",
+     "donem": "month",
+     "fiyat": 24999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "PRO I",
+     "donem": "month",
+     "fiyat": 49999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "PRO II",
+     "donem": "month",
+     "fiyat": 99999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "PRO III",
+     "donem": "month",
+     "fiyat": 149999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Essential",
+     "donem": "year",
+     "fiyat": 299999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "PRO LITE (yıllık)",
+     "donem": "year",
+     "fiyat": 349999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "PRO I (yıllık)",
+     "donem": "year",
+     "fiyat": 499999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "PRO II (yıllık)",
+     "donem": "year",
+     "fiyat": 999999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "PRO III (yıllık)",
+     "donem": "year",
+     "fiyat": 1499999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "pCloud",
+   "ad": "pCloud",
+   "kategori": "Depolama",
+   "site": "pcloud.com",
+   "populer": 0,
+   "renk": "#0CB4CC",
+   "paketler": [
+    {
+     "ad": "Ultra 10TB",
+     "donem": "month",
+     "fiyat": 149999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Proton Drive",
+   "ad": "Proton Drive",
+   "kategori": "Depolama",
+   "site": "proton.me",
+   "populer": 0,
+   "renk": "#846CFC",
+   "paketler": [
+    {
+     "ad": "Drive Plus",
+     "donem": "month",
+     "fiyat": 12499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Drive Plus 1 TB",
+     "donem": "month",
+     "fiyat": 24999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Proton Unlimited",
+     "donem": "month",
+     "fiyat": 32990,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Drive Plus (yıllık)",
+     "donem": "year",
+     "fiyat": 119900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Drive Plus 1 TB (yıllık)",
+     "donem": "year",
+     "fiyat": 239999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Proton Unlimited (yıllık)",
+     "donem": "year",
+     "fiyat": 299900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "OneDrive",
+   "ad": "OneDrive",
+   "kategori": "Depolama",
+   "site": "onedrive.live.com",
+   "populer": 0,
+   "renk": "#0C9CE4",
+   "paketler": [
+    {
+     "ad": "Microsoft 365 Temel (100 GB)",
+     "donem": "month",
+     "fiyat": 7699,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Microsoft 365 Bireysel (1 TB)",
+     "donem": "month",
+     "fiyat": 32999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Microsoft 365 Aile (6 kişiye kadar, 2 TB)",
+     "donem": "month",
+     "fiyat": 40999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Microsoft 365 Premium (2 TB)",
+     "donem": "month",
+     "fiyat": 71999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Microsoft 365 Temel (100 GB) (yıllık)",
+     "donem": "year",
+     "fiyat": 77999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Microsoft 365 Bireysel (1 TB) (yıllık)",
+     "donem": "year",
+     "fiyat": 329999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Microsoft 365 Aile (6 kişiye kadar, 2 TB) (yıllık)",
+     "donem": "year",
+     "fiyat": 409999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Microsoft 365 Premium (2 TB) (yıllık)",
+     "donem": "year",
+     "fiyat": 719999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Box",
+   "ad": "Box",
+   "kategori": "Depolama",
+   "site": "box.com",
+   "populer": 0,
+   "renk": "#0C6CCC",
+   "paketler": [
+    {
+     "ad": "Personal Pro",
+     "donem": "year",
+     "fiyat": 20999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Kaspersky",
+   "ad": "Kaspersky",
+   "kategori": "Güvenlik",
+   "site": "kaspersky.com.tr",
+   "populer": 0,
+   "renk": "#54E46C",
+   "paketler": [
+    {
+     "ad": "Kaspersky VPN – Sınırsız trafik",
+     "donem": "month",
+     "fiyat": 1499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "1 Month Subscription (3 cihaz, 1 kullanıcı)",
+     "donem": "month",
+     "fiyat": 3999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "1 Year Subscription (1 cihaz)",
+     "donem": "year",
+     "fiyat": 8999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Kaspersky VPN – Sınırsız trafik (yıllık)",
+     "donem": "year",
+     "fiyat": 9999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Kaspersky Plus – 1 cihaz",
+     "donem": "year",
+     "fiyat": 129999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Kaspersky Premium – 1 cihaz",
+     "donem": "year",
+     "fiyat": 189999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Kaspersky Plus – 3 cihaz",
+     "donem": "year",
+     "fiyat": 199999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Kaspersky Plus – 5 cihaz",
+     "donem": "year",
+     "fiyat": 289999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Kaspersky Premium – 3 cihaz",
+     "donem": "year",
+     "fiyat": 289999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Kaspersky VPN Secure Connection – 5 cihaz",
+     "donem": "year",
+     "fiyat": 62999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Bitdefender",
+   "ad": "Bitdefender",
+   "kategori": "Güvenlik",
+   "site": "bitdefender.com",
+   "populer": 0,
+   "renk": "#FC0C0C",
+   "paketler": [
+    {
+     "ad": "Mobile Security",
+     "donem": "month",
+     "fiyat": 14999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Premium VPN",
+     "donem": "month",
+     "fiyat": 17999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Total Security (App Store)",
+     "donem": "month",
+     "fiyat": 44999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Antivirus Plus (3 cihaz) – liste fiyatı",
+     "donem": "year",
+     "fiyat": 85000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Antivirus for Mac (3 cihaz) – liste fiyatı",
+     "donem": "year",
+     "fiyat": 85000,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Internet Security (3 cihaz) – liste fiyatı",
+     "donem": "year",
+     "fiyat": 109400,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Mobile Security (yıllık)",
+     "donem": "year",
+     "fiyat": 149999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Total Security (5 cihaz) – liste fiyatı",
+     "donem": "year",
+     "fiyat": 153700,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premium VPN (yıllık)",
+     "donem": "year",
+     "fiyat": 179999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Total Security (App Store) (yıllık)",
+     "donem": "year",
+     "fiyat": 499999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Ultimate Security Individual",
+     "donem": "year",
+     "fiyat": 699999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "McAfee",
+   "ad": "McAfee",
+   "kategori": "Güvenlik",
+   "site": "mcafee.com",
+   "populer": 0,
+   "renk": "#CC2424",
+   "paketler": [
+    {
+     "ad": "Basic Monthly (App Store TR)",
+     "donem": "month",
+     "fiyat": 1999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Total Protection Monthly (App Store TR)",
+     "donem": "month",
+     "fiyat": 9999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Basic Yearly (App Store TR)",
+     "donem": "year",
+     "fiyat": 19999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Total Protection Temel (1 cihaz) — yenileme",
+     "donem": "year",
+     "fiyat": 79999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Total Protection Plus (5 cihaz) — yenileme",
+     "donem": "year",
+     "fiyat": 129999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Total Protection Yearly (App Store TR)",
+     "donem": "year",
+     "fiyat": 129999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Total Protection Premium (10 cihaz) — yenileme",
+     "donem": "year",
+     "fiyat": 179999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Malwarebytes",
+   "ad": "Malwarebytes",
+   "kategori": "Güvenlik",
+   "site": "malwarebytes.com",
+   "populer": 0,
+   "renk": "#0C54FC",
+   "paketler": [
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Ultimate",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Trend Micro",
+   "ad": "Trend Micro",
+   "kategori": "Güvenlik",
+   "site": "trendmicro.com",
+   "populer": 0,
+   "renk": "#CC2424",
+   "paketler": [
+    {
+     "ad": "Mobile Security Monthly (App Store TR)",
+     "donem": "month",
+     "fiyat": 2999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Trend Micro VPN",
+     "donem": "year",
+     "fiyat": 22900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Mobile Security Yearly (App Store TR)",
+     "donem": "year",
+     "fiyat": 29999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Maximum Security (1 cihaz)",
+     "donem": "year",
+     "fiyat": 39900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Maximum Security Plus (2 cihaz)",
+     "donem": "year",
+     "fiyat": 99900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Maximum Security Plus (4 cihaz)",
+     "donem": "year",
+     "fiyat": 129900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Security Suite Pro (3 cihaz)",
+     "donem": "year",
+     "fiyat": 139900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Security Suite Pro (6 cihaz)",
+     "donem": "year",
+     "fiyat": 199900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "F-Secure",
+   "ad": "F-Secure",
+   "kategori": "Güvenlik",
+   "site": "f-secure.com",
+   "populer": 0,
+   "renk": "#0C3CFC",
+   "paketler": [
+    {
+     "ad": "VPN — 12 Months (App Store TR)",
+     "donem": "year",
+     "fiyat": 199999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Mobile Security — 12 Months (App Store TR)",
+     "donem": "year",
+     "fiyat": 249999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Total — 12 months 5 devices (App Store TR)",
+     "donem": "year",
+     "fiyat": 499999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "1Password",
+   "ad": "1Password",
+   "kategori": "Güvenlik",
+   "site": "1password.com",
+   "populer": 0,
+   "renk": "#3C3C3C",
+   "paketler": [
+    {
+     "ad": "Individual Monthly",
+     "donem": "month",
+     "fiyat": 22999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Family Monthly",
+     "donem": "month",
+     "fiyat": 34999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Teams Monthly",
+     "donem": "month",
+     "fiyat": 129999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Individual Annual",
+     "donem": "year",
+     "fiyat": 199999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Family Annual",
+     "donem": "year",
+     "fiyat": 299999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Teams Annual",
+     "donem": "year",
+     "fiyat": 1499999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Bitwarden",
+   "ad": "Bitwarden",
+   "kategori": "Güvenlik",
+   "site": "bitwarden.com",
+   "populer": 0,
+   "renk": "#0C54E4",
+   "paketler": [
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Families",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "LastPass",
+   "ad": "LastPass",
+   "kategori": "Güvenlik",
+   "site": "lastpass.com",
+   "populer": 0,
+   "renk": "#CC2424",
+   "paketler": [
+    {
+     "ad": "Premium (App Store TR)",
+     "donem": "year",
+     "fiyat": 22999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Proton Pass",
+   "ad": "Proton Pass",
+   "kategori": "Güvenlik",
+   "site": "proton.me",
+   "populer": 0,
+   "renk": "#846CFC",
+   "paketler": [
+    {
+     "ad": "Pass Plus (12 months) — App Store TR",
+     "donem": "year",
+     "fiyat": 149999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Proton Unlimited (12 months) — App Store TR",
+     "donem": "year",
+     "fiyat": 299900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "NordVPN",
+   "ad": "NordVPN",
+   "kategori": "VPN \/ Gizlilik",
+   "site": "nordvpn.com",
+   "populer": 0,
+   "renk": "#3C54FC",
+   "paketler": [
+    {
+     "ad": "1-month plan (App Store TR)",
+     "donem": "month",
+     "fiyat": 29999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "12-Month Plan (App Store TR)",
+     "donem": "year",
+     "fiyat": 45999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "1-year plan \/ best price (App Store TR)",
+     "donem": "year",
+     "fiyat": 99999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "ExpressVPN",
+   "ad": "ExpressVPN",
+   "kategori": "VPN \/ Gizlilik",
+   "site": "expressvpn.com",
+   "populer": 0,
+   "renk": "#E43C3C",
+   "paketler": [
+    {
+     "ad": "1-Month Subscription (App Store TR)",
+     "donem": "month",
+     "fiyat": 23999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "1-Month Plan Basic (App Store TR)",
+     "donem": "month",
+     "fiyat": 59999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "12-Month Subscription (App Store TR)",
+     "donem": "year",
+     "fiyat": 179999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "12-Month Plan Basic (App Store TR)",
+     "donem": "year",
+     "fiyat": 399999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "12-Month Subscription alternatif (App Store TR)",
+     "donem": "year",
+     "fiyat": 449999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Surfshark",
+   "ad": "Surfshark",
+   "kategori": "VPN \/ Gizlilik",
+   "site": "surfshark.com",
+   "populer": 0,
+   "renk": "#24B4B4",
+   "paketler": [
+    {
+     "ad": "1 Month Unlimited VPN (App Store TR)",
+     "donem": "month",
+     "fiyat": 29999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "12 Months Unlimited VPN (App Store TR)",
+     "donem": "year",
+     "fiyat": 159900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Proton VPN",
+   "ad": "Proton VPN",
+   "kategori": "VPN \/ Gizlilik",
+   "site": "protonvpn.com",
+   "populer": 0,
+   "renk": "#6C54FC",
+   "paketler": [
+    {
+     "ad": "VPN Plus (App Store TR)",
+     "donem": "month",
+     "fiyat": 29999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Proton Unlimited (App Store TR)",
+     "donem": "month",
+     "fiyat": 37900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "VPN Plus (App Store TR) (yıllık)",
+     "donem": "year",
+     "fiyat": 254999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Proton Unlimited (App Store TR) (yıllık)",
+     "donem": "year",
+     "fiyat": 299900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "CyberGhost",
+   "ad": "CyberGhost",
+   "kategori": "VPN \/ Gizlilik",
+   "site": "cyberghostvpn.com",
+   "populer": 0,
+   "renk": "#FCCC0C",
+   "paketler": [
+    {
+     "ad": "1-Month Plan (App Store TR)",
+     "donem": "month",
+     "fiyat": 4899,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "12-Month Plan (App Store TR)",
+     "donem": "year",
+     "fiyat": 41999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "12-Month Plan alternatif (App Store TR)",
+     "donem": "year",
+     "fiyat": 159900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "12 month subscription alternatif (App Store TR)",
+     "donem": "year",
+     "fiyat": 249999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Mullvad",
+   "ad": "Mullvad",
+   "kategori": "VPN \/ Gizlilik",
+   "site": "mullvad.net",
+   "populer": 0,
+   "renk": "#CC9C3C",
+   "paketler": [
+    {
+     "ad": "30 day subscription (App Store TR)",
+     "donem": "month",
+     "fiyat": 24499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "30 day subscription alternatif (App Store TR)",
+     "donem": "month",
+     "fiyat": 27900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "IPVanish",
+   "ad": "IPVanish",
+   "kategori": "VPN \/ Gizlilik",
+   "site": "ipvanish.com",
+   "populer": 0,
+   "renk": "#6CB43C",
+   "paketler": [
+    {
+     "ad": "1-Month Subscription (App Store TR)",
+     "donem": "month",
+     "fiyat": 39999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "1-Month Subscription alternatif (App Store TR)",
+     "donem": "month",
+     "fiyat": 49999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "1 Year Subscription (App Store TR)",
+     "donem": "year",
+     "fiyat": 99999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Windscribe",
+   "ad": "Windscribe",
+   "kategori": "VPN \/ Gizlilik",
+   "site": "windscribe.com",
+   "populer": 0,
+   "renk": "#0C0C24",
+   "paketler": [
+    {
+     "ad": "Monthly Subscription (App Store TR)",
+     "donem": "month",
+     "fiyat": 19999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro Monthly (App Store TR)",
+     "donem": "month",
+     "fiyat": 49999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Yearly Pro alternatif (App Store TR)",
+     "donem": "year",
+     "fiyat": 149999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro Yearly (App Store TR)",
+     "donem": "year",
+     "fiyat": 249999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "TunnelBear",
+   "ad": "TunnelBear",
+   "kategori": "VPN \/ Gizlilik",
+   "site": "tunnelbear.com",
+   "populer": 0,
+   "renk": "#545454",
+   "paketler": [
+    {
+     "ad": "Monthly - 8.99 (App Store TR)",
+     "donem": "month",
+     "fiyat": 39999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Monthly - 10.99 (App Store TR)",
+     "donem": "month",
+     "fiyat": 59999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Black Friday Cyber Monday (App Store TR)",
+     "donem": "year",
+     "fiyat": 199999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Annual Default (App Store TR)",
+     "donem": "year",
+     "fiyat": 399999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Notion",
+   "ad": "Notion",
+   "kategori": "İş",
+   "site": "notion.com",
+   "populer": 0,
+   "renk": "#848484",
+   "paketler": [
+    {
+     "ad": "Plus Monthly (App Store TR)",
+     "donem": "month",
+     "fiyat": 49999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Business (App Store TR)",
+     "donem": "month",
+     "fiyat": 129999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Plus Yearly (App Store TR)",
+     "donem": "year",
+     "fiyat": 499999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Business (App Store TR) (yıllık)",
+     "donem": "year",
+     "fiyat": 1299999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Evernote",
+   "ad": "Evernote",
+   "kategori": "İş",
+   "site": "evernote.com",
+   "populer": 0,
+   "renk": "#0C9C24",
+   "paketler": [
+    {
+     "ad": "Personal Monthly (App Store TR)",
+     "donem": "month",
+     "fiyat": 35999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Personal Monthly alternatif (App Store TR)",
+     "donem": "month",
+     "fiyat": 40999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Premium (App Store TR)",
+     "donem": "month",
+     "fiyat": 45999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Personal (App Store TR)",
+     "donem": "year",
+     "fiyat": 350000,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Professional Weekly (App Store TR)",
+     "donem": "week",
+     "fiyat": 15499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Todoist",
+   "ad": "Todoist",
+   "kategori": "İş",
+   "site": "todoist.com",
+   "populer": 0,
+   "renk": "#E43C3C",
+   "paketler": [
+    {
+     "ad": "Pro Monthly (App Store TR)",
+     "donem": "month",
+     "fiyat": 24999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro Yearly (App Store TR)",
+     "donem": "year",
+     "fiyat": 199900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Zoom",
+   "ad": "Zoom",
+   "kategori": "İş",
+   "site": "zoom.us",
+   "populer": 0,
+   "renk": "#0C6CFC",
+   "paketler": [
+    {
+     "ad": "My Notes (Monthly) — eklenti",
+     "donem": "month",
+     "fiyat": 45900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Zoom Workplace Pro (Monthly)",
+     "donem": "month",
+     "fiyat": 77900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "My Notes (Annual) — eklenti",
+     "donem": "year",
+     "fiyat": 459900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Zoom Workplace Pro (Annual)",
+     "donem": "year",
+     "fiyat": 779999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Adobe Creative Cloud",
+   "ad": "Adobe Creative Cloud",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "adobe.com",
+   "populer": 0,
+   "renk": "#E40C0C",
+   "paketler": [
+    {
+     "ad": "Lightroom (tek uygulama)",
+     "donem": "month",
+     "fiyat": 40900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Creative Cloud Pro — Öğrenci\/Öğretmen (EDU)",
+     "donem": "month",
+     "fiyat": 66900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Fotoğrafçılık planı (Photography)",
+     "donem": "month",
+     "fiyat": 66900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "After Effects (tek uygulama)",
+     "donem": "month",
+     "fiyat": 76900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Illustrator (tek uygulama)",
+     "donem": "month",
+     "fiyat": 76900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "InDesign (tek uygulama)",
+     "donem": "month",
+     "fiyat": 76900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Creative Cloud Standard (Bireysel)",
+     "donem": "month",
+     "fiyat": 179900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Creative Cloud Pro (Bireysel)",
+     "donem": "month",
+     "fiyat": 229900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Creative Cloud Pro (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 2638800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Creative Cloud Pro (aylık, taahhütsüz)",
+     "donem": "month",
+     "fiyat": 344900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Creative Cloud Standard (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 2038800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Creative Cloud Standard (aylık, taahhütsüz)",
+     "donem": "month",
+     "fiyat": 269900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Creative Cloud Pro — Öğrenci\/Öğretmen (yıllık peşin)",
+     "donem": "year",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Illustrator (tek uygulama, yıllık peşin)",
+     "donem": "year",
+     "fiyat": 886800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Illustrator (tek uygulama, aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 115538,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "After Effects (tek uygulama, yıllık peşin)",
+     "donem": "year",
+     "fiyat": 886800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "After Effects (tek uygulama, aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 115538,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "InDesign (tek uygulama, yıllık peşin)",
+     "donem": "year",
+     "fiyat": 886800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "InDesign (tek uygulama, aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 115538,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Adobe Acrobat",
+   "ad": "Adobe Acrobat",
+   "kategori": "İş",
+   "site": "acrobat.adobe.com",
+   "populer": 0,
+   "renk": "#B40C0C",
+   "paketler": [
+    {
+     "ad": "Acrobat Premium - Monthly",
+     "donem": "month",
+     "fiyat": 4299,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "PDF Edit and Convert Monthly",
+     "donem": "month",
+     "fiyat": 6699,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Acrobat Premium - Monthly (2. SKU)",
+     "donem": "month",
+     "fiyat": 7299,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "AI Assistant for Acrobat — eklenti",
+     "donem": "month",
+     "fiyat": 16900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Acrobat Premium - Monthly (3. SKU)",
+     "donem": "month",
+     "fiyat": 24999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Acrobat Standard",
+     "donem": "month",
+     "fiyat": 50900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Acrobat Pro",
+     "donem": "month",
+     "fiyat": 66900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Adobe Acrobat Pro - Monthly",
+     "donem": "month",
+     "fiyat": 69999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Acrobat Studio",
+     "donem": "month",
+     "fiyat": 83900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Acrobat Premium - Yearly",
+     "donem": "year",
+     "fiyat": 31999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Acrobat Premium - Yearly (2. SKU)",
+     "donem": "year",
+     "fiyat": 49999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Acrobat Premium - Yearly (3. SKU)",
+     "donem": "year",
+     "fiyat": 119999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Acrobat Standard (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 610800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Acrobat Standard (aylık, taahhütsüz)",
+     "donem": "month",
+     "fiyat": 83900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Acrobat Pro (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 802800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Acrobat Pro (aylık, taahhütsüz)",
+     "donem": "month",
+     "fiyat": 99900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Acrobat Pro — Öğrenci\/Öğretmen",
+     "donem": "month",
+     "fiyat": 66900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Adobe Photoshop",
+   "ad": "Adobe Photoshop",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "photoshop.adobe.com",
+   "populer": 0,
+   "renk": "#0C243C",
+   "paketler": [
+    {
+     "ad": "Adobe Design Mobile - Monthly (paket)",
+     "donem": "month",
+     "fiyat": 10999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Ps Mobile & Web Monthly (ek SKU 2)",
+     "donem": "month",
+     "fiyat": 17999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Photoshop on the iPad - Monthly",
+     "donem": "month",
+     "fiyat": 18999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Photoshop Mobile Firefly Monthly",
+     "donem": "month",
+     "fiyat": 24999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Photoshop Mobile & Web Monthly",
+     "donem": "month",
+     "fiyat": 34999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Photoshop (tek uygulama, masaüstü+web+mobil)",
+     "donem": "month",
+     "fiyat": 76900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Ps Mobile & Web Monthly (ek SKU)",
+     "donem": "month",
+     "fiyat": 149999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Photoshop on the iPad - Yearly",
+     "donem": "year",
+     "fiyat": 94999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Adobe Design Mobile - Yearly (paket)",
+     "donem": "year",
+     "fiyat": 109999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Photoshop Mobile Firefly Yearly",
+     "donem": "year",
+     "fiyat": 249999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Photoshop Mobile & Web Yearly",
+     "donem": "year",
+     "fiyat": 299999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Photoshop (tek uygulama, yıllık peşin)",
+     "donem": "year",
+     "fiyat": 886800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Photoshop (tek uygulama, aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 115538,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Adobe Premiere Pro",
+   "ad": "Adobe Premiere Pro",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "adobe.com",
+   "populer": 0,
+   "renk": "#E40C0C",
+   "paketler": [
+    {
+     "ad": "Premiere Mobile Monthly",
+     "donem": "month",
+     "fiyat": 34999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Premiere Pro (tek uygulama)",
+     "donem": "month",
+     "fiyat": 76900,
+     "tarih": "2026-11",
+     "not": "yıllık taahhütlü"
+    },
+    {
+     "ad": "Premiere Mobile Yearly",
+     "donem": "year",
+     "fiyat": 299999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Premiere Pro (tek uygulama, yıllık peşin)",
+     "donem": "year",
+     "fiyat": 886800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Premiere Pro (tek uygulama, aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 115538,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Adobe Express",
+   "ad": "Adobe Express",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "express.adobe.com",
+   "populer": 0,
+   "renk": "#0C0C24",
+   "paketler": [
+    {
+     "ad": "Express Subscription - Monthly",
+     "donem": "month",
+     "fiyat": 3499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Adobe Express Monthly",
+     "donem": "month",
+     "fiyat": 9799,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Adobe Design Mobile - Monthly (paket)",
+     "donem": "month",
+     "fiyat": 10999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Adobe Express Premium (web)",
+     "donem": "month",
+     "fiyat": 33900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Adobe Express - Yearly",
+     "donem": "year",
+     "fiyat": 34999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Adobe Express Yearly",
+     "donem": "year",
+     "fiyat": 94999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Adobe Design Mobile - Yearly (paket)",
+     "donem": "year",
+     "fiyat": 109999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Adobe Express Yearly (2. SKU)",
+     "donem": "year",
+     "fiyat": 119999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Adobe Express Premium - Annual",
+     "donem": "year",
+     "fiyat": 449999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Adobe Express Premium (web, yıllık peşin)",
+     "donem": "year",
+     "fiyat": 334800,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Figma",
+   "ad": "Figma",
+   "kategori": "İş",
+   "site": "figma.com",
+   "populer": 0,
+   "renk": "#FC6C3C",
+   "paketler": [
+    {
+     "ad": "Professional",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Organization",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Trello",
+   "ad": "Trello",
+   "kategori": "İş",
+   "site": "trello.com",
+   "populer": 0,
+   "renk": "#0C54B4",
+   "paketler": [
+    {
+     "ad": "Standard",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Miro",
+   "ad": "Miro",
+   "kategori": "İş",
+   "site": "miro.com",
+   "populer": 0,
+   "renk": "#FCE43C",
+   "paketler": [
+    {
+     "ad": "Starter",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Business",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Zapier",
+   "ad": "Zapier",
+   "kategori": "İş",
+   "site": "zapier.com",
+   "populer": 0,
+   "renk": "#FC540C",
+   "paketler": [
+    {
+     "ad": "Professional",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Team",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Zoho",
+   "ad": "Zoho",
+   "kategori": "İş",
+   "site": "zoho.com",
+   "populer": 0,
+   "renk": "#3C84CC",
+   "paketler": [
+    {
+     "ad": "Standard",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Professional",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "LinkedIn Premium",
+   "ad": "LinkedIn Premium",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "linkedin.com",
+   "populer": 0,
+   "renk": "#0C6CCC",
+   "paketler": [
+    {
+     "ad": "Career",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Business",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Sales Navigator",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Videoleap",
+   "ad": "Videoleap",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "videoleapapp.com",
+   "populer": 0,
+   "renk": "#E45454",
+   "paketler": [
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Remini",
+   "ad": "Remini",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "remini.ai",
+   "populer": 0,
+   "renk": "#9C2424",
+   "paketler": [
+    {
+     "ad": "Remini Lite Weekly",
+     "donem": "week",
+     "fiyat": 9999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Remini Lite Weekly (2)",
+     "donem": "week",
+     "fiyat": 11999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Remini Pro Weekly (3)",
+     "donem": "week",
+     "fiyat": 19999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Remini Pro Weekly (2)",
+     "donem": "week",
+     "fiyat": 21999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Remini Pro Weekly",
+     "donem": "week",
+     "fiyat": 24999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Remini Lite Weekly (3)",
+     "donem": "week",
+     "fiyat": 29999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "FaceApp",
+   "ad": "FaceApp",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "faceapp.com",
+   "populer": 0,
+   "renk": "#5484E4",
+   "paketler": [
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Facetune",
+   "ad": "Facetune",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "facetuneapp.com",
+   "populer": 0,
+   "renk": "#54CCE4",
+   "paketler": [
+    {
+     "ad": "Aylık",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Yıllık",
+     "donem": "year",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "VSCO",
+   "ad": "VSCO",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "vsco.co",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "VSCO Plus",
+     "donem": "month",
+     "fiyat": 8799,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "VSCO Pro",
+     "donem": "month",
+     "fiyat": 29999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "VSCO Plus (yıllık)",
+     "donem": "year",
+     "fiyat": 99999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "VSCO Pro (yıllık)",
+     "donem": "year",
+     "fiyat": 149999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Photoroom",
+   "ad": "Photoroom",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "photoroom.com",
+   "populer": 0,
+   "renk": "#6C3CFC",
+   "paketler": [
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Epidemic Sound",
+   "ad": "Epidemic Sound",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "epidemicsound.com",
+   "populer": 0,
+   "renk": "#84846C",
+   "paketler": [
+    {
+     "ad": "Personal",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Commercial",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Artlist",
+   "ad": "Artlist",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "artlist.io",
+   "populer": 0,
+   "renk": "#FCE424",
+   "paketler": [
+    {
+     "ad": "Music & SFX",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Max",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Envato Elements",
+   "ad": "Envato Elements",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "elements.envato.com",
+   "populer": 0,
+   "renk": "#84E454",
+   "paketler": [
+    {
+     "ad": "Aylık",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Yıllık",
+     "donem": "year",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Trendyol Plus",
+   "ad": "Trendyol Plus",
+   "kategori": "Alışveriş",
+   "site": "trendyol.com",
+   "populer": 0,
+   "renk": "#FC6C0C",
+   "paketler": [
+    {
+     "ad": "Trendyol Plus (standart)",
+     "donem": "month",
+     "fiyat": 7500,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Yemeksepeti Pro",
+   "ad": "Yemeksepeti Pro",
+   "kategori": "Yemek \/ Ulaşım",
+   "site": "yemeksepeti.com",
+   "populer": 27,
+   "renk": "#FC0C54",
+   "paketler": [
+    {
+     "ad": "Aylık",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Getir",
+   "ad": "Getir",
+   "kategori": "Yemek \/ Ulaşım",
+   "site": "getir.com",
+   "populer": 0,
+   "renk": "#FCCC0C",
+   "paketler": []
+  },
+  {
+   "id": "Uber One",
+   "ad": "Uber One",
+   "kategori": "Yemek \/ Ulaşım",
+   "site": "uber.com",
+   "populer": 0,
+   "renk": "#9C9C9C",
+   "paketler": [
+    {
+     "ad": "Aylık",
+     "donem": "month",
+     "fiyat": 24999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Yıllık",
+     "donem": "year",
+     "fiyat": 249990,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Xbox Game Pass",
+   "ad": "Xbox Game Pass",
+   "kategori": "Oyun",
+   "site": "xbox.com",
+   "populer": 17,
+   "renk": "#549C0C",
+   "paketler": [
+    {
+     "ad": "Xbox Game Pass Essential",
+     "donem": "month",
+     "fiyat": 26900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Xbox Game Pass Premium",
+     "donem": "month",
+     "fiyat": 40900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "PC Game Pass",
+     "donem": "month",
+     "fiyat": 41900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Xbox Game Pass Ultimate",
+     "donem": "month",
+     "fiyat": 52900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Nintendo Switch Online",
+   "ad": "Nintendo Switch Online",
+   "kategori": "Oyun",
+   "site": "nintendo.com",
+   "populer": 0,
+   "renk": "#E40C0C",
+   "paketler": [
+    {
+     "ad": "Bireysel",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Aile",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Expansion Pack",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "EA Play",
+   "ad": "EA Play",
+   "kategori": "Oyun",
+   "site": "ea.com",
+   "populer": 0,
+   "renk": "#3C3C3C",
+   "paketler": [
+    {
+     "ad": "EA Play 1 Aylık (Xbox TR)",
+     "donem": "month",
+     "fiyat": 21999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "EA Play 12 Aylık (Xbox TR)",
+     "donem": "year",
+     "fiyat": 149999,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Ubisoft+",
+   "ad": "Ubisoft+",
+   "kategori": "Oyun",
+   "site": "ubisoft.com",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Ubisoft+ Classics (Game+)",
+     "donem": "month",
+     "fiyat": 19900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Ubisoft+ Premium (Game+)",
+     "donem": "month",
+     "fiyat": 39900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Ubisoft+ & GeForce NOW bundle (Game+)",
+     "donem": "month",
+     "fiyat": 89900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Apple Arcade",
+   "ad": "Apple Arcade",
+   "kategori": "Oyun",
+   "site": "apple.com",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Aylık",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "GeForce NOW",
+   "ad": "GeForce NOW",
+   "kategori": "Oyun",
+   "site": "nvidia.com",
+   "populer": 0,
+   "renk": "#6CB40C",
+   "paketler": [
+    {
+     "ad": "Performance (Game+)",
+     "donem": "month",
+     "fiyat": 59900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Ultimate (Game+)",
+     "donem": "month",
+     "fiyat": 119900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Performance (Game+) (yıllık)",
+     "donem": "year",
+     "fiyat": 658800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Ultimate (Game+) (yıllık)",
+     "donem": "year",
+     "fiyat": 1198800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Performance 1 Hafta",
+     "donem": "week",
+     "fiyat": 29900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Discord Nitro",
+   "ad": "Discord Nitro",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "discord.com",
+   "populer": 0,
+   "renk": "#546CFC",
+   "paketler": [
+    {
+     "ad": "Nitro Basic",
+     "donem": "month",
+     "fiyat": 3799,
+     "tarih": "2024",
+     "not": "eski olabilir"
+    },
+    {
+     "ad": "Nitro",
+     "donem": "month",
+     "fiyat": 10499,
+     "tarih": "2024",
+     "not": "eski olabilir"
+    },
+    {
+     "ad": "Nitro (yıllık)",
+     "donem": "year",
+     "fiyat": 104999,
+     "tarih": "2024",
+     "not": "eski olabilir"
+    }
+   ]
+  },
+  {
+   "id": "Roblox Premium",
+   "ad": "Roblox Premium",
+   "kategori": "Oyun",
+   "site": "roblox.com",
+   "populer": 0,
+   "renk": "#3C54FC",
+   "paketler": [
+    {
+     "ad": "450",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "1000",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "2200",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Twitch",
+   "ad": "Twitch",
+   "kategori": "Video",
+   "site": "twitch.tv",
+   "populer": 0,
+   "renk": "#9C3CFC",
+   "paketler": [
+    {
+     "ad": "Tier 1",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Turbo",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Apple One",
+   "ad": "Apple One",
+   "kategori": "Depolama",
+   "site": "apple.com",
+   "populer": 20,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Individual",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Family",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Premier",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Duolingo",
+   "ad": "Duolingo",
+   "kategori": "Eğitim \/ Dil",
+   "site": "duolingo.com",
+   "populer": 28,
+   "renk": "#84CC0C",
+   "paketler": [
+    {
+     "ad": "Super",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Max",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Family",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Coursera Plus",
+   "ad": "Coursera Plus",
+   "kategori": "Eğitim \/ Dil",
+   "site": "coursera.org",
+   "populer": 0,
+   "renk": "#0C54CC",
+   "paketler": [
+    {
+     "ad": "Aylık",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Yıllık",
+     "donem": "year",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Udemy",
+   "ad": "Udemy",
+   "kategori": "Eğitim \/ Dil",
+   "site": "udemy.com",
+   "populer": 0,
+   "renk": "#9C3CFC",
+   "paketler": [
+    {
+     "ad": "Personal Plan - Monthly (App Store TR)",
+     "donem": "month",
+     "fiyat": 38999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "MasterClass",
+   "ad": "MasterClass",
+   "kategori": "Eğitim \/ Dil",
+   "site": "masterclass.com",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Standard",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Plus",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Busuu",
+   "ad": "Busuu",
+   "kategori": "Eğitim \/ Dil",
+   "site": "busuu.com",
+   "populer": 0,
+   "renk": "#0C6CE4",
+   "paketler": [
+    {
+     "ad": "Monthly Subscription (App Store TR)",
+     "donem": "month",
+     "fiyat": 3499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Monthly Premium Plan (App Store TR)",
+     "donem": "month",
+     "fiyat": 8490,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Annual Subscription (App Store TR)",
+     "donem": "year",
+     "fiyat": 9999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "12 Months Premium (App Store TR)",
+     "donem": "year",
+     "fiyat": 50900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "12 Months Premium alternatif (App Store TR)",
+     "donem": "year",
+     "fiyat": 109900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "12 Months Premium Plus (App Store TR)",
+     "donem": "year",
+     "fiyat": 152999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Memrise",
+   "ad": "Memrise",
+   "kategori": "Eğitim \/ Dil",
+   "site": "memrise.com",
+   "populer": 0,
+   "renk": "#FCCC0C",
+   "paketler": [
+    {
+     "ad": "Memrise Examprep Monthly",
+     "donem": "month",
+     "fiyat": 99999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Memrise Advanced Speaking Monthly",
+     "donem": "month",
+     "fiyat": 119999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Memrise Advanced Speaking Annual",
+     "donem": "year",
+     "fiyat": 799999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Memrise Examprep Annual",
+     "donem": "year",
+     "fiyat": 1999999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Quizlet",
+   "ad": "Quizlet",
+   "kategori": "Eğitim \/ Dil",
+   "site": "quizlet.com",
+   "populer": 0,
+   "renk": "#3C54FC",
+   "paketler": [
+    {
+     "ad": "Plus",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Codecademy",
+   "ad": "Codecademy",
+   "kategori": "Eğitim \/ Dil",
+   "site": "codecademy.com",
+   "populer": 0,
+   "renk": "#243C54",
+   "paketler": [
+    {
+     "ad": "Plus",
+     "donem": "month",
+     "fiyat": 60900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": 80999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Plus (yıllık)",
+     "donem": "year",
+     "fiyat": 579999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro (yıllık)",
+     "donem": "year",
+     "fiyat": 779999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Fitbit Premium",
+   "ad": "Fitbit Premium",
+   "kategori": "Sağlık \/ Fitness",
+   "site": "fitbit.com",
+   "populer": 0,
+   "renk": "#E43C3C",
+   "paketler": [
+    {
+     "ad": "Aylık",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Yıllık",
+     "donem": "year",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Calm",
+   "ad": "Calm",
+   "kategori": "Sağlık \/ Fitness",
+   "site": "calm.com",
+   "populer": 0,
+   "renk": "#3CB4E4",
+   "paketler": [
+    {
+     "ad": "Aylık",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Yıllık",
+     "donem": "year",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "MyFitnessPal",
+   "ad": "MyFitnessPal",
+   "kategori": "Sağlık \/ Fitness",
+   "site": "myfitnesspal.com",
+   "populer": 0,
+   "renk": "#0C6CE4",
+   "paketler": [
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Premium+",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Premium (yıllık)",
+     "donem": "year",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "GitHub",
+   "ad": "GitHub",
+   "kategori": "Yazılım \/ Bulut",
+   "site": "github.com",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Team",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "JetBrains",
+   "ad": "JetBrains",
+   "kategori": "Yazılım \/ Bulut",
+   "site": "jetbrains.com",
+   "populer": 0,
+   "renk": "#FC0C9C",
+   "paketler": [
+    {
+     "ad": "All Products Pack",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Tek IDE",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Cloudflare",
+   "ad": "Cloudflare",
+   "kategori": "Yazılım \/ Bulut",
+   "site": "cloudflare.com",
+   "populer": 0,
+   "renk": "#FC540C",
+   "paketler": [
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Business",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Hostinger",
+   "ad": "Hostinger",
+   "kategori": "Yazılım \/ Bulut",
+   "site": "hostinger.com.tr",
+   "populer": 0,
+   "renk": "#6C3CE4",
+   "paketler": [
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Business",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Telegram Premium",
+   "ad": "Telegram Premium",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "telegram.org",
+   "populer": 0,
+   "renk": "#249CE4",
+   "paketler": [
+    {
+     "ad": "Telegram Premium",
+     "donem": "year",
+     "fiyat": 135999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Telegram Premium (One Week)",
+     "donem": "week",
+     "fiyat": 5999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Telegram Premium (aylık, iOS)",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "X Premium",
+   "ad": "X Premium",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "x.com",
+   "populer": 0,
+   "renk": "#B4B4B4",
+   "paketler": [
+    {
+     "ad": "Plus",
+     "donem": "month",
+     "fiyat": 37999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": 174999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Super",
+     "donem": "month",
+     "fiyat": 589999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Ultra",
+     "donem": "month",
+     "fiyat": 1149999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Snapchat+",
+   "ad": "Snapchat+",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "snapchat.com",
+   "populer": 0,
+   "renk": "#CCCCCC",
+   "paketler": [
+    {
+     "ad": "Snapchat+",
+     "donem": "month",
+     "fiyat": 4799,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Snapchat+ Aile",
+     "donem": "month",
+     "fiyat": 7999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Tinder",
+   "ad": "Tinder",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "tinder.com",
+   "populer": 0,
+   "renk": "#FC546C",
+   "paketler": [
+    {
+     "ad": "Plus",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Gold",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Platinum",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Bumble",
+   "ad": "Bumble",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "bumble.com",
+   "populer": 0,
+   "renk": "#FCE454",
+   "paketler": [
+    {
+     "ad": "Boost",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Hinge",
+   "ad": "Hinge",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "hinge.co",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Preferred",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Hinge+",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Reddit Premium",
+   "ad": "Reddit Premium",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "reddit.com",
+   "populer": 0,
+   "renk": "#FC3C0C",
+   "paketler": [
+    {
+     "ad": "Reddit Premium",
+     "donem": "year",
+     "fiyat": 43999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Truecaller",
+   "ad": "Truecaller",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "truecaller.com",
+   "populer": 0,
+   "renk": "#0C24FC",
+   "paketler": [
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Gold",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Turkcell",
+   "ad": "Turkcell",
+   "kategori": "Telekom \/ TV",
+   "site": "turkcell.com.tr",
+   "populer": 0,
+   "renk": "#0C549C",
+   "paketler": []
+  },
+  {
+   "id": "Vodafone",
+   "ad": "Vodafone",
+   "kategori": "Telekom \/ TV",
+   "site": "vodafone.com.tr",
+   "populer": 0,
+   "renk": "#E40C0C",
+   "paketler": []
+  },
+  {
+   "id": "Türk Telekom",
+   "ad": "Türk Telekom",
+   "kategori": "Telekom \/ TV",
+   "site": "turktelekom.com.tr",
+   "populer": 0,
+   "renk": "#00A0DF",
+   "paketler": []
+  },
+  {
+   "id": "Superonline",
+   "ad": "Superonline",
+   "kategori": "Telekom \/ TV",
+   "site": "superonline.net",
+   "populer": 0,
+   "renk": "#00AEEF",
+   "paketler": []
+  },
+  {
+   "id": "TurkNet",
+   "ad": "TurkNet",
+   "kategori": "Telekom \/ TV",
+   "site": "turk.net",
+   "populer": 0,
+   "renk": "#3C0C54",
+   "paketler": []
+  },
+  {
+   "id": "Google Play",
+   "ad": "Google Play",
+   "kategori": "Yazılım \/ Bulut",
+   "site": "play.google.com",
+   "populer": 0,
+   "renk": "#01875F",
+   "paketler": []
+  },
+  {
+   "id": "Instagram",
+   "ad": "Instagram",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "instagram.com",
+   "populer": 0,
+   "renk": "#FC9C0C",
+   "paketler": [
+    {
+     "ad": "Meta Verified Standard",
+     "donem": "month",
+     "fiyat": 25999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Instagram Plus (Meta One)",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Facebook",
+   "ad": "Facebook",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "facebook.com",
+   "populer": 0,
+   "renk": "#0C6CFC",
+   "paketler": [
+    {
+     "ad": "Facebook Plus",
+     "donem": "month",
+     "fiyat": 5599,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "WhatsApp",
+   "ad": "WhatsApp",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "whatsapp.com",
+   "populer": 0,
+   "renk": "#0CE46C",
+   "paketler": [
+    {
+     "ad": "WhatsApp Plus",
+     "donem": "month",
+     "fiyat": 4199,
+     "tarih": "2026-06",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Meta One",
+   "ad": "Meta One",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "meta.com",
+   "populer": 0,
+   "renk": "#0C84FC",
+   "paketler": [
+    {
+     "ad": "Meta One Core",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Meta One Premium",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Meta One Essential (işletme\/üretici)",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Meta One Advanced",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Meta One Expert",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    },
+    {
+     "ad": "Meta One Max",
+     "donem": "month",
+     "fiyat": null,
+     "tarih": "",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "TopView",
+   "ad": "TopView",
+   "kategori": "Yapay zekâ",
+   "site": "topview.ai",
+   "populer": 0,
+   "renk": "#6C24FC",
+   "paketler": [
+    {
+     "ad": "Basic",
+     "donem": "month",
+     "fiyat": 59999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Plus",
+     "donem": "month",
+     "fiyat": 179999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": 229999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Business",
+     "donem": "month",
+     "fiyat": 399999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Ultra",
+     "donem": "month",
+     "fiyat": 799999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Basic (yıllık)",
+     "donem": "year",
+     "fiyat": 599999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Plus (yıllık)",
+     "donem": "year",
+     "fiyat": 1499999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Audible",
+   "ad": "Audible",
+   "kategori": "Kitap",
+   "site": "audible.com",
+   "populer": 0,
+   "renk": "#FC840C",
+   "paketler": [
+    {
+     "ad": "US Premium Plus Monthly",
+     "donem": "month",
+     "fiyat": 11499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "US Plus Monthly",
+     "donem": "month",
+     "fiyat": 5399,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Muud",
+   "ad": "Muud",
+   "kategori": "Müzik",
+   "site": "muud.com.tr",
+   "populer": 0,
+   "renk": "#E4E4E4",
+   "paketler": [
+    {
+     "ad": "Muud Müzik Premium Öğrenci",
+     "donem": "month",
+     "fiyat": 2999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Muud Müzik Premium",
+     "donem": "month",
+     "fiyat": 4999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Muud Müzik Premium Duo",
+     "donem": "month",
+     "fiyat": 6999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Muud Müzik Premium Aile",
+     "donem": "month",
+     "fiyat": 9999,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Muud Premium 12 Aylık",
+     "donem": "year",
+     "fiyat": 24999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Muud Müzik Premium Haftalık",
+     "donem": "week",
+     "fiyat": 699,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Lifebox",
+   "ad": "Lifebox",
+   "kategori": "Depolama",
+   "site": "mylifebox.com",
+   "populer": 0,
+   "renk": "#FC9C3C",
+   "paketler": [
+    {
+     "ad": "Premium Monthly",
+     "donem": "month",
+     "fiyat": 799,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "250GB Monthly",
+     "donem": "month",
+     "fiyat": 6499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Getcontact",
+   "ad": "Getcontact",
+   "kategori": "Güvenlik",
+   "site": "getcontact.com",
+   "populer": 0,
+   "renk": "#0C84FC",
+   "paketler": [
+    {
+     "ad": "Getcontact Premium Monthly",
+     "donem": "month",
+     "fiyat": 5999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Professional Monthly",
+     "donem": "month",
+     "fiyat": 11999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Getcontact Premium New Yearly",
+     "donem": "year",
+     "fiyat": 54900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Babbel",
+   "ad": "Babbel",
+   "kategori": "Eğitim \/ Dil",
+   "site": "babbel.com",
+   "populer": 0,
+   "renk": "#FC540C",
+   "paketler": [
+    {
+     "ad": "All Languages – 12-month plan",
+     "donem": "year",
+     "fiyat": 339900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "German 1 year",
+     "donem": "year",
+     "fiyat": 94999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Headspace",
+   "ad": "Headspace",
+   "kategori": "Sağlık \/ Fitness",
+   "site": "headspace.com",
+   "populer": 0,
+   "renk": "#FC6C0C",
+   "paketler": [
+    {
+     "ad": "Annual Subscription",
+     "donem": "year",
+     "fiyat": 24999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Meditopia",
+   "ad": "Meditopia",
+   "kategori": "Sağlık \/ Fitness",
+   "site": "meditopia.com",
+   "populer": 0,
+   "renk": "#3C2454",
+   "paketler": [
+    {
+     "ad": "Meditopia Premium Annual",
+     "donem": "year",
+     "fiyat": 129999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Meditopia Premium Monthly",
+     "donem": "month",
+     "fiyat": 28900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Meditopia Premium Weekly",
+     "donem": "week",
+     "fiyat": 999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Meditopia Premium Annual Promo",
+     "donem": "year",
+     "fiyat": 17999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "CamScanner",
+   "ad": "CamScanner",
+   "kategori": "İş",
+   "site": "camscanner.com",
+   "populer": 0,
+   "renk": "#0CCC9C",
+   "paketler": [
+    {
+     "ad": "CamScanner Premium(1 week)",
+     "donem": "week",
+     "fiyat": 29999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Premium Account(1 Month)",
+     "donem": "month",
+     "fiyat": 7299,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Premium Account(1 year)",
+     "donem": "year",
+     "fiyat": 43999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "HeyGen",
+   "ad": "HeyGen",
+   "kategori": "Yapay zekâ",
+   "site": "heygen.com",
+   "populer": 0,
+   "renk": "#0CE4FC",
+   "paketler": [
+    {
+     "ad": "Creator Monthly",
+     "donem": "month",
+     "fiyat": 99999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "HeyGen Creator Weekly",
+     "donem": "week",
+     "fiyat": 44999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Starter Monthly",
+     "donem": "month",
+     "fiyat": 44999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Team Monthly",
+     "donem": "month",
+     "fiyat": 349999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Manus",
+   "ad": "Manus",
+   "kategori": "Yapay zekâ",
+   "site": "manus.im",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Manus Basic - Monthly",
+     "donem": "month",
+     "fiyat": 99999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Manus Plus - Monthly",
+     "donem": "month",
+     "fiyat": 199999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "ChatOn",
+   "ad": "ChatOn",
+   "kategori": "Yapay zekâ",
+   "site": "chaton.ai",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Weekly PRO access (free trial)",
+     "donem": "week",
+     "fiyat": 24999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Captions",
+   "ad": "Captions",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "captions.ai",
+   "populer": 0,
+   "renk": "#242424",
+   "paketler": [
+    {
+     "ad": "Captions Basic - weekly",
+     "donem": "week",
+     "fiyat": 19999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Caption Basic - yearly",
+     "donem": "year",
+     "fiyat": 199999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "InShot",
+   "ad": "InShot",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "inshot.cc",
+   "populer": 0,
+   "renk": "#FC2454",
+   "paketler": [
+    {
+     "ad": "InShot Pro - Monthly",
+     "donem": "month",
+     "fiyat": 22999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "InShot Pro - Yearly",
+     "donem": "year",
+     "fiyat": 79999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Meitu",
+   "ad": "Meitu",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "meitu.com",
+   "populer": 0,
+   "renk": "#FC2454",
+   "paketler": [
+    {
+     "ad": "Monthly Auto-renew VIP",
+     "donem": "month",
+     "fiyat": 39999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Weekly Auto-renew VIP",
+     "donem": "week",
+     "fiyat": 39999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "BeautyPlus",
+   "ad": "BeautyPlus",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "beautyplus.com",
+   "populer": 0,
+   "renk": "#FC9CE4",
+   "paketler": [
+    {
+     "ad": "BeautyPlus Pro - Annual",
+     "donem": "year",
+     "fiyat": 99999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "BeautyPlus Pro - Monthly",
+     "donem": "month",
+     "fiyat": 29999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "WeTransfer",
+   "ad": "WeTransfer",
+   "kategori": "Depolama",
+   "site": "wetransfer.com",
+   "populer": 0,
+   "renk": "#546CFC",
+   "paketler": [
+    {
+     "ad": "Ultimate - Monthly",
+     "donem": "month",
+     "fiyat": 32999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Transfer plan - Monthly",
+     "donem": "month",
+     "fiyat": 79999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "WPS Office",
+   "ad": "WPS Office",
+   "kategori": "İş",
+   "site": "wps.com",
+   "populer": 0,
+   "renk": "#FC3C0C",
+   "paketler": [
+    {
+     "ad": "WPS VIP Monthly",
+     "donem": "month",
+     "fiyat": 2699,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "VeePN",
+   "ad": "VeePN",
+   "kategori": "VPN \/ Gizlilik",
+   "site": "veepn.com",
+   "populer": 0,
+   "renk": "#0C0C6C",
+   "paketler": [
+    {
+     "ad": "VeePN: Weekly trial",
+     "donem": "week",
+     "fiyat": 59999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Weekly Offer",
+     "donem": "week",
+     "fiyat": 19999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Weekly VeePN Premium",
+     "donem": "week",
+     "fiyat": 6599,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Annual VPN Subscription",
+     "donem": "year",
+     "fiyat": 45999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Blinkist",
+   "ad": "Blinkist",
+   "kategori": "Kitap",
+   "site": "blinkist.com",
+   "populer": 0,
+   "renk": "#24E484",
+   "paketler": [
+    {
+     "ad": "Blinkist Premium (1 Year)",
+     "donem": "year",
+     "fiyat": 20999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Blinkist Premium (1 Month)",
+     "donem": "month",
+     "fiyat": 4399,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Blinkist Premium (1 year, 2. fiyat)",
+     "donem": "year",
+     "fiyat": 45999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Smule",
+   "ad": "Smule",
+   "kategori": "Müzik",
+   "site": "smule.com",
+   "populer": 0,
+   "renk": "#8424FC",
+   "paketler": [
+    {
+     "ad": "Weekly VIP Access",
+     "donem": "week",
+     "fiyat": 2399,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Monthly VIP Access",
+     "donem": "month",
+     "fiyat": 5899,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Praktika",
+   "ad": "Praktika",
+   "kategori": "Eğitim \/ Dil",
+   "site": "praktika.ai",
+   "populer": 0,
+   "renk": "#6C24FC",
+   "paketler": [
+    {
+     "ad": "Praktika Premium Annual",
+     "donem": "year",
+     "fiyat": 99999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Praktika Premium, 1 month",
+     "donem": "month",
+     "fiyat": 29999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Praktika Premium Year",
+     "donem": "year",
+     "fiyat": 249999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Speak",
+   "ad": "Speak",
+   "kategori": "Eğitim \/ Dil",
+   "site": "speak.com",
+   "populer": 0,
+   "renk": "#2454FC",
+   "paketler": [
+    {
+     "ad": "Annual Premium",
+     "donem": "year",
+     "fiyat": 249999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Monthly Premium Plus",
+     "donem": "month",
+     "fiyat": 129999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Monthly Subscription",
+     "donem": "month",
+     "fiyat": 14499,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "HelloTalk",
+   "ad": "HelloTalk",
+   "kategori": "Eğitim \/ Dil",
+   "site": "hellotalk.com",
+   "populer": 0,
+   "renk": "#3C249C",
+   "paketler": [
+    {
+     "ad": "VIP Membership Yearly",
+     "donem": "year",
+     "fiyat": 269900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Pro VIP Membership Monthly",
+     "donem": "month",
+     "fiyat": 61900,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "YAZIO",
+   "ad": "YAZIO",
+   "kategori": "Sağlık \/ Fitness",
+   "site": "yazio.com",
+   "populer": 0,
+   "renk": "#3CE4FC",
+   "paketler": [
+    {
+     "ad": "12 months",
+     "donem": "year",
+     "fiyat": 41999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Badoo",
+   "ad": "Badoo",
+   "kategori": "Sosyal \/ Mesaj",
+   "site": "badoo.com",
+   "populer": 0,
+   "renk": "#E4E4FC",
+   "paketler": [
+    {
+     "ad": "1 Month Badoo Premium",
+     "donem": "month",
+     "fiyat": 5999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Transkriptor",
+   "ad": "Transkriptor",
+   "kategori": "İş",
+   "site": "transkriptor.com",
+   "populer": 0,
+   "renk": "#0C84FC",
+   "paketler": [
+    {
+     "ad": "2400 Mins\/Month (Annually)",
+     "donem": "year",
+     "fiyat": 499999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "300 Minutes (Monthly)",
+     "donem": "month",
+     "fiyat": 49999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "2400 Mins (Monthly)",
+     "donem": "month",
+     "fiyat": 89999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "3000 Minutes (Monthly)",
+     "donem": "month",
+     "fiyat": 42999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "2400 Mins\/Month (Yearly)",
+     "donem": "year",
+     "fiyat": 249999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Gamma",
+   "ad": "Gamma",
+   "kategori": "Yapay zekâ",
+   "site": "gamma.app",
+   "populer": 0,
+   "renk": "#0C2454",
+   "paketler": [
+    {
+     "ad": "Plus Monthly",
+     "donem": "month",
+     "fiyat": 59999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Plus Annual",
+     "donem": "year",
+     "fiyat": 599999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Speechify",
+   "ad": "Speechify",
+   "kategori": "Eğitim \/ Dil",
+   "site": "speechify.com",
+   "populer": 0,
+   "renk": "#243CFC",
+   "paketler": [
+    {
+     "ad": "Premium Monthly",
+     "donem": "month",
+     "fiyat": 29999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Lingokids",
+   "ad": "Lingokids",
+   "kategori": "Eğitim \/ Dil",
+   "site": "lingokids.com",
+   "populer": 0,
+   "renk": "#FC3C6C",
+   "paketler": [
+    {
+     "ad": "Lingokids Monthly Subscription",
+     "donem": "month",
+     "fiyat": 19999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Lingokids Monthly Plan",
+     "donem": "month",
+     "fiyat": 9799,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Plus Yearly Membership",
+     "donem": "year",
+     "fiyat": 58999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Bundle",
+   "ad": "Bundle",
+   "kategori": "Haber \/ Dergi",
+   "site": "bundle.app",
+   "populer": 0,
+   "renk": "#E4243C",
+   "paketler": [
+    {
+     "ad": "Annual Subscription",
+     "donem": "year",
+     "fiyat": 38990,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Weekly Subscription",
+     "donem": "week",
+     "fiyat": 1899,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "idefix",
+   "ad": "idefix",
+   "kategori": "Alışveriş",
+   "site": "idefix.com",
+   "populer": 0,
+   "renk": "#0C6CE4",
+   "paketler": [
+    {
+     "ad": "idefix Premium",
+     "donem": "month",
+     "fiyat": 6990,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "idefix Premium (yıllık)",
+     "donem": "year",
+     "fiyat": 49990,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Adobe Audition",
+   "ad": "Adobe Audition",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "adobe.com",
+   "populer": 0,
+   "renk": "#2F6FE0",
+   "paketler": [
+    {
+     "ad": "Audition (tek uygulama, yıllık taahhüt aylık ödeme)",
+     "donem": "month",
+     "fiyat": 76900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Audition (tek uygulama, yıllık peşin)",
+     "donem": "year",
+     "fiyat": 886800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Audition (tek uygulama, aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 115538,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Adobe Animate",
+   "ad": "Adobe Animate",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "adobe.com",
+   "populer": 0,
+   "renk": "#2F6FE0",
+   "paketler": [
+    {
+     "ad": "Animate (tek uygulama, yıllık taahhüt aylık ödeme)",
+     "donem": "month",
+     "fiyat": 76900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Animate (tek uygulama, yıllık peşin)",
+     "donem": "year",
+     "fiyat": 886800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Animate (tek uygulama, aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 115538,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Adobe Dreamweaver",
+   "ad": "Adobe Dreamweaver",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "adobe.com",
+   "populer": 0,
+   "renk": "#2F6FE0",
+   "paketler": [
+    {
+     "ad": "Dreamweaver (tek uygulama, yıllık taahhüt aylık ödeme)",
+     "donem": "month",
+     "fiyat": 76900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Dreamweaver (tek uygulama, yıllık peşin)",
+     "donem": "year",
+     "fiyat": 886800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Dreamweaver (tek uygulama, aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 115538,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Adobe InCopy",
+   "ad": "Adobe InCopy",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "adobe.com",
+   "populer": 0,
+   "renk": "#2F6FE0",
+   "paketler": [
+    {
+     "ad": "InCopy (yıllık taahhüt aylık ödeme)",
+     "donem": "month",
+     "fiyat": 16900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "InCopy (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 202800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "InCopy (aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 24900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Adobe Illustrator (iPad)",
+   "ad": "Adobe Illustrator (iPad)",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "adobe.com",
+   "populer": 0,
+   "renk": "#2F6FE0",
+   "paketler": [
+    {
+     "ad": "Illustrator on iPad (aylık, iOS)",
+     "donem": "month",
+     "fiyat": 6699,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Illustrator on iPad (yıllık, iOS)",
+     "donem": "year",
+     "fiyat": 84999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Adobe Substance 3D",
+   "ad": "Adobe Substance 3D",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "adobe.com",
+   "populer": 0,
+   "renk": "#2F6FE0",
+   "paketler": [
+    {
+     "ad": "Substance 3D Koleksiyonu (aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 199900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Substance 3D Koleksiyonu (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 2038800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Substance 3D Doku Oluşturma (aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 83900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Substance 3D Doku Oluşturma (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 838800,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Adobe Stock",
+   "ad": "Adobe Stock",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "stock.adobe.com",
+   "populer": 0,
+   "renk": "#2F6FE0",
+   "paketler": [
+    {
+     "ad": "Adobe Stock – aylık 10 varlık (yıllık taahhüt aylık ödeme)",
+     "donem": "month",
+     "fiyat": 99900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Adobe Stock – aylık 10 varlık (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 1198800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Adobe Stock – aylık 10 varlık (aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 169900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Adobe Stock AI Studio – 10 varlık + AI Studio (yıllık taahhüt aylık ödeme)",
+     "donem": "month",
+     "fiyat": 119900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Adobe Stock AI Studio (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 1438800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Adobe Stock AI Studio (aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 179900,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "Adobe Firefly",
+   "ad": "Adobe Firefly",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "adobe.com\/tr\/products\/firefly",
+   "populer": 0,
+   "renk": "#2F6FE0",
+   "paketler": [
+    {
+     "ad": "Firefly Standard (2.000 kredi) (aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 33900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Firefly Standard (2.000 kredi) (yıllık taahhüt aylık ödeme)",
+     "donem": "month",
+     "fiyat": 28900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Firefly Standard (2.000 kredi) (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 286800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Firefly Pro (4.000 kredi) (aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 66900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Firefly Pro (4.000 kredi) (yıllık taahhüt aylık ödeme)",
+     "donem": "month",
+     "fiyat": 56900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Firefly Pro (4.000 kredi) (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 562800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Firefly Pro Plus (10.000 kredi) (aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 169900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Firefly Pro Plus (10.000 kredi) (yıllık taahhüt aylık ödeme)",
+     "donem": "month",
+     "fiyat": 139900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Firefly Pro Plus (10.000 kredi) (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 1438800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Firefly Premium (50.000 kredi) (aylık taahhütsüz)",
+     "donem": "month",
+     "fiyat": 669900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Firefly Premium (50.000 kredi) (yıllık taahhüt aylık ödeme)",
+     "donem": "month",
+     "fiyat": 569900,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Firefly Premium (50.000 kredi) (yıllık peşin)",
+     "donem": "year",
+     "fiyat": 5638800,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Firefly Mobile Monthly (iOS)",
+     "donem": "month",
+     "fiyat": 22999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Firefly Mobile Yearly (iOS)",
+     "donem": "year",
+     "fiyat": 229999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Photoshop Express",
+   "ad": "Photoshop Express",
+   "kategori": "Fotoğraf \/ Video",
+   "site": "adobe.com\/products\/photoshop-express",
+   "populer": 0,
+   "renk": "#2F6FE0",
+   "paketler": [
+    {
+     "ad": "Photoshop Express Monthly (iOS)",
+     "donem": "month",
+     "fiyat": 3299,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Ps Express + Adobe Express (yıllık, iOS)",
+     "donem": "year",
+     "fiyat": 199999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Adobe Scan",
+   "ad": "Adobe Scan",
+   "kategori": "İş",
+   "site": "adobe.com\/acrobat\/mobile\/scanner-app.html",
+   "populer": 0,
+   "renk": "#2F6FE0",
+   "paketler": [
+    {
+     "ad": "Adobe Scan Plus - Monthly (iOS)",
+     "donem": "month",
+     "fiyat": 14999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Adobe Scan Plus - Yearly (iOS)",
+     "donem": "year",
+     "fiyat": 59999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Windy",
+   "ad": "Windy",
+   "kategori": "Hava Durumu",
+   "site": "windy.com",
+   "populer": 0,
+   "renk": "#B40C0C",
+   "paketler": [
+    {
+     "ad": "Windy Premium (yıllık abonelik)",
+     "donem": "year",
+     "fiyat": 30990,
+     "tarih": "2026-11",
+     "not": ""
+    },
+    {
+     "ad": "Windy Premium (1 yıl, tek seferlik, yenilenmez)",
+     "donem": "year",
+     "fiyat": 46990,
+     "tarih": "2026-11",
+     "not": ""
+    }
+   ]
+  },
+  {
+   "id": "The Weather Channel",
+   "ad": "The Weather Channel",
+   "kategori": "Hava Durumu",
+   "site": "weather.com",
+   "populer": 0,
+   "renk": "#0C3C9C",
+   "paketler": [
+    {
+     "ad": "Premium (aylık, iOS)",
+     "donem": "month",
+     "fiyat": 3399,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Reklamsız \/ Ad Free (aylık, iOS)",
+     "donem": "month",
+     "fiyat": 4699,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Reklamsız \/ Ad Free (yıllık, iOS)",
+     "donem": "year",
+     "fiyat": 22999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Windy.app",
+   "ad": "Windy.app",
+   "kategori": "Hava Durumu",
+   "site": "windy.app",
+   "populer": 0,
+   "renk": "#0C84FC",
+   "paketler": [
+    {
+     "ad": "WINDY PRO (aylık, iOS)",
+     "donem": "month",
+     "fiyat": 11999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "AccuWeather",
+   "ad": "AccuWeather",
+   "kategori": "Hava Durumu",
+   "site": "accuweather.com",
+   "populer": 0,
+   "renk": "#FC540C",
+   "paketler": [
+    {
+     "ad": "AccuWeather Premium (aylık, iOS)",
+     "donem": "month",
+     "fiyat": 4999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "AccuWeather Premium (yıllık, iOS)",
+     "donem": "year",
+     "fiyat": 39999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "AccuWeather Premium+ (aylık, iOS)",
+     "donem": "month",
+     "fiyat": 22999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Hava Durumu Radar",
+   "ad": "Hava Durumu Radar",
+   "kategori": "Hava Durumu",
+   "site": "wetteronline.de",
+   "populer": 0,
+   "renk": "#0C6C84",
+   "paketler": [
+    {
+     "ad": "Reklamsız (Ad-free) aylık, iOS",
+     "donem": "month",
+     "fiyat": 2699,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    },
+    {
+     "ad": "Reklamsız (Ad-free) yıllık, iOS",
+     "donem": "year",
+     "fiyat": 17999,
+     "tarih": "2026-11",
+     "not": "App Store TR (iOS)"
+    }
+   ]
+  },
+  {
+   "id": "Shahid",
+   "ad": "Shahid",
+   "kategori": "Film \/ Dizi",
+   "site": "shahid.mbc.net",
+   "populer": 0,
+   "renk": "#0C0C24",
+   "paketler": []
+  },
+  {
+   "id": "Theatre Clix",
+   "ad": "Theatre Clix",
+   "kategori": "Film \/ Dizi",
+   "site": "theatreclix.com",
+   "populer": 0,
+   "renk": "#8C1C24",
+   "paketler": []
+  },
+  {
+   "id": "Frink",
+   "ad": "Frink",
+   "kategori": "Yemek \/ Ulaşım",
+   "site": "apps.apple.com\/tr\/app\/id1538561803",
+   "populer": 0,
+   "renk": "#6C3C24",
+   "paketler": []
+  }
+ ]
+}
