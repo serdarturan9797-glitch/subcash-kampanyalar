@@ -3,7 +3,9 @@ Yalnız kurallarla çalışır (yapay zekâ yok). Emin olunamayan her alan "kont
 import collections
 import datetime
 import json
+import math
 import re
+import urllib.request
 from pathlib import Path
 
 KOK = Path(__file__).resolve().parent.parent
@@ -46,6 +48,7 @@ TAKMA = {
     "Trendyol Plus": ["trendyol plus"], "Hepsiburada": ["hepsiburada premium"], "Yemeksepeti Pro": ["yemeksepeti pro"],
     "Uber One": ["uber one"], "Lifebox": ["lifebox"],
     "Riot Games": ["riot games"], "PUBG Mobile": ["pubg"], "Frink": ["frink"],
+    "GeForce NOW": ["geforce now"], "iTunes": ["itunes"],
 }
 # Uygulamanın eş ad sözlüğünün kopyası (SubCash CashbackCatalog.aliases): toplayıcının yazdığı servis adı uygulamada bu kimliğe gider.
 UYGULAMA_ESADLARI = {
@@ -64,7 +67,9 @@ def uygulamada_olmayanlar(kampanyalar: list[dict]) -> dict[str, list[str]]:
     yol = KOK / "veri" / "servisler.json"
     if not yol.is_file():
         return {}
-    katalog = {s["id"] for s in json.loads(yol.read_text(encoding="utf-8"))}
+    veri = json.loads(yol.read_text(encoding="utf-8"))
+    # katalog dosyası eskiden düz listeydi; şimdi {"surum", "olusturma", "servisler": [...]}
+    katalog = {s["id"] for s in (veri["servisler"] if isinstance(veri, dict) else veri)}
     out: dict[str, list[str]] = collections.defaultdict(list)
     for k in kampanyalar:
         for s in k["servisler"]:
@@ -80,6 +85,7 @@ GENEL = ["oyun keyfi", "oyun harcama", "oyun platform", "dijital platform", "dij
 GUCLU = ["dijital platform", "dijital üyelik", "dijital yayın", "yapay zeka", "yapay zekâ", "oyun platform", "müzik platform"]
 # abonelik olmayan (oyun içi alım vb.) servisler: kampanyada yalnız bunlar varsa ilgisizdir
 ABONELIK_DEGIL = {"PUBG Mobile", "Riot Games"}
+OYUN_PLATFORMLARI = {"Steam", "Epic Games", "PlayStation", "Xbox Game Pass", "GeForce NOW", "Ubisoft+", "Nintendo Switch Online"}
 # kampanyası kendi servis paketi olan kurumlar (operatör): servis yalnız başlıktan
 TEK_SERVIS_KURUMLARI = {"Turkcell", "Türk Telekom", "Vodafone"}
 # servis bulunamayan kampanyada bunlar varsa abonelikle ilgisizdir
@@ -127,6 +133,8 @@ def servisler(t: str) -> list[str]:
     # cihaz listesi ("Smart TV, Android TV, Apple TV ve Chromecast üzerinden izlenebilir"): Apple TV burada servis değil cihaz
     maske = re.sub(r"((?:smart|android) tv[^.\n]{0,40}?)apple tv", r"\1 ", maske)
     # sayfa altındaki sosyal medya bağlantıları (tek başına satırda "Instagram", "YouTube"…) servis değil
+    # kapsam dışını anlatan örnek listesi ("Diğer platformlar (ör: iTunes, Google Play, Apple TV vb.) … geçerli değildir")
+    maske = re.sub(r"diğer platformlar\s*\((?:ör|örn|örneğin)[:.]?[^)]*\)", " ", maske)
     maske = re.sub(r"(?m)^[•\s]*(?:instagram|youtube|facebook|twitter|x|linkedin|tiktok|whatsapp|telegram|spotify)[\s'’a-zçğıöşü]{0,12}$", " ", maske)
     for a, sid, d in _TAKMA_DESEN:
         if d.search(maske):
@@ -221,11 +229,60 @@ def limit_kime(t: str) -> str | None:
     """Limit / "bir kez" kime ait: HAT (telefon numarası), KART (her kart ayrı), KISI (müşteri, kartlardan bağımsız)."""
     if re.search(r"telefon numarası üzerinden|hat başına|her hat(?:tan)? (?:yalnızca|sadece|en fazla)|gsm numarası (?:başına|bazında)", t):
         return "HAT"
-    if re.search(r"(?:her|bir) kart(?:tan)? (?:yalnızca|sadece|en fazla|bir kez)|kart başına|kart bazında(?! değil)", t):
+    if re.search(r"(?:her|bir) kart(?:tan)? (?:ayda |her ay )?(?:yalnızca|sadece|en fazla|bir kez)|kart başına|kart bazında(?! değil)", t):
         return "KART"
     if re.search(r"kart sayısından bağımsız|kart tipinden bağımsız|müşteri bazında|müşteri başına|kişi başı|her kullanıcı|her müşteri|bir müşteri|bir kişi|kullanıcı(?:lar)? kampanyadan (?:yalnızca|sadece|en fazla)", t):
         return "KISI"
     return None
+
+
+DOVIZ = {"$": "USD", "usd": "USD", "dolar": "USD", "€": "EUR", "eur": "EUR", "euro": "EUR", "avro": "EUR"}
+# "5$", "5 USD", "5 dolar", "$5", "€10"
+DOVIZ_TUTAR = r"(?:\d+(?:[.,]\d+)?\s*(?:\$|usd|dolar|€|euro|eur|avro)(?![a-zçğıöşü])|[$€]\s?\d+(?:[.,]\d+)?)"
+
+
+def _doviz(yazi: str) -> tuple[float, str]:
+    """"5$" / "$5" / "5 usd" → (5.0, "USD")."""
+    sayi_ = re.search(r"\d+(?:[.,]\d+)?", yazi).group(0)
+    para = re.search(r"\$|usd|dolar|€|euro|eur|avro", yazi).group(0)
+    return float(sayi_.replace(",", ".")), DOVIZ[para]
+_KUR: dict = {}
+
+
+def kur(para: str) -> tuple[float, float, str] | None:
+    """TCMB'nin günlük kuru (alış, satış, tarih). Uygulamanın limitleri TL; dövizle yazılan tavan ("en fazla 5$") TL'ye çevrilir.
+    Kur okunamazsa None (tavan boş kalır, kontrol listesine yazılır; değer uydurulmaz)."""
+    if "veri" not in _KUR:
+        try:
+            istek = urllib.request.Request("https://www.tcmb.gov.tr/kurlar/today.xml", headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(istek, timeout=20) as y:
+                x = y.read().decode("utf-8", "replace")
+            tarih = re.search(r'Tarih="([\d.]+)"', x).group(1)
+            _KUR["veri"] = {kod: (float(al), float(sat), tarih) for kod, al, sat in re.findall(
+                r'Kod="([A-Z]{3})".*?<ForexBuying>([\d.]+)</ForexBuying>\s*<ForexSelling>([\d.]+)</ForexSelling>', x, re.S)}
+        except Exception as e:  # ağ yok / site değişti
+            print(f"UYARI: TCMB kuru okunamadı, dövizli tavanlar TL'ye çevrilmedi: {e}")
+            _KUR["veri"] = {}
+    return _KUR["veri"].get(para)
+
+
+def harcama_kademeleri(t: str) -> list[dict]:
+    """Ödül harcama tutarına göre değişiyor: "500 TL ile 999 TL arası işlem yapanlar 100 TL, 1000 TL ve üzeri işlem yapanlar 200 TL",
+    "2.000 TL- 3.499 TL arasındaki harcamaya 200 TL, … 4.500 TL ve üzerindeki harcamaya 500 TL". Uygulamanın şemasında bu tür kademe
+    (kosul) yok: en düşük kademe sayılır, hepsi kontrol notuna yazılır. En az bir "… arası" ve iki farklı ödül yoksa boş liste."""
+    out = []
+    for m in re.finditer(SAYI + r"\s*(?:tl|₺)\s*(?:ile|-|–)\s*" + SAYI + r"\s*(?:tl|₺)\s*arası[a-zçğıöşü]*\s+(?:[a-zçğıöşü]+\s+){0,3}?" + SAYI + r"\s*(?:tl|₺)", t):
+        out.append({"alt": sayi(m.group(1)), "ust": sayi(m.group(2)), "odul": sayi(m.group(3))})
+    if not out:
+        return []
+    for m in re.finditer(SAYI + r"\s*(?:tl|₺)\s*ve üzeri[a-zçğıöşü]*\s+(?:[a-zçğıöşü]+\s+){0,3}?" + SAYI + r"\s*(?:tl|₺)", t):
+        out.append({"alt": sayi(m.group(1)), "ust": None, "odul": sayi(m.group(2))})
+    out = sorted({(x["alt"], x["ust"] or 0, x["odul"]): x for x in out}.values(), key=lambda x: x["alt"])
+    return out if len({x["odul"] for x in out}) >= 2 else []
+
+
+def _tl_yazi(x: float) -> str:
+    return f"{x:,.0f}".replace(",", ".") + " TL"
 
 
 SORU = {
@@ -247,7 +304,11 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     }
 
     # --- servisler ve mağaza
-    s, m = [x for x in servisler(t) if x not in ABONELIK_DEGIL], magazalar(t)
+    # oyun içi alım servisleri (PUBG…) kampanyayı tek başına ilgili yapmaz; ama ilgili bir kampanyanın listesinde geçiyorsa yazılır
+    # ("Steam, Epic Games, PlayStation Store, XBOX ve PUBG gibi")
+    s, m = servisler(t), magazalar(t)
+    if not any(x in OYUN_PLATFORMLARI for x in s):
+        s = [x for x in s if x not in ABONELIK_DEGIL]
     k["servisler"] = s
     # operatörün kendi servis paketi ("TV+ Aylık Paket"): metinde içerik olarak geçen servisler (HBO Max, S Sport…) kampanyanın
     # servisi değil; başlıkta servis varsa yalnız o
@@ -258,7 +319,7 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     mb = magazalar(kucuk(baslik))
     k["magaza_kampanyasi"] = mb or (m if not s else [])
     if k["magaza_kampanyasi"]:
-        k["servisler"] = [x for x in s if x not in ("Google Play", "Apple TV+")] if mb else s
+        k["servisler"] = [x for x in s if x not in ("Google Play", "Apple TV+", "iTunes")] if mb else s
 
     # --- ödül
     odul: dict = {"tur": None, "birim": "TL", "deger_tipi": None, "oran": None, "tutar": None}
@@ -280,12 +341,23 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         odul["tur"] = "BEDAVA_DONEM"
     else:
         kontrol.append("ödül türü")
-    m_oran = re.search(r"%\s?(\d+(?:[.,]\d+)?)\s*'?\s*(?:'?[a-zçğıöşü]*\s+){0,4}?(?:oranında\s+)?(?:nakit|iade|indirim|cashback|tk para|puan)", t) \
-        or re.search(r"%\s?(\d+(?:[.,]\d+)?)", t)
+    # oran: önce ödül sözcüğünün hemen yanındaki yüzde; sonra aynı cümlede ödül sözcüğü olan yüzde ("%50'si, en fazla 250 TL iade");
+    # en son başlıktaki ya da metindeki ilk yüzde. %0 ve "%0 komisyon / faiz" (sayfa menüsündeki başka kampanyalar) oran değildir.
+    def _oran(desen: str, metin: str):
+        for mm in re.finditer(desen, metin):
+            if sayi(mm.group(1)) > 0 and not re.match(r"\s*'?[a-zçğıöşü]*\s*(?:komisyon|faiz)", metin[mm.end(1):]):
+                return mm
+        return None
+    ODUL_SOZ = r"(?:nakit|iade|indirim|cashback|tk para|puan|worldpuan|maxipuan|parapuan|bonus|chip-para|ödül)"
+    m_oran = _oran(r"%\s?(\d+(?:[.,]\d+)?)\s*'?\s*(?:'?[a-zçğıöşü]*\s+){0,4}?(?:oranında\s+)?(?:nakit|iade|indirim|cashback|tk para|puan)", t) \
+        or _oran(r"%\s?(\d+(?:[.,]\d+)?)[^\n%]{0,60}?" + ODUL_SOZ, t) \
+        or _oran(r"%\s?(\d+(?:[.,]\d+)?)", kucuk(baslik)) \
+        or _oran(r"%\s?(\d+(?:[.,]\d+)?)", t)
     if m_oran:
         odul["deger_tipi"], odul["oran"] = "YUZDE", sayi(m_oran.group(1))
     m_tutar = re.search(SAYI + r"\s*(?:tl|₺)(?:'?[a-zçğıöşü]*)?\s+(?:nakit iade|iade|hediye|indirim|tk para|kazan)", t) \
-        or re.search(r"₺\s?" + SAYI + r"\s+kazan", t)
+        or re.search(r"₺\s?" + SAYI + r"\s+kazan", t) \
+        or re.search(r"(?:her|her bir) (?:harcama|işlem|ödeme)[a-zçğıöşü]*\s+" + SAYI + r"\s*(?:tl|₺)", t)
     if m_tutar and not m_oran:
         odul["deger_tipi"], odul["tutar"] = "SABIT", sayi(m_tutar.group(1))
     # kademeler: ödül kişiye / ödemenin sırasına göre değişiyor. Uygulama hangisinin geçerli olduğunu sorana kadar AZ olanı sayar
@@ -299,6 +371,13 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         else:
             odul["deger_tipi"], odul["oran"], odul["tutar"] = "SABIT", None, az["tutar"]
         kontrol.append("kademe (hangisi geçerli sorulacak; şimdilik az olan sayıldı)")
+    # harcama tutarına göre kademe (şemada karşılığı yok): en düşük kademenin ödülü ve alt sınırı sayılır (güvenli taraf)
+    hk = [] if kd else harcama_kademeleri(t)
+    if hk and odul["deger_tipi"] != "YUZDE":
+        odul["deger_tipi"], odul["tutar"] = "SABIT", min(x["odul"] for x in hk)
+        kontrol.append("harcama kademeli (" + "; ".join(
+            f"{_tl_yazi(x['alt'])}" + (f"–{_tl_yazi(x['ust'])}" if x["ust"] else " ve üzeri") + f" → {_tl_yazi(x['odul'])}" for x in hk)
+            + "): şimdilik en düşük kademe sayıldı")
     if not odul["deger_tipi"]:
         kontrol.append("ödül değeri")
     k["odul"] = odul
@@ -320,10 +399,13 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     if m_ay:
         lim["aylik_tavan"] = sayi(m_ay.group(1))
     # "işlem başına", Hadi: "platform ödemesi başına en fazla 50 TL"
-    m_islem = re.search(r"(?:işlem|ödemesi|ödeme|harcama) başına (?:en fazla |maksimum )?(?:iade |ödül )?" + SAYI + r"\s*tl", t)
+    m_islem = re.search(r"(?:işlem|ödemesi|ödeme|harcama) başına (?:en fazla |maksimum )?(?:iade |ödül )?" + SAYI + r"\s*tl", t) \
+        or re.search(r"(?:işlem başı|her (?:bir )?işlem(?:de|e)|her (?:bir )?(?:harcama|ödeme)(?:da|de|ya|ye)) (?:en fazla|maksimum) (?:iade |ödül )?" + SAYI + r"\s*tl", t)
     if m_islem:
         lim["islem_tavani"] = sayi(m_islem.group(1))
     tavanlar = [sayi(x) for x in re.findall(r"(?:en fazla|maksimum|toplamda en fazla|toplam)\s+" + SAYI + r"\s*tl", t)]
+    # Hayat Finans: "kazanılabilecek maksimum nakit ödül tutarı toplamda 300 TL'dir" ("toplamda 7.800 TL harcama" gibi örnekler değil)
+    tavanlar += [sayi(x) for x in re.findall(r"(?:en fazla|maksimum)[a-zçğıöşü ]{0,40}?tutar[ıi]? toplamda\s+" + SAYI + r"\s*tl", t)]
     tavanlar += [sayi(x) for x in re.findall(r"toplam(?:da)?\s+" + SAYI + r"\s*tl'?(?:ye|ya) (?:kadar|varan)", t) if not m_taban]
     tavanlar = [x for x in tavanlar if x not in (lim["aylik_tavan"], lim["islem_tavani"], lim["harcama_tabani"])]
     if tavanlar:
@@ -334,13 +416,34 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     m_min = re.search(r"(tek seferde|tek işlemde|tek seferlik)?\s*(?:yapılacak\s+)?" + SAYI + r"\s*tl ve üzeri(?! [a-zçğıöşü]+ ise en fazla)", t)
     if m_min:
         lim["en_az_harcama"], lim["tek_islemde"] = sayi(m_min.group(2)), bool(m_min.group(1))
-    m_sayi = re.search(r"her ay (?:sadece|yalnızca)\s+(\d+)\s+işlem", t)
+    m_sayi = re.search(r"her ay (?:sadece|yalnızca)\s+(\d+)\s+işlem", t) \
+        or re.search(r"(?:ayda|her ay|aynı ay içerisinde|ay içerisinde) (?:sadece |yalnızca |en fazla )?(bir|\d+) (?:kez|kere|defa)", t)
     if m_sayi:
-        lim["aylik_islem_siniri"] = int(m_sayi.group(1))
+        lim["aylik_islem_siniri"] = 1 if m_sayi.group(1) == "bir" else int(m_sayi.group(1))
+    # dövizle yazılan tavan ("her kart ayda sadece bir kez ve en fazla 5$"): TCMB alış kuruyla TL'ye çevrilip aşağı yuvarlanır;
+    # dövizle alt sınır ("5$ ve üzeri") satış kuruyla yukarı yuvarlanır (iki durumda da uygulama fazla iade vaat etmez)
+    dv_tavan = [(mm, *_doviz(mm.group(1))) for mm in re.finditer(r"(?:en fazla|maksimum)\s+(" + DOVIZ_TUTAR + ")", t)]
+    dv_tavan.sort(key=lambda x: not re.search(r"ayda|her ay|aylık", t[max(0, x[0].start() - 60):x[0].start()]))
+    if dv_tavan:
+        mm, miktar, para = dv_tavan[0]
+        if kr := kur(para):
+            tl = math.floor(miktar * kr[0])
+            once = t[max(0, mm.start() - 60):mm.start()]
+            alan = "aylik_tavan" if re.search(r"ayda|her ay|aylık", once) else "islem_tavani" if re.search(r"işlem", once) else "toplam_tavan"
+            if not lim[alan]:
+                lim[alan] = float(tl)
+            kontrol.append(f"üst sınır dövizle: {miktar:g} {para} ≈ {tl} TL (TCMB {kr[2]} alış kuru)")
+        else:
+            kontrol.append(f"üst sınır dövizle ({miktar:g} {para}), TL'ye çevrilemedi")
+    m_dvmin = re.search("(" + DOVIZ_TUTAR + r")\s*ve üzeri", t)
+    if m_dvmin and not lim["en_az_harcama"] and (kr := kur(_doviz(m_dvmin.group(1))[1])):
+        lim["en_az_harcama"] = float(math.ceil(_doviz(m_dvmin.group(1))[0] * kr[1]))
+        lim["tek_islemde"] = bool(re.search(r"(?:tek seferde|tek işlemde)[^.\n]{0,30}" + re.escape(m_dvmin.group(0)), t))
     lim["musteri_basina_bir_kez"] = bool(re.search(r"(yalnızca|sadece|tek) (?:bir|1) ke[zr]e?|1 kez faydalan", t)) \
-        and not re.search(r"ay içerisinde (?:yalnızca|sadece) (?:bir|1) ke", t)  # "aynı ay içerisinde yalnızca 1 kez": aylık
+        and not re.search(r"ay içerisinde (?:yalnızca|sadece) (?:bir|1) ke", t) \
+        and not lim["aylik_islem_siniri"]  # "aynı ay içerisinde yalnızca 1 kez", "ayda sadece bir kez": aylık
     lim["ilk_harcama"] = bool(re.search(r"ilk harcama dikkate", t))
-    if re.search(r"her ay|aylık olarak yenilen|aylık (?:en fazla|maksimum)|ayda en fazla|takvim ayı içerisinde", t):
+    if re.search(r"her ay|aylık olarak yenilen|aylık (?:en fazla|maksimum)|ayda en fazla|takvim ayı içerisinde", t) or lim["aylik_islem_siniri"]:
         lim["yenilenme"] = "AYLIK"
     elif re.search(r"kampanya (?:süresince|boyunca|dönemi boyunca)|kampanya döneminde|müşteri bazında", t):
         lim["yenilenme"] = "KAMPANYA"
@@ -527,6 +630,31 @@ def kopyalari_birlestir(kampanyalar: list[dict]) -> list[dict]:
     return out
 
 
+def denetle(kampanyalar: list[dict]) -> tuple[list[dict], list[dict], list[dict]]:
+    """Yazmadan önceki son denetim (Antigravity 4. tur, D4-003): uygulamayı yanlış hesaba götürecek kayıt yayına çıkmaz.
+    Elenir:  - ödülü yüzde ama oranı 0 / okunamamış (uygulama %0 hesaplar)
+             - ne servisi ne mağazası var (uygulama hiçbir aboneliğe eşleyemez; spor salonu, gazete gibi katalog dışı üyelikler)
+    Yayında kalır, raporda uyarılır:
+             - başlangıç da bitiş de yok (çoğu operatörün süresiz teklifi; bitmiş olabilir, elle bakılmalı)
+    Döner: (yayına çıkanlar, elenenler, uyarılanlar); elenen/uyarılan kayıtta `denetim` = nedenler."""
+    yayin, elenen, uyari = [], [], []
+    for k in kampanyalar:
+        neden = []
+        if k["odul"]["deger_tipi"] == "YUZDE" and not (k["odul"]["oran"] or 0) > 0:
+            neden.append("yüzde ödülün oranı 0 ya da okunamadı")
+        if not k["servisler"] and not k.get("magaza_kampanyasi"):
+            neden.append("servis yok (katalogdaki hiçbir aboneliğe eşlenemez)")
+        if neden:
+            elenen.append({"id": k["id"], "kurum": k["kurum"], "baslik": k["baslik"], "kaynak": k["kaynak"], "denetim": neden})
+            continue
+        if not k["donem"]["baslangic"] and not k["donem"]["bitis"]:
+            k["kontrol"] = list(dict.fromkeys(k["kontrol"] + ["tarih yok (bitmiş olabilir)"]))
+            uyari.append({"id": k["id"], "kurum": k["kurum"], "baslik": k["baslik"], "kaynak": k["kaynak"],
+                          "denetim": ["başlangıç ve bitiş tarihi yok"]})
+        yayin.append(k)
+    return yayin, elenen, uyari
+
+
 def calistir(bugun: datetime.date | None = None) -> dict:
     bugun = bugun or datetime.date.today()
     ham = json.loads((KOK / "veri" / "ham.json").read_text(encoding="utf-8"))
@@ -552,5 +680,7 @@ def calistir(bugun: datetime.date | None = None) -> dict:
                 continue
             secilen.append(k)
     secilen = kopyalari_birlestir(secilen)
-    return {"surum": 1, "uretim": ham["tarih"], "kampanyalar": [k for k in secilen if not k["bitti"]],
-            "bitenler": [k["id"] for k in secilen if k["bitti"]], "elenenler": elenen}
+    yayin, denetim_elenen, denetim_uyari = denetle([k for k in secilen if not k["bitti"]])
+    return {"surum": 1, "uretim": ham["tarih"], "kampanyalar": yayin,
+            "bitenler": [k["id"] for k in secilen if k["bitti"]], "elenenler": elenen,
+            "denetim_elenenler": denetim_elenen, "denetim_uyarilar": denetim_uyari}

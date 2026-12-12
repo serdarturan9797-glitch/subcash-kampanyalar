@@ -69,7 +69,16 @@ if __name__ == "__main__":
     ks = sonuc["kampanyalar"]
     rapor = [f"# Abonelik kampanyaları ({len(ks)} etkin)\n", f"Toplama: {sonuc['uretim']}"
              + (f" · ⚠️ okunamadı, önceki veri: {', '.join(sonuc['eski_veri'])}" if sonuc["eski_veri"] else "")
-             + f" · biten: {len(sonuc['bitenler'])} · elenen (abonelikle ilgisiz): {len(sonuc['elenenler'])}\n"]
+             + f" · biten: {len(sonuc['bitenler'])} · elenen (abonelikle ilgisiz): {len(sonuc['elenenler'])}"
+             + f" · denetimde elenen: {len(sonuc['denetim_elenenler'])}\n"]
+    # yazmadan önceki denetim (ayirici.denetle): neyi eledi, neyi uyarıyla bıraktı
+    rapor.append("## Denetim: yayına çıkmayanlar\n")
+    rapor.append("Kurallar: yüzde ödülün oranı 0 / okunamadıysa ya da kampanyada hiç servis ve mağaza yoksa kampanya yayına çıkmaz.\n")
+    rapor += [f"- ⛔ {e['kurum']} · {e['baslik']} — {'; '.join(e['denetim'])} ([kaynak]({e['kaynak']}))" for e in sonuc["denetim_elenenler"]] or ["- yok"]
+    rapor.append("\n## Denetim: tarihi olmayan, yayında kalanlar (elle bakılmalı)\n")
+    rapor.append("Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya bitmiş olabilir.\n")
+    rapor += [f"- ⚠️ {e['kurum']} · {e['baslik']} ([kaynak]({e['kaynak']}))" for e in sonuc["denetim_uyarilar"]] or ["- yok"]
+    rapor.append("")
     # madde 7: uygulamada karşılığı olmayan servis adları (uygulamaya servis ya da eş ad eklenmeli)
     olmayan = uygulamada_olmayanlar(ks)
     rapor.append("## Uygulamada karşılığı olmayan servis adları\n")
@@ -80,7 +89,8 @@ if __name__ == "__main__":
     rapor.append("\n## Elenenler\n")
     rapor += [f"- {e['kurum']} · {e['baslik']} ({e['neden']})" for e in sonuc["elenenler"]]
     (KOK / "veri" / "rapor.md").write_text("\n".join(rapor), encoding="utf-8")
-    print(f"{len(ks)} etkin kampanya, {len(sonuc['bitenler'])} biten, {len(sonuc['elenenler'])} elenen; "
+    print(f"{len(ks)} etkin kampanya, {len(sonuc['bitenler'])} biten, {len(sonuc['elenenler'])} elenen, "
+          f"{len(sonuc['denetim_elenenler'])} denetimde elenen, {len(sonuc['denetim_uyarilar'])} tarihsiz uyarı; "
           f"kontrol isteyen: {sum(1 for k in ks if k['kontrol'])}")
     if olmayan:
         print("Uygulamada karşılığı olmayan servis adları: " + ", ".join(f"{ad} ({len(ids)})" for ad, ids in olmayan.items()))

@@ -1,53 +1,60 @@
-# Abonelik kampanyaları (131 etkin)
+# Abonelik kampanyaları (126 etkin)
 
-Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, Pazarama, Pep, Ziraat Katılım · biten: 14 · elenen (abonelikle ilgisiz): 569
+Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, Pazarama, Pep, Ziraat Katılım · biten: 15 · elenen (abonelikle ilgisiz): 569 · denetimde elenen: 4
+
+## Denetim: yayına çıkmayanlar
+
+Kurallar: yüzde ödülün oranı 0 / okunamadıysa ya da kampanyada hiç servis ve mağaza yoksa kampanya yayına çıkmaz.
+
+- ⛔ Maximum · MACFit'lerde Maximum Kart'ınıza Yeni ve Yıllık Üyeliklerde İlk Aya Özel İndirim Ayrıcalığı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.maximum.com.tr/kampanyalar/macfitlerde-maximum-kartiniza-yeni-ve-yillik-uyeliklerde-ilk-aya-ozel-indirim))
+- ⛔ Anadolubank · O'Wellness'dan Avantajlı Spor Üyelikleri! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/o-wellness-dan-avantajli-spor-uyelikleri))
+- ⛔ Anadolubank · Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati))
+- ⛔ Anadolubank · Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/studio-plus-dan-3-aylik-ucretsiz-abonelik-firsati))
+
+## Denetim: tarihi olmayan, yayında kalanlar (elle bakılmalı)
+
+Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya bitmiş olabilir.
+
+- ⚠️ Maximum · ​İş Bankası kart sahiplerine 12 aya varan Amazon Prime üyeliği! ([kaynak](https://www.maximum.com.tr/kampanyalar/12-aya-varan-amazon-prime-uyeligi))
+- ⚠️ Maximum · İş Bankası Visa Logolu Kartlarınız ile Hepsiburada Premium Üyelerine Özel 50 TL İndirim Fırsatı! ([kaynak](https://www.maximum.com.tr/kampanyalar/is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim))
+- ⚠️ Pep · Youtube üyeliğinin %50’si PeP’ten! ([kaynak](https://www.peple.com.tr/kampanya/youtube-uyeliginin-psi-pepten/))
+- ⚠️ TEB · Dijital Platformlarda %50 Bonus Fırsatı! ([kaynak](https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/dijital-uyelik))
+- ⚠️ N Kolay · “tabii” Premium Üyeliğin N Kolay Extra’dan! ([kaynak](https://www.nkolay.com/kampanyalar/n-kolay-extra-tabii-kampanyasi))
+- ⚠️ N Kolay · N Kolay Extra’dan, Yapay Zekâ Harcamana İade! ([kaynak](https://www.nkolay.com/kampanyalar/n-kolay-extra-yapay-zeka-odeme-iadesi-kampanyasi))
+- ⚠️ N Kolay · Dijital yayın platformu harcamalarının %50'si N Kolay Extra'dan! ([kaynak](https://www.nkolay.com/kampanyalar/dijital-platform-odemesi-iade-kampanyasi))
+- ⚠️ N Kolay · Mastercard® logolu N Kolay banka kartınla tek seferde yapacağın 5$ ve üzeri Google Play harcamalarında %50 indirim! ([kaynak](https://www.nkolay.com/kampanyalar/google-play-kampanyasi))
+- ⚠️ N Kolay · N Kolay FX ile kıymetli maden ve döviz işlemlerin TOD Süper Lig paketi kazandırıyor! ([kaynak](https://www.nkolay.com/kampanyalar/nkolay-fx-doviz-altin-kampanyasi))
+- ⚠️ Vakıf Katılım · Vakıf Katılımlı Olanlara tabii’den Premium Üyelik! ([kaynak](https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/vakif-katilimli-olanlara-tabiiden-premium-uyelik))
+- ⚠️ Ziraat Dinamik · Ziraat Dinamikli Spor Tutkunlarına Özel S Sport Plus Özel İndirimi! ([kaynak](https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Ziraat-Dinamikli-Spor-Tutkunlarina-Ozel-S-Sport-Plus-Ozel-Indirimi-))
+- ⚠️ Şekerbank · Şekerbank TROY Kartlılara TV+ Premium Yıllık Paketinde %50 özel fiyat uygulaması! ([kaynak](https://www.sekerbank.com.tr/bireysel/kampanyalar/kart-kampanyalari/sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi))
+- ⚠️ Anadolubank · Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı! ([kaynak](https://www.anadolubank.com.tr/kampanya/harvard-business-review-dijital-aboneliklerde-20-indirim-firsati))
+- ⚠️ Vodafone · Storytel üyeliğinizin 2. ayı Vodafone’dan hediye! ([kaynak](https://www.vodafone.com.tr/kampanyalar/storytel-firsati))
+- ⚠️ Vodafone · Sınırsız ChatGPT Paketi ([kaynak](https://www.vodafone.com.tr/kampanyalar/chatgpt-kampanyasi))
+- ⚠️ Vodafone · 3 Ay Amazon Prime Üyeliği Vodafone'dan ([kaynak](https://www.vodafone.com.tr/kampanyalar/amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan))
+- ⚠️ Vodafone · FindMyKids'de 12 ay hediye abonelik ([kaynak](https://www.vodafone.com.tr/kampanyalar/findmykids-kampanyasi))
 
 ## Uygulamada karşılığı olmayan servis adları
 
-- yok, hepsi eşleşti
+- **PUBG Mobile** (2 kampanya): papara:oyun-cashback, n kolay:dijital-oyun-harcamalarina-500-tl-iade
+- **Riot Games** (1 kampanya): papara:oyun-cashback
+- **iTunes** (2 kampanya): bonus:bonus-genc-steam-kampanyalari, teb:dijital-uyelik
 
 ### Anadolubank · Anadolubank Mastercard'ınız ile Google Play harcamalarınızda %50 indirim kazanın!
 - **Servisler:** — · mağaza: Google Play
-- **Ödül:** NAKIT %50 · kişi başı bir kez · yenilenme: kampanya
+- **Ödül:** NAKIT %50 · ayda en çok 255 TL; tek işlemde en az 256 TL; ayda 1 işlem · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** ?
 - **Kanal:** Google Play
-- ⚠️ **Kontrol:** üst sınır, iade zamanı
+- **Şartlar:** kart başına
+- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 255 TL (TCMB 11.12.2026 alış kuru), iade zamanı
 - [Kaynak](https://www.anadolubank.com.tr/kampanya/anadolubank-mastercard-039-iniz-ile-google-play-harcamalarinizda-50-indirim-kazanin)
-
-### Anadolubank · Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı!
-- **Servisler:** —
-- **Ödül:** INDIRIM %15 · sınır yok/okunamadı
-- **Dönem:** ? → ? · **İade:** ?
-- **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
-- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)
-- ⚠️ **Kontrol:** üst sınır, bitiş tarihi, kanal belirsiz, iade zamanı
-- [Kaynak](https://www.anadolubank.com.tr/kampanya/gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati)
 
 ### Anadolubank · Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı!
 - **Servisler:** — · mağaza: Google Play
 - **Ödül:** INDIRIM %20 · sınır yok/okunamadı
 - **Dönem:** ? → ? · **İade:** ?
 - **Kanal:** Google Play
-- ⚠️ **Kontrol:** üst sınır, bitiş tarihi, iade zamanı
+- ⚠️ **Kontrol:** üst sınır, bitiş tarihi, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.anadolubank.com.tr/kampanya/harvard-business-review-dijital-aboneliklerde-20-indirim-firsati)
-
-### Anadolubank · O'Wellness'dan Avantajlı Spor Üyelikleri!
-- **Servisler:** —
-- **Ödül:** INDIRIM ? · sınır yok/okunamadı
-- **Dönem:** ? → ? · **İade:** ?
-- **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
-- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
-- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı
-- [Kaynak](https://www.anadolubank.com.tr/kampanya/o-wellness-dan-avantajli-spor-uyelikleri)
-
-### Anadolubank · Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı!
-- **Servisler:** —
-- **Ödül:** BEDAVA_DONEM ? · sınır yok/okunamadı
-- **Dönem:** ? → ? · **İade:** ?
-- **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
-- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
-- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı
-- [Kaynak](https://www.anadolubank.com.tr/kampanya/studio-plus-dan-3-aylik-ucretsiz-abonelik-firsati)
 
 ### Bankkart · Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira
 - **Servisler:** YouTube Premium, Amazon Prime, Disney+, Netflix, Spotify, Exxen, GAİN
@@ -62,10 +69,11 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 
 ### Bankkart · Mastercard Logolu Bankkart'ınızla Google Play'de %50 İndirim
 - **Servisler:** — · mağaza: Google Play
-- **Ödül:** NAKIT %50 · kişi başı bir kez
+- **Ödül:** NAKIT %50 · ayda en çok 255 TL; tek işlemde en az 256 TL; ayda 1 işlem · yenilenme: aylik
 - **Dönem:** 2026-10-13 → 2026-12-31 · **İade:** hemen
 - **Kanal:** Google Play
-- ⚠️ **Kontrol:** üst sınır
+- **Şartlar:** kart başına
+- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 255 TL (TCMB 11.12.2026 alış kuru)
 - [Kaynak](https://www.bankkart.com.tr/kampanyalar/e-ticaret/mastercard-logolu-bankkartinizla-google-playde-50-indirim)
 
 ### Bonus · 18 yaşından küçük çocuğunu ilk kez Ailem alanına ekleyenlere özel, Theatre Clıx platformunda 1 aylık abonelik hediye!
@@ -79,14 +87,14 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - [Kaynak](https://www.bonus.com.tr/kampanyalar/bonus-theatre-clix-kampanyasi)
 
 ### Bonus · Bonus Genç'le, oyun harcamalarından toplam 500 TL bonus kazan!
-- **Servisler:** Steam
-- **Ödül:** PUAN ? (Bonus) · toplam en çok 500 TL; en az 300 TL · yenilenme: kampanya
+- **Servisler:** GeForce NOW, iTunes, Steam
+- **Ödül:** PUAN 100 TL (Bonus) · toplam en çok 500 TL; en az 300 TL · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
-- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
+- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, kişi başına
 - **Kart:** Bonus Genç'le, oyun harcamalarından toplam 500 TL bonus kazan!
-- ⚠️ **Kontrol:** ödül değeri, kanal belirsiz, iade zamanı
+- ⚠️ **Kontrol:** kanal belirsiz, iade zamanı
 - [Kaynak](https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanyalari)
 
 ### Chippin · Digiturk'ten Chippin'e özel İnternet Paketi 719 TL/Ay
@@ -116,7 +124,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - [Kaynak](https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi)
 
 ### Enpara · Dizi, film, müzik keyfinizin 150 TL’si bizden!
-- **Servisler:** YouTube Premium, Apple TV+, Netflix, Spotify
+- **Servisler:** YouTube Premium, Netflix, Spotify
 - **Ödül:** NAKIT %50 · ayda en çok 150 TL; toplam en çok 1.650 TL; 300 TL harcamaya kadar · yenilenme: aylik
 - **Dönem:** 2026-02-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** Google Play — Ödeme Google Play üzerinden
@@ -124,7 +132,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - [Kaynak](https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi)
 
 ### Enpara · Oyun keyfinizin 150 TL’si bizden!
-- **Servisler:** PlayStation, Epic Games, Apple TV+, Steam, Xbox Game Pass
+- **Servisler:** PlayStation, Epic Games, Steam, Xbox Game Pass
 - **Ödül:** NAKIT 150 TL · ayda en çok 150 TL; toplam en çok 1.650 TL; en az 750 TL · yenilenme: aylik
 - **Dönem:** 2026-02-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** Google Play — Ödeme Google Play üzerinden
@@ -142,7 +150,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - [Kaynak](https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden)
 
 ### Enpara · “Öğrenci” paketi üyelik ücretiniz + 500 TL bizden!
-- **Servisler:** YouTube Premium, Apple TV+, Spotify
+- **Servisler:** YouTube Premium, Spotify
 - **Ödül:** NAKIT 500 TL · ayda en çok 7.500 TL; toplam en çok 500 TL · yenilenme: aylik
 - **Dönem:** 2026-02-01 → 2026-12-31 · **İade:** ertesi ayın 7. günü
 - **Kanal:** Google Play — Ödeme Google Play üzerinden
@@ -161,7 +169,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 
 ### Getirfinans · hesap kartınla amazon prime harcamana anında %20 nakit iade!
 - **Servisler:** Amazon Prime
-- **Ödül:** NAKIT %20 · sınır yok/okunamadı · yenilenme: aylik
+- **Ödül:** NAKIT %20 · ayda 1 işlem · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** hemen
 - **Kanal:** App Store, Google Play — Ödeme App Store / Google Play üzerinden
 - ⚠️ **Kontrol:** üst sınır
@@ -177,7 +185,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 
 ### Getirfinans · hesap kartınla spotify harcamana anında %20 nakit iade!
 - **Servisler:** Spotify
-- **Ödül:** NAKIT %20 · sınır yok/okunamadı · yenilenme: aylik
+- **Ödül:** NAKIT %20 · ayda 1 işlem · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** hemen
 - **Kanal:** App Store, Google Play — Ödeme App Store / Google Play üzerinden
 - ⚠️ **Kontrol:** üst sınır
@@ -205,21 +213,10 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 
 ### Hayat Finans · Biz Kart ile Dijital Üyeliklerde %75 Nakit İade Fırsatı!
 - **Servisler:** YouTube Premium, Netflix, Spotify, Max, ChatGPT, tabii, TOD
-- **Ödül:** NAKIT %75 · sınır yok/okunamadı · yenilenme: kampanya
+- **Ödül:** NAKIT %75 · toplam en çok 300 TL · yenilenme: kampanya
 - **Dönem:** 2026-06-16 → 2026-12-31 · **İade:** harcamadan 1 iş gün sonra
 - **Kanal:** App Store, Google Play — Ödeme App Store / Google Play üzerinden
-- ⚠️ **Kontrol:** üst sınır
 - [Kaynak](https://hayatfinans.com.tr/kampanyalar/biz-kart-dijital-uyelikler-kampanyasi)
-
-### Maximum · MACFit'lerde Maximum Kart'ınıza Yeni ve Yıllık Üyeliklerde İlk Aya Özel İndirim Ayrıcalığı!
-- **Servisler:** —
-- **Ödül:** PUAN %50 (Mil) · sınır yok/okunamadı · yenilenme: kampanya
-- **Dönem:** ? → ? · **İade:** hemen
-- **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
-- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Bu kurumun yeni müşterisi misin?
-- **Şartlar:** yeni müşteri, kişi başına, kartlar için ortak limit
-- ⚠️ **Kontrol:** üst sınır, bitiş tarihi, kanal belirsiz
-- [Kaynak](https://www.maximum.com.tr/kampanyalar/macfitlerde-maximum-kartiniza-yeni-ve-yillik-uyeliklerde-ilk-aya-ozel-indirim)
 
 ### Maximum · S Sport Plus yıllık üyelikte fırsatlar!
 - **Servisler:** S Sport+
@@ -241,7 +238,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)
 - **Şartlar:** kişi başına
 - **Kart:** Maximum Genç Kart
-- ⚠️ **Kontrol:** bitiş tarihi, kanal belirsiz
+- ⚠️ **Kontrol:** bitiş tarihi, kanal belirsiz, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.maximum.com.tr/kampanyalar/is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim)
 
 ### Maximum · ​İş Bankası kart sahiplerine 12 aya varan Amazon Prime üyeliği!
@@ -253,35 +250,36 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - **Şartlar:** önce katıl, kişi başına, kartlar için ortak limit
 - **Ön koşul:** SON 144 GÜN
 - **Kart:** Maximum Genç Kart
-- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.maximum.com.tr/kampanyalar/12-aya-varan-amazon-prime-uyeligi)
 
 ### N Kolay · Dijital oyun harcamana 500 TL’ye varan iade!
-- **Servisler:** PlayStation, Epic Games, Steam, Xbox Game Pass
-- **Ödül:** NAKIT 500 TL · toplam en çok 500 TL; en az 4.500 TL · yenilenme: kampanya
+- **Servisler:** PlayStation, Epic Games, Steam, Xbox Game Pass, PUBG Mobile
+- **Ödül:** NAKIT 200 TL · toplam en çok 500 TL; en az 4.500 TL · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)
 - **Şartlar:** kişi başına
 - **Kart:** N Kolay banka veya dijital banka kartı ile (Steam, Epic Games, PlayStation Store, XBOX ve PUBG gibi) dijital oyun platformlarından yapılacak; 2.000 TL- 3.499 TL arasındaki harcamaya 200 TL, 3.500 TL- 
-- ⚠️ **Kontrol:** kanal belirsiz, iade zamanı
+- ⚠️ **Kontrol:** harcama kademeli (2.000 TL–3.499 TL → 200 TL; 3.500 TL–4.499 TL → 400 TL; 4.500 TL ve üzeri → 500 TL): şimdilik en düşük kademe sayıldı, kanal belirsiz, iade zamanı
 - [Kaynak](https://www.nkolay.com/kampanyalar/dijital-oyun-harcamalarina-500-tl-iade)
 
 ### N Kolay · Dijital yayın platformu harcamalarının %50'si N Kolay Extra'dan!
-- **Servisler:** Apple TV+, Netflix, tabii, Exxen, MUBI
+- **Servisler:** Netflix, tabii, Exxen, MUBI
 - **Ödül:** NAKIT %50 · toplam en çok 100 TL
 - **Dönem:** ? → ? · **İade:** ?
 - **Kanal:** Google Play — Ödeme Google Play üzerinden
 - **Kart:** Kampanya tarihleri arasında yalnızca N Kolay kartınla yapılacak dijital yayın platform ödemelerine %50 indirim sağlanacaktır. Yalnızca N Kolay banka kartı, N Kolay dijital banka kartı veya N Kolay san
-- ⚠️ **Kontrol:** bitiş tarihi, iade zamanı
+- ⚠️ **Kontrol:** bitiş tarihi, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.nkolay.com/kampanyalar/dijital-platform-odemesi-iade-kampanyasi)
 
 ### N Kolay · Mastercard® logolu N Kolay banka kartınla tek seferde yapacağın 5$ ve üzeri Google Play harcamalarında %50 indirim!
 - **Servisler:** — · mağaza: Google Play
-- **Ödül:** NAKIT %50 · kişi başı bir kez · yenilenme: kampanya
+- **Ödül:** NAKIT %50 · ayda en çok 255 TL; tek işlemde en az 256 TL; ayda 1 işlem · yenilenme: aylik
 - **Dönem:** ? → ? · **İade:** ?
 - **Kanal:** Google Play
-- ⚠️ **Kontrol:** üst sınır, bitiş tarihi, iade zamanı
+- **Şartlar:** kart başına
+- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 255 TL (TCMB 11.12.2026 alış kuru), bitiş tarihi, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.nkolay.com/kampanyalar/google-play-kampanyasi)
 
 ### N Kolay · N Kolay Extra’dan, Yapay Zekâ Harcamana İade!
@@ -290,7 +288,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - **Dönem:** ? → ? · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)
-- ⚠️ **Kontrol:** bitiş tarihi, kanal belirsiz, iade zamanı
+- ⚠️ **Kontrol:** bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.nkolay.com/kampanyalar/n-kolay-extra-yapay-zeka-odeme-iadesi-kampanyasi)
 
 ### N Kolay · N Kolay FX ile kıymetli maden ve döviz işlemlerin TOD Süper Lig paketi kazandırıyor!
@@ -300,7 +298,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Bu kurumun yeni müşterisi misin?; Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** yeni müşteri, önce katıl, kişi başına
-- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.nkolay.com/kampanyalar/nkolay-fx-doviz-altin-kampanyasi)
 
 ### N Kolay · N Kolay banka kartınla beIN CONNECT paketlerinde 1.500 TL’ye varan avantaj!
@@ -356,7 +354,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - [Kaynak](https://www.nkolay.com/kampanyalar/taraftar-digiturk-bein-connect-kampanyasi)
 
 ### N Kolay · Passo Taraftar banka kartınla dijital yayın platformu harcamalarına %20 iade!
-- **Servisler:** YouTube Premium, Apple TV+, Netflix, Spotify, tabii, Exxen, MUBI
+- **Servisler:** YouTube Premium, Netflix, tabii, Exxen, MUBI
 - **Ödül:** NAKIT %20 · toplam en çok 100 TL · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** Google Play — Ödeme Google Play üzerinden
@@ -371,12 +369,12 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** önce katıl, kişi başına
-- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.nkolay.com/kampanyalar/n-kolay-extra-tabii-kampanyasi)
 
 ### ON Dijital · ON Kredi Kartı ChatGPT Kampanyası
 - **Servisler:** ChatGPT
-- **Ödül:** NAKIT %0 · toplam en çok 250 TL
+- **Ödül:** NAKIT %50 · toplam en çok 250 TL
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** App Store, Google Play — Ödeme App Store / Google Play üzerinden
 - **Sorulacak:** Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
@@ -394,7 +392,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - [Kaynak](https://www.papara.com/cashback/app-store)
 
 ### Papara · Oyun Cashback
-- **Servisler:** PlayStation, Epic Games, Steam, Xbox Game Pass
+- **Servisler:** PlayStation, Epic Games, Riot Games, Steam, Xbox Game Pass, PUBG Mobile
 - **Ödül:** NAKIT %20 · ayda en çok 250 TL; 1.250 TL harcamaya kadar · yenilenme: aylik
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** hemen
 - **Kanal:** web/uygulama — Yalnız servisin web sitesinden ödemeler sayılır
@@ -524,13 +522,13 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 
 ### Paycell · Epic Games Store’da 200 TL Nakit İade!
 - **Servisler:** Epic Games
-- **Ödül:** NAKIT 200 TL · tek işlemde en az 500 TL; kişi başı bir kez · yenilenme: kampanya
+- **Ödül:** NAKIT 100 TL · tek işlemde en az 500 TL; kişi başı bir kez · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2026-12-15 · **İade:** hemen
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, yalnız ilk ödeme, telefon numarası başına, kartlar için ortak limit
 - **Kart:** Kampanya sanal ya da fiziksel Paycell Kart’lar ile Epic Games Store’da tek seferde 500 TL ve üzeri yapılacak harcamalarda geçerlidir.
-- ⚠️ **Kontrol:** kanal belirsiz
+- ⚠️ **Kontrol:** harcama kademeli (500 TL–999 TL → 100 TL; 1.000 TL ve üzeri → 200 TL): şimdilik en düşük kademe sayıldı, kanal belirsiz
 - [Kaynak](https://paycell.com.tr/kampanyalar/paycell-kart-ile-epic-gamesde-200-tlye-varan-hediyeler)
 
 ### Paycell · Frink üyeliğine 190 TL nakit iade!
@@ -546,7 +544,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 
 ### Paycell · Instagram Plus’ın bizden!
 - **Servisler:** Instagram
-- **Ödül:** NAKIT 56 TL · sınır yok/okunamadı
+- **Ödül:** NAKIT 56 TL · ayda 1 işlem · yenilenme: aylik
 - **Dönem:** 2026-12-01 → 2027-01-03 · **İade:** harcamadan 35 gün sonra
 - **Kanal:** App Store, Google Play — Kampanyanın App Store ve Google Play için ayrı sayfaları var; burada birleştirildi
 - **Sorulacak:** Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Bu servise ilk kez mi abone oluyorsun?
@@ -598,13 +596,13 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 
 ### Paycell · STEAM’de 200 TL Nakit İade!
 - **Servisler:** Steam
-- **Ödül:** NAKIT 200 TL · tek işlemde en az 500 TL; kişi başı bir kez · yenilenme: kampanya
+- **Ödül:** NAKIT 100 TL · tek işlemde en az 500 TL; kişi başı bir kez · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2026-12-15 · **İade:** hemen
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, yalnız ilk ödeme, telefon numarası başına, kartlar için ortak limit
 - **Kart:** Kampanya sanal ya da fiziksel Paycell Kart’lar ile Steam’de tek seferde 500 TL ve üzeri yapılacak harcamalarda geçerlidir.
-- ⚠️ **Kontrol:** kanal belirsiz
+- ⚠️ **Kontrol:** harcama kademeli (500 TL–999 TL → 100 TL; 1.000 TL ve üzeri → 200 TL): şimdilik en düşük kademe sayıldı, kanal belirsiz
 - [Kaynak](https://paycell.com.tr/kampanyalar/steamde-200-tlye-varan-nakit-iade)
 
 ### Paycell · Spotify Premium Aboneliğinin Yarısı Bizden!
@@ -620,7 +618,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 
 ### Paycell · Spotify’ın 3 ay boyunca bizden!
 - **Servisler:** Spotify
-- **Ödül:** NAKIT 115 TL · sınır yok/okunamadı · yenilenme: kampanya
+- **Ödül:** NAKIT 115 TL · ayda 1 işlem · yenilenme: aylik
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
@@ -630,7 +628,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 
 ### Paycell · Ubisoft+ keyfini Paycell’le katla!
 - **Servisler:** Ubisoft+
-- **Ödül:** PUAN ? (Puan) · sınır yok/okunamadı
+- **Ödül:** PUAN ? (Puan) · ayda 1 işlem · yenilenme: aylik
 - **Dönem:** 2026-12-01 → 2027-01-03 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
@@ -668,16 +666,6 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - **Kart:** Kampanya ödülü sanal ya da fiziksel Paycell Kart’lar ile Youtube Premium aylık aboneliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.
 - ⚠️ **Kontrol:** kanal belirsiz
 - [Kaynak](https://paycell.com.tr/kampanyalar/youtube-premium-aboneliginin-yarisi-bizden)
-
-### Pazarama · Yeni Plus'lıların İlk Siparişine Özel 1 Aylık TV+ Premium Ayrıcalığı Hediye!
-- **Servisler:** Max, TV+
-- **Ödül:** BEDAVA_DONEM ? · sınır yok/okunamadı
-- **Dönem:** 2026-12-01 → 2026-12-09 · **İade:** ?
-- **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
-- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
-- **Şartlar:** önce katıl, kişi başına
-- ⚠️ **Kontrol:** ödül değeri, kanal belirsiz, iade zamanı
-- [Kaynak](https://www.pazarama.com/pazarama-plus/kampanya/detay/yeni-pluslilara-tvplus-premiumx-hbo-max-hediye)
 
 ### Pep · App Store harcamalarına %10 nakit iade PeP’ten! (App Store / Google Play)
 - **Servisler:** — · mağaza: App Store, Google Play
@@ -776,7 +764,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl
-- ⚠️ **Kontrol:** bitiş tarihi, kanal belirsiz, iade zamanı
+- ⚠️ **Kontrol:** bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.peple.com.tr/kampanya/youtube-uyeliginin-psi-pepten/)
 
 ### Petrol Ofisi · LPG Müşterilerine Özel TOD Süper Lig Paketi Hediye!
@@ -810,14 +798,14 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - [Kaynak](https://www.shell.com.tr/suruculer/shellden-avantajli-kampanyalar/shell-clubsmart-trendyol-plus-is-birligi.html)
 
 ### TEB · Dijital Platformlarda %50 Bonus Fırsatı!
-- **Servisler:** YouTube Premium, Amazon Prime, beIN CONNECT, Apple Music, Netflix, Spotify, TV+, S Sport+, ChatGPT, Deezer, Max, Exxen, Fizy, MUBI, GAİN, Xbox Game Pass
+- **Servisler:** YouTube Premium, Amazon Prime, beIN CONNECT, Apple Music, Netflix, Spotify, TV+, S Sport+, ChatGPT, Deezer, iTunes, Max, Exxen, Fizy, MUBI, GAİN, Xbox Game Pass
 - **Ödül:** PUAN %10 (Bonus) · ayda en çok 300 TL; toplam en çok 3.600 TL · yenilenme: aylik
 - **Dönem:** ? → ? · **İade:** ?
 - **Kanal:** App Store, Google Play — Ödeme App Store / Google Play üzerinden
 - **Sorulacak:** Bu kurumun yeni müşterisi misin?
 - **Şartlar:** yeni müşteri, kişi başına
 - **Kart:** TEB SANAL KART
-- ⚠️ **Kontrol:** bitiş tarihi, iade zamanı
+- ⚠️ **Kontrol:** bitiş tarihi, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/dijital-uyelik)
 
 ### TKPAY · Dijital platform ödemelerinde %50 nakit iade!
@@ -957,7 +945,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 
 ### Turkcell · TV+’a Özel Ek İnternet Paketi
 - **Servisler:** TV+
-- **Ödül:** BEDAVA_DONEM ? · sınır yok/okunamadı · yenilenme: aylik
+- **Ödül:** BEDAVA_DONEM ? · ayda 5 işlem · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
@@ -1059,7 +1047,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 
 ### Uption · Hepsiburada Premium'da %100 Nakit İade
 - **Servisler:** Hepsiburada
-- **Ödül:** NAKIT %100 · toplam en çok 70 TL
+- **Ödül:** NAKIT %100 · toplam en çok 70 TL; ayda 1 işlem · yenilenme: aylik
 - **Dönem:** 2026-07-01 → 2026-12-31 · **İade:** harcamadan 10 iş gün sonra
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)
@@ -1082,7 +1070,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 
 ### Uption · Shahid'de %100 Nakit İade
 - **Servisler:** Shahid
-- **Ödül:** NAKIT %100 · toplam en çok 140 TL
+- **Ödül:** NAKIT %100 · toplam en çok 140 TL; ayda 1 işlem · yenilenme: aylik
 - **Dönem:** 2026-07-01 → 2026-12-31 · **İade:** harcamadan 10 iş gün sonra
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)
@@ -1114,12 +1102,12 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 
 ### Vakıf Katılım · Google Play Harcamalarında %50 İade!
 - **Servisler:** — · mağaza: Google Play
-- **Ödül:** NAKIT %50 · kişi başı bir kez
+- **Ödül:** NAKIT %50 · ayda en çok 255 TL; en az 256 TL; ayda 1 işlem · yenilenme: aylik
 - **Dönem:** 2026-10-20 → 2026-12-31 · **İade:** hemen
 - **Kanal:** Google Play
 - **Sorulacak:** Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
-- **Şartlar:** önce katıl
-- ⚠️ **Kontrol:** üst sınır
+- **Şartlar:** önce katıl, kart başına
+- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 255 TL (TCMB 11.12.2026 alış kuru)
 - [Kaynak](https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/google-play-harcamalarinda-50-iade)
 
 ### Vakıf Katılım · Vakıf Katılımlı Olanlara tabii’den Premium Üyelik!
@@ -1129,12 +1117,12 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** kişi başına
-- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/vakif-katilimli-olanlara-tabiiden-premium-uyelik)
 
 ### VakıfBank · Dijital platformlarda 200 TL Worldpuan!
 - **Servisler:** Amazon Prime, YouTube Premium, beIN CONNECT, Apple TV+, Netflix, Spotify, Max, tabii, Exxen, Fizy, GAİN
-- **Ödül:** PUAN %25 (Worldpuan) · toplam en çok 200 TL · yenilenme: kampanya
+- **Ödül:** PUAN %25 (Worldpuan) · toplam en çok 200 TL; işlem başı en çok 50 TL · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
@@ -1151,7 +1139,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** önce katıl, ödeme: Faturana Yansıt
 - **Ön koşul:** Kampanyadan, 13 Şubat 2026 itibariyle Vodafone'a son 30 gün içerisinde hattını taşıyarak veya yeni hat alarak gelen, faturasız hattan faturalı hatta geçen ya da aktif Vodafone Bireysel Faturalı abonesi olan herkes faydalanabilir.
-- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.vodafone.com.tr/kampanyalar/amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan)
 
 ### Vodafone · FindMyKids'de 12 ay hediye abonelik
@@ -1162,7 +1150,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** Vodafone müşterisi
 - **Kart:** FindMyKids Uygulaması 1 yıllık abonelik hediye fırsatını kaçırmayın. 16 yaş altı gençlere ve ebeveynlere özel; ebeveyn güvenlik uygulaması 12 ay hediye! 1 yıllık abonelik hediye fırsatından faydalanma
-- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.vodafone.com.tr/kampanyalar/findmykids-kampanyasi)
 
 ### Vodafone · Storytel üyeliğinizin 2. ayı Vodafone’dan hediye!
@@ -1172,7 +1160,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, Vodafone müşterisi, kişi başına
-- ⚠️ **Kontrol:** üst sınır, bitiş tarihi, kanal belirsiz, iade zamanı
+- ⚠️ **Kontrol:** üst sınır, bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.vodafone.com.tr/kampanyalar/storytel-firsati)
 
 ### Vodafone · Storytel’de ilk 90 gün sadece 90 TL
@@ -1192,7 +1180,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** önce katıl, Vodafone müşterisi
-- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.vodafone.com.tr/kampanyalar/chatgpt-kampanyasi)
 
 ### Vodafone Pay · Her Faturada Nakit İade Kazan!
@@ -1267,7 +1255,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - **Sorulacak:** Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** kişi başına
 - **Kart:** Gençlere BES
-- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, iade zamanı
+- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Ziraat-Dinamikli-Spor-Tutkunlarina-Ozel-S-Sport-Plus-Ozel-Indirimi-)
 
 ### İstanbulkart · İstanbulkart Plus ile Dijital Platform Ödemelerine %50 İade!
@@ -1288,7 +1276,7 @@ Toplama: 2026-12-07T15:29:49 · ⚠️ okunamadı, önceki veri: Axess, Papara, 
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Bu kurumun yeni müşterisi misin?
 - **Şartlar:** yeni müşteri
 - **Kart:** Şekerbank TROY Kartlılara TV+ Premium Yıllık Paketinde %50 özel fiyat uygulaması!
-- ⚠️ **Kontrol:** üst sınır, bitiş tarihi, kanal belirsiz, iade zamanı
+- ⚠️ **Kontrol:** üst sınır, bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.sekerbank.com.tr/bireysel/kampanyalar/kart-kampanyalari/sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi)
 
 

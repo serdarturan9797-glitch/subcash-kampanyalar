@@ -95,8 +95,10 @@
    "servisler": [
     "PlayStation",
     "Epic Games",
+    "Riot Games",
     "Steam",
-    "Xbox Game Pass"
+    "Xbox Game Pass",
+    "PUBG Mobile"
    ],
    "magaza_kampanyasi": [],
    "odul": {
@@ -352,10 +354,10 @@
     "harcama_tabani": null,
     "en_az_harcama": null,
     "tek_islemde": false,
-    "aylik_islem_siniri": null,
+    "aylik_islem_siniri": 1,
     "musteri_basina_bir_kez": false,
     "ilk_harcama": false,
-    "yenilenme": null,
+    "yenilenme": "AYLIK",
     "limit_kime": "KISI",
     "ortak_limit": false
    },
@@ -546,10 +548,10 @@
     "harcama_tabani": null,
     "en_az_harcama": null,
     "tek_islemde": false,
-    "aylik_islem_siniri": null,
+    "aylik_islem_siniri": 1,
     "musteri_basina_bir_kez": false,
     "ilk_harcama": false,
-    "yenilenme": null,
+    "yenilenme": "AYLIK",
     "limit_kime": "KISI",
     "ortak_limit": false
    },
@@ -1325,10 +1327,10 @@
     "harcama_tabani": null,
     "en_az_harcama": null,
     "tek_islemde": false,
-    "aylik_islem_siniri": null,
+    "aylik_islem_siniri": 1,
     "musteri_basina_bir_kez": false,
     "ilk_harcama": false,
-    "yenilenme": "KAMPANYA",
+    "yenilenme": "AYLIK",
     "limit_kime": "KISI",
     "ortak_limit": false
    },
@@ -1718,7 +1720,7 @@
     "birim": "TL",
     "deger_tipi": "SABIT",
     "oran": null,
-    "tutar": 200.0,
+    "tutar": 100.0,
     "kademeler": []
    },
    "limitler": {
@@ -1793,6 +1795,7 @@
     }
    ],
    "kontrol": [
+    "harcama kademeli (500 TL–999 TL → 100 TL; 1.000 TL ve üzeri → 200 TL): şimdilik en düşük kademe sayıldı",
     "kanal belirsiz"
    ],
    "bitti": false,
@@ -1813,7 +1816,7 @@
     "birim": "TL",
     "deger_tipi": "SABIT",
     "oran": null,
-    "tutar": 200.0,
+    "tutar": 100.0,
     "kademeler": []
    },
    "limitler": {
@@ -1888,6 +1891,7 @@
     }
    ],
    "kontrol": [
+    "harcama kademeli (500 TL–999 TL → 100 TL; 1.000 TL ve üzeri → 200 TL): şimdilik en düşük kademe sayıldı",
     "kanal belirsiz"
    ],
    "bitti": false,
@@ -3229,10 +3233,10 @@
     "harcama_tabani": null,
     "en_az_harcama": null,
     "tek_islemde": false,
-    "aylik_islem_siniri": null,
+    "aylik_islem_siniri": 1,
     "musteri_basina_bir_kez": false,
     "ilk_harcama": false,
-    "yenilenme": null,
+    "yenilenme": "AYLIK",
     "limit_kime": "KISI",
     "ortak_limit": false
    },
@@ -3312,10 +3316,10 @@
     "harcama_tabani": null,
     "en_az_harcama": null,
     "tek_islemde": false,
-    "aylik_islem_siniri": null,
+    "aylik_islem_siniri": 1,
     "musteri_basina_bir_kez": false,
     "ilk_harcama": false,
-    "yenilenme": null,
+    "yenilenme": "AYLIK",
     "limit_kime": "KISI",
     "ortak_limit": false
    },
@@ -4107,15 +4111,17 @@
    "kaynak": "https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanyalari",
    "gorsel": "https://www.bonus.com.tr/assets/images/imported/steam_300926.jpg",
    "servisler": [
+    "GeForce NOW",
+    "iTunes",
     "Steam"
    ],
    "magaza_kampanyasi": [],
    "odul": {
     "tur": "PUAN",
     "birim": "Bonus",
-    "deger_tipi": null,
+    "deger_tipi": "SABIT",
     "oran": null,
-    "tutar": null,
+    "tutar": 100.0,
     "kademeler": []
    },
    "limitler": {
@@ -4192,14 +4198,9 @@
     {
      "kod": "katilim",
      "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
-    },
-    {
-     "kod": "odul",
-     "soru": "Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)"
     }
    ],
    "kontrol": [
-    "ödül değeri",
     "kanal belirsiz",
     "iade zamanı"
    ],
@@ -4542,99 +4543,11 @@
     "ödül değeri",
     "bitiş tarihi",
     "kanal belirsiz",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "servis"
-  },
-  {
-   "id": "maximum:macfitlerde-maximum-kartiniza-yeni-ve-yillik-uyeliklerde-ilk-aya-ozel-indirim",
-   "kurum": "Maximum",
-   "baslik": "MACFit'lerde Maximum Kart'ınıza Yeni ve Yıllık Üyeliklerde İlk Aya Özel İndirim Ayrıcalığı!",
-   "kaynak": "https://www.maximum.com.tr/kampanyalar/macfitlerde-maximum-kartiniza-yeni-ve-yillik-uyeliklerde-ilk-aya-ozel-indirim",
-   "gorsel": null,
-   "servisler": [],
-   "magaza_kampanyasi": [],
-   "odul": {
-    "tur": "PUAN",
-    "birim": "Mil",
-    "deger_tipi": "YUZDE",
-    "oran": 50.0,
-    "tutar": null,
-    "kademeler": []
-   },
-   "limitler": {
-    "toplam_tavan": null,
-    "aylik_tavan": null,
-    "islem_tavani": null,
-    "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": false,
-    "ilk_harcama": false,
-    "yenilenme": "KAMPANYA",
-    "limit_kime": "KISI",
-    "ortak_limit": true
-   },
-   "donem": {
-    "baslangic": null,
-    "bitis": null
-   },
-   "kanal": {
-    "kanallar": [],
-    "yalniz_web": false,
-    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
-    "belirsiz": true
-   },
-   "uygunluk": {
-    "yeni_musteri": true,
-    "servise_yeni": false,
-    "odeme_yolu": null,
-    "operator": null,
-    "katilim_gerekli": false,
-    "kimlik_dogrulama": false,
-    "odeme_yoluna_yeni": false,
-    "on_kosul": null,
-    "kart_notu": null,
-    "birlesmez": true
-   },
-   "odeme": {
-    "tip": "HEMEN",
-    "gun": null,
-    "is_gunu": false,
-    "tarih": null
-   },
-   "kosullar": [
-    "Kampanyaya dahil olan kartlar: İş Bankası Maximum, Maximiles ve Privia markalı tüm bireysel kredi kartları kampanyaya dahildir.",
-    "Kampanyaya dahil olmayan kart ve işlemler: Aidatsız Kartlar, Bankamatik Kartlar, MaxiPara Kartlar, Vadematik Kartlar, Ticari Bankamatik ve Kredi Kartları ile yapılan işlemler, Maximum Fırsat ve MaxiPuan kullanılarak yapılan alışverişler, ürün iptal ve iade işlemleri, Maximum POS cihazından yapılmayan işlemler kampanyaya dahil değildir. Üyelik yenilemeler kampanyaya dahil değildir.",
-    "Ek koşullar:",
-    "Kampanya, MACFit'lere ilk kez yeni üye olacak Maximum Kart sahibi müşterilerimizin yıllık üyelik ödemelerinin ilk ayında geçerlidir. İndirim tutarı ilk ay üyelik bedeline yansıtılmaktadır.",
-    "Kampanyaya hem peşin hem de aydan aya taahhütlü yıllık üyelikler dahildir.",
-    "İlk aya uygulanan %50 indirim anında ödeme tutarına yansıtılacağından, Bankamız tarafından kartınıza herhangi bir indirim yansıtılmayacaktır. Alışveriş slibiniz, faturanız ve kredi kartı hesap özetinizde indirimli tutar yer alacaktır.",
-    "Kampanya kapsamında üyeliğe uygulanacak indirim, yalnızca MACFit kulüplerinde gerçekleştirilen üyelik işlemlerinde geçerlidir.",
-    "Kampanya kart bazında değil müşteri bazındadır. Kampanyadan her müşterimiz yalnız bir kez faydalanabilecektir.",
-    "Ek kart sahibi ve ek kartın bağlı olduğu asıl kart sahibi müşteriler kampanyadan ayrı ayrı yararlanamayacaktır.",
-    "Kampanya diğer MaxiPuan ve/veya indirim kampanyalarıyla birleştirilemez.",
-    "Türkiye İş Bankası A.Ş. ve Mars Spor Kulübü ve Tesisleri İşletmeciliği A.Ş. kampanyayı durdurma veya kampanya koşullarında değişiklik yapma hakkına sahiptir."
-   ],
-   "sorulacak": [
-    {
-     "kod": "kanal",
-     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
-    },
-    {
-     "kod": "yeni_musteri",
-     "soru": "Bu kurumun yeni müşterisi misin?"
-    }
-   ],
-   "kontrol": [
-    "üst sınır",
-    "bitiş tarihi",
-    "kanal belirsiz"
-   ],
-   "bitti": false,
-   "ilgi": "genel"
   },
   {
    "id": "maximum:is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim",
@@ -4745,7 +4658,8 @@
    ],
    "kontrol": [
     "bitiş tarihi",
-    "kanal belirsiz"
+    "kanal belirsiz",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -4890,7 +4804,7 @@
    "limitler": {
     "toplam_tavan": 200.0,
     "aylik_tavan": null,
-    "islem_tavani": null,
+    "islem_tavani": 50.0,
     "harcama_tabani": null,
     "en_az_harcama": null,
     "tek_islemde": false,
@@ -5063,7 +4977,6 @@
    "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/dizi-film.png?sfvrsn=113c69ff_1",
    "servisler": [
     "YouTube Premium",
-    "Apple TV+",
     "Netflix",
     "Spotify"
    ],
@@ -5160,7 +5073,6 @@
    "servisler": [
     "PlayStation",
     "Epic Games",
-    "Apple TV+",
     "Steam",
     "Xbox Game Pass"
    ],
@@ -5351,7 +5263,6 @@
    "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/%C3%B6%C4%9Frenci-aboneli%C4%9Fi.png?sfvrsn=16d98efc_2",
    "servisler": [
     "YouTube Premium",
-    "Apple TV+",
     "Spotify"
    ],
    "magaza_kampanyasi": [],
@@ -5456,16 +5367,16 @@
    },
    "limitler": {
     "toplam_tavan": null,
-    "aylik_tavan": null,
+    "aylik_tavan": 255.0,
     "islem_tavani": null,
     "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": true,
+    "en_az_harcama": 256.0,
+    "tek_islemde": true,
+    "aylik_islem_siniri": 1,
+    "musteri_basina_bir_kez": false,
     "ilk_harcama": false,
-    "yenilenme": null,
-    "limit_kime": null,
+    "yenilenme": "AYLIK",
+    "limit_kime": "KART",
     "ortak_limit": false
    },
    "donem": {
@@ -5513,7 +5424,7 @@
    ],
    "sorulacak": [],
    "kontrol": [
-    "üst sınır"
+    "üst sınır dövizle: 5 USD ≈ 255 TL (TCMB 11.12.2026 alış kuru)"
    ],
    "bitti": false,
    "ilgi": "mağaza"
@@ -6489,7 +6400,8 @@
    "kontrol": [
     "bitiş tarihi",
     "kanal belirsiz",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -6602,7 +6514,7 @@
     "tur": "NAKIT",
     "birim": "TL",
     "deger_tipi": "YUZDE",
-    "oran": 0.0,
+    "oran": 50.0,
     "tutar": null,
     "kademeler": []
    },
@@ -6708,7 +6620,7 @@
     "kademeler": []
    },
    "limitler": {
-    "toplam_tavan": null,
+    "toplam_tavan": 300.0,
     "aylik_tavan": null,
     "islem_tavani": null,
     "harcama_tabani": null,
@@ -6787,9 +6699,7 @@
     "Hayat Finans Mobil"
    ],
    "sorulacak": [],
-   "kontrol": [
-    "üst sınır"
-   ],
+   "kontrol": [],
    "bitti": false,
    "ilgi": "genel"
   },
@@ -6810,6 +6720,7 @@
     "S Sport+",
     "ChatGPT",
     "Deezer",
+    "iTunes",
     "Max",
     "Exxen",
     "Fizy",
@@ -6920,7 +6831,8 @@
    ],
    "kontrol": [
     "bitiş tarihi",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "genel"
@@ -7133,7 +7045,8 @@
     "PlayStation",
     "Epic Games",
     "Steam",
-    "Xbox Game Pass"
+    "Xbox Game Pass",
+    "PUBG Mobile"
    ],
    "magaza_kampanyasi": [],
    "odul": {
@@ -7141,7 +7054,7 @@
     "birim": "TL",
     "deger_tipi": "SABIT",
     "oran": null,
-    "tutar": 500.0,
+    "tutar": 200.0,
     "kademeler": []
    },
    "limitler": {
@@ -7220,6 +7133,7 @@
     }
    ],
    "kontrol": [
+    "harcama kademeli (2.000 TL–3.499 TL → 200 TL; 3.500 TL–4.499 TL → 400 TL; 4.500 TL ve üzeri → 500 TL): şimdilik en düşük kademe sayıldı",
     "kanal belirsiz",
     "iade zamanı"
    ],
@@ -7430,7 +7344,8 @@
     "ödül değeri",
     "bitiş tarihi",
     "kanal belirsiz",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -7625,7 +7540,8 @@
    "kontrol": [
     "bitiş tarihi",
     "kanal belirsiz",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "genel"
@@ -7638,9 +7554,7 @@
    "gorsel": "https://cdn.nkolay.com/Photos/1992-ptdijitalslider.webp",
    "servisler": [
     "YouTube Premium",
-    "Apple TV+",
     "Netflix",
-    "Spotify",
     "tabii",
     "Exxen",
     "MUBI"
@@ -7840,7 +7754,6 @@
    "kaynak": "https://www.nkolay.com/kampanyalar/dijital-platform-odemesi-iade-kampanyasi",
    "gorsel": "https://cdn.nkolay.com/Photos/1750-dijitalplatformslider.webp",
    "servisler": [
-    "Apple TV+",
     "Netflix",
     "tabii",
     "Exxen",
@@ -7919,7 +7832,8 @@
    "sorulacak": [],
    "kontrol": [
     "bitiş tarihi",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "genel"
@@ -7944,16 +7858,16 @@
    },
    "limitler": {
     "toplam_tavan": null,
-    "aylik_tavan": null,
+    "aylik_tavan": 255.0,
     "islem_tavani": null,
     "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": true,
+    "en_az_harcama": 256.0,
+    "tek_islemde": true,
+    "aylik_islem_siniri": 1,
+    "musteri_basina_bir_kez": false,
     "ilk_harcama": false,
-    "yenilenme": "KAMPANYA",
-    "limit_kime": null,
+    "yenilenme": "AYLIK",
+    "limit_kime": "KART",
     "ortak_limit": false
    },
    "donem": {
@@ -8004,9 +7918,10 @@
    ],
    "sorulacak": [],
    "kontrol": [
-    "üst sınır",
+    "üst sınır dövizle: 5 USD ≈ 255 TL (TCMB 11.12.2026 alış kuru)",
     "bitiş tarihi",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "mağaza"
@@ -8116,7 +8031,8 @@
     "ödül değeri",
     "bitiş tarihi",
     "kanal belirsiz",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -8252,7 +8168,7 @@
     "harcama_tabani": null,
     "en_az_harcama": null,
     "tek_islemde": false,
-    "aylik_islem_siniri": null,
+    "aylik_islem_siniri": 1,
     "musteri_basina_bir_kez": false,
     "ilk_harcama": false,
     "yenilenme": "AYLIK",
@@ -8331,7 +8247,7 @@
     "harcama_tabani": null,
     "en_az_harcama": null,
     "tek_islemde": false,
-    "aylik_islem_siniri": null,
+    "aylik_islem_siniri": 1,
     "musteri_basina_bir_kez": false,
     "ilk_harcama": false,
     "yenilenme": "AYLIK",
@@ -9597,7 +9513,7 @@
     "harcama_tabani": null,
     "en_az_harcama": null,
     "tek_islemde": false,
-    "aylik_islem_siniri": null,
+    "aylik_islem_siniri": 5,
     "musteri_basina_bir_kez": false,
     "ilk_harcama": false,
     "yenilenme": "AYLIK",
@@ -10237,7 +10153,8 @@
     "ödül değeri",
     "bitiş tarihi",
     "kanal belirsiz",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -10262,16 +10179,16 @@
    },
    "limitler": {
     "toplam_tavan": null,
-    "aylik_tavan": null,
+    "aylik_tavan": 255.0,
     "islem_tavani": null,
     "harcama_tabani": null,
-    "en_az_harcama": null,
+    "en_az_harcama": 256.0,
     "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": true,
+    "aylik_islem_siniri": 1,
+    "musteri_basina_bir_kez": false,
     "ilk_harcama": false,
-    "yenilenme": null,
-    "limit_kime": null,
+    "yenilenme": "AYLIK",
+    "limit_kime": "KART",
     "ortak_limit": false
    },
    "donem": {
@@ -10334,7 +10251,7 @@
     }
    ],
    "kontrol": [
-    "üst sınır"
+    "üst sınır dövizle: 5 USD ≈ 255 TL (TCMB 11.12.2026 alış kuru)"
    ],
    "bitti": false,
    "ilgi": "mağaza"
@@ -10688,7 +10605,8 @@
    "kontrol": [
     "ödül değeri",
     "bitiş tarihi",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -11042,7 +10960,8 @@
     "üst sınır",
     "bitiş tarihi",
     "kanal belirsiz",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -11067,16 +10986,16 @@
    },
    "limitler": {
     "toplam_tavan": null,
-    "aylik_tavan": null,
+    "aylik_tavan": 255.0,
     "islem_tavani": null,
     "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": true,
+    "en_az_harcama": 256.0,
+    "tek_islemde": true,
+    "aylik_islem_siniri": 1,
+    "musteri_basina_bir_kez": false,
     "ilk_harcama": false,
-    "yenilenme": "KAMPANYA",
-    "limit_kime": null,
+    "yenilenme": "AYLIK",
+    "limit_kime": "KART",
     "ortak_limit": false
    },
    "donem": {
@@ -11152,129 +11071,11 @@
    ],
    "sorulacak": [],
    "kontrol": [
-    "üst sınır",
+    "üst sınır dövizle: 5 USD ≈ 255 TL (TCMB 11.12.2026 alış kuru)",
     "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "mağaza"
-  },
-  {
-   "id": "anadolubank:o-wellness-dan-avantajli-spor-uyelikleri",
-   "kurum": "Anadolubank",
-   "baslik": "O'Wellness'dan Avantajlı Spor Üyelikleri!",
-   "kaynak": "https://www.anadolubank.com.tr/kampanya/o-wellness-dan-avantajli-spor-uyelikleri",
-   "gorsel": null,
-   "servisler": [],
-   "magaza_kampanyasi": [],
-   "odul": {
-    "tur": "INDIRIM",
-    "birim": "TL",
-    "deger_tipi": null,
-    "oran": null,
-    "tutar": null,
-    "kademeler": []
-   },
-   "limitler": {
-    "toplam_tavan": null,
-    "aylik_tavan": null,
-    "islem_tavani": null,
-    "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": false,
-    "ilk_harcama": false,
-    "yenilenme": null,
-    "limit_kime": null,
-    "ortak_limit": false
-   },
-   "donem": {
-    "baslangic": null,
-    "bitis": null
-   },
-   "kanal": {
-    "kanallar": [],
-    "yalniz_web": false,
-    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
-    "belirsiz": true
-   },
-   "uygunluk": {
-    "yeni_musteri": false,
-    "servise_yeni": false,
-    "odeme_yolu": null,
-    "operator": null,
-    "katilim_gerekli": false,
-    "kimlik_dogrulama": false,
-    "odeme_yoluna_yeni": false,
-    "on_kosul": null,
-    "kart_notu": null,
-    "birlesmez": false
-   },
-   "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
-    "tarih": null
-   },
-   "kosullar": [
-    "Kampanyaya",
-    "katılmak için ‘Kod Al’ butonunu tıklayarak katılım şifrenizi alabilirsiniz.",
-    "Kampanya kapsamında O'Wellness kulüplerinden; Dragos ve Vadi Şubelerinden",
-    "indirimli olarak faydalanabilirsiniz. İndirimden faydalanmak için, kodun üyelik",
-    "aşamasında ve spa hizmetlerinde rezervasyon sırasında belirtilmesi",
-    "gerekmektedir.",
-    "Kampanyada genel O'Wellness koşulları geçerlidir.",
-    "Kampanya kodları kişiye özel olup, tek kullanımlıktır.",
-    "Anadolubank ve O’Wellness kampanyayı durdurma ve değişiklik yapma hakkına",
-    "sahiptir.",
-    "Kampanya başlangıç tarihi: 30.10.2025",
-    "Kampanya bitiş tarihi: 27.12.2026",
-    "Anadolubanklı Ol",
-    "İndirmek için QR kodu okutun",
-    "Faydalı Sayfalar",
-    "Güvenlik",
-    "Sözleşmeler ve Bilgi Formları",
-    "Duyurular",
-    "Zaman Aşımı",
-    "Engelsiz Bankacılık",
-    "Dijital Hesap Kurye Takibi",
-    "Terimler Sözlüğü",
-    "Yuvam Hesap",
-    "Kredi Kartı Ekstre Görüntüle",
-    "Anadolubanklı Ol",
-    "Renkli Hesap Başvuru",
-    "Kredi Başvurusu",
-    "Firma Maaş Hesabı",
-    "Değerli Sitelerimiz",
-    "Webborsam",
-    "Anadolu Yatırım",
-    "Anadolu Leasing",
-    "Anadolu Factoring",
-    "İK Portal",
-    "Hakkımızda",
-    "Anadolubank'ı Tanıyın",
-    "Yatırımcı İlişkileri",
-    "Gayrimenkuller",
-    "İletişim"
-   ],
-   "sorulacak": [
-    {
-     "kod": "kanal",
-     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
-    },
-    {
-     "kod": "odul",
-     "soru": "Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)"
-    }
-   ],
-   "kontrol": [
-    "ödül değeri",
-    "bitiş tarihi",
-    "kanal belirsiz",
-    "iade zamanı"
-   ],
-   "bitti": false,
-   "ilgi": "genel"
   },
   {
    "id": "anadolubank:harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
@@ -11383,239 +11184,8 @@
    "kontrol": [
     "üst sınır",
     "bitiş tarihi",
-    "iade zamanı"
-   ],
-   "bitti": false,
-   "ilgi": "genel"
-  },
-  {
-   "id": "anadolubank:gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati",
-   "kurum": "Anadolubank",
-   "baslik": "Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı!",
-   "kaynak": "https://www.anadolubank.com.tr/kampanya/gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati",
-   "gorsel": null,
-   "servisler": [],
-   "magaza_kampanyasi": [],
-   "odul": {
-    "tur": "INDIRIM",
-    "birim": "TL",
-    "deger_tipi": "YUZDE",
-    "oran": 15.0,
-    "tutar": null,
-    "kademeler": []
-   },
-   "limitler": {
-    "toplam_tavan": null,
-    "aylik_tavan": null,
-    "islem_tavani": null,
-    "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": false,
-    "ilk_harcama": false,
-    "yenilenme": null,
-    "limit_kime": null,
-    "ortak_limit": false
-   },
-   "donem": {
-    "baslangic": null,
-    "bitis": null
-   },
-   "kanal": {
-    "kanallar": [],
-    "yalniz_web": false,
-    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
-    "belirsiz": true
-   },
-   "uygunluk": {
-    "yeni_musteri": false,
-    "servise_yeni": false,
-    "odeme_yolu": null,
-    "operator": null,
-    "katilim_gerekli": false,
-    "kimlik_dogrulama": false,
-    "odeme_yoluna_yeni": false,
-    "on_kosul": null,
-    "kart_notu": null,
-    "birlesmez": true
-   },
-   "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
-    "tarih": null
-   },
-   "kosullar": [
-    "Kampanyaya katılmak için ‘Kod Al’ butonunu tıklayarak katılım şifrenizi",
-    "alabilir ve https://gazeteoksijen.com/hesabim/abonelik sitesi üzerinden 1 yıllık dijital",
-    "aboneliklerden %15 indirimli olarak faydalanabilirsiniz.",
-    "● İndirim",
-    "hakkınızdan faydalanmak için; ödeme sırasında aldığınız kodu İndirim Kodu",
-    "bölümüne girmeniz gerekmektedir.",
-    "Kampanya, başka kampanyalarla birleştirilemez.",
-    "● Bu",
-    "kampanya ayrıcalığı paraya çevrilemez, başkasına devredilemez.",
-    "● Kampanyaya",
-    "katılan herkes kampanya koşullarını kabul etmiş sayılmaktadır.",
-    "● Anadolubank ve Gazete Oksijen kampanya koşullarında değişiklik yapma",
-    "ve istediği zaman kampanyayı sonlandırma hakkını saklı tutar.",
-    "Kampanya başlangıç tarihi: 03.09.2025",
-    "Kampanya bitiş tarihi: 31.12.2026",
-    "Anadolubanklı Ol",
-    "İndirmek için QR kodu okutun",
-    "Faydalı Sayfalar",
-    "Güvenlik",
-    "Sözleşmeler ve Bilgi Formları",
-    "Duyurular",
-    "Zaman Aşımı",
-    "Engelsiz Bankacılık",
-    "Dijital Hesap Kurye Takibi",
-    "Terimler Sözlüğü",
-    "Yuvam Hesap",
-    "Kredi Kartı Ekstre Görüntüle",
-    "Anadolubanklı Ol",
-    "Renkli Hesap Başvuru",
-    "Kredi Başvurusu",
-    "Firma Maaş Hesabı",
-    "Değerli Sitelerimiz",
-    "Webborsam",
-    "Anadolu Yatırım",
-    "Anadolu Leasing",
-    "Anadolu Factoring",
-    "İK Portal",
-    "Hakkımızda",
-    "Anadolubank'ı Tanıyın"
-   ],
-   "sorulacak": [
-    {
-     "kod": "kanal",
-     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
-    }
-   ],
-   "kontrol": [
-    "üst sınır",
-    "bitiş tarihi",
-    "kanal belirsiz",
-    "iade zamanı"
-   ],
-   "bitti": false,
-   "ilgi": "genel"
-  },
-  {
-   "id": "anadolubank:studio-plus-dan-3-aylik-ucretsiz-abonelik-firsati",
-   "kurum": "Anadolubank",
-   "baslik": "Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı!",
-   "kaynak": "https://www.anadolubank.com.tr/kampanya/studio-plus-dan-3-aylik-ucretsiz-abonelik-firsati",
-   "gorsel": null,
-   "servisler": [],
-   "magaza_kampanyasi": [],
-   "odul": {
-    "tur": "BEDAVA_DONEM",
-    "birim": "TL",
-    "deger_tipi": null,
-    "oran": null,
-    "tutar": null,
-    "kademeler": []
-   },
-   "limitler": {
-    "toplam_tavan": null,
-    "aylik_tavan": null,
-    "islem_tavani": null,
-    "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": false,
-    "ilk_harcama": false,
-    "yenilenme": null,
-    "limit_kime": null,
-    "ortak_limit": false
-   },
-   "donem": {
-    "baslangic": null,
-    "bitis": null
-   },
-   "kanal": {
-    "kanallar": [],
-    "yalniz_web": false,
-    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
-    "belirsiz": true
-   },
-   "uygunluk": {
-    "yeni_musteri": false,
-    "servise_yeni": false,
-    "odeme_yolu": null,
-    "operator": null,
-    "katilim_gerekli": false,
-    "kimlik_dogrulama": false,
-    "odeme_yoluna_yeni": false,
-    "on_kosul": null,
-    "kart_notu": null,
-    "birlesmez": false
-   },
-   "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
-    "tarih": null
-   },
-   "kosullar": [
-    "Kampanyadan",
-    "faydalanmak için ‘Kod Al’ butonunu tıklayarak katılım şifrenizi alabilirsiniz.",
-    "3 aylık ücretsiz abonelik fırsatından faydalanmak için https://get.studioplus.app/code",
-    "linkine gidin ve açılan ekrana kupon kodunuz ile e-posta adresinizi kaydedin.",
-    "Bu işlem aboneliğinizi aktifleştirecektir. Kupon kodunuzu başarıyla",
-    "aktifleştirdiniz” uyarısını görünce, ekrandaki yönergeyi takip edip uygulamayı",
-    "telefonunuza indirin. Uygulamaya aynı e-posta adresi ile giriş yapın (login",
-    "olun/şifrenizi belirleyin) ve işte bu kadar tüm grup derslere sınırsız",
-    "katılabileceksiniz.",
-    "Herhangi",
-    "bir sorun yaşanması halinde uygulama içinde yer alan Bize Ulaşın bölümünden",
-    "Studio Plus ile irtibata geçebilirsiniz.",
-    "Uygulama",
-    "hatırlatmalarını almak için bildirimleriniz açık olmalıdır. Uygulamayı ilk",
-    "indirdiğinizde kamera ve mikrofon erişim izni sorar, bunlara izin vermelisiniz.",
-    "Aboneliğimiz",
-    "grup derslerinde geçerli olup, 1-1 danışmanlıkları kapsamamaktadır.",
-    "Anadolubank ve Studio Plus kampanyayı durdurma ve değişiklik yapma hakkına",
-    "sahiptir.",
-    "Kampanya başlangıç tarihi: 09.02.2026",
-    "Kampanya bitiş tarihi: 31.12.2026",
-    "Anadolubanklı Ol",
-    "İndirmek için QR kodu okutun",
-    "Faydalı Sayfalar",
-    "Güvenlik",
-    "Sözleşmeler ve Bilgi Formları",
-    "Duyurular",
-    "Zaman Aşımı",
-    "Engelsiz Bankacılık",
-    "Dijital Hesap Kurye Takibi",
-    "Terimler Sözlüğü",
-    "Yuvam Hesap",
-    "Kredi Kartı Ekstre Görüntüle",
-    "Anadolubanklı Ol",
-    "Renkli Hesap Başvuru",
-    "Kredi Başvurusu",
-    "Firma Maaş Hesabı",
-    "Değerli Sitelerimiz",
-    "Webborsam"
-   ],
-   "sorulacak": [
-    {
-     "kod": "kanal",
-     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
-    },
-    {
-     "kod": "odul",
-     "soru": "Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)"
-    }
-   ],
-   "kontrol": [
-    "ödül değeri",
-    "bitiş tarihi",
-    "kanal belirsiz",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "genel"
@@ -12090,7 +11660,8 @@
     "üst sınır",
     "bitiş tarihi",
     "kanal belirsiz",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -12202,7 +11773,8 @@
     "ödül değeri",
     "bitiş tarihi",
     "kanal belirsiz",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -12445,7 +12017,8 @@
     "ödül değeri",
     "bitiş tarihi",
     "kanal belirsiz",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -12565,7 +12138,8 @@
     "ödül değeri",
     "bitiş tarihi",
     "kanal belirsiz",
-    "iade zamanı"
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "genel"
@@ -12816,107 +12390,6 @@
    "ilgi": "servis"
   },
   {
-   "id": "pazarama:yeni-pluslilara-tvplus-premiumx-hbo-max-hediye",
-   "kurum": "Pazarama",
-   "baslik": "Yeni Plus'lıların İlk Siparişine Özel 1 Aylık TV+ Premium Ayrıcalığı Hediye!",
-   "kaynak": "https://www.pazarama.com/pazarama-plus/kampanya/detay/yeni-pluslilara-tvplus-premiumx-hbo-max-hediye",
-   "gorsel": null,
-   "servisler": [
-    "Max",
-    "TV+"
-   ],
-   "magaza_kampanyasi": [],
-   "odul": {
-    "tur": "BEDAVA_DONEM",
-    "birim": "TL",
-    "deger_tipi": null,
-    "oran": null,
-    "tutar": null,
-    "kademeler": []
-   },
-   "limitler": {
-    "toplam_tavan": null,
-    "aylik_tavan": null,
-    "islem_tavani": null,
-    "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": false,
-    "ilk_harcama": false,
-    "yenilenme": null,
-    "limit_kime": "KISI",
-    "ortak_limit": false
-   },
-   "donem": {
-    "baslangic": "2026-12-01",
-    "bitis": "2026-12-09"
-   },
-   "kanal": {
-    "kanallar": [],
-    "yalniz_web": false,
-    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
-    "belirsiz": true
-   },
-   "uygunluk": {
-    "yeni_musteri": false,
-    "servise_yeni": false,
-    "odeme_yolu": null,
-    "operator": null,
-    "katilim_gerekli": true,
-    "kimlik_dogrulama": false,
-    "odeme_yoluna_yeni": false,
-    "on_kosul": null,
-    "kart_notu": null,
-    "birlesmez": false
-   },
-   "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
-    "tarih": null
-   },
-   "kosullar": [
-    "Plus Kampanyalarım",
-    "Yeni Plus'lıların İlk Siparişine Özel 1 Aylık TV+ Premium Ayrıcalığı Hediye!",
-    "Kampanyadan yalnızca yeni Pazarama Plus üyesi olmuş ve ilk siparişini verenler faydalanabilir.",
-    "Kampanyadan faydalanmak için aşağıda yer alan ‘’Kampanyaya katıl’’ butonuna tıklanmış olması gerekmektedir.",
-    "İlk sipariş verildikten 15 gün sonra, kazanılan hediye kodu Pazarama Plus'a kayıtlı e-posta adresinize mail ile iletilecektir.",
-    "Kampanya 5.000 kod ile sınırlıdır.",
-    "Kampanya 1- 9 Aralık 2026 tarihleri arasında geçerlidir.",
-    "Her kullanıcı kampanyadan 1 kez yararlanabilir.",
-    "Kampanyadan faydalanabilmek için kampanya kodunun https://tvplus.com.tr/promo adresine telefon numarası ve \"Hediye Kodu\" alanına girilerek aktive edilmesi gerekmektedir.",
-    "Her kod tek kullanımlıktır.",
-    "Mevcutta aktif TV+ üyeliği bulunan kullanıcılar kampanyadan yararlanamaz.",
-    "Üyeliğinizi iptal etmediğiniz takdirde kampanya döneminin ardından TV+ Premium aylık paket üyeliğiniz, otomatik yenileme özelliği ile takip eden dönem için güncel fiyatlar ile yenilenir.",
-    "Üyeliğiniz başladıktan sonra TV+’ı cep telefonunuzdan, tabletinizden, bilgisayarınızdan ya da akıllı televizyonunuzdan indirip hemen izlemeye başlayabilirsiniz.",
-    "HBO Max Standard plan, TV+ paketlerine dahildir. Bazı HBO Max içerikleri, dönemsel spor kanalları ve canlı etkinlikler TV+ üzerinden sunulan TV+ paketlerinde yer almayabilir. HBO Max üzerinden izleyebilmek için HBO Max hesabı oluşturulması gerekmektedir. HBO Max Kullanım Koşulları geçerlidir. 18+ Detaylar: https://tvplus.com.tr/destek/sss Her hakkı saklıdır.",
-    "Lifecell TV ve Pazarama kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
-    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
-   ],
-   "sorulacak": [
-    {
-     "kod": "kanal",
-     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
-    },
-    {
-     "kod": "katilim",
-     "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
-    },
-    {
-     "kod": "odul",
-     "soru": "Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)"
-    }
-   ],
-   "kontrol": [
-    "ödül değeri",
-    "kanal belirsiz",
-    "iade zamanı"
-   ],
-   "bitti": false,
-   "ilgi": "servis"
-  },
-  {
    "id": "chippin:kampanyalar#O2LC1BE8UCJBFBUFOVVUA5YJNR49Z90Y",
    "kurum": "Chippin",
    "baslik": "Digiturk'ten, Chippin'e özel Yıldız Dolu Full Paket 199 TL/Ay",
@@ -13122,7 +12595,8 @@
   "getirfinans:youtube-1-agustos",
   "getirfinans:nakit-iade-10-temmuz",
   "getirfinans:nakit-iade-21-haziran",
-  "türk telekom:aylik-youtube-ek-paketi-alanlara-ozel-youtube-premium-kampanyasi"
+  "türk telekom:aylik-youtube-ek-paketi-alanlara-ozel-youtube-premium-kampanyasi",
+  "pazarama:yeni-pluslilara-tvplus-premiumx-hbo-max-hediye"
  ],
  "elenenler": [
   {
@@ -15969,6 +15443,199 @@
    "kurum": "Chippin",
    "baslik": "Arçelik'te seçili ürünlerde 2.900 TL'ye varan avantaj",
    "neden": "servis yok"
+  }
+ ],
+ "denetim_elenenler": [
+  {
+   "id": "maximum:macfitlerde-maximum-kartiniza-yeni-ve-yillik-uyeliklerde-ilk-aya-ozel-indirim",
+   "kurum": "Maximum",
+   "baslik": "MACFit'lerde Maximum Kart'ınıza Yeni ve Yıllık Üyeliklerde İlk Aya Özel İndirim Ayrıcalığı!",
+   "kaynak": "https://www.maximum.com.tr/kampanyalar/macfitlerde-maximum-kartiniza-yeni-ve-yillik-uyeliklerde-ilk-aya-ozel-indirim",
+   "denetim": [
+    "servis yok (katalogdaki hiçbir aboneliğe eşlenemez)"
+   ]
+  },
+  {
+   "id": "anadolubank:o-wellness-dan-avantajli-spor-uyelikleri",
+   "kurum": "Anadolubank",
+   "baslik": "O'Wellness'dan Avantajlı Spor Üyelikleri!",
+   "kaynak": "https://www.anadolubank.com.tr/kampanya/o-wellness-dan-avantajli-spor-uyelikleri",
+   "denetim": [
+    "servis yok (katalogdaki hiçbir aboneliğe eşlenemez)"
+   ]
+  },
+  {
+   "id": "anadolubank:gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati",
+   "kurum": "Anadolubank",
+   "baslik": "Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı!",
+   "kaynak": "https://www.anadolubank.com.tr/kampanya/gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati",
+   "denetim": [
+    "servis yok (katalogdaki hiçbir aboneliğe eşlenemez)"
+   ]
+  },
+  {
+   "id": "anadolubank:studio-plus-dan-3-aylik-ucretsiz-abonelik-firsati",
+   "kurum": "Anadolubank",
+   "baslik": "Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı!",
+   "kaynak": "https://www.anadolubank.com.tr/kampanya/studio-plus-dan-3-aylik-ucretsiz-abonelik-firsati",
+   "denetim": [
+    "servis yok (katalogdaki hiçbir aboneliğe eşlenemez)"
+   ]
+  }
+ ],
+ "denetim_uyarilar": [
+  {
+   "id": "maximum:12-aya-varan-amazon-prime-uyeligi",
+   "kurum": "Maximum",
+   "baslik": "​İş Bankası kart sahiplerine 12 aya varan Amazon Prime üyeliği!",
+   "kaynak": "https://www.maximum.com.tr/kampanyalar/12-aya-varan-amazon-prime-uyeligi",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "maximum:is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim",
+   "kurum": "Maximum",
+   "baslik": "İş Bankası Visa Logolu Kartlarınız ile Hepsiburada Premium Üyelerine Özel 50 TL İndirim Fırsatı!",
+   "kaynak": "https://www.maximum.com.tr/kampanyalar/is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "pep:youtube-uyeliginin-psi-pepten",
+   "kurum": "Pep",
+   "baslik": "Youtube üyeliğinin %50’si PeP’ten!",
+   "kaynak": "https://www.peple.com.tr/kampanya/youtube-uyeliginin-psi-pepten/",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "teb:dijital-uyelik",
+   "kurum": "TEB",
+   "baslik": "Dijital Platformlarda %50 Bonus Fırsatı!",
+   "kaynak": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/dijital-uyelik",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "n kolay:n-kolay-extra-tabii-kampanyasi",
+   "kurum": "N Kolay",
+   "baslik": "“tabii” Premium Üyeliğin N Kolay Extra’dan!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/n-kolay-extra-tabii-kampanyasi",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "n kolay:n-kolay-extra-yapay-zeka-odeme-iadesi-kampanyasi",
+   "kurum": "N Kolay",
+   "baslik": "N Kolay Extra’dan, Yapay Zekâ Harcamana İade!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/n-kolay-extra-yapay-zeka-odeme-iadesi-kampanyasi",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "n kolay:dijital-platform-odemesi-iade-kampanyasi",
+   "kurum": "N Kolay",
+   "baslik": "Dijital yayın platformu harcamalarının %50'si N Kolay Extra'dan!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/dijital-platform-odemesi-iade-kampanyasi",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "n kolay:google-play-kampanyasi",
+   "kurum": "N Kolay",
+   "baslik": "Mastercard® logolu N Kolay banka kartınla tek seferde yapacağın 5$ ve üzeri Google Play harcamalarında %50 indirim!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/google-play-kampanyasi",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "n kolay:nkolay-fx-doviz-altin-kampanyasi",
+   "kurum": "N Kolay",
+   "baslik": "N Kolay FX ile kıymetli maden ve döviz işlemlerin TOD Süper Lig paketi kazandırıyor!",
+   "kaynak": "https://www.nkolay.com/kampanyalar/nkolay-fx-doviz-altin-kampanyasi",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "vakıf katılım:vakif-katilimli-olanlara-tabiiden-premium-uyelik",
+   "kurum": "Vakıf Katılım",
+   "baslik": "Vakıf Katılımlı Olanlara tabii’den Premium Üyelik!",
+   "kaynak": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/vakif-katilimli-olanlara-tabiiden-premium-uyelik",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "ziraat dinamik:Ziraat-Dinamikli-Spor-Tutkunlarina-Ozel-S-Sport-Plus-Ozel-Indirimi-",
+   "kurum": "Ziraat Dinamik",
+   "baslik": "Ziraat Dinamikli Spor Tutkunlarına Özel S Sport Plus Özel İndirimi!",
+   "kaynak": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Ziraat-Dinamikli-Spor-Tutkunlarina-Ozel-S-Sport-Plus-Ozel-Indirimi-",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "şekerbank:sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi",
+   "kurum": "Şekerbank",
+   "baslik": "Şekerbank TROY Kartlılara TV+ Premium Yıllık Paketinde %50 özel fiyat uygulaması!",
+   "kaynak": "https://www.sekerbank.com.tr/bireysel/kampanyalar/kart-kampanyalari/sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "anadolubank:harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
+   "kurum": "Anadolubank",
+   "baslik": "Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı!",
+   "kaynak": "https://www.anadolubank.com.tr/kampanya/harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "vodafone:storytel-firsati",
+   "kurum": "Vodafone",
+   "baslik": "Storytel üyeliğinizin 2. ayı Vodafone’dan hediye!",
+   "kaynak": "https://www.vodafone.com.tr/kampanyalar/storytel-firsati",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "vodafone:chatgpt-kampanyasi",
+   "kurum": "Vodafone",
+   "baslik": "Sınırsız ChatGPT Paketi",
+   "kaynak": "https://www.vodafone.com.tr/kampanyalar/chatgpt-kampanyasi",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "vodafone:amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan",
+   "kurum": "Vodafone",
+   "baslik": "3 Ay Amazon Prime Üyeliği Vodafone'dan",
+   "kaynak": "https://www.vodafone.com.tr/kampanyalar/amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
+  },
+  {
+   "id": "vodafone:findmykids-kampanyasi",
+   "kurum": "Vodafone",
+   "baslik": "FindMyKids'de 12 ay hediye abonelik",
+   "kaynak": "https://www.vodafone.com.tr/kampanyalar/findmykids-kampanyasi",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
   }
  ],
  "eski_veri": [

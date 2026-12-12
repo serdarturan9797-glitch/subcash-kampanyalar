@@ -46,6 +46,12 @@ python -m toplayici.yaz             # siteleri okumadan, son ham veriden yeniden
 | `ham.json` | Her kurumun okunan kampanya sayfaları: başlık, adres, koşul metni |
 | `kampanyalar.json` | Uygulamanın indireceği dosya: etkin abonelik kampanyaları, alanlarına ayrılmış |
 | `rapor.md` | İnsan için okunur özet + elenen kampanyalar ve nedenleri |
+
+**Yazmadan önce denetim** (`ayirici.denetle`): yüzde ödülün oranı 0 / okunamadıysa ya da kampanyada hiç servis ve mağaza yoksa
+kampanya yayına çıkmaz (`kampanyalar.json` → `denetim_elenenler`). Başlangıç da bitiş de yoksa yayında kalır ama `kontrol`a
+"tarih yok" yazılır (`denetim_uyarilar`). İkisi de `rapor.md`'nin başında listelenir.
+Şemada karşılığı olmayan durumlarda güvenli değer seçilir ve `kontrol`a yazılır: harcama tutarına göre kademe → en düşük kademe;
+dövizle tavan ("en fazla 5$") → TCMB alış kuruyla TL'ye çevrilip aşağı yuvarlanır (kur okunamazsa boş kalır).
 | `servisler.json` | SubCash'in servis kataloğundan (kimlik, ad, kategori) |
 
 ## Kampanya alanları (`kampanyalar.json` → `kampanyalar[]`)
