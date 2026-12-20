@@ -166,12 +166,14 @@ def karsilastir(servis: dict, okuma: dict) -> dict:
         esas = (s["app_store"] if ios_mu else w) if (ios_mu or w is not None) else None
         if eski is None:
             yeni = w if w is not None else s["app_store"]
-            s.update(durum="OKUNAMADI" if not yeni else "DEGISTI" if w is not None else "SUPHELI", yeni=yeni,
+            s.update(durum="SUPHELI" if yeni else "OKUNAMADI", yeni=yeni,
                      neden="" if not yeni else "fiyatı yoktu" if w is not None else "fiyatı yoktu; yalnız App Store'da var")
         elif eski in (w, *ios) and not (esas is not None and esas != eski):
             s.update(durum="AYNI", yeni=eski, neden="App Store'da aynı adla başka fiyat da var" if len(ios) > 1 else "")
         elif esas is not None:
             s.update(durum="DEGISTI" if _makul(eski, esas) else "SUPHELI", yeni=esas, neden="" if _makul(eski, esas) else "değişim çok büyük")
+        elif len(ios) == 1 and "app_store" in (p.get("yerler") or {}):
+            s.update(durum="OKUNAMADI", yeni=None, neden="web okunamadı; App Store fiyatı ayrı tutuluyor")
         elif len(ios) == 1:
             s.update(durum="SUPHELI", yeni=ios[0], neden="değişim çok büyük" if not _makul(eski, ios[0]) else "App Store fiyatı farklı; katalogdaki web fiyatı olabilir")
         elif ios:
@@ -197,6 +199,23 @@ def karsilastir(servis: dict, okuma: dict) -> dict:
     return {"id": servis["id"], "ad": ad, "paketler": sonuc, "yeni_paketler": yeni,
             "belirsiz": [{"ad": a, "fiyat": f, "neden": n} for a, f, n in belirsiz if f not in eskiler],
             "google_play_aralik": aralik, "hata": okuma.get("hata") or {}}
+
+
+def teyit(ilk: dict, ikinci: dict) -> dict:
+    """İkinci okuma ayrı bir zamanda yapılır: aynı fiyat çıkmayan değişiklik kesin sayılmaz."""
+    iki = {(p["ad"], p["donem"]): p["yeni"] for p in ikinci["paketler"]}
+    for p in ilk["paketler"]:
+        if p["durum"] == "DEGISTI":
+            if iki.get((p["ad"], p["donem"])) == p["yeni"]:
+                p["teyit"] = True
+            else:
+                p.update(durum="SUPHELI", neden="ikinci okumada farklı çıktı")
+    return ilk
+
+
+def sonuc_cikar(servis: dict, okuma: dict) -> dict:
+    s = karsilastir(servis, okuma)
+    return teyit(s, karsilastir(servis, okuma["ikinci"])) if okuma.get("ikinci") else s
 
 
 def tl(k: int | None) -> str:
@@ -239,17 +258,21 @@ def main() -> int:
         with open(yol, encoding="utf-8") as f:
             okumalar = json.load(f)
     if "--okumadan" not in sys.argv:
-        t = Tarayici()
+        t, taze = Tarayici(), []
         try:
             for s in servisler:
                 if secili and s["id"] not in secili:
                     continue
                 okumalar[s["id"]] = oku(s, kaynaklar.get(s["id"], {}), t)
+                taze.append(s)
                 print(s["ad"], {k: len(v) if isinstance(v, list) else v for k, v in okumalar[s["id"]].items() if k != "okundu"}, flush=True)
+            for s in taze:   # değişiklik görünen servisler bir kez daha okunur
+                if any(p["durum"] == "DEGISTI" for p in karsilastir(s, okumalar[s["id"]])["paketler"]):
+                    okumalar[s["id"]]["ikinci"] = oku(s, kaynaklar.get(s["id"], {}), t)
         finally:
             t.kapat()
         _yaz("okuma.json", okumalar)
-    sonuclar = [karsilastir(s, okumalar[s["id"]]) for s in servisler if s["id"] in okumalar]
+    sonuclar = [sonuc_cikar(s, okumalar[s["id"]]) for s in servisler if s["id"] in okumalar]
     _yaz("oneri.json", sonuclar)
     _yaz("rapor.md", rapor(sonuclar, datetime.date.today().isoformat()))
     print(collections.Counter(p["durum"] for s in sonuclar for p in s["paketler"]))

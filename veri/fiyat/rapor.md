@@ -3,18 +3,15 @@
 Öneridir; yayındaki katalog değişmedi.
 
 - Servis: 223 · paket: 749
-- Doğrulandı (aynı): 386 · değişti: 31 · sana sorulacak: 20 · okunamadı: 312
+- Doğrulandı (aynı): 386 · değişti: 27 · sana sorulacak: 24 · okunamadı: 312
 
-## Değişenler (31)
+## Değişenler (27)
 
 | Servis | Paket | Dönem | Katalogda | Web | App Store | Not |
 |---|---|---|---|---|---|---|
 | TV+ | TV+ Premium x HBO Max | aylık | ₺229,99 | ₺299,00 | ₺229,99 |  |
 | TV+ | Yıllık TV+ Premium x HBO Max | yıllık | ₺2.399,99 | ₺2.700,00 | - |  |
 | Google One | Google AI Plus 2 TB (yıllık) | yıllık | ₺3.649,99 | - | ₺4.999,99 |  |
-| Google Workspace | Business Starter | aylık | - | ₺71,20 | - | fiyatı yoktu |
-| Google Workspace | Business Standard | aylık | - | ₺142,40 | - | fiyatı yoktu |
-| Google Workspace | Business Plus | aylık | - | ₺223,70 | - | fiyatı yoktu |
 | D-Smart Go | D-Smart GO Film-Dizi Paketi | aylık | ₺79,99 | - | ₺104,99 |  |
 | D-Smart Go | D-Smart GO Mega Paket | aylık | ₺99,99 | - | ₺129,99 |  |
 | D-Smart Go | D-Smart GO Film-Dizi Paketi (yıllık) | yıllık | ₺599,99 | - | ₺749,99 |  |
@@ -36,12 +33,11 @@
 | Proton VPN | VPN Plus (App Store TR) (yıllık) | yıllık | ₺2.549,99 | - | ₺3.199,00 |  |
 | Proton VPN | Proton Unlimited (App Store TR) (yıllık) | yıllık | ₺2.999,00 | - | ₺4.549,99 |  |
 | Mullvad | 30 day subscription (App Store TR) | aylık | ₺244,99 | - | ₺279,00 |  |
-| MyFitnessPal | Premium (yıllık) | yıllık | - | ₺129,99 | - | fiyatı yoktu |
 | Telegram Premium | Telegram Premium (One Week) | haftalık | ₺59,99 | - | ₺69,99 |  |
 | Meditopia | Meditopia Premium Annual | yıllık | ₺1.299,99 | - | ₺1.599,99 |  |
 | Meditopia | Meditopia Premium Monthly | aylık | ₺289,00 | - | ₺359,00 |  |
 
-## Sana sorulacaklar (20)
+## Sana sorulacaklar (24)
 
 | Servis | Paket | Dönem | Katalogda | Web | App Store | Not |
 |---|---|---|---|---|---|---|
@@ -55,6 +51,9 @@
 | Max | Özel | aylık | ₺299,90 | - | ₺349,90 | App Store fiyatı farklı; katalogdaki web fiyatı olabilir |
 | Max | Standart (yıllık) | yıllık | ₺2.299,00 | - | ₺2.599,99 | App Store fiyatı farklı; katalogdaki web fiyatı olabilir |
 | Max | Özel (yıllık) | yıllık | ₺2.999,00 | - | ₺3.549,99 | App Store fiyatı farklı; katalogdaki web fiyatı olabilir |
+| Google Workspace | Business Starter | aylık | - | ₺71,20 | - | fiyatı yoktu |
+| Google Workspace | Business Standard | aylık | - | ₺142,40 | - | fiyatı yoktu |
+| Google Workspace | Business Plus | aylık | - | ₺223,70 | - | fiyatı yoktu |
 | GitHub Copilot | Copilot Pro (iOS) | aylık | ₺299,99 | - | ₺26,99 | değişim çok büyük; Google Play aralığının çok dışında |
 | Grok | SuperGrok | aylık | - | - | ₺1.299,99 | fiyatı yoktu; yalnız App Store'da var |
 | NordVPN | 1-month plan (App Store TR) | aylık | ₺299,99 | - | - | App Store'da aynı adla birkaç fiyat: ₺44,99, ₺64,99, ₺132,99 |
@@ -62,6 +61,7 @@
 | LinkedIn Premium | Business | aylık | - | - | ₺219,99 | fiyatı yoktu; yalnız App Store'da var |
 | MyFitnessPal | Premium | aylık | - | ₺26,99 | ₺899,99 | fiyatı yoktu; web ve App Store fiyatı çok farklı |
 | MyFitnessPal | Premium+ | aylık | - | - | ₺999,99 | fiyatı yoktu; yalnız App Store'da var |
+| MyFitnessPal | Premium (yıllık) | yıllık | - | ₺129,99 | - | fiyatı yoktu |
 | HeyGen | Creator Monthly | aylık | ₺999,99 | - | ₺49.999,99 | değişim çok büyük; Google Play aralığının çok dışında |
 | HeyGen | HeyGen Creator Weekly | haftalık | ₺449,99 | - | ₺49.999,99 | değişim çok büyük; Google Play aralığının çok dışında |
 | HeyGen | Starter Monthly | aylık | ₺449,99 | - | ₺49.999,99 | değişim çok büyük; Google Play aralığının çok dışında |

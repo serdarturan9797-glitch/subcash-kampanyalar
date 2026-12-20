@@ -1,21 +1,7 @@
-"""
-Telefondan gelen servis kataloğunu kontrol eder ve uygunsa yayına alır (2026-12-12).
+"""Servis kataloğu yayına girmeden önceki denetim (toplayici.fiyat_yayin kullanır): biçim, dönem, fiyat aralığı, logo dosyaları,
+listenin yanlışlıkla kısalması (%80) ve aynı paketin fiyatında 5 kattan fazla değişim (yazım hatası koruması)."""
+import re
 
-Telefon (SubCash → Ayarlar → Yedekleme → Katalog yöneticisi) dosyaları `veri/gelen/` klasörüne yazar:
-  veri/gelen/servisler.json  ve  veri/gelen/logolar/*.png
-Bu program gelen kataloğu yayındakiyle (`veri/servisler.json`) karşılaştırır:
-  - biçim: sürüm 1, boş / tekrar eden servis yok, dönem month/year/week, fiyat 0..₺1.000.000 (kuruş)
-  - liste yayındakinin en az %80'i kadar uzun (yanlışlıkla boşalmış bir liste yayına girmez)
-  - aynı paketin fiyatı bir anda 5 katından fazla artmamış ya da beşte birinden aza düşmemiş (yazım hatası koruması)
-  - logolar gerçekten PNG / JPEG / WebP, her biri en fazla 512 KB, adı servisle eşleşiyor
-Uygunsa: servisler.json ve logolar `veri/` altına kopyalanır, `veri/gelen/RED.txt` silinir. Çıkış kodu 0.
-Uygun değilse: yayındaki dosyalara dokunulmaz, nedenler `veri/gelen/RED.txt` dosyasına yazılır. Çıkış kodu 0
-(iş "başarısız" görünmesin diye; neden dosyada). Gelen klasörde yeni katalog yoksa hiçbir şey yapmaz.
-"""
-import json, os, re, shutil, sys
-
-KOK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "veri")
-GELEN = os.path.join(KOK, "gelen")
 DONEMLER = {"month", "year", "week"}
 MAKS_FIYAT = 100_000_000
 MAKS_LOGO = 512 * 1024
@@ -77,47 +63,3 @@ def kontrol(gelen: dict, yayinda: dict | None, logo_dosyalari: dict[str, bytes])
                 if once and simdi and isinstance(simdi, int) and (simdi > once * 5 or simdi * 5 < once):
                     hatalar.append(f"{s['id']} / {p['ad']}: fiyat {tl(once)} → {tl(simdi)} (5 kattan fazla değişim; yazım hatası olabilir).")
     return hatalar
-
-
-def main() -> int:
-    gelen_yol = os.path.join(GELEN, "servisler.json")
-    if not os.path.isfile(gelen_yol):
-        print("Gelen katalog yok."); return 0
-    red = os.path.join(GELEN, "RED.txt")
-    logolar = {}
-    ldir = os.path.join(GELEN, "logolar")
-    if os.path.isdir(ldir):
-        for ad in os.listdir(ldir):
-            with open(os.path.join(ldir, ad), "rb") as f:
-                logolar["logolar/" + ad] = f.read()
-    try:
-        with open(gelen_yol, encoding="utf-8") as f:
-            gelen = json.load(f)
-    except Exception as e:
-        hatalar = [f"Dosya okunamadı: {e}"]
-    else:
-        yayinda = None
-        yy = os.path.join(KOK, "servisler.json")
-        if os.path.isfile(yy):
-            with open(yy, encoding="utf-8") as f:
-                yayinda = json.load(f)
-        hatalar = kontrol(gelen, yayinda, logolar)
-    if hatalar:
-        with open(red, "w", encoding="utf-8") as f:
-            f.write("Telefondan gelen katalog YAYINA ALINMADI. Nedenler:\n" + "\n".join("- " + h for h in hatalar[:50]) + "\n")
-        print("Reddedildi:", *hatalar[:50], sep="\n  ")
-        return 0
-    shutil.copyfile(gelen_yol, os.path.join(KOK, "servisler.json"))
-    if logolar:
-        os.makedirs(os.path.join(KOK, "logolar"), exist_ok=True)
-        for yol, b in logolar.items():
-            with open(os.path.join(KOK, yol), "wb") as f:
-                f.write(b)
-    if os.path.isfile(red):
-        os.remove(red)
-    print(f"Yayına alındı: {len(gelen['servisler'])} servis, {len(logolar)} logo.")
-    return 0
-
-
-if __name__ == "__main__":
-    sys.exit(main())

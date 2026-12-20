@@ -2862,7 +2862,7 @@
     "eski": null,
     "web": 7120,
     "app_store": null,
-    "durum": "DEGISTI",
+    "durum": "SUPHELI",
     "yeni": 7120,
     "neden": "fiyatı yoktu"
    },
@@ -2872,7 +2872,7 @@
     "eski": null,
     "web": 14240,
     "app_store": null,
-    "durum": "DEGISTI",
+    "durum": "SUPHELI",
     "yeni": 14240,
     "neden": "fiyatı yoktu"
    },
@@ -2882,7 +2882,7 @@
     "eski": null,
     "web": 22370,
     "app_store": null,
-    "durum": "DEGISTI",
+    "durum": "SUPHELI",
     "yeni": 22370,
     "neden": "fiyatı yoktu"
    }
@@ -9447,7 +9447,7 @@
     "eski": null,
     "web": 12999,
     "app_store": null,
-    "durum": "DEGISTI",
+    "durum": "SUPHELI",
     "yeni": 12999,
     "neden": "fiyatı yoktu"
    }

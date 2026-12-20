@@ -1,0 +1,260 @@
+{
+ "otomatik": false,
+ "kararlar": {
+  "Gemini|google-ai-ultra-5x.month": {
+   "karar": "kabul",
+   "fiyat": 474999,
+   "not": "sahibi onayladı 2026-12-20"
+  },
+  "Google One|google-ai-ultra-5x-20-tb.month": {
+   "karar": "kabul",
+   "fiyat": 474999,
+   "not": "sahibi onayladı 2026-12-20"
+  },
+  "TV+|tv-plus-premium-x-hbo-max.month": {
+   "karar": "kabul",
+   "fiyat": 29900,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "TV+|yillik-tv-plus-premium-x-hbo-max.year": {
+   "karar": "kabul",
+   "fiyat": 270000,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Perplexity|pro.month": {
+   "karar": "kabul",
+   "fiyat": 99999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "AVG|ultimate.year": {
+   "karar": "yok_say",
+   "fiyat": 19999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Picsart|pro-yillik.year": {
+   "karar": "yok_say",
+   "fiyat": 99999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Picsart|pro-haftalik.week": {
+   "karar": "yok_say",
+   "fiyat": 10499,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Google One|google-ai-plus-2-tb-yillik.year": {
+   "karar": "yok_say",
+   "fiyat": 499999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Max|standart.month": {
+   "karar": "kabul",
+   "fiyat": 25990,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Max|ozel.month": {
+   "karar": "kabul",
+   "fiyat": 34990,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Max|standart-yillik.year": {
+   "karar": "kabul",
+   "fiyat": 259999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Max|ozel-yillik.year": {
+   "karar": "kabul",
+   "fiyat": 354999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Google Workspace|business-starter.month": {
+   "karar": "yok_say",
+   "fiyat": 7120,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Google Workspace|business-standard.month": {
+   "karar": "yok_say",
+   "fiyat": 14240,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Google Workspace|business-plus.month": {
+   "karar": "yok_say",
+   "fiyat": 22370,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "D-Smart|d-smart-go-film-dizi-paketi.month": {
+   "karar": "kabul",
+   "fiyat": 10499,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "D-Smart|d-smart-go-mega-paket.month": {
+   "karar": "kabul",
+   "fiyat": 12999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "D-Smart|d-smart-go-film-dizi-paketi-yillik.year": {
+   "karar": "kabul",
+   "fiyat": 74999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "D-Smart|d-smart-go-mega-paket-yillik.year": {
+   "karar": "kabul",
+   "fiyat": 84999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "GitHub Copilot|copilot-pro-ios.month": {
+   "karar": "yok_say",
+   "fiyat": 2699,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Grok|supergrok.month": {
+   "karar": "kabul",
+   "fiyat": 129999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Suno|pro.month": {
+   "karar": "kabul",
+   "fiyat": 40000,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Suno|premier.month": {
+   "karar": "kabul",
+   "fiyat": 110000,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Proton Drive|drive-plus.month": {
+   "karar": "kabul",
+   "fiyat": 18990,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Proton Drive|drive-plus-1-tb.month": {
+   "karar": "kabul",
+   "fiyat": 37990,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Proton Drive|proton-unlimited.month": {
+   "karar": "kabul",
+   "fiyat": 48990,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Proton Drive|drive-plus-yillik.year": {
+   "karar": "kabul",
+   "fiyat": 182999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Proton Drive|drive-plus-1-tb-yillik.year": {
+   "karar": "kabul",
+   "fiyat": 364999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Proton Drive|proton-unlimited-yillik.year": {
+   "karar": "kabul",
+   "fiyat": 454999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "F-Secure|mobile-security-12-months-app-store-tr.year": {
+   "karar": "kabul",
+   "fiyat": 299999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "F-Secure|total-12-months-5-devices-app-store-tr.year": {
+   "karar": "kabul",
+   "fiyat": 599999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Proton Pass|pass-plus-12-months-app-store-tr.year": {
+   "karar": "kabul",
+   "fiyat": 136999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Proton Pass|proton-unlimited-12-months-app-store-tr.year": {
+   "karar": "kabul",
+   "fiyat": 454999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "NordVPN|1-month-plan-app-store-tr.month": {
+   "karar": "yok_say",
+   "fiyat": null,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Proton VPN|vpn-plus-app-store-tr.month": {
+   "karar": "kabul",
+   "fiyat": 37990,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Proton VPN|proton-unlimited-app-store-tr.month": {
+   "karar": "kabul",
+   "fiyat": 48990,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Proton VPN|vpn-plus-app-store-tr-yillik.year": {
+   "karar": "kabul",
+   "fiyat": 319900,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Proton VPN|proton-unlimited-app-store-tr-yillik.year": {
+   "karar": "kabul",
+   "fiyat": 454999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Mullvad|30-day-subscription-app-store-tr.month": {
+   "karar": "kabul",
+   "fiyat": 27900,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "LinkedIn Premium|career.month": {
+   "karar": "yok_say",
+   "fiyat": 10999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "LinkedIn Premium|business.month": {
+   "karar": "yok_say",
+   "fiyat": 21999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "MyFitnessPal|premium.month": {
+   "karar": "yok_say",
+   "fiyat": 2699,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "MyFitnessPal|premium-plus.month": {
+   "karar": "yok_say",
+   "fiyat": 99999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "MyFitnessPal|premium-yillik.year": {
+   "karar": "yok_say",
+   "fiyat": 12999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Telegram Premium|telegram-premium-one-week.week": {
+   "karar": "kabul",
+   "fiyat": 6999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Meditopia|meditopia-premium-annual.year": {
+   "karar": "kabul",
+   "fiyat": 159999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "Meditopia|meditopia-premium-monthly.month": {
+   "karar": "kabul",
+   "fiyat": 35900,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "HeyGen|creator-monthly.month": {
+   "karar": "yok_say",
+   "fiyat": 4999999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "HeyGen|heygen-creator-weekly.week": {
+   "karar": "yok_say",
+   "fiyat": 4999999,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "HeyGen|starter-monthly.month": {
+   "karar": "yok_say",
+   "fiyat": 4999999,
+   "not": "sahibinin kararı 2026-12-20"
+  }
+ }
+}

@@ -52,7 +52,18 @@ kampanya yayına çıkmaz (`kampanyalar.json` → `denetim_elenenler`). Başlang
 "tarih yok" yazılır (`denetim_uyarilar`). İkisi de `rapor.md`'nin başında listelenir.
 Şemada karşılığı olmayan durumlarda güvenli değer seçilir ve `kontrol`a yazılır: harcama tutarına göre kademe → en düşük kademe;
 dövizle tavan ("en fazla 5$") → TCMB alış kuruyla TL'ye çevrilip aşağı yuvarlanır (kur okunamazsa boş kalır).
-| `servisler.json` | SubCash'in servis kataloğundan (kimlik, ad, kategori) |
+| `servisler.json` | Uygulamanın indirdiği servis kataloğu: servisler, paketler, fiyatlar (`toplayici/fiyat_yayin.py`) |
+
+## Servis fiyatları (ayda bir)
+
+```
+python -m toplayici.fiyatlar        # oku, karşılaştır: veri/fiyat/okuma.json, oneri.json, rapor.md
+python -m toplayici.fiyat_yayin     # taslak + veri/fiyat/bekleyen.md ; --yaz: denetimden geçerse veri/servisler.json
+python -m unittest discover -s testler -t .
+```
+
+Kaynaklar `toplayici/fiyat_kaynaklari.json`, sahibinin kararları `toplayici/fiyat_kararlari.json`. Kurallar iki dosyanın başında yazılıdır.
+Google Play'in genel sayfası yalnız fiyat aralığı verir; Play fiyatı ancak "elle" kararıyla girer.
 
 ## Kampanya alanları (`kampanyalar.json` → `kampanyalar[]`)
 
