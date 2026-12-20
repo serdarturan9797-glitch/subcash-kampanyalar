@@ -8,7 +8,8 @@ Kataloğun her paketinde (hepsi isteğe bağlı; eski uygulama sürümleri bilme
   fiyat    esas fiyat: web, web bilinmiyorsa App Store
   tarih    fiyatın en son doğrulandığı ay (yyyy-aa); okunamayan paketin tarihi eski kalır
   yerler   YALNIZ esas fiyattan farklı olan yer: {"app_store": {"fiyat", "tarih"}, "google_play": {...}}
-  onceki   son değişiklikten önceki fiyat: {"fiyat", "degisti"}; uygulama "zamlandı" sorusunda kullanır
+  gecmis   önceki fiyatlar, en yenisi başta: [{"fiyat", "degisti"}]; uygulama "zamlandı" sorusunda kullanır (yerler altında da olur)
+  eski_adlar  paketin adı elle değiştirilirse önceki adları buraya yazılır; abonelikle bağı kopmaz
 
 Kararlar (`toplayici/fiyat_kararlari.json`): "servis|kimlik" → {"karar": "kabul" | "yok_say", "fiyat": kuruş}: yalnız O fiyat için geçerlidir,
 fiyat bir daha değişirse yeniden sorulur. {"karar": "elle", "web" / "app_store" / "google_play": kuruş, "tarih"}: elle girilen fiyat.
@@ -41,13 +42,22 @@ def kimlik_ver(servis: dict) -> None:
         var.add(k)
 
 
+def _gecmise(kayit: dict, eski: int, ay: str) -> None:
+    kayit["gecmis"] = ([{"fiyat": eski, "degisti": ay}] + [g for g in kayit.get("gecmis") or [] if g["fiyat"] != eski])[:6]
+
+
 def _yer(p: dict, yer: str, fiyat: int | None, ay: str) -> None:
     """Yerin fiyatını yazar; esas fiyatla aynıysa ayrı tutulmaz."""
     yerler = p.get("yerler") or {}
     if fiyat is None or p.get("fiyat") is None or abs(fiyat - p["fiyat"]) < YAKIN:
         yerler.pop(yer, None)
     else:
+        once = yerler.get(yer) or {}
         yerler[yer] = {"fiyat": fiyat, "tarih": ay}
+        if once.get("gecmis"):
+            yerler[yer]["gecmis"] = once["gecmis"]
+        if once.get("fiyat") not in (None, fiyat):
+            _gecmise(yerler[yer], once["fiyat"], ay)
     if yerler:
         p["yerler"] = yerler
     else:
@@ -56,7 +66,7 @@ def _yer(p: dict, yer: str, fiyat: int | None, ay: str) -> None:
 
 def _degistir(p: dict, yeni: int, ay: str) -> None:
     if p.get("fiyat") is not None and p["fiyat"] != yeni:
-        p["onceki"] = {"fiyat": p["fiyat"], "degisti": ay}
+        _gecmise(p, p["fiyat"], ay)
     p["fiyat"], p["tarih"] = yeni, ay
 
 

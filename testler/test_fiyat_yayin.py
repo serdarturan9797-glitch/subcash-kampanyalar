@@ -43,7 +43,7 @@ class Yayin(unittest.TestCase):
     def test_kabul_yalniz_o_fiyat_icin(self):
         o = oneri("DEGISTI", 25990, web=25990)
         p, u, _ = isle(kat(), o, {K: {"karar": "kabul", "fiyat": 25990}})
-        self.assertEqual((25990, "2026-12", {"fiyat": 22990, "degisti": "2026-12"}, 1), (p["fiyat"], p["tarih"], p["onceki"], len(u)))
+        self.assertEqual((25990, "2026-12", [{"fiyat": 22990, "degisti": "2026-12"}], 1), (p["fiyat"], p["tarih"], p["gecmis"], len(u)))
         p, u, b = isle(kat(), o, {K: {"karar": "kabul", "fiyat": 24990}})
         self.assertEqual((22990, 0, 1), (p["fiyat"], len(u), len(b)))
 
@@ -83,6 +83,12 @@ class Yayin(unittest.TestCase):
     def test_elle_google_play(self):
         p, _, _ = isle(kat(), oneri("OKUNAMADI", None), {K: {"karar": "elle", "google_play": 24990, "tarih": "2026-12"}})
         self.assertEqual((22990, {"google_play": {"fiyat": 24990, "tarih": "2026-12"}}), (p["fiyat"], p["yerler"]))
+
+    def test_gecmis_birikir_ve_yerde_de_tutulur(self):
+        p = {"ad": "x", "donem": "month", "fiyat": 100_00, "yerler": {"app_store": {"fiyat": 130_00, "tarih": "2026-11"}}}
+        y._degistir(p, 110_00, "2026-12"); y._degistir(p, 120_00, "2027-01"); y._yer(p, "app_store", 150_00, "2027-01")
+        self.assertEqual([110_00, 100_00], [g["fiyat"] for g in p["gecmis"]])
+        self.assertEqual([{"fiyat": 130_00, "degisti": "2027-01"}], p["yerler"]["app_store"]["gecmis"])
 
     def test_girdi_degismez(self):
         k = kat(); isle(k, oneri("AYNI", 22990, web=22990))
