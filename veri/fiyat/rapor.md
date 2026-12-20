@@ -32,7 +32,7 @@
 | HeyGen | HeyGen Creator Weekly | haftalık | ₺449,99 | - | ₺49.999,99 | değişim çok büyük; Google Play aralığının çok dışında |
 | HeyGen | Starter Monthly | aylık | ₺449,99 | - | ₺49.999,99 | değişim çok büyük; Google Play aralığının çok dışında |
 
-## Katalogda olmayan paketler (150)
+## Katalogda olmayan paketler (151)
 
 - TV+: Aylık Premium TV+ (aylık) ₺169,99
 - Prime Video: Prime (aylık) ₺99,90
@@ -67,6 +67,7 @@
 - Magnific: Freepik Premium+ annual (yıllık) ₺18.499,00
 - Higgsfield: Revisit generations in History (aylık) ₺599,99
 - Higgsfield: Revisit generations in History (yıllık) ₺3.999,99
+- Max: Reklamlı Temel (aylık) ₺199,90
 - TOD: TOD 4K/HDR Monthly (aylık) ₺1.499,99
 - TOD: TOD Mobile Monthly (aylık) ₺499,99
 - MUBI: MUBI Classic Yearly (yıllık) ₺1.979,99
@@ -189,6 +190,5 @@
 
 Apple TV+, TorBox, Prime Video, ESET, Avast, CapCut, Hepsiburada, Pazarama, Higgsfield, Exxen, TOD, beIN CONNECT, Midjourney, Google Drive, Epic Games, Prequel, Paramount+, Puhu TV, Tidal, Cursor, DeepL, Character.AI, Lovable, Malwarebytes, Bitwarden, Figma, Trello, Miro, Zapier, Zoho, Videoleap, FaceApp, Facetune, Photoroom, Epidemic Sound, Artlist, Envato Elements, Trendyol Plus, Yemeksepeti Pro, Uber One, Nintendo Switch Online, EA Play, Ubisoft+, Apple Arcade, GeForce NOW, Discord Nitro, Roblox Premium, Twitch, Apple One, Duolingo, Coursera Plus, MasterClass, Memrise, Quizlet, Codecademy, Fitbit Premium, Calm, GitHub, JetBrains, Cloudflare, Hostinger, X Premium, Tinder, Bumble, Hinge, Truecaller, Facebook, WhatsApp, Meta One, InShot, Adobe Audition, Adobe Animate, Adobe Dreamweaver, Adobe InCopy, Adobe Illustrator (iPad), Adobe Substance 3D, Adobe Stock
 
-## Okuma hataları (1)
+## Okuma hataları (0)
 
-- Max (web): Reklamlı Temel: bulunamadı

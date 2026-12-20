@@ -1155,9 +1155,7 @@
  },
  "Max": {
   "okundu": "2026-12-20",
-  "hata": {
-   "web": "Reklamlı Temel: bulunamadı"
-  },
+  "hata": {},
   "app_store": [
    [
     "Standard",
@@ -1190,6 +1188,11 @@
     "ad": "Özel",
     "donem": "month",
     "fiyat": 34990
+   },
+   {
+    "ad": "Reklamlı Temel",
+    "donem": "month",
+    "fiyat": 19990
    }
   ]
  },

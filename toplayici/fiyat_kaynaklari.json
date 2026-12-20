@@ -466,7 +466,7 @@
      {
       "ad": "Reklamlı Temel",
       "donem": "month",
-      "desen": "Reklamlı Temel ₺([\\d.,]*\\d) ₺[\\d.,]+ / ay"
+      "desen": "Reklamlı Temel ₺([\\d.,]*\\d) ?₺[\\d.,]+ ?/ ?ay"
      }
     ],
     "pencere": true

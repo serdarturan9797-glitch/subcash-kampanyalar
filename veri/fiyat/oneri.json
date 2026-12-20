@@ -1939,15 +1939,22 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [],
+  "yeni_paketler": [
+   {
+    "ad": "Reklamlı Temel",
+    "donem": "month",
+    "fiyatlar": [
+     19990
+    ],
+    "web": true
+   }
+  ],
   "belirsiz": [],
   "google_play_aralik": [
    4399,
    420336
   ],
-  "hata": {
-   "web": "Reklamlı Temel: bulunamadı"
-  }
+  "hata": {}
  },
  {
   "id": "Exxen",
