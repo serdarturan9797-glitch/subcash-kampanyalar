@@ -90,6 +90,11 @@ class Yayin(unittest.TestCase):
         self.assertEqual([110_00, 100_00], [g["fiyat"] for g in p["gecmis"]])
         self.assertEqual([{"fiyat": 130_00, "degisti": "2027-01"}], p["yerler"]["app_store"]["gecmis"])
 
+    def test_eksik_okuma_anlasilir(self):
+        k = {"A": {"app_store": 1, "web": [1]}, "B": {"app_store": 2}, "C": {}}
+        self.assertEqual(1.0, y.okuma_orani({"A": {"app_store": [1], "web": [1]}, "B": {"app_store": [1]}}, k))
+        self.assertLess(y.okuma_orani({"A": {"app_store": [], "hata": {"web": "x"}}, "B": {"app_store": [1]}}, k), y.EN_AZ_OKUMA)
+
     def test_girdi_degismez(self):
         k = kat(); isle(k, oneri("AYNI", 22990, web=22990))
         self.assertEqual(kat(), k)

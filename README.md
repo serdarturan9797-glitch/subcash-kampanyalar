@@ -62,6 +62,9 @@ python -m toplayici.fiyat_yayin     # taslak + veri/fiyat/bekleyen.md ; --yaz: d
 python -m unittest discover -s testler -t .
 ```
 
+Aylık okuma sahibinin bilgisayarında çalışır: `fiyat_gorevi_kur.ps1` bir kez kurar (her ayın 1'i 15:00), `fiyat_gorevi.ps1` okur ve
+gönderir. GitHub'daki `fiyat.yml` yalnız elle başlatılan yedektir.
+
 Kaynaklar `toplayici/fiyat_kaynaklari.json`, sahibinin kararları `toplayici/fiyat_kararlari.json`. Kurallar iki dosyanın başında yazılıdır.
 Google Play'in genel sayfası yalnız fiyat aralığı verir; Play fiyatı ancak "elle" kararıyla girer.
 

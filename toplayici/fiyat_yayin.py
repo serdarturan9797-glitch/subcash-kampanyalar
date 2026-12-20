@@ -22,8 +22,10 @@ import os
 import re
 import sys
 
-from .fiyatlar import CIKTI, DONEM_YAZI, KOK, YAKIN, _makul, _yaz, sade, tl
+from .fiyatlar import CIKTI, DONEM_YAZI, KAYNAKLAR, KOK, YAKIN, _makul, _yaz, sade, tl
 from .katalog_kontrol import kontrol
+
+EN_AZ_OKUMA = 0.7   # olağan okumada %90'ın üstünde; bunun altı bozuk okumadır
 
 KARARLAR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fiyat_kararlari.json")
 
@@ -115,6 +117,12 @@ def isle(katalog: dict, sonuclar: list[dict], kararlar: dict, ay: str) -> tuple[
     return yeni, uygulanan, bekleyen
 
 
+def okuma_orani(okumalar: dict, kaynaklar: dict) -> float:
+    """Tanımlı App Store ve web sayfalarının kaçından fiyat geldi (0..1). İnternet kesik ya da yarım okumayı yakalar."""
+    beklenen = [(i, y) for i, k in kaynaklar.items() for y in ("app_store", "web") if k.get(y)]
+    return sum(bool((okumalar.get(i) or {}).get(y)) for i, y in beklenen) / len(beklenen) if beklenen else 0.0
+
+
 def bekleyen_yazi(uygulanan: list[dict], bekleyen: list[dict], ay: str) -> str:
     o = [f"# Fiyat güncellemesi {ay}", "", f"İşlenen değişiklik: {len(uygulanan)} · sana sorulan: {len(bekleyen)}", ""]
     if bekleyen:
@@ -129,6 +137,11 @@ def main() -> int:
     def oku(yol):
         with open(yol, encoding="utf-8") as f:
             return json.load(f)
+    oran = okuma_orani(oku(os.path.join(CIKTI, "okuma.json")), oku(KAYNAKLAR))
+    print(f"Okunan sayfa oranı: %{oran * 100:.0f}")
+    if oran < EN_AZ_OKUMA:
+        print("Okuma eksik, katalog değişmedi.")
+        return 1
     yayinda = oku(os.path.join(KOK, "servisler.json"))
     bugun = datetime.date.today()
     yeni, uygulanan, bekleyen = isle(yayinda, oku(os.path.join(CIKTI, "oneri.json")), oku(KARARLAR), bugun.strftime("%Y-%m"))

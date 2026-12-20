@@ -1,12 +1,10 @@
 name: Servis fiyatlarını oku
 
-# Ayda bir: 223 servisin web, App Store TR ve Google Play TR fiyatlarını okur. Doğrulanan paketlerin tarihi yenilenir;
+# 223 servisin web, App Store TR ve Google Play TR fiyatlarını okur. Doğrulanan paketlerin tarihi yenilenir;
 # değişen fiyat ancak toplayici/fiyat_kararlari.json'da kabul edilmişse (ya da "otomatik": true ise) yayına girer.
 # Sorulacak bir şey varsa depoda bir "issue" açılır, GitHub sahibine e-posta gönderir.
 on:
-  schedule:
-    - cron: "0 9 1 * *"   # her ayın 1'i 12:00 (Türkiye); uygulama aynı akşam indirir
-  workflow_dispatch:
+  workflow_dispatch:     # yalnız elle, YEDEK: aylık okuma sahibinin bilgisayarından yapılır (fiyat_gorevi.ps1, Türkiye bağlantısı)
 
 permissions:
   contents: write
