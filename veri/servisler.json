@@ -331,10 +331,16 @@
     {
      "ad": "Reklamlı",
      "donem": "month",
-     "fiyat": 6990,
-     "tarih": "2026-11",
+     "fiyat": 9990,
+     "tarih": "2026-12",
      "not": "",
-     "kimlik": "reklamli.month"
+     "kimlik": "reklamli.month",
+     "gecmis": [
+      {
+       "fiyat": 6990,
+       "degisti": "2026-12"
+      }
+     ]
     },
     {
      "ad": "Reklamsız",

@@ -165,7 +165,7 @@
     "url": "https://www.amazon.com.tr/prime",
     "paketler": [
      {
-      "ad": "Prime",
+      "ad": "Reklamlı",
       "donem": "month",
       "desen": "Prime sadece ([\\d.,]*\\d)₺/ay"
      }
