@@ -50,7 +50,7 @@ Copy-Item veri/fiyat/bekleyen.md (Join-Path $masa "onay-bekleyen.txt") -Force
 git add veri/
 git diff --cached --quiet
 if ($LASTEXITCODE -ne 0) {
-    if ((Invoke-Adim "Gönderme" { git commit --quiet -m "Servis fiyatları okundu, bilgisayardan ($(Get-Date -Format yyyy-MM-dd))"; git pull --rebase --quiet origin main; if ($LASTEXITCODE -eq 0) { git push --quiet origin main } }) -ne 0) { Stop-Is "GitHub'a gönderilemedi" }
+    if ((Invoke-Adim "Gönderme" { git -c user.name="SubCash fiyat okuma" -c user.email="serdarturan9797-glitch@users.noreply.github.com" commit --quiet -m "Servis fiyatları okundu, bilgisayardan ($(Get-Date -Format yyyy-MM-dd))"; git -c user.name="SubCash fiyat okuma" -c user.email="serdarturan9797-glitch@users.noreply.github.com" pull --rebase --quiet origin main; if ($LASTEXITCODE -eq 0) { git push --quiet origin main } }) -ne 0) { Stop-Is "GitHub'a gönderilemedi" }
 }
 $soru = @(Select-String -Path veri/fiyat/bekleyen.md -Pattern '^\| (?!Servis|-)' -Encoding utf8).Count
 Write-Gunluk "Bitti: $(Get-Date -Format 'dd.MM.yyyy HH:mm'). Sorulacak fiyat: $soru"
