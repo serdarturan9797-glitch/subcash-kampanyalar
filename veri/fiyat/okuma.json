@@ -1139,7 +1139,24 @@
  "Max": {
   "okundu": "2026-12-20",
   "hata": {},
-  "app_store": [],
+  "app_store": [
+   [
+    "Standard",
+    25990
+   ],
+   [
+    "Premium",
+    34990
+   ],
+   [
+    "Premium",
+    354999
+   ],
+   [
+    "Standard",
+    259999
+   ]
+  ],
   "google_play": [
    4399,
    420336

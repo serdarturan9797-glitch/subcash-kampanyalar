@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sys
+import time
 import unicodedata
 
 from . import magaza
@@ -113,7 +114,12 @@ def oku(servis: dict, kaynak: dict, tarayici: Tarayici) -> dict:
     r = {"okundu": datetime.date.today().isoformat(), "hata": {}}
     if kaynak.get("app_store"):
         try:
-            r["app_store"] = magaza.app_store(getir(f"https://apps.apple.com/tr/app/id{kaynak['app_store']}", 2))
+            for n in range(3):   # Apple ara sıra sayfayı fiyat listesi olmadan gönderiyor
+                if n:
+                    time.sleep(8 * n)
+                r["app_store"] = magaza.app_store(getir(f"https://apps.apple.com/tr/app/id{kaynak['app_store']}", 2))
+                if r["app_store"]:
+                    break
         except Exception as e:
             r["hata"]["app_store"] = str(e)[:120]
     if kaynak.get("google_play"):

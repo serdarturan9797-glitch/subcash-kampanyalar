@@ -46,24 +46,22 @@
    {
     "ad": "TV+ Premium x HBO Max",
     "donem": "month",
-    "eski": 22999,
+    "eski": 29900,
     "web": 29900,
     "app_store": 22999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 29900,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Yıllık TV+ Premium x HBO Max",
     "donem": "year",
-    "eski": 239999,
+    "eski": 270000,
     "web": 270000,
     "app_store": null,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 270000,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    }
   ],
   "yeni_paketler": [
@@ -72,13 +70,6 @@
     "donem": "month",
     "fiyatlar": [
      16999
-    ]
-   },
-   {
-    "ad": "TV+ Paketi / Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     29900
     ]
    }
   ],
@@ -349,12 +340,12 @@
    {
     "ad": "Google AI Ultra (5x)",
     "donem": "month",
-    "eski": 147999,
+    "eski": 474999,
     "web": 474999,
     "app_store": null,
-    "durum": "SUPHELI",
+    "durum": "AYNI",
     "yeni": 474999,
-    "neden": "değişim çok büyük"
+    "neden": ""
    },
    {
     "ad": "Google AI Ultra (20x)",
@@ -591,12 +582,12 @@
    {
     "ad": "Pro",
     "donem": "month",
-    "eski": null,
+    "eski": 99999,
     "web": null,
     "app_store": 99999,
-    "durum": "SUPHELI",
+    "durum": "AYNI",
     "yeni": 99999,
-    "neden": "fiyatı yoktu; yalnız App Store'da var"
+    "neden": ""
    },
    {
     "ad": "Max",
@@ -1671,12 +1662,12 @@
    {
     "ad": "Google AI Ultra 5x 20 TB",
     "donem": "month",
-    "eski": 147999,
+    "eski": 474999,
     "web": 474999,
     "app_store": null,
-    "durum": "SUPHELI",
+    "durum": "AYNI",
     "yeni": 474999,
-    "neden": "değişim çok büyük"
+    "neden": ""
    },
    {
     "ad": "Google AI Ultra 20x 30 TB",
@@ -1912,40 +1903,40 @@
     "donem": "month",
     "eski": 22990,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "app_store": 25990,
+    "durum": "SUPHELI",
+    "yeni": 25990,
+    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
    },
    {
     "ad": "Özel",
     "donem": "month",
     "eski": 29990,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "app_store": 34990,
+    "durum": "SUPHELI",
+    "yeni": 34990,
+    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
    },
    {
     "ad": "Standart (yıllık)",
     "donem": "year",
     "eski": 229900,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "app_store": 259999,
+    "durum": "SUPHELI",
+    "yeni": 259999,
+    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
    },
    {
     "ad": "Özel (yıllık)",
     "donem": "year",
     "eski": 299900,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "app_store": 354999,
+    "durum": "SUPHELI",
+    "yeni": 354999,
+    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
    }
   ],
   "yeni_paketler": [],
@@ -3552,46 +3543,42 @@
    {
     "ad": "D-Smart GO Film-Dizi Paketi",
     "donem": "month",
-    "eski": 7999,
+    "eski": 10499,
     "web": null,
     "app_store": 10499,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 10499,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "D-Smart GO Mega Paket",
     "donem": "month",
-    "eski": 9999,
+    "eski": 12999,
     "web": null,
     "app_store": 12999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 12999,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "D-Smart GO Film-Dizi Paketi (yıllık)",
     "donem": "year",
-    "eski": 59999,
+    "eski": 74999,
     "web": null,
     "app_store": 74999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 74999,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "D-Smart GO Mega Paket (yıllık)",
     "donem": "year",
-    "eski": 69999,
+    "eski": 84999,
     "web": null,
     "app_store": 84999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 84999,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    }
   ],
   "yeni_paketler": [],
@@ -4086,12 +4073,12 @@
    {
     "ad": "SuperGrok",
     "donem": "month",
-    "eski": null,
+    "eski": 129999,
     "web": null,
     "app_store": 129999,
-    "durum": "SUPHELI",
+    "durum": "AYNI",
     "yeni": 129999,
-    "neden": "fiyatı yoktu; yalnız App Store'da var"
+    "neden": ""
    },
    {
     "ad": "Plus",
@@ -4286,24 +4273,22 @@
    {
     "ad": "Pro",
     "donem": "month",
-    "eski": 32000,
+    "eski": 40000,
     "web": 40000,
     "app_store": 49999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 40000,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Premier",
     "donem": "month",
-    "eski": 95000,
+    "eski": 110000,
     "web": 110000,
     "app_store": 149999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 110000,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    }
   ],
   "yeni_paketler": [
@@ -5183,68 +5168,62 @@
    {
     "ad": "Drive Plus",
     "donem": "month",
-    "eski": 12499,
+    "eski": 18990,
     "web": null,
     "app_store": 18990,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 18990,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Drive Plus 1 TB",
     "donem": "month",
-    "eski": 24999,
+    "eski": 37990,
     "web": null,
     "app_store": 37990,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 37990,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Proton Unlimited",
     "donem": "month",
-    "eski": 32990,
+    "eski": 48990,
     "web": null,
     "app_store": 48990,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 48990,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Drive Plus (yıllık)",
     "donem": "year",
-    "eski": 119900,
+    "eski": 182999,
     "web": null,
     "app_store": 182999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 182999,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Drive Plus 1 TB (yıllık)",
     "donem": "year",
-    "eski": 239999,
+    "eski": 364999,
     "web": null,
     "app_store": 364999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 364999,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Proton Unlimited (yıllık)",
     "donem": "year",
-    "eski": 299900,
+    "eski": 454999,
     "web": null,
     "app_store": 454999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 454999,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    }
   ],
   "yeni_paketler": [],
@@ -5922,24 +5901,22 @@
    {
     "ad": "Mobile Security — 12 Months (App Store TR)",
     "donem": "year",
-    "eski": 249999,
+    "eski": 299999,
     "web": null,
     "app_store": 299999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 299999,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Total — 12 months 5 devices (App Store TR)",
     "donem": "year",
-    "eski": 499999,
+    "eski": 599999,
     "web": null,
     "app_store": 599999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 599999,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    }
   ],
   "yeni_paketler": [],
@@ -6083,24 +6060,22 @@
    {
     "ad": "Pass Plus (12 months) — App Store TR",
     "donem": "year",
-    "eski": 149999,
+    "eski": 136999,
     "web": null,
     "app_store": 136999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 136999,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Proton Unlimited (12 months) — App Store TR",
     "donem": "year",
-    "eski": 299900,
+    "eski": 454999,
     "web": null,
     "app_store": 454999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 454999,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    }
   ],
   "yeni_paketler": [],
@@ -6292,46 +6267,42 @@
    {
     "ad": "VPN Plus (App Store TR)",
     "donem": "month",
-    "eski": 29999,
+    "eski": 37990,
     "web": null,
     "app_store": 37990,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 37990,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Proton Unlimited (App Store TR)",
     "donem": "month",
-    "eski": 37900,
+    "eski": 48990,
     "web": null,
     "app_store": 48990,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 48990,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "VPN Plus (App Store TR) (yıllık)",
     "donem": "year",
-    "eski": 254999,
+    "eski": 319900,
     "web": null,
     "app_store": 319900,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 319900,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Proton Unlimited (App Store TR) (yıllık)",
     "donem": "year",
-    "eski": 299900,
+    "eski": 454999,
     "web": null,
     "app_store": 454999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 454999,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    }
   ],
   "yeni_paketler": [],
@@ -6416,13 +6387,12 @@
    {
     "ad": "30 day subscription (App Store TR)",
     "donem": "month",
-    "eski": 24499,
+    "eski": 27900,
     "web": null,
     "app_store": 27900,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 27900,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "30 day subscription alternatif (App Store TR)",
@@ -6435,7 +6405,15 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    }
   ],
-  "yeni_paketler": [],
+  "yeni_paketler": [
+   {
+    "ad": "30 days subscription",
+    "donem": "month",
+    "fiyatlar": [
+     24499
+    ]
+   }
+  ],
   "belirsiz": [
    {
     "ad": "90 days subscription",
@@ -9681,13 +9659,12 @@
    {
     "ad": "Telegram Premium (One Week)",
     "donem": "week",
-    "eski": 5999,
+    "eski": 6999,
     "web": null,
     "app_store": 6999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 6999,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Telegram Premium (aylık, iOS)",
@@ -10917,24 +10894,22 @@
    {
     "ad": "Meditopia Premium Annual",
     "donem": "year",
-    "eski": 129999,
+    "eski": 159999,
     "web": null,
     "app_store": 159999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 159999,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Meditopia Premium Monthly",
     "donem": "month",
-    "eski": 28900,
+    "eski": 35900,
     "web": null,
     "app_store": 35900,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 35900,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Meditopia Premium Weekly",

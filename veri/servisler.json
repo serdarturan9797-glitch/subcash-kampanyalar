@@ -1156,34 +1156,58 @@
     {
      "ad": "Standart",
      "donem": "month",
-     "fiyat": 22990,
-     "tarih": "2026-11",
+     "fiyat": 25990,
+     "tarih": "2026-12",
      "not": "",
-     "kimlik": "standart.month"
+     "kimlik": "standart.month",
+     "gecmis": [
+      {
+       "fiyat": 22990,
+       "degisti": "2026-12"
+      }
+     ]
     },
     {
      "ad": "Özel",
      "donem": "month",
-     "fiyat": 29990,
-     "tarih": "2026-11",
+     "fiyat": 34990,
+     "tarih": "2026-12",
      "not": "",
-     "kimlik": "ozel.month"
+     "kimlik": "ozel.month",
+     "gecmis": [
+      {
+       "fiyat": 29990,
+       "degisti": "2026-12"
+      }
+     ]
     },
     {
      "ad": "Standart (yıllık)",
      "donem": "year",
-     "fiyat": 229900,
-     "tarih": "2026-11",
+     "fiyat": 259999,
+     "tarih": "2026-12",
      "not": "",
-     "kimlik": "standart-yillik.year"
+     "kimlik": "standart-yillik.year",
+     "gecmis": [
+      {
+       "fiyat": 229900,
+       "degisti": "2026-12"
+      }
+     ]
     },
     {
      "ad": "Özel (yıllık)",
      "donem": "year",
-     "fiyat": 299900,
-     "tarih": "2026-11",
+     "fiyat": 354999,
+     "tarih": "2026-12",
      "not": "",
-     "kimlik": "ozel-yillik.year"
+     "kimlik": "ozel-yillik.year",
+     "gecmis": [
+      {
+       "fiyat": 299900,
+       "degisti": "2026-12"
+      }
+     ]
     }
    ]
   },
