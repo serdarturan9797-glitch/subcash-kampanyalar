@@ -33,6 +33,18 @@ class Yayin(unittest.TestCase):
         r = f.karsilastir(s, {"app_store": [["1-Week Subscription", 22999]]})
         self.assertEqual(("AYNI", []), (r["paketler"][0]["durum"], r["yeni_paketler"]))
 
+    def test_gormezden_gelinen_yeni_paket_raporlanmaz(self):
+        s = {"id": "Max", "ad": "Max", "paketler": []}
+        ok = {"app_store": [["Zorlu Paket Aylık", 12345], ["Başka Paket Aylık", 22345]]}
+        ilk = f.karsilastir(s, ok)["yeni_paketler"]
+        self.assertEqual(2, len(ilk))
+        eski, f.GORMEZDEN = f.GORMEZDEN, __import__("os").path.join(__import__("tempfile").mkdtemp(), "g.json")
+        try:
+            open(f.GORMEZDEN, "w", encoding="utf-8").write('{"Max": [["Zorlu Paket Aylık", "month"]]}')
+            self.assertEqual(["Başka Paket Aylık"], [p["ad"] for p in f.karsilastir(s, ok)["yeni_paketler"]])
+        finally:
+            f.GORMEZDEN = eski
+
     def test_kimlik_sabit_kalir(self):
         s = kat()["servisler"][0]; y.kimlik_ver(s)
         self.assertEqual("standart.month", s["paketler"][0]["kimlik"])

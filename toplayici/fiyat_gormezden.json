@@ -1,0 +1,322 @@
+{
+ "AVG": [
+  [
+   "1 Year",
+   "year"
+  ]
+ ],
+ "Norton": [
+  [
+   "Yearly Plan",
+   "year"
+  ],
+  [
+   "14 Day Trial Yearly Plan",
+   "year"
+  ]
+ ],
+ "CapCut": [
+  [
+   "10 seats/Monthly",
+   "month"
+  ],
+  [
+   "10 seats/Yearly",
+   "year"
+  ],
+  [
+   "30 seats/Monthly",
+   "month"
+  ],
+  [
+   "15 seats/Monthly",
+   "month"
+  ],
+  [
+   "2 seats/Yearly",
+   "year"
+  ],
+  [
+   "30seats/Monthly",
+   "month"
+  ],
+  [
+   "7 seats/Monthly",
+   "month"
+  ]
+ ],
+ "Disney+": [
+  [
+   "Monthly Basic - US Only",
+   "month"
+  ]
+ ],
+ "Magnific": [
+  [
+   "Freepik Premium Monthly",
+   "month"
+  ],
+  [
+   "Freepik Premium annual",
+   "year"
+  ],
+  [
+   "Freepik Premium+ monthly",
+   "month"
+  ],
+  [
+   "Freepik Premium+ annual",
+   "year"
+  ]
+ ],
+ "Higgsfield": [
+  [
+   "Revisit generations in History",
+   "month"
+  ],
+  [
+   "Revisit generations in History",
+   "year"
+  ]
+ ],
+ "MUBI": [
+  [
+   "MUBI Classic Yearly",
+   "year"
+  ]
+ ],
+ "Lightroom": [
+  [
+   "Premium monthly 40GB",
+   "month"
+  ],
+  [
+   "Premium Yearly 40GB",
+   "year"
+  ],
+  [
+   "Premium Monthly 100GB",
+   "month"
+  ]
+ ],
+ "Prequel": [
+  [
+   "Prequel Gold Weekly",
+   "week"
+  ],
+  [
+   "Prequel Gold Yearly",
+   "year"
+  ],
+  [
+   "Prequel Gold Weekly Special",
+   "week"
+  ]
+ ],
+ "DeepL": [
+  [
+   "Monthly",
+   "month"
+  ],
+  [
+   "Annual",
+   "year"
+  ]
+ ],
+ "Bitdefender": [
+  [
+   "Dedicated IP - Monthly Subscription",
+   "month"
+  ]
+ ],
+ "Photoroom": [
+  [
+   "Monthly Basic Plan (Exp)",
+   "month"
+  ],
+  [
+   "Monthly Basic Plan (Exp A)",
+   "month"
+  ]
+ ],
+ "Memrise": [
+  [
+   "Weekly Language Learning Plan",
+   "week"
+  ]
+ ],
+ "Fitbit Premium": [
+  [
+   "Fitbit Premium Monthly",
+   "month"
+  ],
+  [
+   "Fitbit Premium Annual",
+   "year"
+  ],
+  [
+   "Premium Annual",
+   "year"
+  ]
+ ],
+ "Audible": [
+  [
+   "US Premium Monthly",
+   "month"
+  ],
+  [
+   "UK Premium Monthly",
+   "month"
+  ],
+  [
+   "DE - Audible iOS Monthly",
+   "month"
+  ]
+ ],
+ "Muud": [
+  [
+   "Aylık Maxi 250 Müzik Paketi",
+   "month"
+  ]
+ ],
+ "Babbel": [
+  [
+   "German 1 month",
+   "month"
+  ]
+ ],
+ "HeyGen": [
+  [
+   "HeyGen Creator Credit Weekly",
+   "week"
+  ],
+  [
+   "HeyGen Creator Credit Monthly",
+   "month"
+  ],
+  [
+   "HeyGen Pro 1000 Credit Monthly",
+   "month"
+  ],
+  [
+   "HeyGen Pro 1500 Credit Monthly",
+   "month"
+  ]
+ ],
+ "Captions": [
+  [
+   "Captions Basic - monthly",
+   "month"
+  ]
+ ],
+ "Meitu": [
+  [
+   "Yearly Auto-renew VIP",
+   "year"
+  ]
+ ],
+ "BeautyPlus": [
+  [
+   "BeautyPlus Premium - Monthly",
+   "month"
+  ],
+  [
+   "BeautyPlus Premium - Annual",
+   "year"
+  ]
+ ],
+ "WeTransfer": [
+  [
+   "Ultimate - Weekly",
+   "week"
+  ],
+  [
+   "Starter - Weekly",
+   "week"
+  ]
+ ],
+ "WPS Office": [
+  [
+   "WPS 1-Year Plan",
+   "year"
+  ],
+  [
+   "WPS Pro Yearly",
+   "year"
+  ],
+  [
+   "WPS Pro AI Yearly",
+   "year"
+  ]
+ ],
+ "Speak": [
+  [
+   "Monthly Premium",
+   "month"
+  ],
+  [
+   "Annual Subscription",
+   "year"
+  ],
+  [
+   "Annual Premium Plus",
+   "year"
+  ]
+ ],
+ "Transkriptor": [
+  [
+   "2400 Minutes (Monthly)",
+   "month"
+  ]
+ ],
+ "Lingokids": [
+  [
+   "Lingokids Yearly Subscription",
+   "year"
+  ]
+ ],
+ "Bundle": [
+  [
+   "Monthly Subscription",
+   "month"
+  ],
+  [
+   "Bundle Premium – Özel Fırsat",
+   "month"
+  ]
+ ],
+ "Windy": [
+  [
+   "Donate 6 EUR/USD a month",
+   "month"
+  ],
+  [
+   "Donate 3 EUR/USD a month",
+   "month"
+  ]
+ ],
+ "The Weather Channel": [
+  [
+   "Premium Annual",
+   "year"
+  ],
+  [
+   "Legacy Monthly",
+   "month"
+  ],
+  [
+   "Legacy Annual",
+   "year"
+  ],
+  [
+   "1 Year Auto-Renew $29.99 Premium",
+   "year"
+  ]
+ ],
+ "AccuWeather": [
+  [
+   "AccuWeather Premium+ (Annual)",
+   "year"
+  ]
+ ]
+}

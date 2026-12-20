@@ -23,6 +23,7 @@ from . import magaza
 from .ortak import Tarayici, getir
 
 KOK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "veri")
+GORMEZDEN = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fiyat_gormezden.json")   # {servis: [[mağazadaki ad, dönem]]}: "katalogda olmayan" diye bir daha gösterilmez
 KAYNAKLAR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fiyat_kaynaklari.json")
 CIKTI = os.path.join(KOK, "fiyat")
 DONEM_YAZI = {"month": "aylık", "year": "yıllık", "week": "haftalık"}
@@ -198,10 +199,15 @@ def karsilastir(servis: dict, okuma: dict) -> dict:
                 s["durum"] = "SUPHELI"
         sonuc.append(s)
     eskiler = {p.get("fiyat") for p in servis.get("paketler") or []}
+    try:
+        with open(GORMEZDEN, encoding="utf-8") as f:
+            yok = {(a, d) for a, d in json.load(f).get(servis["id"], [])}
+    except (OSError, ValueError):
+        yok = set()
     yeni = [{"ad": e["ad"], "donem": d, "fiyatlar": sorted(e["fiyatlar"])} for (a, d), e in net.items()
-            if (a, d) not in kullanilan and not set(e["fiyatlar"]) & eskiler]
+            if (a, d) not in kullanilan and not set(e["fiyatlar"]) & eskiler and (e["ad"], d) not in yok]
     yeni += [{"ad": w["ad"], "donem": w["donem"], "fiyatlar": [w["fiyat"]], "web": True} for w in okuma.get("web") or []
-             if (anahtar(w["ad"], ad), w["donem"]) not in kullanilan and w["fiyat"] not in eskiler]
+             if (anahtar(w["ad"], ad), w["donem"]) not in kullanilan and w["fiyat"] not in eskiler and (w["ad"], w["donem"]) not in yok]
     return {"id": servis["id"], "ad": ad, "paketler": sonuc, "yeni_paketler": yeni,
             "belirsiz": [{"ad": a, "fiyat": f, "neden": n} for a, f, n in belirsiz if f not in eskiler],
             "google_play_aralik": aralik, "hata": okuma.get("hata") or {}}
