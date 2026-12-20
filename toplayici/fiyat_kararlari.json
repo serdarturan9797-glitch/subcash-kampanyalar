@@ -255,6 +255,16 @@
    "karar": "yok_say",
    "fiyat": 4999999,
    "not": "sahibinin kararı 2026-12-20"
+  },
+  "Kling AI|standard-membership.week": {
+   "karar": "yok_say",
+   "fiyat": null,
+   "not": "sahibinin kararı 2026-12-20"
+  },
+  "HeyGen|team-monthly.month": {
+   "karar": "yok_say",
+   "fiyat": 4999999,
+   "not": "sahibinin kararı 2026-12-20"
   }
  }
 }
