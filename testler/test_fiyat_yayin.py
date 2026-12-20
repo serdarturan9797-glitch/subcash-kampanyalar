@@ -22,6 +22,17 @@ K = "Max|standart.month"
 
 
 class Yayin(unittest.TestCase):
+    def test_ayni_adla_iki_paket_olmaz(self):
+        from toplayici.katalog_kontrol import kontrol
+        k = kat(); k["servisler"][0]["paketler"].append({"ad": "standart", "donem": "year", "fiyat": 229900})
+        self.assertTrue(any("iki paket" in h for h in kontrol(k, None, {})))
+
+    def test_turkce_adli_paket_magazadaki_adla_eslesir(self):
+        s = {"id": "X", "ad": "X", "paketler": [{"ad": "1 Haftalık Abonelik", "okuma_adi": "1-Week Subscription (App Store TR)", "yer": "app_store",
+                                                 "donem": "week", "fiyat": 22999}]}
+        r = f.karsilastir(s, {"app_store": [["1-Week Subscription", 22999]]})
+        self.assertEqual(("AYNI", []), (r["paketler"][0]["durum"], r["yeni_paketler"]))
+
     def test_kimlik_sabit_kalir(self):
         s = kat()["servisler"][0]; y.kimlik_ver(s)
         self.assertEqual("standart.month", s["paketler"][0]["kimlik"])

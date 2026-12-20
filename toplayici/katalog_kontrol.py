@@ -1,5 +1,6 @@
 """Servis kataloğu yayına girmeden önceki denetim (toplayici.fiyat_yayin kullanır): biçim, dönem, fiyat aralığı, logo dosyaları,
-listenin yanlışlıkla kısalması (%80) ve aynı paketin fiyatında 5 kattan fazla değişim (yazım hatası koruması)."""
+listenin yanlışlıkla kısalması (%80), aynı paketin fiyatında 5 kattan fazla değişim (yazım hatası koruması) ve bir servisde aynı adla
+iki paket (uygulama paketi adından tanır: aylık ve yıllık aynı adı taşırsa karışır)."""
 import re
 
 DONEMLER = {"month", "year", "week"}
@@ -31,7 +32,14 @@ def kontrol(gelen: dict, yayinda: dict | None, logo_dosyalari: dict[str, bytes])
         if sid in gorulen:
             hatalar.append(f"{sid}: iki kez yazılmış.")
         gorulen.add(sid)
+        adlar = set()
         for p in s.get("paketler") or []:
+            ad = str(p.get("ad", "")).strip().lower()
+            if ad and ad in adlar:
+                hatalar.append(f"{sid} / {p.get('ad')}: bu adla iki paket var.")
+            adlar.add(ad)
+            if p.get("yer") not in (None, "app_store", "google_play"):
+                hatalar.append(f"{sid} / {p.get('ad')}: yer tanınmadı ({p.get('yer')}).")
             if not str(p.get("ad", "")).strip():
                 hatalar.append(f"{sid}: adı boş bir paket var.")
             if p.get("donem") not in DONEMLER:

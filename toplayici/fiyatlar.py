@@ -159,7 +159,7 @@ def karsilastir(servis: dict, okuma: dict) -> dict:
     aralik = okuma.get("google_play")
     sonuc, kullanilan = [], set()
     for p in servis.get("paketler") or []:
-        k = (anahtar(p["ad"], ad), p["donem"])
+        k = (anahtar(p.get("okuma_adi") or p["ad"], ad), p["donem"])   # okuma_adi: mağazadaki ad (katalogdaki ad Türkçeleştirildiyse)
         eski = p.get("fiyat")
         w = web.get(k)
         kullanilan.add(k)
@@ -168,7 +168,7 @@ def karsilastir(servis: dict, okuma: dict) -> dict:
             w = eski if w is not None and abs(w - eski) < YAKIN else w
             ios = list(dict.fromkeys(eski if abs(x - eski) < YAKIN else x for x in ios))
         s = {"ad": p["ad"], "donem": p["donem"], "eski": eski, "web": w, "app_store": ios[0] if len(ios) == 1 else (eski if eski in ios else None)}
-        ios_mu = "app store" in sade(p["ad"] + " " + (p.get("not") or ""))
+        ios_mu = p.get("yer") == "app_store" or "app store" in sade(p["ad"] + " " + (p.get("not") or ""))
         esas = (s["app_store"] if ios_mu else w) if (ios_mu or w is not None) else None
         if eski is None:
             yeni = w if w is not None else s["app_store"]

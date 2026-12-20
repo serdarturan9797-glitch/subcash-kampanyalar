@@ -749,7 +749,7 @@
      "kimlik": "mobile-security-app-store-tr.month"
     },
     {
-     "ad": "Mobile Security (App Store TR)",
+     "ad": "Mobile Security (yıllık) (App Store TR)",
      "donem": "year",
      "fiyat": 69999,
      "tarih": "2026-12",
@@ -765,7 +765,7 @@
      "kimlik": "norton-360-for-mobile-app-store-tr.month"
     },
     {
-     "ad": "Norton 360 for Mobile (App Store TR)",
+     "ad": "Norton 360 for Mobile (yıllık) (App Store TR)",
      "donem": "year",
      "fiyat": 229999,
      "tarih": "2026-12",
@@ -3172,7 +3172,7 @@
      "kimlik": "ultimate.year"
     },
     {
-     "ad": "Essential",
+     "ad": "Essential (aylık)",
      "donem": "month",
      "fiyat": 39999,
      "tarih": "2026-12",
@@ -3180,7 +3180,7 @@
      "kimlik": "essential.month"
     },
     {
-     "ad": "Premium",
+     "ad": "Premium (aylık)",
      "donem": "month",
      "fiyat": 99999,
      "tarih": "2026-12",
@@ -3188,7 +3188,7 @@
      "kimlik": "premium.month"
     },
     {
-     "ad": "Ultimate",
+     "ad": "Ultimate (aylık)",
      "donem": "month",
      "fiyat": 199999,
      "tarih": "2026-12",
@@ -4881,7 +4881,7 @@
      "kimlik": "unlimited-data-for-any-5-devices-app-store-tr.month"
     },
     {
-     "ad": "Unlimited data for any 5 devices (App Store TR)",
+     "ad": "Unlimited data for any 5 devices (yıllık) (App Store TR)",
      "donem": "year",
      "fiyat": 12999,
      "tarih": "2026-12",
@@ -6699,7 +6699,7 @@
      "kimlik": "language-learning-app-store-tr.month"
     },
     {
-     "ad": "Language Learning (App Store TR)",
+     "ad": "Language Learning (yıllık) (App Store TR)",
      "donem": "year",
      "fiyat": 186999,
      "tarih": "2026-12",
@@ -7209,7 +7209,7 @@
      "kimlik": "reddit-premium.year"
     },
     {
-     "ad": "Reddit Premium",
+     "ad": "Reddit Premium (aylık)",
      "donem": "month",
      "fiyat": 4899,
      "tarih": "2026-12",
