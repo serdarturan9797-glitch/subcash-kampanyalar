@@ -107,7 +107,69 @@
     "donem": "year",
     "fiyat": 270000
    }
-  ]
+  ],
+  "ikinci": {
+   "okundu": "2026-12-20",
+   "hata": {},
+   "app_store": [
+    [
+     "TV+ Premium x HBO Max / Monthly",
+     22999
+    ],
+    [
+     "Premium TV+ Subscription",
+     10999
+    ],
+    [
+     "TV+ Paketi / Monthly",
+     29900
+    ],
+    [
+     "Aylık Premium TV+",
+     16999
+    ],
+    [
+     "Premium Subscription TV+",
+     14900
+    ],
+    [
+     "TV+ Premium",
+     16999
+    ],
+    [
+     "TV+ Premium Subscription",
+     10999
+    ],
+    [
+     "Premium TV+ Subscription",
+     16999
+    ],
+    [
+     "TV+ Premium Subscription",
+     16999
+    ],
+    [
+     "Temel TV+ Package",
+     12900
+    ]
+   ],
+   "google_play": [
+    59,
+    239999
+   ],
+   "web": [
+    {
+     "ad": "TV+ Premium x HBO Max",
+     "donem": "month",
+     "fiyat": 29900
+    },
+    {
+     "ad": "Yıllık TV+ Premium x HBO Max",
+     "donem": "year",
+     "fiyat": 270000
+    }
+   ]
+  }
  },
  "Spotify": {
   "okundu": "2026-12-20",
@@ -142,29 +204,43 @@
  },
  "YouTube Premium": {
   "okundu": "2026-12-20",
-  "hata": {
-   "web": "Premium Lite: bulunamadı"
-  },
+  "hata": {},
   "app_store": [
    [
-    "YESHIVA IVRA KADISHA",
-    19999
+    "YouTube Premium",
+    3499
    ],
    [
-    "APOYO A IVRA KADISHA",
+    "YouTube Red",
+    2699
+   ],
+   [
+    "YouTube Red",
     2999
    ],
    [
-    "King Gorilla!!!",
-    15999
+    "YouTube Red",
+    2099
    ],
    [
-    "Professional Monkey!",
-    4999
+    "YouTube Red",
+    2399
    ],
    [
-    "Amateur Monkey!",
-    999
+    "YouTube Red",
+    1899
+   ],
+   [
+    "Membership",
+    4599
+   ],
+   [
+    "Membership",
+    3599
+   ],
+   [
+    "YouTube Premium",
+    2999
    ]
   ],
   "google_play": [
@@ -184,6 +260,11 @@
    },
    {
     "ad": "Premium Öğrenci",
+    "donem": "month",
+    "fiyat": 7999
+   },
+   {
+    "ad": "Premium Lite",
     "donem": "month",
     "fiyat": 7999
    }
@@ -345,40 +426,40 @@
   "hata": {},
   "app_store": [
    [
-    "1 Year Premium",
-    10499
+    "Avast Ultimate Yearly with 7D trial",
+    249999
    ],
    [
-    "Monthly",
-    1799
-   ],
-   [
-    "1 year Ultimate",
-    14999
-   ],
-   [
-    "Ultimate subscription",
-    14999
-   ],
-   [
-    "Ultimate subscription",
-    49999
+    "Avast Ultimate Yearly",
+    249999
    ],
    [
     "Avast Mobile Security Ultimate",
-    199999
+    449900
    ],
    [
-    "Ultimate subscription",
-    12999
+    "Avast Mobile Security Premium",
+    134999
    ],
    [
-    "Yearly subscription",
-    7999
+    "Avast Mobile Security Ultimate",
+    34999
    ],
    [
-    "Premium tier",
-    7999
+    "Avast Mobile Security Premium",
+    499999
+   ],
+   [
+    "Avast Mobile Security Premium",
+    79999
+   ],
+   [
+    "VPN Subscription",
+    129999
+   ],
+   [
+    "VPN Subscription",
+    499999
    ]
   ],
   "google_play": [
@@ -655,28 +736,32 @@
   "hata": {},
   "app_store": [
    [
-    "Standard Monthly Subscription",
-    19999
+    "10 seats/Monthly",
+    1400000
    ],
    [
-    "Monthly Subscription",
-    24999
+    "30 seats/Monthly",
+    4199999
    ],
    [
-    "Pro Monthly Subscription",
-    39999
+    "15 seats/Monthly",
+    2099999
    ],
    [
-    "Monthly Subscription",
-    18499
+    "10 seats/Yearly",
+    2549900
    ],
    [
-    "Standard Yearly Subscription",
-    119999
+    "2 seats/Yearly",
+    2549900
    ],
    [
-    "CapCut x Dreamina AI Pass",
-    119999
+    "30seats/Monthly",
+    4199999
+   ],
+   [
+    "7 seats/Monthly",
+    989999
    ]
   ],
   "google_play": [
@@ -876,7 +961,87 @@
     "donem": "month",
     "fiyat": 35999
    }
-  ]
+  ],
+  "ikinci": {
+   "okundu": "2026-12-20",
+   "hata": {},
+   "app_store": [
+    [
+     "100 GB Month",
+     8499
+    ],
+    [
+     "Google AI Ultra (20 TB)",
+     499999
+    ],
+    [
+     "Google AI Plus (2 TB)",
+     49999
+    ],
+    [
+     "200 GB Month",
+     12999
+    ],
+    [
+     "Google AI Pro (5 TB)",
+     99999
+    ],
+    [
+     "100 GB Annual",
+     83999
+    ],
+    [
+     "Google AI Plus (2 TB)",
+     499999
+    ]
+   ],
+   "google_play": [
+    539,
+    2499999
+   ],
+   "web": [
+    {
+     "ad": "Lite 30 GB",
+     "donem": "month",
+     "fiyat": 3799
+    },
+    {
+     "ad": "Basic 100 GB",
+     "donem": "month",
+     "fiyat": 8499
+    },
+    {
+     "ad": "Standard 200 GB",
+     "donem": "month",
+     "fiyat": 12999
+    },
+    {
+     "ad": "Google AI Plus (400 GB veya 2 TB)",
+     "donem": "month",
+     "fiyat": 19999
+    },
+    {
+     "ad": "Google AI Pro 5 TB",
+     "donem": "month",
+     "fiyat": 86999
+    },
+    {
+     "ad": "Google AI Ultra 5x 20 TB",
+     "donem": "month",
+     "fiyat": 474999
+    },
+    {
+     "ad": "Google AI Ultra 20x 30 TB",
+     "donem": "month",
+     "fiyat": 899999
+    },
+    {
+     "ad": "Google AI Plus 2 TB",
+     "donem": "month",
+     "fiyat": 35999
+    }
+   ]
+  }
  },
  "ChatGPT": {
   "okundu": "2026-12-20",
@@ -945,12 +1110,12 @@
     5999
    ],
    [
-    "Turn reference images",
-    149999
-   ],
-   [
     "Revisit generations in History",
     59999
+   ],
+   [
+    "Turn reference images",
+    149999
    ],
    [
     "Adjust video format",
@@ -974,24 +1139,7 @@
  "Max": {
   "okundu": "2026-12-20",
   "hata": {},
-  "app_store": [
-   [
-    "Standard",
-    25990
-   ],
-   [
-    "Premium",
-    34990
-   ],
-   [
-    "Premium",
-    354999
-   ],
-   [
-    "Standard",
-    259999
-   ]
-  ],
+  "app_store": [],
   "google_play": [
    4399,
    420336
@@ -1029,12 +1177,12 @@
     69999
    ],
    [
-    "TOD 4k",
-    99999
-   ],
-   [
     "TOD 4K/HDR Monthly",
     149999
+   ],
+   [
+    "TOD 4k",
+    99999
    ],
    [
     "TOD Mobile",
@@ -1843,7 +1991,33 @@
   "google_play": [
    10499,
    84999
-  ]
+  ],
+  "ikinci": {
+   "okundu": "2026-12-20",
+   "hata": {},
+   "app_store": [
+    [
+     "Yıllık Mega Paket",
+     84999
+    ],
+    [
+     "Aylık Mega Paket",
+     12999
+    ],
+    [
+     "Aylık Film-Dizi Paketi",
+     10499
+    ],
+    [
+     "Yıllık Film-Dizi Paketi",
+     74999
+    ]
+   ],
+   "google_play": [
+    10499,
+    84999
+   ]
+  }
  },
  "Digiturk": {
   "okundu": "2026-12-20",
@@ -2252,7 +2426,79 @@
     "donem": "year",
     "fiyat": 1140000
    }
-  ]
+  ],
+  "ikinci": {
+   "okundu": "2026-12-20",
+   "hata": {},
+   "app_store": [
+    [
+     "Pro Plan",
+     49999
+    ],
+    [
+     "Premier Plan",
+     149999
+    ],
+    [
+     "Pro Plan",
+     499999
+    ],
+    [
+     "500 Credits",
+     24999
+    ],
+    [
+     "1 Download Credit",
+     29999
+    ],
+    [
+     "1 Download Credit",
+     19999
+    ],
+    [
+     "1000 Credits",
+     49999
+    ],
+    [
+     "Premier Plan",
+     1499999
+    ],
+    [
+     "2500 Visual Credits",
+     129999
+    ],
+    [
+     "3 Download Credits",
+     59999
+    ]
+   ],
+   "google_play": [
+    16499,
+    2985999
+   ],
+   "web": [
+    {
+     "ad": "Pro",
+     "donem": "month",
+     "fiyat": 40000
+    },
+    {
+     "ad": "Pro (yıllık)",
+     "donem": "year",
+     "fiyat": 384000
+    },
+    {
+     "ad": "Premier",
+     "donem": "month",
+     "fiyat": 110000
+    },
+    {
+     "ad": "Premier (yıllık)",
+     "donem": "year",
+     "fiyat": 1140000
+    }
+   ]
+  }
  },
  "ElevenLabs": {
   "okundu": "2026-12-20",
@@ -2461,22 +2707,6 @@
   "hata": {},
   "app_store": [
    [
-    "Pro Plan",
-    249999
-   ],
-   [
-    "Business Plan",
-    499999
-   ],
-   [
-    "50 Credits (Mobile Pro)",
-    129999
-   ],
-   [
-    "100 Credits (Mobile Business)",
-    499999
-   ],
-   [
     "25 Credits (Mobile Pro)",
     59999
    ],
@@ -2485,20 +2715,36 @@
     249999
    ],
    [
-    "50 Credits (Mobile Business)",
-    249999
+    "50 Credits (Mobile Pro)",
+    129999
    ],
    [
-    "25 Credits (Mobile Business)",
-    129999
+    "Pro Plan",
+    249999
    ],
    [
     "100 Pro Credits",
     199999
    ],
    [
-    "200 Pro Credits",
-    399999
+    "25 Credits (Mobile Business)",
+    129999
+   ],
+   [
+    "Business Plan",
+    499999
+   ],
+   [
+    "100 Credits (Mobile Business)",
+    499999
+   ],
+   [
+    "50 Credits (Mobile Business)",
+    249999
+   ],
+   [
+    "400 Business Credits",
+    1499999
    ]
   ],
   "google_play": [
@@ -2511,44 +2757,44 @@
   "hata": {},
   "app_store": [
    [
+    "330 Credits",
+    29999
+   ],
+   [
+    "Standard Membership - one week",
+    9999
+   ],
+   [
+    "Standard Membership-one week",
+    6999
+   ],
+   [
     "Standard plan (monthly)",
     44999
    ],
    [
-    "Pro plan (annual)",
-    1999999
-   ],
-   [
-    "Premier plan (monthly)",
-    399999
-   ],
-   [
-    "Standard plan (annual)",
-    499999
+    "660 Credits",
+    59999
    ],
    [
     "Pro plan (monthly)",
     149999
    ],
    [
-    "Premier plan (annual)",
-    4499999
+    "1320 Credits",
+    129999
    ],
    [
-    "Pro Membership One-Month",
-    229999
+    "Standard plan (monthly)",
+    39900
    ],
    [
-    "Standard Membership One-Month",
-    59999
+    "Standard plan (monthly)",
+    42900
    ],
    [
-    "Premier Membership One-Month",
-    599999
-   ],
-   [
-    "660 Credits",
-    59999
+    "Pro plan (monthly)",
+    131999
    ]
   ],
   "google_play": [
@@ -2803,7 +3049,41 @@
   "google_play": [
    18990,
    455880
-  ]
+  ],
+  "ikinci": {
+   "okundu": "2026-12-20",
+   "hata": {},
+   "app_store": [
+    [
+     "Drive Plus 1 month",
+     18990
+    ],
+    [
+     "Proton Unlimited 1 month",
+     48990
+    ],
+    [
+     "Drive Plus 1 TB (1 month)",
+     37990
+    ],
+    [
+     "Proton Unlimited 1 year",
+     454999
+    ],
+    [
+     "Drive Plus 1 year",
+     182999
+    ],
+    [
+     "Drive Plus 1 TB (1 year)",
+     364999
+    ]
+   ],
+   "google_play": [
+    18990,
+    455880
+   ]
+  }
  },
  "OneDrive": {
   "okundu": "2026-12-20",
@@ -3072,22 +3352,44 @@
   "hata": {},
   "app_store": [
    [
-    "F-Secure VPN - 12 Months",
-    199999
+    "Mobile Security - 12 Months",
+    299999
    ],
    [
     "Total - 12 months 5 devices",
     599999
    ],
    [
-    "Mobile Security - 12 Months",
-    299999
+    "F-Secure VPN - 12 Months",
+    199999
    ]
   ],
   "google_play": [
    59999,
    346999
-  ]
+  ],
+  "ikinci": {
+   "okundu": "2026-12-20",
+   "hata": {},
+   "app_store": [
+    [
+     "F-Secure VPN - 12 Months",
+     199999
+    ],
+    [
+     "Total - 12 months 5 devices",
+     599999
+    ],
+    [
+     "Mobile Security - 12 Months",
+     299999
+    ]
+   ],
+   "google_play": [
+    59999,
+    346999
+   ]
+  }
  },
  "1Password": {
   "okundu": "2026-12-20",
@@ -3159,7 +3461,25 @@
   "google_play": [
    18990,
    455880
-  ]
+  ],
+  "ikinci": {
+   "okundu": "2026-12-20",
+   "hata": {},
+   "app_store": [
+    [
+     "Pass Plus (12 months)",
+     136999
+    ],
+    [
+     "Proton Unlimited 12 months",
+     454999
+    ]
+   ],
+   "google_play": [
+    18990,
+    455880
+   ]
+  }
  },
  "NordVPN": {
   "okundu": "2026-12-20",
@@ -3323,7 +3643,33 @@
   "google_play": [
    37990,
    455880
-  ]
+  ],
+  "ikinci": {
+   "okundu": "2026-12-20",
+   "hata": {},
+   "app_store": [
+    [
+     "VPN Plus",
+     37990
+    ],
+    [
+     "VPN Plus",
+     319900
+    ],
+    [
+     "Proton Unlimited (1 month)",
+     48990
+    ],
+    [
+     "Proton Unlimited",
+     454999
+    ]
+   ],
+   "google_play": [
+    37990,
+    455880
+   ]
+  }
  },
  "CyberGhost": {
   "okundu": "2026-12-20",
@@ -3399,7 +3745,33 @@
   "google_play": [
    27900,
    82999
-  ]
+  ],
+  "ikinci": {
+   "okundu": "2026-12-20",
+   "hata": {},
+   "app_store": [
+    [
+     "30 days subscription",
+     24499
+    ],
+    [
+     "90 days subscription",
+     72999
+    ],
+    [
+     "30 day subscription",
+     27900
+    ],
+    [
+     "90 day subscription",
+     82999
+    ]
+   ],
+   "google_play": [
+    27900,
+    82999
+   ]
+  }
  },
  "IPVanish": {
   "okundu": "2026-12-20",
@@ -3662,12 +4034,12 @@
     779999
    ],
    [
-    "My Notes (Monthly)",
-    45900
-   ],
-   [
     "My Notes (Annual)",
     459900
+   ],
+   [
+    "My Notes (Monthly)",
+    45900
    ]
   ],
   "google_play": [
@@ -3684,44 +4056,36 @@
   "hata": {},
   "app_store": [
    [
-    "Adobe ExportPDF",
-    6299
+    "Acrobat Premium - Weekly",
+    49999
    ],
    [
-    "Adobe PDF Pack",
-    26499
+    "Acrobat Premium",
+    49999
    ],
    [
-    "PDF Pack - Doc Creator",
-    2699
+    "Acrobat Premium",
+    79999
    ],
    [
-    "Adobe Acrobat Pro",
-    6499
+    "Acrobat Premium",
+    39999
    ],
    [
-    "Adobe CreatePDF",
-    1299
+    "Acrobat Premium - Yearly",
+    149999
    ],
    [
-    "Adobe Acrobat Premium",
-    3499
+    "Acrobat Premium - Yearly",
+    399999
    ],
    [
-    "Adobe Acrobat Premium",
-    24999
+    "Adobe Acrobat Studio - Yearly",
+    1299999
    ],
    [
-    "Adobe Acrobat Premium",
-    5499
-   ],
-   [
-    "Premium - Edit & Create PDF",
-    6899
-   ],
-   [
-    "PDF Edit and Convert Monthly",
-    6699
+    "Adobe Acrobat Studio - Monthly",
+    149999
    ]
   ],
   "google_play": [
@@ -3746,15 +4110,15 @@
     10999
    ],
    [
+    "Photoshop Mobile Firefly Monthly",
+    24999
+   ],
+   [
     "Adobe Design Mobile: Yearly",
     109999
    ],
    [
-    "Photoshop on the iPad: Monthly",
-    13299
-   ],
-   [
-    "Photoshop on the iPad: Yearly",
+    "Photoshop Mobile Firefly Yearly",
     249999
    ],
    [
@@ -3762,16 +4126,16 @@
     18999
    ],
    [
-    "Photoshop on the iPad: Yearly",
-    94999
+    "Ps Mobile & Web Monthly",
+    149999
    ],
    [
     "Ps Mobile & Web Monthly",
     17999
    ],
    [
-    "Ps Mobile & Web Monthly",
-    149999
+    "Photoshop on the iPad: Yearly",
+    94999
    ]
   ]
  },
@@ -4306,23 +4670,23 @@
    ],
    [
     "Super Duolingo",
-    32999
+    96999
    ],
    [
     "Super Duolingo",
-    96999
+    32999
    ],
    [
     "Super Duolingo",
     13999
    ],
    [
-    "Super Duolingo",
-    16999
-   ],
-   [
     "Super Duolingo - Family Plan",
     143999
+   ],
+   [
+    "Super Duolingo",
+    16999
    ]
   ],
   "google_play": [
@@ -4609,32 +4973,40 @@
   "hata": {},
   "app_store": [
    [
-    "MyFitnessPal Annual Premium",
-    349999
+    "MyFitnessPal Premium",
+    2699
    ],
    [
-    "MyFitnessPal Annual Premium+",
-    449999
+    "MyFitnessPal Premium",
+    12999
    ],
    [
-    "MyFitnessPal Monthly Premium+",
-    99999
+    "MyFitnessPal Monthly Premium",
+    2699
    ],
    [
-    "MyFitnessPal Annual Premium",
-    82900
+    "MyFitnessPal Yearly Premium",
+    12999
    ],
    [
     "MyFitnessPal Annual Premium",
     249999
    ],
    [
-    "MyFitnessPal Monthly Premium",
-    89999
+    "MyFitnessPal Annual Premium",
+    82900
    ],
    [
-    "MyFitnessPal Annual Premium+",
-    99999
+    "MyFitnessPal Monthly Premium",
+    13499
+   ],
+   [
+    "MyFitnessPal Yearly Premium",
+    52999
+   ],
+   [
+    "MyFitnessPal Premium",
+    21499
    ]
   ],
   "google_play": [
@@ -4750,7 +5122,57 @@
   "google_play": [
    1359,
    1100000
-  ]
+  ],
+  "ikinci": {
+   "okundu": "2026-12-20",
+   "hata": {},
+   "app_store": [
+    [
+     "100 Telegram Stars",
+     9999
+    ],
+    [
+     "Telegram Premium",
+     18999
+    ],
+    [
+     "250 Telegram Stars",
+     24900
+    ],
+    [
+     "500 Telegram Stars",
+     49900
+    ],
+    [
+     "1000 Telegram Stars",
+     99900
+    ],
+    [
+     "150 Telegram Stars",
+     14900
+    ],
+    [
+     "350 Telegram Stars",
+     34900
+    ],
+    [
+     "1x Telegram Premium (One Week)",
+     6999
+    ],
+    [
+     "750 Telegram Stars",
+     74900
+    ],
+    [
+     "Telegram Premium Annual",
+     135999
+    ]
+   ],
+   "google_play": [
+    1359,
+    1100000
+   ]
+  }
  },
  "X Premium": {
   "okundu": "2026-12-20",
@@ -5519,7 +5941,49 @@
   "google_play": [
    1199,
    239999
-  ]
+  ],
+  "ikinci": {
+   "okundu": "2026-12-20",
+   "hata": {},
+   "app_store": [
+    [
+     "Meditopia Premium Annual",
+     159999
+    ],
+    [
+     "Meditopia Premium Monthly",
+     35900
+    ],
+    [
+     "Meditopia Premium Weekly",
+     999
+    ],
+    [
+     "Meditopia Premium Yearly",
+     159999
+    ],
+    [
+     "Meditopia Premium for 3 Months",
+     28999
+    ],
+    [
+     "Meditopia Premium Annual Plan",
+     159999
+    ],
+    [
+     "Meditopia Premium Yearly Plan",
+     159999
+    ],
+    [
+     "Meditopia Premium Annual Promo",
+     17999
+    ]
+   ],
+   "google_play": [
+    1199,
+    239999
+   ]
+  }
  },
  "CamScanner": {
   "okundu": "2026-12-20",
@@ -5748,40 +6212,44 @@
   "hata": {},
   "app_store": [
    [
-    "InShot Pro - Monthly",
-    22999
-   ],
-   [
-    "InShot Pro - Yearly",
-    79999
-   ],
-   [
     "Remove ads",
     24999
    ],
    [
-    "Video Effect - FORM Pack",
+    "Text Sticker Pack",
+    5999
+   ],
+   [
+    "Sticker Calligraphy 02",
+    5999
+   ],
+   [
+    "Sticker Emoji Pixel",
     11999
    ],
    [
-    "InShot Pro - Lifetime",
-    299999
+    "Sticker Faceplay",
+    5999
    ],
    [
-    "Filter pack - CINEMA",
+    "Sticker Mysteries",
+    5999
+   ],
+   [
+    "Sticker Aloha",
+    5999
+   ],
+   [
+    "Sticker Get This Vibe",
     11999
    ],
    [
-    "Transition pack - Power",
-    24999
+    "Sticker Hold On",
+    5999
    ],
    [
-    "Filter pack - FILM",
-    11999
-   ],
-   [
-    "Filter pack - CREATE",
-    11999
+    "Sticker Baby Kit",
+    5999
    ]
   ],
   "google_play": [

@@ -51,7 +51,8 @@
     "app_store": 22999,
     "durum": "DEGISTI",
     "yeni": 29900,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Yıllık TV+ Premium x HBO Max",
@@ -61,7 +62,8 @@
     "app_store": null,
     "durum": "DEGISTI",
     "yeni": 270000,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    }
   ],
   "yeni_paketler": [
@@ -169,10 +171,10 @@
     "ad": "Premium Lite",
     "donem": "month",
     "eski": 7999,
-    "web": null,
+    "web": 7999,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 7999,
     "neden": ""
    },
    {
@@ -219,28 +221,48 @@
   "yeni_paketler": [],
   "belirsiz": [
    {
-    "ad": "YESHIVA IVRA KADISHA",
-    "fiyat": 19999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "APOYO A IVRA KADISHA",
+    "ad": "YouTube Premium",
     "fiyat": 2999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "King Gorilla!!!",
-    "fiyat": 15999,
+    "ad": "YouTube Premium",
+    "fiyat": 3499,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Professional Monkey!",
-    "fiyat": 4999,
+    "ad": "YouTube Red",
+    "fiyat": 1899,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Amateur Monkey!",
-    "fiyat": 999,
+    "ad": "YouTube Red",
+    "fiyat": 2099,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "YouTube Red",
+    "fiyat": 2399,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "YouTube Red",
+    "fiyat": 2699,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "YouTube Red",
+    "fiyat": 2999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Membership",
+    "fiyat": 3599,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Membership",
+    "fiyat": 4599,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -248,9 +270,7 @@
    59,
    5110000
   ],
-  "hata": {
-   "web": "Premium Lite: bulunamadı"
-  }
+  "hata": {}
  },
  {
   "id": "Apple TV+",
@@ -708,58 +728,54 @@
   ],
   "yeni_paketler": [
    {
-    "ad": "1 Year Premium",
+    "ad": "Avast Ultimate Yearly with 7D trial",
     "donem": "year",
     "fiyatlar": [
-     10499
+     249999
     ]
    },
    {
-    "ad": "Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     1799
-    ]
-   },
-   {
-    "ad": "Yearly subscription",
+    "ad": "Avast Ultimate Yearly",
     "donem": "year",
     "fiyatlar": [
-     7999
-    ]
-   },
-   {
-    "ad": "1 year Ultimate",
-    "donem": "year",
-    "fiyatlar": [
-     14999
+     249999
     ]
    }
   ],
   "belirsiz": [
    {
-    "ad": "Ultimate subscription",
-    "fiyat": 12999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Ultimate subscription",
-    "fiyat": 14999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Ultimate subscription",
-    "fiyat": 49999,
+    "ad": "Avast Mobile Security Ultimate",
+    "fiyat": 34999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
     "ad": "Avast Mobile Security Ultimate",
-    "fiyat": 199999,
+    "fiyat": 449900,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Premium tier",
-    "fiyat": 7999,
+    "ad": "Avast Mobile Security Premium",
+    "fiyat": 79999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Avast Mobile Security Premium",
+    "fiyat": 134999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Avast Mobile Security Premium",
+    "fiyat": 499999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "VPN Subscription",
+    "fiyat": 129999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "VPN Subscription",
+    "fiyat": 499999,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -1181,9 +1197,9 @@
     "donem": "month",
     "eski": 19999,
     "web": null,
-    "app_store": 19999,
-    "durum": "AYNI",
-    "yeni": 19999,
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
     "neden": ""
    },
    {
@@ -1191,9 +1207,9 @@
     "donem": "month",
     "eski": 39999,
     "web": null,
-    "app_store": 39999,
-    "durum": "AYNI",
-    "yeni": 39999,
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
     "neden": ""
    },
    {
@@ -1211,9 +1227,9 @@
     "donem": "year",
     "eski": 119999,
     "web": null,
-    "app_store": 119999,
-    "durum": "AYNI",
-    "yeni": 119999,
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
     "neden": ""
    },
    {
@@ -1229,11 +1245,52 @@
   ],
   "yeni_paketler": [
    {
-    "ad": "Monthly Subscription",
+    "ad": "10 seats/Monthly",
     "donem": "month",
     "fiyatlar": [
-     18499,
-     24999
+     1400000
+    ]
+   },
+   {
+    "ad": "10 seats/Yearly",
+    "donem": "year",
+    "fiyatlar": [
+     2549900
+    ]
+   },
+   {
+    "ad": "30 seats/Monthly",
+    "donem": "month",
+    "fiyatlar": [
+     4199999
+    ]
+   },
+   {
+    "ad": "15 seats/Monthly",
+    "donem": "month",
+    "fiyatlar": [
+     2099999
+    ]
+   },
+   {
+    "ad": "2 seats/Yearly",
+    "donem": "year",
+    "fiyatlar": [
+     2549900
+    ]
+   },
+   {
+    "ad": "30seats/Monthly",
+    "donem": "month",
+    "fiyatlar": [
+     4199999
+    ]
+   },
+   {
+    "ad": "7 seats/Monthly",
+    "donem": "month",
+    "fiyatlar": [
+     989999
     ]
    }
   ],
@@ -1659,7 +1716,8 @@
     "app_store": 499999,
     "durum": "DEGISTI",
     "yeni": 499999,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Google AI Pro 5 TB (yıllık)",
@@ -1854,40 +1912,40 @@
     "donem": "month",
     "eski": 22990,
     "web": null,
-    "app_store": 25990,
-    "durum": "SUPHELI",
-    "yeni": 25990,
-    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
    },
    {
     "ad": "Özel",
     "donem": "month",
     "eski": 29990,
     "web": null,
-    "app_store": 34990,
-    "durum": "SUPHELI",
-    "yeni": 34990,
-    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
    },
    {
     "ad": "Standart (yıllık)",
     "donem": "year",
     "eski": 229900,
     "web": null,
-    "app_store": 259999,
-    "durum": "SUPHELI",
-    "yeni": 259999,
-    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
    },
    {
     "ad": "Özel (yıllık)",
     "donem": "year",
     "eski": 299900,
     "web": null,
-    "app_store": 354999,
-    "durum": "SUPHELI",
-    "yeni": 354999,
-    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
    }
   ],
   "yeni_paketler": [],
@@ -3499,7 +3557,8 @@
     "app_store": 10499,
     "durum": "DEGISTI",
     "yeni": 10499,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "D-Smart GO Mega Paket",
@@ -3509,7 +3568,8 @@
     "app_store": 12999,
     "durum": "DEGISTI",
     "yeni": 12999,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "D-Smart GO Film-Dizi Paketi (yıllık)",
@@ -3519,7 +3579,8 @@
     "app_store": 74999,
     "durum": "DEGISTI",
     "yeni": 74999,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "D-Smart GO Mega Paket (yıllık)",
@@ -3529,7 +3590,8 @@
     "app_store": 84999,
     "durum": "DEGISTI",
     "yeni": 84999,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    }
   ],
   "yeni_paketler": [],
@@ -4229,7 +4291,8 @@
     "app_store": 49999,
     "durum": "DEGISTI",
     "yeni": 40000,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Premier",
@@ -4239,7 +4302,8 @@
     "app_store": 149999,
     "durum": "DEGISTI",
     "yeni": 110000,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    }
   ],
   "yeni_paketler": [
@@ -4669,10 +4733,10 @@
     "donem": "month",
     "eski": 399999,
     "web": null,
-    "app_store": 399999,
-    "durum": "AYNI",
-    "yeni": 399999,
-    "neden": "App Store'da aynı adla başka fiyat da var"
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
    },
    {
     "ad": "Standard Membership (ikinci SKU)",
@@ -4690,34 +4754,12 @@
     "eski": 7999,
     "web": null,
     "app_store": null,
-    "durum": "OKUNAMADI",
+    "durum": "SUPHELI",
     "yeni": null,
-    "neden": ""
+    "neden": "App Store'da aynı adla birkaç fiyat: ₺69,99, ₺99,99"
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Standard plan (annual)",
-    "donem": "year",
-    "fiyatlar": [
-     499999
-    ]
-   },
-   {
-    "ad": "Pro plan (annual)",
-    "donem": "year",
-    "fiyatlar": [
-     1999999
-    ]
-   },
-   {
-    "ad": "Premier plan (annual)",
-    "donem": "year",
-    "fiyatlar": [
-     4499999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    3199,
@@ -5146,7 +5188,8 @@
     "app_store": 18990,
     "durum": "DEGISTI",
     "yeni": 18990,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Drive Plus 1 TB",
@@ -5156,7 +5199,8 @@
     "app_store": 37990,
     "durum": "DEGISTI",
     "yeni": 37990,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Proton Unlimited",
@@ -5166,7 +5210,8 @@
     "app_store": 48990,
     "durum": "DEGISTI",
     "yeni": 48990,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Drive Plus (yıllık)",
@@ -5176,7 +5221,8 @@
     "app_store": 182999,
     "durum": "DEGISTI",
     "yeni": 182999,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Drive Plus 1 TB (yıllık)",
@@ -5186,7 +5232,8 @@
     "app_store": 364999,
     "durum": "DEGISTI",
     "yeni": 364999,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Proton Unlimited (yıllık)",
@@ -5196,7 +5243,8 @@
     "app_store": 454999,
     "durum": "DEGISTI",
     "yeni": 454999,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    }
   ],
   "yeni_paketler": [],
@@ -5879,7 +5927,8 @@
     "app_store": 299999,
     "durum": "DEGISTI",
     "yeni": 299999,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Total — 12 months 5 devices (App Store TR)",
@@ -5889,7 +5938,8 @@
     "app_store": 599999,
     "durum": "DEGISTI",
     "yeni": 599999,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    }
   ],
   "yeni_paketler": [],
@@ -6038,7 +6088,8 @@
     "app_store": 136999,
     "durum": "DEGISTI",
     "yeni": 136999,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Proton Unlimited (12 months) — App Store TR",
@@ -6048,7 +6099,8 @@
     "app_store": 454999,
     "durum": "DEGISTI",
     "yeni": 454999,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    }
   ],
   "yeni_paketler": [],
@@ -6245,7 +6297,8 @@
     "app_store": 37990,
     "durum": "DEGISTI",
     "yeni": 37990,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Proton Unlimited (App Store TR)",
@@ -6255,7 +6308,8 @@
     "app_store": 48990,
     "durum": "DEGISTI",
     "yeni": 48990,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "VPN Plus (App Store TR) (yıllık)",
@@ -6265,7 +6319,8 @@
     "app_store": 319900,
     "durum": "DEGISTI",
     "yeni": 319900,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Proton Unlimited (App Store TR) (yıllık)",
@@ -6275,7 +6330,8 @@
     "app_store": 454999,
     "durum": "DEGISTI",
     "yeni": 454999,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    }
   ],
   "yeni_paketler": [],
@@ -6365,7 +6421,8 @@
     "app_store": 27900,
     "durum": "DEGISTI",
     "yeni": 27900,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "30 day subscription alternatif (App Store TR)",
@@ -7048,9 +7105,9 @@
     "donem": "month",
     "eski": 6699,
     "web": null,
-    "app_store": 6699,
-    "durum": "AYNI",
-    "yeni": 6699,
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
     "neden": ""
    },
    {
@@ -7079,9 +7136,9 @@
     "eski": 24999,
     "web": null,
     "app_store": null,
-    "durum": "AYNI",
-    "yeni": 24999,
-    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
    },
    {
     "ad": "Acrobat Standard",
@@ -7118,10 +7175,10 @@
     "donem": "month",
     "eski": 83900,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "app_store": 149999,
+    "durum": "SUPHELI",
+    "yeni": 149999,
+    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
    },
    {
     "ad": "Acrobat Premium - Yearly",
@@ -7129,9 +7186,9 @@
     "eski": 31999,
     "web": null,
     "app_store": null,
-    "durum": "OKUNAMADI",
+    "durum": "SUPHELI",
     "yeni": null,
-    "neden": ""
+    "neden": "App Store'da aynı adla birkaç fiyat: ₺1.499,99, ₺3.999,99"
    },
    {
     "ad": "Acrobat Premium - Yearly (2. SKU)",
@@ -7139,9 +7196,9 @@
     "eski": 49999,
     "web": null,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "durum": "AYNI",
+    "yeni": 49999,
+    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
     "ad": "Acrobat Premium - Yearly (3. SKU)",
@@ -7204,46 +7261,24 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [],
+  "yeni_paketler": [
+   {
+    "ad": "Adobe Acrobat Studio - Yearly",
+    "donem": "year",
+    "fiyatlar": [
+     1299999
+    ]
+   }
+  ],
   "belirsiz": [
    {
-    "ad": "Adobe ExportPDF",
-    "fiyat": 6299,
+    "ad": "Acrobat Premium",
+    "fiyat": 39999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Adobe PDF Pack",
-    "fiyat": 26499,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "PDF Pack - Doc Creator",
-    "fiyat": 2699,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Adobe Acrobat Pro",
-    "fiyat": 6499,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Adobe CreatePDF",
-    "fiyat": 1299,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Adobe Acrobat Premium",
-    "fiyat": 3499,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Adobe Acrobat Premium",
-    "fiyat": 5499,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Premium - Edit & Create PDF",
-    "fiyat": 6899,
+    "ad": "Acrobat Premium",
+    "fiyat": 79999,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -7285,16 +7320,16 @@
     "app_store": 18999,
     "durum": "AYNI",
     "yeni": 18999,
-    "neden": "App Store'da aynı adla başka fiyat da var"
+    "neden": ""
    },
    {
     "ad": "Photoshop Mobile Firefly Monthly",
     "donem": "month",
     "eski": 24999,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "app_store": 24999,
+    "durum": "AYNI",
+    "yeni": 24999,
     "neden": ""
    },
    {
@@ -7335,7 +7370,7 @@
     "app_store": 94999,
     "durum": "AYNI",
     "yeni": 94999,
-    "neden": "App Store'da aynı adla başka fiyat da var"
+    "neden": ""
    },
    {
     "ad": "Adobe Design Mobile - Yearly (paket)",
@@ -7352,10 +7387,10 @@
     "donem": "year",
     "eski": 249999,
     "web": null,
-    "app_store": null,
+    "app_store": 249999,
     "durum": "AYNI",
     "yeni": 249999,
-    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
+    "neden": ""
    },
    {
     "ad": "Photoshop Mobile & Web Yearly",
@@ -9426,20 +9461,20 @@
     "donem": "month",
     "eski": null,
     "web": 2699,
-    "app_store": 89999,
+    "app_store": null,
     "durum": "SUPHELI",
     "yeni": 2699,
-    "neden": "fiyatı yoktu; web ve App Store fiyatı çok farklı"
+    "neden": "fiyatı yoktu"
    },
    {
     "ad": "Premium+",
     "donem": "month",
     "eski": null,
     "web": null,
-    "app_store": 99999,
-    "durum": "SUPHELI",
-    "yeni": 99999,
-    "neden": "fiyatı yoktu; yalnız App Store'da var"
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
    },
    {
     "ad": "Premium (yıllık)",
@@ -9452,17 +9487,24 @@
     "neden": "fiyatı yoktu"
    }
   ],
-  "yeni_paketler": [
+  "yeni_paketler": [],
+  "belirsiz": [
    {
-    "ad": "MyFitnessPal Annual Premium+",
-    "donem": "year",
-    "fiyatlar": [
-     99999,
-     449999
-    ]
+    "ad": "MyFitnessPal Premium",
+    "fiyat": 2699,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "MyFitnessPal Premium",
+    "fiyat": 12999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "MyFitnessPal Premium",
+    "fiyat": 21499,
+    "neden": "aylık mı yıllık mı belli değil"
    }
   ],
-  "belirsiz": [],
   "google_play_aralik": [
    1539,
    468999
@@ -9644,7 +9686,8 @@
     "app_store": 6999,
     "durum": "DEGISTI",
     "yeni": 6999,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Telegram Premium (aylık, iOS)",
@@ -10879,7 +10922,8 @@
     "app_store": 159999,
     "durum": "DEGISTI",
     "yeni": 159999,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Meditopia Premium Monthly",
@@ -10889,7 +10933,8 @@
     "app_store": 35900,
     "durum": "DEGISTI",
     "yeni": 35900,
-    "neden": ""
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Meditopia Premium Weekly",
@@ -11242,9 +11287,9 @@
     "donem": "month",
     "eski": 22999,
     "web": null,
-    "app_store": 22999,
-    "durum": "AYNI",
-    "yeni": 22999,
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
     "neden": ""
    },
    {
@@ -11252,47 +11297,17 @@
     "donem": "year",
     "eski": 79999,
     "web": null,
-    "app_store": 79999,
-    "durum": "AYNI",
-    "yeni": 79999,
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
     "neden": ""
    }
   ],
   "yeni_paketler": [],
   "belirsiz": [
    {
-    "ad": "InShot Pro - Lifetime",
-    "fiyat": 299999,
-    "neden": "dönem katalogda yok"
-   },
-   {
     "ad": "Remove ads",
     "fiyat": 24999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Video Effect - FORM Pack",
-    "fiyat": 11999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Filter pack - CINEMA",
-    "fiyat": 11999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Transition pack - Power",
-    "fiyat": 24999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Filter pack - FILM",
-    "fiyat": 11999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Filter pack - CREATE",
-    "fiyat": 11999,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],

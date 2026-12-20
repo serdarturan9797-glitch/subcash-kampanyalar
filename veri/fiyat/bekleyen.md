@@ -1,6 +1,14 @@
 # Fiyat güncellemesi 2026-12
 
-İşlenen değişiklik: 34 · sana sorulan: 0
+İşlenen değişiklik: 30 · sana sorulan: 3
+
+## Sana sorulanlar
+
+| Servis | Paket | Dönem | Katalogda | Okunan | Neden | Anahtar |
+|---|---|---|---|---|---|---|
+| Kling AI | Standard Membership | haftalık | ₺79,99 | - | App Store'da aynı adla birkaç fiyat: ₺69,99, ₺99,99 | `Kling AI\|standard-membership.week` |
+| Adobe Acrobat | Acrobat Studio | aylık | ₺839,00 | ₺1.499,99 | App Store fiyatı farklı; katalogdaki web fiyatı olabilir | `Adobe Acrobat\|acrobat-studio.month` |
+| Adobe Acrobat | Acrobat Premium - Yearly | yıllık | ₺319,99 | - | App Store'da aynı adla birkaç fiyat: ₺1.499,99, ₺3.999,99 | `Adobe Acrobat\|acrobat-premium-yearly.year` |
 
 ## İşlenen değişiklikler
 
@@ -9,10 +17,6 @@
 - Gemini · Google AI Ultra (5x) (aylık): ₺1.479,99 → ₺4.749,99
 - Perplexity · Pro (aylık): - → ₺999,99
 - Google One · Google AI Ultra 5x 20 TB (aylık): ₺1.479,99 → ₺4.749,99
-- Max · Standart (aylık): ₺229,90 → ₺259,90
-- Max · Özel (aylık): ₺299,90 → ₺349,90
-- Max · Standart (yıllık) (yıllık): ₺2.299,00 → ₺2.599,99
-- Max · Özel (yıllık) (yıllık): ₺2.999,00 → ₺3.549,99
 - D-Smart Go · D-Smart GO Film-Dizi Paketi (aylık): ₺79,99 → ₺104,99
 - D-Smart Go · D-Smart GO Mega Paket (aylık): ₺99,99 → ₺129,99
 - D-Smart Go · D-Smart GO Film-Dizi Paketi (yıllık) (yıllık): ₺599,99 → ₺749,99
