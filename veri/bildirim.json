@@ -1,8 +1,23 @@
 {
  "surum": 1,
  "form": {
-  "adres": "",
-  "alanlar": {}
+  "adres": "https://docs.google.com/forms/d/e/1FAIpQLScD9dE1AnzI5b1kEcYHswp7jxNbpIG__QVV003wG_IxdP1niw/viewform",
+  "alanlar": {
+   "no": "entry.785887567",
+   "tur": "entry.1764376192",
+   "program": "entry.832769322",
+   "baslik": "entry.811108111",
+   "servisler": "entry.693691577",
+   "odul": "entry.920941949",
+   "limit": "entry.1329471905",
+   "bitis": "entry.1787067936",
+   "kaynak": "entry.1231866509",
+   "paket": "entry.2088105740",
+   "donem": "entry.438598665",
+   "fiyat": "entry.730712537",
+   "yer": "entry.428182132",
+   "not": "entry.1333284325"
+  }
  },
  "durumlar": {}
 }

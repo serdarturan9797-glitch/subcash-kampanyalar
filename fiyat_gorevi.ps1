@@ -52,7 +52,7 @@ git diff --cached --quiet
 if ($LASTEXITCODE -ne 0) {
     if ((Invoke-Adim "Gönderme" { git -c user.name="SubCash fiyat okuma" -c user.email="serdarturan9797-glitch@users.noreply.github.com" commit --quiet -m "Servis fiyatları okundu, bilgisayardan ($(Get-Date -Format yyyy-MM-dd))"; git -c user.name="SubCash fiyat okuma" -c user.email="serdarturan9797-glitch@users.noreply.github.com" pull --rebase --quiet origin main; if ($LASTEXITCODE -eq 0) { git push --quiet origin main } }) -ne 0) { Stop-Is "GitHub'a gönderilemedi" }
 }
-$soru = @(Select-String -Path veri/fiyat/bekleyen.md -Pattern '^\| (?!Servis|-)' -Encoding utf8).Count
+$soru = @(Select-String -Path veri/fiyat/bekleyen.md -Pattern '^\| (?!Servis|No |-)' -Encoding utf8).Count
 Write-Gunluk "Bitti: $(Get-Date -Format 'dd.MM.yyyy HH:mm'). Sorulacak fiyat: $soru"
 if ($soru -gt 0) { Show-Bildirim "SubCash: $soru fiyat onayını bekliyor" "Masaüstü → SubCash Fiyatlar → onay-bekleyen" }
 else { Show-Bildirim "SubCash fiyatları güncellendi" "Sorulacak bir şey yok." }

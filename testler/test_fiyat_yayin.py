@@ -99,6 +99,22 @@ class Yayin(unittest.TestCase):
         k = {str(i): {"app_store": i + 1} for i in range(9)} | {"W": {"web": [1]}}
         self.assertEqual(0.0, y.okuma_orani({str(i): {"app_store": [1]} for i in range(9)}, k))
 
+    def test_fiyat_bildirimi_islenir(self):
+        import datetime, json, tempfile, os
+        from toplayici import bildirimler as bl
+        csv = "Zaman damgası,Bildirim no,Tür,Kampanya adı,Paket,Dönem,Doğru fiyat,Ödeme yeri,Açıklama\n1,SB-ABCDEF,Fiyat yanlış,Exxen,Reklamsız,Aylık,399,Web,site\n"
+        eski_k, eski_d = bl.KOK, bl.DOSYA
+        with tempfile.TemporaryDirectory() as t:
+            from pathlib import Path
+            bl.KOK = Path(t); bl.DOSYA = Path(t) / "veri" / "bildirim.json"
+            try:
+                d = bl.isle({"kampanyalar": []}, csv, datetime.date(2026, 12, 21))
+                self.assertEqual("alindi", d["durumlar"]["SB-ABCDEF"]["durum"])
+                b = json.loads((Path(t) / "veri" / "fiyat" / "bildirilen.json").read_text(encoding="utf-8"))["SB-ABCDEF"]
+                self.assertEqual(("Exxen", "Reklamsız", "399", "Web"), (b["baslik"], b["paket"], b["fiyat"], b["yer"]))
+            finally:
+                bl.KOK, bl.DOSYA = eski_k, eski_d
+
     def test_girdi_degismez(self):
         k = kat(); isle(k, oneri("AYNI", 22990, web=22990))
         self.assertEqual(kat(), k)

@@ -4,6 +4,7 @@
   `BILDIRIM_CSV`'den okunur (GitHub'da "secret"; depoya yazılmaz, yanıtlar herkese açık olmasın).
 - "Eksik kampanya": kampanya toplananlar arasında zaten varsa `zaten_havuzda`; süresi geçmişse `suresi_doldu`;
   yoksa bildirilen bilgiyle `kampanyalar.json`'a eklenir (`kontrol`: kullanıcı bildirdi) → `havuza_eklendi`.
+- "Fiyat yanlış" (2026-12-21): `alindi`; `veri/fiyat/bildirilen.json`'a yazılır, aylık fiyat görevi sahibine "onay bekleyen" listesinde gösterir.
 - "Hatalı bilgi": `alindi` (sahibi inceler; kararını `veri/bildirim.json` → `durumlar` → `elle: true` ile yazar).
 - Sonuç `veri/bildirim.json`'a yazılır: `form` (uygulamanın açacağı formun adresi ve alan kimlikleri; sahibi bir kez doldurur)
   ve `durumlar` (bildirim no → durum). Uygulama bu dosyayı havuzla birlikte indirir.
@@ -27,6 +28,7 @@ NO = re.compile(r"SB-[A-Z2-9]{6}")
 BASLIKLAR = {
     "bildirim no": "no", "tür": "tur", "kart programı": "program", "kampanya adı": "baslik", "servisler": "servisler",
     "ödül": "odul", "limit": "limit", "aylık limit": "limit", "bitiş": "bitis", "kaynak": "kaynak", "açıklama": "not", "not": "not",
+    "paket": "paket", "dönem": "donem", "doğru fiyat": "fiyat", "ödeme yeri": "yer",
 }
 
 
@@ -140,6 +142,8 @@ def isle(sonuc: dict, csv_metni: str | None, bugun: datetime.date | None = None)
                 if k.get("ilgi") == "bildirim" and durumlar.get(no, {}).get("durum") == "havuza_eklendi"                         and not (k["donem"]["bitis"] and k["donem"]["bitis"] < bugun.isoformat()):
                     sonuc["kampanyalar"].append(k)
         return dosya
+    fyol = KOK / "veri" / "fiyat" / "bildirilen.json"
+    fiyat_bildirimleri = json.loads(fyol.read_text(encoding="utf-8")) if fyol.exists() else {}
     for r in yanitlar(csv_metni):
         no = r["no"]
         eski = durumlar.get(no) or {}
@@ -147,6 +151,10 @@ def isle(sonuc: dict, csv_metni: str | None, bugun: datetime.date | None = None)
             # sahibinin kararı; eklenmiş bir eksik kampanya kararla da havuzda kalır
             if eski.get("durum") == "havuza_eklendi" and kucuk(r.get("tur", "")).startswith("eksik"):
                 sonuc["kampanyalar"].append(kayit(r, bugun))
+            continue
+        if kucuk(r.get("tur", "")).startswith("fiyat"):
+            durumlar[no] = {"durum": "alindi", "not": None, "tarih": eski.get("tarih") or bugun.isoformat()}
+            fiyat_bildirimleri[no] = {k: r.get(k, "") for k in ("baslik", "paket", "donem", "fiyat", "yer", "not")} | {"tarih": eski.get("tarih") or bugun.isoformat()}
             continue
         if not kucuk(r.get("tur", "")).startswith("eksik"):
             durumlar[no] = {"durum": "alindi", "not": None, "tarih": eski.get("tarih") or bugun.isoformat()}
@@ -164,6 +172,8 @@ def isle(sonuc: dict, csv_metni: str | None, bugun: datetime.date | None = None)
         else:
             sonuc["kampanyalar"].append(kayit(r, bugun))
             durumlar[no] = {"durum": "havuza_eklendi", "not": None, "tarih": eski.get("tarih") or bugun.isoformat()}
+    fyol.parent.mkdir(parents=True, exist_ok=True)
+    fyol.write_text(json.dumps(fiyat_bildirimleri, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     dosya["guncelleme"] = bugun.isoformat()
     return dosya
 

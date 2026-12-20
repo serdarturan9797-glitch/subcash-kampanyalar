@@ -132,6 +132,16 @@ def bekleyen_yazi(uygulanan: list[dict], bekleyen: list[dict], ay: str) -> str:
     if bekleyen:
         o += ["## Sana sorulanlar", "", "| Servis | Paket | Dönem | Katalogda | Okunan | Neden | Anahtar |", "|---|---|---|---|---|---|---|"]
         o += [f"| {b['servis']} | {b['paket']} | {DONEM_YAZI[b['donem']]} | {tl(b['eski'])} | {tl(b['yeni'])} | {b['neden']} | `{b['anahtar'].replace('|', chr(92) + '|')}` |" for b in bekleyen] + [""]
+    try:
+        with open(os.path.join(CIKTI, "bildirilen.json"), encoding="utf-8") as f:
+            bildirilen = json.load(f)
+    except (OSError, ValueError):
+        bildirilen = {}
+    acik = {no: b for no, b in bildirilen.items() if not b.get("islendi")}
+    if acik:
+        o += ["## Kullanıcıların bildirdiği fiyatlar", "", "Doğruysa Claude'a söyle; kataloğa işler. (`veri/fiyat/bildirilen.json` → `islendi: true` yazınca listeden düşer.)", "",
+              "| No | Servis | Paket | Dönem | Bildirilen fiyat | Yer | Not | Tarih |", "|---|---|---|---|---|---|---|---|"]
+        o += [f"| {no} | {b.get('baslik')} | {b.get('paket')} | {b.get('donem')} | ₺{b.get('fiyat')} | {b.get('yer')} | {b.get('not')} | {b.get('tarih')} |" for no, b in acik.items()] + [""]
     if uygulanan:
         o += ["## İşlenen değişiklikler", ""] + [f"- {u['servis']} · {u['paket']} ({DONEM_YAZI[u['donem']]}): {tl(u['eski'])} → {tl(u['yeni'])}" for u in uygulanan]
     return "\n".join(o) + "\n"
