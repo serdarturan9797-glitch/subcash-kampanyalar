@@ -345,10 +345,16 @@
     {
      "ad": "Reklamsız",
      "donem": "month",
-     "fiyat": 13890,
-     "tarih": "2026-11",
+     "fiyat": 15980,
+     "tarih": "2026-12",
      "not": "",
-     "kimlik": "reklamsiz.month"
+     "kimlik": "reklamsiz.month",
+     "gecmis": [
+      {
+       "fiyat": 13890,
+       "degisti": "2026-12"
+      }
+     ]
     }
    ]
   },
