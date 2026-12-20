@@ -95,6 +95,10 @@ class Yayin(unittest.TestCase):
         self.assertEqual(1.0, y.okuma_orani({"A": {"app_store": [1], "web": [1]}, "B": {"app_store": [1]}}, k))
         self.assertLess(y.okuma_orani({"A": {"app_store": [], "hata": {"web": "x"}}, "B": {"app_store": [1]}}, k), y.EN_AZ_OKUMA)
 
+    def test_web_hic_okunmadiysa_katalog_degismez(self):
+        k = {str(i): {"app_store": i + 1} for i in range(9)} | {"W": {"web": [1]}}
+        self.assertEqual(0.0, y.okuma_orani({str(i): {"app_store": [1]} for i in range(9)}, k))
+
     def test_girdi_degismez(self):
         k = kat(); isle(k, oneri("AYNI", 22990, web=22990))
         self.assertEqual(kat(), k)

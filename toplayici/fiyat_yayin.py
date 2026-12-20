@@ -118,9 +118,13 @@ def isle(katalog: dict, sonuclar: list[dict], kararlar: dict, ay: str) -> tuple[
 
 
 def okuma_orani(okumalar: dict, kaynaklar: dict) -> float:
-    """Tanımlı App Store ve web sayfalarının kaçından fiyat geldi (0..1). İnternet kesik ya da yarım okumayı yakalar."""
-    beklenen = [(i, y) for i, k in kaynaklar.items() for y in ("app_store", "web") if k.get(y)]
-    return sum(bool((okumalar.get(i) or {}).get(y)) for i, y in beklenen) / len(beklenen) if beklenen else 0.0
+    """Tanımlı sayfaların kaçından fiyat geldi (0..1): App Store ve web ayrı sayılır, KÖTÜ olanı döner (web okuyucusu hiç açılmasa da anlaşılır)."""
+    oranlar = []
+    for y in ("app_store", "web"):
+        beklenen = [i for i, k in kaynaklar.items() if k.get(y)]
+        if beklenen:
+            oranlar.append(sum(bool((okumalar.get(i) or {}).get(y)) for i in beklenen) / len(beklenen))
+    return min(oranlar, default=0.0)
 
 
 def bekleyen_yazi(uygulanan: list[dict], bekleyen: list[dict], ay: str) -> str:

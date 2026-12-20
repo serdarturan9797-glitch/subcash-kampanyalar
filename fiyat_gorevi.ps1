@@ -35,10 +35,12 @@ function Invoke-Adim([string]$ad, [scriptblock]$is) {
 
 $kilit = New-Object System.Threading.Mutex($false, "SubCashFiyatGorevi")
 if (-not $kilit.WaitOne(0)) { exit 0 }   # zaten çalışıyor
-$py = "$env:LOCALAPPDATA\Programs\Python\Python312\python.exe"
-if (-not (Test-Path $py)) { $py = "python" }
+$ana = "$env:LOCALAPPDATA\Programs\Python\Python312\python.exe"
+if (-not (Test-Path $ana)) { $ana = "python" }
+$py = Join-Path $PSScriptRoot ".venv\Scripts\python.exe"   # görevin kendi kütüphaneleri; bilgisayardaki başka kurulumlara bağlı değil
 
 if ((Invoke-Adim "GitHub'daki son hâl" { git fetch --quiet origin main; if ($LASTEXITCODE -eq 0) { git checkout --quiet -B main origin/main; git reset --quiet --hard origin/main } }) -ne 0) { Stop-Is "GitHub'a bağlanılamadı" }
+if ((Invoke-Adim "Kütüphaneler" { if (-not (Test-Path $py)) { & $ana -m venv .venv }; & $py -m pip install --quiet --disable-pip-version-check -r requirements.txt }) -ne 0) { Stop-Is "Kütüphaneler kurulamadı" }
 if ((Invoke-Adim "Sınamalar" { & $py -m unittest discover -s testler -t . }) -ne 0) { Stop-Is "Program sınamadan geçmedi" }
 if ((Invoke-Adim "Okuma" { & $py -m toplayici.fiyatlar }) -ne 0) { Stop-Is "Okuma yarıda kaldı" }
 if ((Invoke-Adim "Denetim" { & $py -m toplayici.fiyat_yayin --yaz }) -ne 0) { Stop-Is "Okunan fiyatlar denetimden geçmedi" }
