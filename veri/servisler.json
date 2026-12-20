@@ -77,6 +77,14 @@
        "degisti": "2026-12"
       }
      ]
+    },
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": 16999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "premium.month"
     }
    ]
   },
@@ -429,6 +437,14 @@
      "tarih": "",
      "not": "",
      "kimlik": "max.month"
+    },
+    {
+     "ad": "Pro (yıllık)",
+     "donem": "year",
+     "fiyat": 999999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "pro-yillik.year"
     }
    ]
   },
@@ -511,6 +527,14 @@
      "tarih": "2026-11",
      "not": "App Store TR (iOS)",
      "kimlik": "avast-secureline-vpn-multi-device-ios-yillik.year"
+    },
+    {
+     "ad": "Ultimate (App Store TR)",
+     "donem": "year",
+     "fiyat": 249999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "ultimate-app-store-tr.year"
     }
    ]
   },
@@ -545,6 +569,14 @@
      "tarih": "2026-11",
      "not": "",
      "kimlik": "ultimate.year"
+    },
+    {
+     "ad": "1 Ay (App Store TR)",
+     "donem": "month",
+     "fiyat": 3299,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "1-ay-app-store-tr.month"
     }
    ]
   },
@@ -695,6 +727,38 @@
      "tarih": "2026-12",
      "not": "",
      "kimlik": "norton-360-premium-10-cihaz.year"
+    },
+    {
+     "ad": "Mobile Security (App Store TR)",
+     "donem": "month",
+     "fiyat": 10999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "mobile-security-app-store-tr.month"
+    },
+    {
+     "ad": "Mobile Security (App Store TR)",
+     "donem": "year",
+     "fiyat": 69999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "mobile-security-app-store-tr.year"
+    },
+    {
+     "ad": "Norton 360 for Mobile (App Store TR)",
+     "donem": "month",
+     "fiyat": 35999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "norton-360-for-mobile-app-store-tr.month"
+    },
+    {
+     "ad": "Norton 360 for Mobile (App Store TR)",
+     "donem": "year",
+     "fiyat": 229999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "norton-360-for-mobile-app-store-tr.year"
     }
    ]
   },
@@ -838,6 +902,54 @@
      "tarih": "2026-11",
      "not": "",
      "kimlik": "pro-haftalik.week"
+    },
+    {
+     "ad": "Gold (aylık)",
+     "donem": "month",
+     "fiyat": 5999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "gold-aylik.month"
+    },
+    {
+     "ad": "Gold (yıllık)",
+     "donem": "year",
+     "fiyat": 39999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "gold-yillik.year"
+    },
+    {
+     "ad": "Plus (haftalık)",
+     "donem": "week",
+     "fiyat": 8399,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "plus-haftalik.week"
+    },
+    {
+     "ad": "Plus (aylık)",
+     "donem": "month",
+     "fiyat": 11999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "plus-aylik.month"
+    },
+    {
+     "ad": "Plus (yıllık)",
+     "donem": "year",
+     "fiyat": 79999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "plus-yillik.year"
+    },
+    {
+     "ad": "Pro (aylık)",
+     "donem": "month",
+     "fiyat": 69999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "pro-aylik.month"
     }
    ]
   },
@@ -855,7 +967,13 @@
      "fiyat": 67500,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "premium.month"
+     "kimlik": "premium.month",
+     "yerler": {
+      "app_store": {
+       "fiyat": 95000,
+       "tarih": "2026-12"
+      }
+     }
     },
     {
      "ad": "Plus",
@@ -863,7 +981,13 @@
      "fiyat": 151800,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "plus.month"
+     "kimlik": "plus.month",
+     "yerler": {
+      "app_store": {
+       "fiyat": 204999,
+       "tarih": "2026-12"
+      }
+     }
     },
     {
      "ad": "Pro",
@@ -879,7 +1003,13 @@
      "fiyat": 648000,
      "tarih": "2026-11",
      "not": "",
-     "kimlik": "premium-yillik.year"
+     "kimlik": "premium-yillik.year",
+     "yerler": {
+      "app_store": {
+       "fiyat": 859999,
+       "tarih": "2026-12"
+      }
+     }
     },
     {
      "ad": "Plus (yıllık)",
@@ -887,7 +1017,13 @@
      "fiyat": 1620000,
      "tarih": "2026-11",
      "not": "",
-     "kimlik": "plus-yillik.year"
+     "kimlik": "plus-yillik.year",
+     "yerler": {
+      "app_store": {
+       "fiyat": 1849900,
+       "tarih": "2026-12"
+      }
+     }
     },
     {
      "ad": "Pro (yıllık)",
@@ -1208,6 +1344,14 @@
        "degisti": "2026-12"
       }
      ]
+    },
+    {
+     "ad": "Reklamlı Temel",
+     "donem": "month",
+     "fiyat": 19990,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "reklamli-temel.month"
     }
    ]
   },
@@ -1318,6 +1462,22 @@
      "tarih": "2026-11",
      "not": "",
      "kimlik": "super-lig.month"
+    },
+    {
+     "ad": "4K/HDR (App Store TR)",
+     "donem": "month",
+     "fiyat": 149999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "4k-hdr-app-store-tr.month"
+    },
+    {
+     "ad": "Mobile (App Store TR)",
+     "donem": "month",
+     "fiyat": 49999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "mobile-app-store-tr.month"
     }
    ]
   },
@@ -1344,6 +1504,14 @@
      "tarih": "2026-11",
      "not": "",
      "kimlik": "yillik.year"
+    },
+    {
+     "ad": "GO (App Store TR)",
+     "donem": "month",
+     "fiyat": 12900,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "go-app-store-tr.month"
     }
    ]
   },
@@ -1578,6 +1746,14 @@
      "tarih": "2026-12",
      "not": "",
      "kimlik": "s-sport-plus-yillik.year"
+    },
+    {
+     "ad": "Haftanın Kombinesi",
+     "donem": "week",
+     "fiyat": 5999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "haftanin-kombinesi.week"
     }
    ]
   },
@@ -1620,6 +1796,22 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "pro-yillik.year"
+    },
+    {
+     "ad": "Max (App Store TR)",
+     "donem": "month",
+     "fiyat": 699999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "max-app-store-tr.month"
+    },
+    {
+     "ad": "Ultra (App Store TR)",
+     "donem": "month",
+     "fiyat": 1299999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "ultra-app-store-tr.month"
     }
    ]
   },
@@ -1696,6 +1888,22 @@
      "tarih": "2026-12",
      "not": "dogrula",
      "kimlik": "pro-yillik.year"
+    },
+    {
+     "ad": "Business",
+     "donem": "month",
+     "fiyat": 33999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "business.month"
+    },
+    {
+     "ad": "Business (yıllık)",
+     "donem": "year",
+     "fiyat": 339999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "business-yillik.year"
     }
    ]
   },
@@ -2075,6 +2283,14 @@
      "tarih": "2026-11",
      "not": "App Store TR (iOS)",
      "kimlik": "yillik.year"
+    },
+    {
+     "ad": "AI Plus+ (haftalık)",
+     "donem": "week",
+     "fiyat": 29999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "ai-plus-plus-haftalik.week"
     }
    ]
   },
@@ -2171,6 +2387,14 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "mega-fan-yillik.year"
+    },
+    {
+     "ad": "Premium+ (App Store TR)",
+     "donem": "month",
+     "fiyat": 6399,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "premium-plus-app-store-tr.month"
     }
    ]
   },
@@ -2372,6 +2596,22 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "strava-abonelik-yillik.year"
+    },
+    {
+     "ad": "1 Ay (App Store TR)",
+     "donem": "month",
+     "fiyat": 39999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "1-ay-app-store-tr.month"
+    },
+    {
+     "ad": "1 Yıl (App Store TR)",
+     "donem": "year",
+     "fiyat": 399999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "1-yil-app-store-tr.year"
     }
    ]
   },
@@ -2548,6 +2788,22 @@
      "tarih": "2026-12",
      "not": "",
      "kimlik": "microsoft-365-premium-copilot-dahil.year"
+    },
+    {
+     "ad": "Microsoft 365 Bireysel",
+     "donem": "month",
+     "fiyat": 32999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "microsoft-365-bireysel.month"
+    },
+    {
+     "ad": "Microsoft 365 Premium",
+     "donem": "month",
+     "fiyat": 71999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "microsoft-365-premium.month"
     }
    ]
   },
@@ -2690,6 +2946,14 @@
      "tarih": "2026-11",
      "not": "",
      "kimlik": "ultra-yillik.year"
+    },
+    {
+     "ad": "SuperGrok (yıllık)",
+     "donem": "year",
+     "fiyat": 1299999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "supergrok-yillik.year"
     }
    ]
   },
@@ -2798,6 +3062,34 @@
        "tarih": "2026-12"
       }
      }
+    },
+    {
+     "ad": "Pro (yıllık)",
+     "donem": "year",
+     "fiyat": 384000,
+     "tarih": "2026-12",
+     "not": "",
+     "yerler": {
+      "app_store": {
+       "fiyat": 499999,
+       "tarih": "2026-12"
+      }
+     },
+     "kimlik": "pro-yillik.year"
+    },
+    {
+     "ad": "Premier (yıllık)",
+     "donem": "year",
+     "fiyat": 1140000,
+     "tarih": "2026-12",
+     "not": "",
+     "yerler": {
+      "app_store": {
+       "fiyat": 1499999,
+       "tarih": "2026-12"
+      }
+     },
+     "kimlik": "premier-yillik.year"
     }
    ]
   },
@@ -2866,6 +3158,30 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "ultimate.year"
+    },
+    {
+     "ad": "Essential",
+     "donem": "month",
+     "fiyat": 39999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "essential.month"
+    },
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": 99999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "premium.month"
+    },
+    {
+     "ad": "Ultimate",
+     "donem": "month",
+     "fiyat": 199999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "ultimate.month"
     }
    ]
   },
@@ -2954,12 +3270,23 @@
    "renk": "#E4E4E4",
    "paketler": [
     {
-     "ad": "c.ai+",
+     "ad": "Character.AI+",
      "donem": "month",
-     "fiyat": null,
-     "tarih": "",
+     "fiyat": 49999,
+     "tarih": "2026-12",
      "not": "",
-     "kimlik": "c-ai-plus.month"
+     "kimlik": "c-ai-plus.month",
+     "eski_adlar": [
+      "c.ai+"
+     ]
+    },
+    {
+     "ad": "Character.AI+ (yıllık)",
+     "donem": "year",
+     "fiyat": 499999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "character-ai-plus-yillik.year"
     }
    ]
   },
@@ -3318,6 +3645,22 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "ultra-10tb.month"
+    },
+    {
+     "ad": "Premium Plus",
+     "donem": "month",
+     "fiyat": 39999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "premium-plus.month"
+    },
+    {
+     "ad": "Premium Plus (yıllık)",
+     "donem": "year",
+     "fiyat": 399999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "premium-plus-yillik.year"
     }
    ]
   },
@@ -3758,6 +4101,46 @@
      "tarih": "2026-11",
      "not": "",
      "kimlik": "total-protection-premium-10-cihaz-yenileme.year"
+    },
+    {
+     "ad": "Standard Monthly (App Store TR)",
+     "donem": "month",
+     "fiyat": 1299,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "standard-monthly-app-store-tr.month"
+    },
+    {
+     "ad": "Standard Yearly (App Store TR)",
+     "donem": "year",
+     "fiyat": 15999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "standard-yearly-app-store-tr.year"
+    },
+    {
+     "ad": "Plus Monthly (App Store TR)",
+     "donem": "month",
+     "fiyat": 5499,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "plus-monthly-app-store-tr.month"
+    },
+    {
+     "ad": "Advanced Monthly (App Store TR)",
+     "donem": "month",
+     "fiyat": 2499,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "advanced-monthly-app-store-tr.month"
+    },
+    {
+     "ad": "Advanced Yearly (App Store TR)",
+     "donem": "year",
+     "fiyat": 24999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "advanced-yearly-app-store-tr.year"
     }
    ]
   },
@@ -3858,6 +4241,14 @@
      "tarih": "2026-11",
      "not": "",
      "kimlik": "security-suite-pro-6-cihaz.year"
+    },
+    {
+     "ad": "1 Year License (App Store TR)",
+     "donem": "year",
+     "fiyat": 199999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "1-year-license-app-store-tr.year"
     }
    ]
   },
@@ -4078,6 +4469,14 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "1-year-plan-best-price-app-store-tr.year"
+    },
+    {
+     "ad": "30 Day Subscription (App Store TR)",
+     "donem": "month",
+     "fiyat": 3599,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "30-day-subscription-app-store-tr.month"
     }
    ]
   },
@@ -4128,6 +4527,14 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "12-month-subscription-alternatif-app-store-tr.year"
+    },
+    {
+     "ad": "1-Week Subscription (App Store TR)",
+     "donem": "week",
+     "fiyat": 22999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "1-week-subscription-app-store-tr.week"
     }
    ]
   },
@@ -4154,6 +4561,14 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "12-months-unlimited-vpn-app-store-tr.year"
+    },
+    {
+     "ad": "1 Month (App Store TR)",
+     "donem": "month",
+     "fiyat": 39999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "1-month-app-store-tr.month"
     }
    ]
   },
@@ -4262,6 +4677,14 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "12-month-subscription-alternatif-app-store-tr.year"
+    },
+    {
+     "ad": "1-Week Plan (App Store TR)",
+     "donem": "week",
+     "fiyat": 4299,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "1-week-plan-app-store-tr.week"
     }
    ]
   },
@@ -4294,6 +4717,14 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "30-day-subscription-alternatif-app-store-tr.month"
+    },
+    {
+     "ad": "30 days subscription (App Store TR)",
+     "donem": "month",
+     "fiyat": 24499,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "30-days-subscription-app-store-tr.month"
     }
    ]
   },
@@ -4328,6 +4759,14 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "1-year-subscription-app-store-tr.year"
+    },
+    {
+     "ad": "IPVanish 1 Week Subscription (App Store TR)",
+     "donem": "week",
+     "fiyat": 14999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "ipvanish-1-week-subscription-app-store-tr.week"
     }
    ]
   },
@@ -4412,6 +4851,30 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "annual-default-app-store-tr.year"
+    },
+    {
+     "ad": "Monthly (App Store TR)",
+     "donem": "month",
+     "fiyat": 3699,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "monthly-app-store-tr.month"
+    },
+    {
+     "ad": "Unlimited data for any 5 devices (App Store TR)",
+     "donem": "month",
+     "fiyat": 1899,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "unlimited-data-for-any-5-devices-app-store-tr.month"
+    },
+    {
+     "ad": "Unlimited data for any 5 devices (App Store TR)",
+     "donem": "year",
+     "fiyat": 12999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "unlimited-data-for-any-5-devices-app-store-tr.year"
     }
    ]
   },
@@ -4504,6 +4967,22 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "professional-weekly-app-store-tr.week"
+    },
+    {
+     "ad": "Starter (yıllık) (App Store TR)",
+     "donem": "year",
+     "fiyat": 75999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "starter-yillik-app-store-tr.year"
+    },
+    {
+     "ad": "Advanced (yıllık) (App Store TR)",
+     "donem": "year",
+     "fiyat": 539900,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "advanced-yillik-app-store-tr.year"
     }
    ]
   },
@@ -5298,6 +5777,22 @@
      "tarih": "",
      "not": "",
      "kimlik": "sales-navigator.month"
+    },
+    {
+     "ad": "Career (yıllık)",
+     "donem": "year",
+     "fiyat": 65999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "career-yillik.year"
+    },
+    {
+     "ad": "Business (yıllık)",
+     "donem": "year",
+     "fiyat": 179999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "business-yillik.year"
     }
    ]
   },
@@ -5310,12 +5805,23 @@
    "renk": "#E45454",
    "paketler": [
     {
-     "ad": "Pro",
+     "ad": "Videoleap (aylık)",
      "donem": "month",
-     "fiyat": null,
-     "tarih": "",
+     "fiyat": 21999,
+     "tarih": "2026-12",
      "not": "",
-     "kimlik": "pro.month"
+     "kimlik": "pro.month",
+     "eski_adlar": [
+      "Pro"
+     ]
+    },
+    {
+     "ad": "Videoleap (yıllık)",
+     "donem": "year",
+     "fiyat": 159999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "videoleap-yillik.year"
     }
    ]
   },
@@ -6171,6 +6677,30 @@
      "tarih": "2026-11",
      "not": "App Store TR (iOS)",
      "kimlik": "memrise-examprep-annual.year"
+    },
+    {
+     "ad": "Language Learning (App Store TR)",
+     "donem": "month",
+     "fiyat": 43999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "language-learning-app-store-tr.month"
+    },
+    {
+     "ad": "Language Learning (App Store TR)",
+     "donem": "year",
+     "fiyat": 186999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "language-learning-app-store-tr.year"
+    },
+    {
+     "ad": "Pro (yıllık) (App Store TR)",
+     "donem": "year",
+     "fiyat": 191999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "pro-yillik-app-store-tr.year"
     }
    ]
   },
@@ -6529,6 +7059,14 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "snapchat-plus-aile.month"
+    },
+    {
+     "ad": "Snapchat+ (yıllık)",
+     "donem": "year",
+     "fiyat": 69999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "snapchat-plus-yillik.year"
     }
    ]
   },
@@ -6589,6 +7127,30 @@
      "tarih": "",
      "not": "",
      "kimlik": "premium.month"
+    },
+    {
+     "ad": "7 Days Premium (App Store TR)",
+     "donem": "week",
+     "fiyat": 12999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "7-days-premium-app-store-tr.week"
+    },
+    {
+     "ad": "7 Days Premium Plus (App Store TR)",
+     "donem": "week",
+     "fiyat": 29999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "7-days-premium-plus-app-store-tr.week"
+    },
+    {
+     "ad": "1 Month Premium Plus (App Store TR)",
+     "donem": "month",
+     "fiyat": 59999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "1-month-premium-plus-app-store-tr.month"
     }
    ]
   },
@@ -6633,6 +7195,14 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "reddit-premium.year"
+    },
+    {
+     "ad": "Reddit Premium",
+     "donem": "month",
+     "fiyat": 4899,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "reddit-premium.month"
     }
    ]
   },
@@ -7087,6 +7657,14 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "annual-subscription.year"
+    },
+    {
+     "ad": "Headspace",
+     "donem": "month",
+     "fiyat": 3499,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "headspace.month"
     }
    ]
   },
@@ -7641,6 +8219,14 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "1-month-badoo-premium.month"
+    },
+    {
+     "ad": "7 Days Premium (App Store TR)",
+     "donem": "week",
+     "fiyat": 1999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "7-days-premium-app-store-tr.week"
     }
    ]
   },
@@ -7691,6 +8277,14 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "2400-mins-month-yearly.year"
+    },
+    {
+     "ad": "300 Minutes/Month (Yearly)",
+     "donem": "year",
+     "fiyat": 299999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "300-minutes-month-yearly.year"
     }
    ]
   },
@@ -7717,6 +8311,30 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "plus-annual.year"
+    },
+    {
+     "ad": "Pro Monthly",
+     "donem": "month",
+     "fiyat": 129999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "pro-monthly.month"
+    },
+    {
+     "ad": "Pro Annual",
+     "donem": "year",
+     "fiyat": 1199999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "pro-annual.year"
+    },
+    {
+     "ad": "Ultra Monthly",
+     "donem": "month",
+     "fiyat": 499999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "ultra-monthly.month"
     }
    ]
   },
@@ -7795,6 +8413,22 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "weekly-subscription.week"
+    },
+    {
+     "ad": "Premium",
+     "donem": "month",
+     "fiyat": 2699,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "premium.month"
+    },
+    {
+     "ad": "Premium (yıllık)",
+     "donem": "year",
+     "fiyat": 27499,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "premium-yillik.year"
     }
    ]
   },
@@ -8257,6 +8891,14 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "adobe-scan-plus-yearly-ios.year"
+    },
+    {
+     "ad": "Premium (App Store TR)",
+     "donem": "month",
+     "fiyat": 7299,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "premium-app-store-tr.month"
     }
    ]
   },
@@ -8335,6 +8977,14 @@
      "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "windy-pro-aylik-ios.month"
+    },
+    {
+     "ad": "WINDY PRO access (App Store TR)",
+     "donem": "year",
+     "fiyat": 149999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "windy-pro-access-app-store-tr.year"
     }
    ]
   },
@@ -8405,7 +9055,24 @@
    "site": "shahid.mbc.net",
    "populer": 0,
    "renk": "#0C0C24",
-   "paketler": []
+   "paketler": [
+    {
+     "ad": "VIP Sports",
+     "donem": "month",
+     "fiyat": 30999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "vip-sports.month"
+    },
+    {
+     "ad": "VIP Sports (yıllık)",
+     "donem": "year",
+     "fiyat": 329999,
+     "tarih": "2026-12",
+     "not": "",
+     "kimlik": "vip-sports-yillik.year"
+    }
+   ]
   },
   {
    "id": "Theatre Clix",
