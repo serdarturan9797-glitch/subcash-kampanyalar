@@ -281,8 +281,9 @@
      "donem": "month",
      "fiyat": 35999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "google-ai-plus-2-tb.month"
+     "not": "",
+     "kimlik": "google-ai-plus-2-tb.month",
+     "yer": "app_store"
     }
    ]
   },
@@ -509,44 +510,64 @@
      "kimlik": "avast-secureline-vpn-10-cihaz.year"
     },
     {
-     "ad": "Avast SecureLine VPN – Mobile-Only (iOS)",
+     "ad": "Avast SecureLine VPN – Mobile-Only",
      "donem": "month",
      "fiyat": 1999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "avast-secureline-vpn-mobile-only-ios.month"
+     "not": "",
+     "kimlik": "avast-secureline-vpn-mobile-only-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Avast SecureLine VPN – Mobile-Only (iOS)"
+     ]
     },
     {
-     "ad": "Avast SecureLine VPN – Multi-Device (iOS)",
+     "ad": "Avast SecureLine VPN – Multi-Device",
      "donem": "month",
      "fiyat": 3099,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "avast-secureline-vpn-multi-device-ios.month"
+     "not": "",
+     "kimlik": "avast-secureline-vpn-multi-device-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Avast SecureLine VPN – Multi-Device (iOS)"
+     ]
     },
     {
-     "ad": "Avast SecureLine VPN – Mobile-Only (iOS, yıllık)",
+     "ad": "Avast SecureLine VPN – Mobile-Only (yıllık)",
      "donem": "year",
      "fiyat": 11799,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "avast-secureline-vpn-mobile-only-ios-yillik.year"
+     "not": "",
+     "kimlik": "avast-secureline-vpn-mobile-only-ios-yillik.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Avast SecureLine VPN – Mobile-Only (iOS, yıllık)"
+     ]
     },
     {
-     "ad": "Avast SecureLine VPN – Multi-Device (iOS, yıllık)",
+     "ad": "Avast SecureLine VPN – Multi-Device (yıllık)",
      "donem": "year",
      "fiyat": 23499,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "avast-secureline-vpn-multi-device-ios-yillik.year"
+     "not": "",
+     "kimlik": "avast-secureline-vpn-multi-device-ios-yillik.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Avast SecureLine VPN – Multi-Device (iOS, yıllık)"
+     ]
     },
     {
-     "ad": "Ultimate (App Store TR)",
+     "ad": "Ultimate",
      "donem": "year",
      "fiyat": 249999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "ultimate-app-store-tr.year"
+     "kimlik": "ultimate-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Ultimate (App Store TR)"
+     ]
     }
    ]
   },
@@ -583,12 +604,16 @@
      "kimlik": "ultimate.year"
     },
     {
-     "ad": "1 Ay (App Store TR)",
+     "ad": "1 Ay",
      "donem": "month",
      "fiyat": 3299,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "1-ay-app-store-tr.month"
+     "kimlik": "1-ay-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1 Ay (App Store TR)"
+     ]
     }
    ]
   },
@@ -663,24 +688,27 @@
      "donem": "month",
      "fiyat": 13900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "moviebase-premium.month"
+     "not": "",
+     "kimlik": "moviebase-premium.month",
+     "yer": "app_store"
     },
     {
      "ad": "Moviebase Premium (yıllık)",
      "donem": "year",
      "fiyat": 48900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "moviebase-premium-yillik.year"
+     "not": "",
+     "kimlik": "moviebase-premium-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "Moviebase Premium (haftalık)",
      "donem": "week",
      "fiyat": 9999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "moviebase-premium-haftalik.week"
+     "not": "",
+     "kimlik": "moviebase-premium-haftalik.week",
+     "yer": "app_store"
     }
    ]
   },
@@ -741,36 +769,52 @@
      "kimlik": "norton-360-premium-10-cihaz.year"
     },
     {
-     "ad": "Mobile Security (App Store TR)",
+     "ad": "Mobile Security",
      "donem": "month",
      "fiyat": 10999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "mobile-security-app-store-tr.month"
+     "kimlik": "mobile-security-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Mobile Security (App Store TR)"
+     ]
     },
     {
-     "ad": "Mobile Security (yıllık) (App Store TR)",
+     "ad": "Mobile Security (yıllık)",
      "donem": "year",
      "fiyat": 69999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "mobile-security-app-store-tr.year"
+     "kimlik": "mobile-security-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Mobile Security (yıllık) (App Store TR)"
+     ]
     },
     {
-     "ad": "Norton 360 for Mobile (App Store TR)",
+     "ad": "Norton 360 for Mobile",
      "donem": "month",
      "fiyat": 35999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "norton-360-for-mobile-app-store-tr.month"
+     "kimlik": "norton-360-for-mobile-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Norton 360 for Mobile (App Store TR)"
+     ]
     },
     {
-     "ad": "Norton 360 for Mobile (yıllık) (App Store TR)",
+     "ad": "Norton 360 for Mobile (yıllık)",
      "donem": "year",
      "fiyat": 229999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "norton-360-for-mobile-app-store-tr.year"
+     "kimlik": "norton-360-for-mobile-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Norton 360 for Mobile (yıllık) (App Store TR)"
+     ]
     }
    ]
   },
@@ -792,20 +836,25 @@
    "renk": "#3C3C3C",
    "paketler": [
     {
-     "ad": "CapCut Standard",
+     "ad": "CapCut Standart",
      "donem": "month",
      "fiyat": 19999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "capcut-standard.month"
+     "not": "",
+     "kimlik": "capcut-standard.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "CapCut Standard"
+     ]
     },
     {
      "ad": "CapCut Pro",
      "donem": "month",
      "fiyat": 39999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "capcut-pro.month"
+     "not": "",
+     "kimlik": "capcut-pro.month",
+     "yer": "app_store"
     },
     {
      "ad": "Capcut Ultra",
@@ -816,12 +865,16 @@
      "kimlik": "capcut-ultra.month"
     },
     {
-     "ad": "CapCut Standard (yıllık)",
+     "ad": "CapCut Standart (yıllık)",
      "donem": "year",
      "fiyat": 119999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "capcut-standard-yillik.year"
+     "not": "",
+     "kimlik": "capcut-standard-yillik.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "CapCut Standard (yıllık)"
+     ]
     },
     {
      "ad": "Capcut Pro (yıllık)",
@@ -1170,12 +1223,16 @@
      "kimlik": "google-ai-ultra-20x-30-tb.month"
     },
     {
-     "ad": "Basic 100 GB (yıllık)",
+     "ad": "Temel 100 GB (yıllık)",
      "donem": "year",
      "fiyat": 83999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "basic-100-gb-yillik.year"
+     "not": "",
+     "kimlik": "basic-100-gb-yillik.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Basic 100 GB (yıllık)"
+     ]
     },
     {
      "ad": "Google AI Plus 2 TB",
@@ -1196,8 +1253,9 @@
      "donem": "year",
      "fiyat": 364999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "google-ai-plus-2-tb-yillik.year"
+     "not": "",
+     "kimlik": "google-ai-plus-2-tb-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "Google AI Pro 5 TB (yıllık)",
@@ -1222,40 +1280,45 @@
      "donem": "month",
      "fiyat": 24999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "go.month"
+     "not": "",
+     "kimlik": "go.month",
+     "yer": "app_store"
     },
     {
      "ad": "Plus",
      "donem": "month",
      "fiyat": 99999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "plus.month"
+     "not": "",
+     "kimlik": "plus.month",
+     "yer": "app_store"
     },
     {
      "ad": "Pro 100",
      "donem": "month",
      "fiyat": 529999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-100.month"
+     "not": "",
+     "kimlik": "pro-100.month",
+     "yer": "app_store"
     },
     {
      "ad": "Pro 200",
      "donem": "month",
      "fiyat": 999999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-200.month"
+     "not": "",
+     "kimlik": "pro-200.month",
+     "yer": "app_store"
     },
     {
      "ad": "Pro 500",
      "donem": "month",
      "fiyat": 2649900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-500.month"
+     "not": "",
+     "kimlik": "pro-500.month",
+     "yer": "app_store"
     }
    ]
   },
@@ -1422,8 +1485,9 @@
      "donem": "month",
      "fiyat": 24900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "gain-aylik-abonelik.month"
+     "not": "",
+     "kimlik": "gain-aylik-abonelik.month",
+     "yer": "app_store"
     }
    ]
   },
@@ -1476,20 +1540,28 @@
      "kimlik": "super-lig.month"
     },
     {
-     "ad": "4K/HDR (App Store TR)",
+     "ad": "4K/HDR",
      "donem": "month",
      "fiyat": 149999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "4k-hdr-app-store-tr.month"
+     "kimlik": "4k-hdr-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "4K/HDR (App Store TR)"
+     ]
     },
     {
-     "ad": "Mobile (App Store TR)",
+     "ad": "Mobile",
      "donem": "month",
      "fiyat": 49999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "mobile-app-store-tr.month"
+     "kimlik": "mobile-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Mobile (App Store TR)"
+     ]
     }
    ]
   },
@@ -1518,12 +1590,16 @@
      "kimlik": "yillik.year"
     },
     {
-     "ad": "GO (App Store TR)",
+     "ad": "GO",
      "donem": "month",
      "fiyat": 12900,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "go-app-store-tr.month"
+     "kimlik": "go-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "GO (App Store TR)"
+     ]
     }
    ]
   },
@@ -1640,8 +1716,9 @@
      "donem": "month",
      "fiyat": 3499,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "fizy-ogrenci.month"
+     "not": "",
+     "kimlik": "fizy-ogrenci.month",
+     "yer": "app_store"
     },
     {
      "ad": "fizy Bireysel",
@@ -1806,24 +1883,33 @@
      "donem": "year",
      "fiyat": 1199999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-yillik.year"
+     "not": "",
+     "kimlik": "pro-yillik.year",
+     "yer": "app_store"
     },
     {
-     "ad": "Max (App Store TR)",
+     "ad": "Max",
      "donem": "month",
      "fiyat": 699999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "max-app-store-tr.month"
+     "kimlik": "max-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Max (App Store TR)"
+     ]
     },
     {
-     "ad": "Ultra (App Store TR)",
+     "ad": "Ultra",
      "donem": "month",
      "fiyat": 1299999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "ultra-app-store-tr.month"
+     "kimlik": "ultra-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Ultra (App Store TR)"
+     ]
     }
    ]
   },
@@ -1952,12 +2038,16 @@
      "kimlik": "unlimited.month"
     },
     {
-     "ad": "Standard (yıllık)",
+     "ad": "Standart (yıllık)",
      "donem": "year",
      "fiyat": 799999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "standard-yillik.year"
+     "not": "",
+     "kimlik": "standard-yillik.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Standard (yıllık)"
+     ]
     }
    ]
   },
@@ -1990,40 +2080,45 @@
      "donem": "month",
      "fiyat": 129999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "creator.month"
+     "not": "",
+     "kimlik": "creator.month",
+     "yer": "app_store"
     },
     {
      "ad": "Studio",
      "donem": "month",
      "fiyat": 399999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "studio.month"
+     "not": "",
+     "kimlik": "studio.month",
+     "yer": "app_store"
     },
     {
      "ad": "Creator (yıllık)",
      "donem": "year",
      "fiyat": 799999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "creator-yillik.year"
+     "not": "",
+     "kimlik": "creator-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "Pro (yıllık)",
      "donem": "year",
      "fiyat": 1499999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-yillik.year"
+     "not": "",
+     "kimlik": "pro-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "Studio (yıllık)",
      "donem": "year",
      "fiyat": 2499999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "studio-yillik.year"
+     "not": "",
+     "kimlik": "studio-yillik.year",
+     "yer": "app_store"
     }
    ]
   },
@@ -2088,36 +2183,46 @@
    "renk": "#FCB40C",
    "paketler": [
     {
-     "ad": "Google One Basic 100 GB",
+     "ad": "Google One Temel 100 GB",
      "donem": "month",
      "fiyat": 8499,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "google-one-basic-100-gb.month"
+     "not": "",
+     "kimlik": "google-one-basic-100-gb.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Google One Basic 100 GB"
+     ]
     },
     {
      "ad": "200 GB (eski plan)",
      "donem": "month",
      "fiyat": 12999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "200-gb-eski-plan.month"
+     "not": "",
+     "kimlik": "200-gb-eski-plan.month",
+     "yer": "app_store"
     },
     {
      "ad": "Google AI Plus 2 TB",
      "donem": "month",
      "fiyat": 35999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "google-ai-plus-2-tb.month"
+     "not": "",
+     "kimlik": "google-ai-plus-2-tb.month",
+     "yer": "app_store"
     },
     {
-     "ad": "Google One Basic 100 GB (yıllık)",
+     "ad": "Google One Temel 100 GB (yıllık)",
      "donem": "year",
      "fiyat": 83999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "google-one-basic-100-gb-yillik.year"
+     "not": "",
+     "kimlik": "google-one-basic-100-gb-yillik.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Google One Basic 100 GB (yıllık)"
+     ]
     }
    ]
   },
@@ -2139,12 +2244,16 @@
    "renk": "#3C3C3C",
    "paketler": [
     {
-     "ad": "Fortnite Tayfası (Fortnite Crew) – iOS",
+     "ad": "Fortnite Tayfası (Fortnite Crew)",
      "donem": "month",
      "fiyat": 7900,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "fortnite-tayfasi-fortnite-crew-ios.month"
+     "not": "",
+     "kimlik": "fortnite-tayfasi-fortnite-crew-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Fortnite Tayfası (Fortnite Crew) – iOS"
+     ]
     }
    ]
   },
@@ -2271,12 +2380,16 @@
      "kimlik": "fotografcilik-plani-1-tb-aylik-taahhutsuz.month"
     },
     {
-     "ad": "Lightroom mobil Premium yearly 100GB (iOS)",
+     "ad": "Lightroom mobil Premium Yıllık 100GB",
      "donem": "year",
      "fiyat": 49900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "lightroom-mobil-premium-yearly-100gb-ios.year"
+     "not": "",
+     "kimlik": "lightroom-mobil-premium-yearly-100gb-ios.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Lightroom mobil Premium yearly 100GB (iOS)"
+     ]
     }
    ]
   },
@@ -2293,8 +2406,9 @@
      "donem": "year",
      "fiyat": 138999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "yillik.year"
+     "not": "",
+     "kimlik": "yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "AI Plus+ (haftalık)",
@@ -2381,32 +2495,39 @@
      "donem": "month",
      "fiyat": 6990,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "fan.month"
+     "not": "",
+     "kimlik": "fan.month",
+     "yer": "app_store"
     },
     {
      "ad": "Mega Fan",
      "donem": "month",
      "fiyat": 8990,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "mega-fan.month"
+     "not": "",
+     "kimlik": "mega-fan.month",
+     "yer": "app_store"
     },
     {
      "ad": "Mega Fan (yıllık)",
      "donem": "year",
      "fiyat": 74900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "mega-fan-yillik.year"
+     "not": "",
+     "kimlik": "mega-fan-yillik.year",
+     "yer": "app_store"
     },
     {
-     "ad": "Premium+ (App Store TR)",
+     "ad": "Premium+",
      "donem": "month",
      "fiyat": 6399,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "premium-plus-app-store-tr.month"
+     "kimlik": "premium-plus-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Premium+ (App Store TR)"
+     ]
     }
    ]
   },
@@ -2465,56 +2586,60 @@
      "donem": "month",
      "fiyat": 10499,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "d-smart-go-film-dizi-paketi.month",
      "gecmis": [
       {
        "fiyat": 7999,
        "degisti": "2026-12"
       }
-     ]
+     ],
+     "yer": "app_store"
     },
     {
      "ad": "D-Smart GO Mega Paket",
      "donem": "month",
      "fiyat": 12999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "d-smart-go-mega-paket.month",
      "gecmis": [
       {
        "fiyat": 9999,
        "degisti": "2026-12"
       }
-     ]
+     ],
+     "yer": "app_store"
     },
     {
      "ad": "D-Smart GO Film-Dizi Paketi (yıllık)",
      "donem": "year",
      "fiyat": 74999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "d-smart-go-film-dizi-paketi-yillik.year",
      "gecmis": [
       {
        "fiyat": 59999,
        "degisti": "2026-12"
       }
-     ]
+     ],
+     "yer": "app_store"
     },
     {
      "ad": "D-Smart GO Mega Paket (yıllık)",
      "donem": "year",
      "fiyat": 84999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "d-smart-go-mega-paket-yillik.year",
      "gecmis": [
       {
        "fiyat": 69999,
        "degisti": "2026-12"
       }
-     ]
+     ],
+     "yer": "app_store"
     }
    ]
   },
@@ -2540,48 +2665,54 @@
      "donem": "month",
      "fiyat": 10999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "f1-tv-access.month"
+     "not": "",
+     "kimlik": "f1-tv-access.month",
+     "yer": "app_store"
     },
     {
      "ad": "F1 TV Pro",
      "donem": "month",
      "fiyat": 28499,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "f1-tv-pro.month"
+     "not": "",
+     "kimlik": "f1-tv-pro.month",
+     "yer": "app_store"
     },
     {
      "ad": "F1 TV Premium",
      "donem": "month",
      "fiyat": 44900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "f1-tv-premium.month"
+     "not": "",
+     "kimlik": "f1-tv-premium.month",
+     "yer": "app_store"
     },
     {
      "ad": "F1 TV Access (yıllık)",
      "donem": "year",
      "fiyat": 95000,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "f1-tv-access-yillik.year"
+     "not": "",
+     "kimlik": "f1-tv-access-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "F1 TV Pro (yıllık)",
      "donem": "year",
      "fiyat": 234999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "f1-tv-pro-yillik.year"
+     "not": "",
+     "kimlik": "f1-tv-pro-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "F1 TV Premium (yıllık)",
      "donem": "year",
      "fiyat": 379900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "f1-tv-premium-yillik.year"
+     "not": "",
+     "kimlik": "f1-tv-premium-yillik.year",
+     "yer": "app_store"
     }
    ]
   },
@@ -2598,32 +2729,42 @@
      "donem": "month",
      "fiyat": 12999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "strava-abonelik.month"
+     "not": "",
+     "kimlik": "strava-abonelik.month",
+     "yer": "app_store"
     },
     {
      "ad": "Strava Abonelik (yıllık)",
      "donem": "year",
      "fiyat": 79999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "strava-abonelik-yillik.year"
+     "not": "",
+     "kimlik": "strava-abonelik-yillik.year",
+     "yer": "app_store"
     },
     {
-     "ad": "1 Ay (App Store TR)",
+     "ad": "1 Ay",
      "donem": "month",
      "fiyat": 39999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "1-ay-app-store-tr.month"
+     "kimlik": "1-ay-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1 Ay (App Store TR)"
+     ]
     },
     {
-     "ad": "1 Yıl (App Store TR)",
+     "ad": "1 Yıl",
      "donem": "year",
      "fiyat": 399999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "1-yil-app-store-tr.year"
+     "kimlik": "1-yil-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1 Yıl (App Store TR)"
+     ]
     }
    ]
   },
@@ -2636,36 +2777,52 @@
    "renk": "#FC0C3C",
    "paketler": [
     {
-     "ad": "YouTube Music Premium Bireysel (iOS)",
+     "ad": "YouTube Music Premium Bireysel",
      "donem": "month",
      "fiyat": 11999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "youtube-music-premium-bireysel-ios.month"
+     "not": "",
+     "kimlik": "youtube-music-premium-bireysel-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "YouTube Music Premium Bireysel (iOS)"
+     ]
     },
     {
-     "ad": "YouTube Premium (Music dahil) Bireysel (iOS)",
+     "ad": "YouTube Premium (Music dahil) Bireysel",
      "donem": "month",
      "fiyat": 15999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "youtube-premium-music-dahil-bireysel-ios.month"
+     "not": "",
+     "kimlik": "youtube-premium-music-dahil-bireysel-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "YouTube Premium (Music dahil) Bireysel (iOS)"
+     ]
     },
     {
-     "ad": "YouTube Music Premium Aile (iOS)",
+     "ad": "YouTube Music Premium Aile",
      "donem": "month",
      "fiyat": 19999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "youtube-music-premium-aile-ios.month"
+     "not": "",
+     "kimlik": "youtube-music-premium-aile-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "YouTube Music Premium Aile (iOS)"
+     ]
     },
     {
-     "ad": "YouTube Premium Aile (iOS)",
+     "ad": "YouTube Premium Aile",
      "donem": "month",
      "fiyat": 31999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "youtube-premium-aile-ios.month"
+     "not": "",
+     "kimlik": "youtube-premium-aile-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "YouTube Premium Aile (iOS)"
+     ]
     },
     {
      "ad": "Music Premium Bireysel (web)",
@@ -2748,32 +2905,36 @@
      "donem": "month",
      "fiyat": 1799,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "soundcloud-go.month"
+     "not": "",
+     "kimlik": "soundcloud-go.month",
+     "yer": "app_store"
     },
     {
      "ad": "Artist (içerik üreticisi)",
      "donem": "month",
      "fiyat": 12999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "artist-icerik-ureticisi.month"
+     "not": "",
+     "kimlik": "artist-icerik-ureticisi.month",
+     "yer": "app_store"
     },
     {
      "ad": "Artist Pro (içerik üreticisi)",
      "donem": "month",
      "fiyat": 31999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "artist-pro-icerik-ureticisi.month"
+     "not": "",
+     "kimlik": "artist-pro-icerik-ureticisi.month",
+     "yer": "app_store"
     },
     {
      "ad": "Artist Pro (içerik üreticisi) (yıllık)",
      "donem": "year",
      "fiyat": 224999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "artist-pro-icerik-ureticisi-yillik.year"
+     "not": "",
+     "kimlik": "artist-pro-icerik-ureticisi-yillik.year",
+     "yer": "app_store"
     }
    ]
   },
@@ -2828,28 +2989,40 @@
    "renk": "#24292F",
    "paketler": [
     {
-     "ad": "Copilot Pro (iOS)",
+     "ad": "Copilot Pro",
      "donem": "month",
      "fiyat": 29999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "copilot-pro-ios.month"
+     "not": "",
+     "kimlik": "copilot-pro-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Copilot Pro (iOS)"
+     ]
     },
     {
-     "ad": "Copilot Pro+ (iOS)",
+     "ad": "Copilot Pro+",
      "donem": "month",
      "fiyat": 179999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "copilot-pro-plus-ios.month"
+     "not": "",
+     "kimlik": "copilot-pro-plus-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Copilot Pro+ (iOS)"
+     ]
     },
     {
-     "ad": "Copilot Max (iOS)",
+     "ad": "Copilot Max",
      "donem": "month",
      "fiyat": 399999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "copilot-max-ios.month"
+     "not": "",
+     "kimlik": "copilot-max-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Copilot Max (iOS)"
+     ]
     }
    ]
   },
@@ -2978,52 +3151,64 @@
    "renk": "#6C84FC",
    "paketler": [
     {
-     "ad": "Poe Basic",
+     "ad": "Poe Temel",
      "donem": "month",
      "fiyat": 24999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "poe-basic.month"
+     "not": "",
+     "kimlik": "poe-basic.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Poe Basic"
+     ]
     },
     {
      "ad": "Poe (standart abonelik)",
      "donem": "month",
      "fiyat": 79999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "poe-standart-abonelik.month"
+     "not": "",
+     "kimlik": "poe-standart-abonelik.month",
+     "yer": "app_store"
     },
     {
      "ad": "Poe Plus",
      "donem": "month",
      "fiyat": 99999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "poe-plus.month"
+     "not": "",
+     "kimlik": "poe-plus.month",
+     "yer": "app_store"
     },
     {
-     "ad": "Poe Basic (yıllık)",
+     "ad": "Poe Temel (yıllık)",
      "donem": "year",
      "fiyat": 249999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "poe-basic-yillik.year"
+     "not": "",
+     "kimlik": "poe-basic-yillik.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Poe Basic (yıllık)"
+     ]
     },
     {
      "ad": "Poe (standart abonelik) (yıllık)",
      "donem": "year",
      "fiyat": 799999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "poe-standart-abonelik-yillik.year"
+     "not": "",
+     "kimlik": "poe-standart-abonelik-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "Poe Plus (yıllık)",
      "donem": "year",
      "fiyat": 999999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "poe-plus-yillik.year"
+     "not": "",
+     "kimlik": "poe-plus-yillik.year",
+     "yer": "app_store"
     }
    ]
   },
@@ -3118,24 +3303,27 @@
      "donem": "month",
      "fiyat": 99999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "creator.month"
+     "not": "",
+     "kimlik": "creator.month",
+     "yer": "app_store"
     },
     {
      "ad": "Creator (ikinci aylık SKU)",
      "donem": "month",
      "fiyat": 119999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "creator-ikinci-aylik-sku.month"
+     "not": "",
+     "kimlik": "creator-ikinci-aylik-sku.month",
+     "yer": "app_store"
     },
     {
      "ad": "Creator (yıllık)",
      "donem": "year",
      "fiyat": 999999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "creator-yillik.year"
+     "not": "",
+     "kimlik": "creator-yillik.year",
+     "yer": "app_store"
     }
    ]
   },
@@ -3152,24 +3340,27 @@
      "donem": "year",
      "fiyat": 399999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "essential.year"
+     "not": "",
+     "kimlik": "essential.year",
+     "yer": "app_store"
     },
     {
      "ad": "Premium",
      "donem": "year",
      "fiyat": 999999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "premium.year"
+     "not": "",
+     "kimlik": "premium.year",
+     "yer": "app_store"
     },
     {
      "ad": "Ultimate",
      "donem": "year",
      "fiyat": 1999999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "ultimate.year"
+     "not": "",
+     "kimlik": "ultimate.year",
+     "yer": "app_store"
     },
     {
      "ad": "Essential (aylık)",
@@ -3244,32 +3435,36 @@
      "donem": "month",
      "fiyat": 18499,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "grammarly-pro-kademe-adi-magazada-yok.month"
+     "not": "",
+     "kimlik": "grammarly-pro-kademe-adi-magazada-yok.month",
+     "yer": "app_store"
     },
     {
      "ad": "Grammarly Pro (ikinci aylık SKU)",
      "donem": "month",
      "fiyat": 30999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "grammarly-pro-ikinci-aylik-sku.month"
+     "not": "",
+     "kimlik": "grammarly-pro-ikinci-aylik-sku.month",
+     "yer": "app_store"
     },
     {
      "ad": "Grammarly Pro (kademe adı mağazada yok) (yıllık)",
      "donem": "year",
      "fiyat": 89999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "grammarly-pro-kademe-adi-magazada-yok-yillik.year"
+     "not": "",
+     "kimlik": "grammarly-pro-kademe-adi-magazada-yok-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "Grammarly Pro (ikinci yıllık SKU)",
      "donem": "year",
      "fiyat": 149999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "grammarly-pro-ikinci-yillik-sku.year"
+     "not": "",
+     "kimlik": "grammarly-pro-ikinci-yillik-sku.year",
+     "yer": "app_store"
     }
    ]
   },
@@ -3337,44 +3532,64 @@
    "renk": "#242424",
    "paketler": [
     {
-     "ad": "Standard plan",
+     "ad": "Standart Paket",
      "donem": "month",
      "fiyat": 44999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "standard-plan.month"
+     "not": "",
+     "kimlik": "standard-plan.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Standard plan"
+     ]
     },
     {
-     "ad": "Pro plan",
+     "ad": "Pro Paket",
      "donem": "month",
      "fiyat": 149999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-plan.month"
+     "not": "",
+     "kimlik": "pro-plan.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Pro plan"
+     ]
     },
     {
-     "ad": "Premier plan",
+     "ad": "Premier Paket",
      "donem": "month",
      "fiyat": 399999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "premier-plan.month"
+     "not": "",
+     "kimlik": "premier-plan.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Premier plan"
+     ]
     },
     {
-     "ad": "Standard Membership (ikinci SKU)",
+     "ad": "Standart Üyelik (ikinci SKU)",
      "donem": "week",
      "fiyat": 5999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "standard-membership-ikinci-sku.week"
+     "not": "",
+     "kimlik": "standard-membership-ikinci-sku.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Standard Membership (ikinci SKU)"
+     ]
     },
     {
-     "ad": "Standard Membership",
+     "ad": "Standart Üyelik",
      "donem": "week",
      "fiyat": 7999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "standard-membership.week"
+     "not": "",
+     "kimlik": "standard-membership.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Standard Membership"
+     ]
     }
    ]
   },
@@ -3387,68 +3602,85 @@
    "renk": "#B4B4B4",
    "paketler": [
     {
-     "ad": "Standard",
+     "ad": "Standart",
      "donem": "month",
      "fiyat": 59999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "standard.month"
+     "not": "",
+     "kimlik": "standard.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Standard"
+     ]
     },
     {
      "ad": "Pro",
      "donem": "month",
      "fiyat": 129999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro.month"
+     "not": "",
+     "kimlik": "pro.month",
+     "yer": "app_store"
     },
     {
      "ad": "Fancy",
      "donem": "month",
      "fiyat": 499999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "fancy.month"
+     "not": "",
+     "kimlik": "fancy.month",
+     "yer": "app_store"
     },
     {
-     "ad": "Standard (yıllık)",
+     "ad": "Standart (yıllık)",
      "donem": "year",
      "fiyat": 399999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "standard-yillik.year"
+     "not": "",
+     "kimlik": "standard-yillik.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Standard (yıllık)"
+     ]
     },
     {
      "ad": "Pro (yıllık)",
      "donem": "year",
      "fiyat": 799999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-yillik.year"
+     "not": "",
+     "kimlik": "pro-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "Pro (ikinci yıllık SKU)",
      "donem": "year",
      "fiyat": 899999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-ikinci-yillik-sku.year"
+     "not": "",
+     "kimlik": "pro-ikinci-yillik-sku.year",
+     "yer": "app_store"
     },
     {
-     "ad": "Standard (haftalık)",
+     "ad": "Standart (haftalık)",
      "donem": "week",
      "fiyat": 34999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "standard-haftalik.week"
+     "not": "",
+     "kimlik": "standard-haftalik.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Standard (haftalık)"
+     ]
     },
     {
      "ad": "Pro (haftalık)",
      "donem": "week",
      "fiyat": 59999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-haftalik.week"
+     "not": "",
+     "kimlik": "pro-haftalik.week",
+     "yer": "app_store"
     }
    ]
   },
@@ -3515,48 +3747,57 @@
      "donem": "month",
      "fiyat": 7099,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "dropbox-professional.month"
+     "not": "",
+     "kimlik": "dropbox-professional.month",
+     "yer": "app_store"
     },
     {
      "ad": "Dropbox Plus",
      "donem": "month",
      "fiyat": 7999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "dropbox-plus.month"
+     "not": "",
+     "kimlik": "dropbox-plus.month",
+     "yer": "app_store"
     },
     {
-     "ad": "Dropbox Family",
+     "ad": "Dropbox Aile",
      "donem": "month",
      "fiyat": 13499,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "dropbox-family.month"
+     "not": "",
+     "kimlik": "dropbox-family.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Dropbox Family"
+     ]
     },
     {
      "ad": "Dropbox Simple",
      "donem": "month",
      "fiyat": 17999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "dropbox-simple.month"
+     "not": "",
+     "kimlik": "dropbox-simple.month",
+     "yer": "app_store"
     },
     {
      "ad": "Dropbox Professional (yıllık)",
      "donem": "year",
      "fiyat": 69999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "dropbox-professional-yillik.year"
+     "not": "",
+     "kimlik": "dropbox-professional-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "Dropbox Plus (yıllık)",
      "donem": "year",
      "fiyat": 79999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "dropbox-plus-yillik.year"
+     "not": "",
+     "kimlik": "dropbox-plus-yillik.year",
+     "yer": "app_store"
     }
    ]
   },
@@ -3573,72 +3814,81 @@
      "donem": "month",
      "fiyat": 24999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-lite.month"
+     "not": "",
+     "kimlik": "pro-lite.month",
+     "yer": "app_store"
     },
     {
      "ad": "PRO I",
      "donem": "month",
      "fiyat": 49999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-i.month"
+     "not": "",
+     "kimlik": "pro-i.month",
+     "yer": "app_store"
     },
     {
      "ad": "PRO II",
      "donem": "month",
      "fiyat": 99999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-ii.month"
+     "not": "",
+     "kimlik": "pro-ii.month",
+     "yer": "app_store"
     },
     {
      "ad": "PRO III",
      "donem": "month",
      "fiyat": 149999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-iii.month"
+     "not": "",
+     "kimlik": "pro-iii.month",
+     "yer": "app_store"
     },
     {
      "ad": "Essential",
      "donem": "year",
      "fiyat": 299999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "essential.year"
+     "not": "",
+     "kimlik": "essential.year",
+     "yer": "app_store"
     },
     {
      "ad": "PRO LITE (yıllık)",
      "donem": "year",
      "fiyat": 349999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-lite-yillik.year"
+     "not": "",
+     "kimlik": "pro-lite-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "PRO I (yıllık)",
      "donem": "year",
      "fiyat": 499999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-i-yillik.year"
+     "not": "",
+     "kimlik": "pro-i-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "PRO II (yıllık)",
      "donem": "year",
      "fiyat": 999999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-ii-yillik.year"
+     "not": "",
+     "kimlik": "pro-ii-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "PRO III (yıllık)",
      "donem": "year",
      "fiyat": 1499999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-iii-yillik.year"
+     "not": "",
+     "kimlik": "pro-iii-yillik.year",
+     "yer": "app_store"
     }
    ]
   },
@@ -3655,8 +3905,9 @@
      "donem": "month",
      "fiyat": 149999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "ultra-10tb.month"
+     "not": "",
+     "kimlik": "ultra-10tb.month",
+     "yer": "app_store"
     },
     {
      "ad": "Premium Plus",
@@ -3689,41 +3940,48 @@
      "donem": "month",
      "fiyat": 18990,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "drive-plus.month",
      "gecmis": [
       {
        "fiyat": 12499,
        "degisti": "2026-12"
       }
-     ]
+     ],
+     "yer": "app_store"
     },
     {
      "ad": "Drive Plus 1 TB",
      "donem": "month",
      "fiyat": 37990,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "drive-plus-1-tb.month",
      "gecmis": [
       {
        "fiyat": 24999,
        "degisti": "2026-12"
       }
-     ]
+     ],
+     "yer": "app_store"
     },
     {
-     "ad": "Proton Unlimited",
+     "ad": "Proton Sınırsız",
      "donem": "month",
      "fiyat": 48990,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "proton-unlimited.month",
      "gecmis": [
       {
        "fiyat": 32990,
        "degisti": "2026-12"
       }
+     ],
+     "yer": "app_store",
+     "okuma_adi": "Proton Unlimited",
+     "eski_adlar": [
+      "Proton Unlimited"
      ]
     },
     {
@@ -3731,41 +3989,48 @@
      "donem": "year",
      "fiyat": 182999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "drive-plus-yillik.year",
      "gecmis": [
       {
        "fiyat": 119900,
        "degisti": "2026-12"
       }
-     ]
+     ],
+     "yer": "app_store"
     },
     {
      "ad": "Drive Plus 1 TB (yıllık)",
      "donem": "year",
      "fiyat": 364999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "drive-plus-1-tb-yillik.year",
      "gecmis": [
       {
        "fiyat": 239999,
        "degisti": "2026-12"
       }
-     ]
+     ],
+     "yer": "app_store"
     },
     {
-     "ad": "Proton Unlimited (yıllık)",
+     "ad": "Proton Sınırsız (yıllık)",
      "donem": "year",
      "fiyat": 454999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "proton-unlimited-yillik.year",
      "gecmis": [
       {
        "fiyat": 299900,
        "degisti": "2026-12"
       }
+     ],
+     "yer": "app_store",
+     "okuma_adi": "Proton Unlimited (yıllık)",
+     "eski_adlar": [
+      "Proton Unlimited (yıllık)"
      ]
     }
    ]
@@ -3857,8 +4122,9 @@
      "donem": "year",
      "fiyat": 20999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "personal-pro.year"
+     "not": "",
+     "kimlik": "personal-pro.year",
+     "yer": "app_store"
     }
    ]
   },
@@ -3875,72 +4141,87 @@
      "donem": "month",
      "fiyat": 1499,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "kaspersky-vpn-sinirsiz-trafik.month"
+     "not": "",
+     "kimlik": "kaspersky-vpn-sinirsiz-trafik.month",
+     "yer": "app_store"
     },
     {
-     "ad": "1 Month Subscription (3 cihaz, 1 kullanıcı)",
+     "ad": "1 Aylık Abonelik (3 cihaz, 1 kullanıcı)",
      "donem": "month",
      "fiyat": 3999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "1-month-subscription-3-cihaz-1-kullanici.month"
+     "not": "",
+     "kimlik": "1-month-subscription-3-cihaz-1-kullanici.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1 Month Subscription (3 cihaz, 1 kullanıcı)"
+     ]
     },
     {
-     "ad": "1 Year Subscription (1 cihaz)",
+     "ad": "1 Yıllık Abonelik (1 cihaz)",
      "donem": "year",
      "fiyat": 8999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "1-year-subscription-1-cihaz.year"
+     "not": "",
+     "kimlik": "1-year-subscription-1-cihaz.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1 Year Subscription (1 cihaz)"
+     ]
     },
     {
      "ad": "Kaspersky VPN – Sınırsız trafik (yıllık)",
      "donem": "year",
      "fiyat": 9999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "kaspersky-vpn-sinirsiz-trafik-yillik.year"
+     "not": "",
+     "kimlik": "kaspersky-vpn-sinirsiz-trafik-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "Kaspersky Plus – 1 cihaz",
      "donem": "year",
      "fiyat": 129999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "kaspersky-plus-1-cihaz.year"
+     "not": "",
+     "kimlik": "kaspersky-plus-1-cihaz.year",
+     "yer": "app_store"
     },
     {
      "ad": "Kaspersky Premium – 1 cihaz",
      "donem": "year",
      "fiyat": 189999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "kaspersky-premium-1-cihaz.year"
+     "not": "",
+     "kimlik": "kaspersky-premium-1-cihaz.year",
+     "yer": "app_store"
     },
     {
      "ad": "Kaspersky Plus – 3 cihaz",
      "donem": "year",
      "fiyat": 199999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "kaspersky-plus-3-cihaz.year"
+     "not": "",
+     "kimlik": "kaspersky-plus-3-cihaz.year",
+     "yer": "app_store"
     },
     {
      "ad": "Kaspersky Plus – 5 cihaz",
      "donem": "year",
      "fiyat": 289999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "kaspersky-plus-5-cihaz.year"
+     "not": "",
+     "kimlik": "kaspersky-plus-5-cihaz.year",
+     "yer": "app_store"
     },
     {
      "ad": "Kaspersky Premium – 3 cihaz",
      "donem": "year",
      "fiyat": 289999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "kaspersky-premium-3-cihaz.year"
+     "not": "",
+     "kimlik": "kaspersky-premium-3-cihaz.year",
+     "yer": "app_store"
     },
     {
      "ad": "Kaspersky VPN Secure Connection – 5 cihaz",
@@ -3965,24 +4246,27 @@
      "donem": "month",
      "fiyat": 14999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "mobile-security.month"
+     "not": "",
+     "kimlik": "mobile-security.month",
+     "yer": "app_store"
     },
     {
      "ad": "Premium VPN",
      "donem": "month",
      "fiyat": 17999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "premium-vpn.month"
+     "not": "",
+     "kimlik": "premium-vpn.month",
+     "yer": "app_store"
     },
     {
      "ad": "Total Security (App Store)",
      "donem": "month",
      "fiyat": 44999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "total-security-app-store.month"
+     "not": "",
+     "kimlik": "total-security-app-store.month",
+     "yer": "app_store"
     },
     {
      "ad": "Antivirus Plus (3 cihaz) – liste fiyatı",
@@ -4013,8 +4297,9 @@
      "donem": "year",
      "fiyat": 149999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "mobile-security-yillik.year"
+     "not": "",
+     "kimlik": "mobile-security-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "Total Security (5 cihaz) – liste fiyatı",
@@ -4029,24 +4314,30 @@
      "donem": "year",
      "fiyat": 179999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "premium-vpn-yillik.year"
+     "not": "",
+     "kimlik": "premium-vpn-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "Total Security (App Store) (yıllık)",
      "donem": "year",
      "fiyat": 499999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "total-security-app-store-yillik.year"
+     "not": "",
+     "kimlik": "total-security-app-store-yillik.year",
+     "yer": "app_store"
     },
     {
-     "ad": "Ultimate Security Individual",
+     "ad": "Ultimate Security Bireysel",
      "donem": "year",
      "fiyat": 699999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "ultimate-security-individual.year"
+     "not": "",
+     "kimlik": "ultimate-security-individual.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Ultimate Security Individual"
+     ]
     }
    ]
   },
@@ -4059,28 +4350,40 @@
    "renk": "#CC2424",
    "paketler": [
     {
-     "ad": "Basic Monthly (App Store TR)",
+     "ad": "Temel Aylık",
      "donem": "month",
      "fiyat": 1999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "basic-monthly-app-store-tr.month"
+     "not": "",
+     "kimlik": "basic-monthly-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Basic Monthly (App Store TR)"
+     ]
     },
     {
-     "ad": "Total Protection Monthly (App Store TR)",
+     "ad": "Total Protection Aylık",
      "donem": "month",
      "fiyat": 9999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "total-protection-monthly-app-store-tr.month"
+     "not": "",
+     "kimlik": "total-protection-monthly-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Total Protection Monthly (App Store TR)"
+     ]
     },
     {
-     "ad": "Basic Yearly (App Store TR)",
+     "ad": "Temel Yıllık",
      "donem": "year",
      "fiyat": 19999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "basic-yearly-app-store-tr.year"
+     "not": "",
+     "kimlik": "basic-yearly-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Basic Yearly (App Store TR)"
+     ]
     },
     {
      "ad": "Total Protection Temel (1 cihaz) — yenileme",
@@ -4099,12 +4402,16 @@
      "kimlik": "total-protection-plus-5-cihaz-yenileme.year"
     },
     {
-     "ad": "Total Protection Yearly (App Store TR)",
+     "ad": "Total Protection Yıllık",
      "donem": "year",
      "fiyat": 129999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "total-protection-yearly-app-store-tr.year"
+     "not": "",
+     "kimlik": "total-protection-yearly-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Total Protection Yearly (App Store TR)"
+     ]
     },
     {
      "ad": "Total Protection Premium (10 cihaz) — yenileme",
@@ -4115,44 +4422,64 @@
      "kimlik": "total-protection-premium-10-cihaz-yenileme.year"
     },
     {
-     "ad": "Standard Monthly (App Store TR)",
+     "ad": "Standart Aylık",
      "donem": "month",
      "fiyat": 1299,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "standard-monthly-app-store-tr.month"
+     "kimlik": "standard-monthly-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Standard Monthly (App Store TR)"
+     ]
     },
     {
-     "ad": "Standard Yearly (App Store TR)",
+     "ad": "Standart Yıllık",
      "donem": "year",
      "fiyat": 15999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "standard-yearly-app-store-tr.year"
+     "kimlik": "standard-yearly-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Standard Yearly (App Store TR)"
+     ]
     },
     {
-     "ad": "Plus Monthly (App Store TR)",
+     "ad": "Plus Aylık",
      "donem": "month",
      "fiyat": 5499,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "plus-monthly-app-store-tr.month"
+     "kimlik": "plus-monthly-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Plus Monthly (App Store TR)"
+     ]
     },
     {
-     "ad": "Advanced Monthly (App Store TR)",
+     "ad": "Advanced Aylık",
      "donem": "month",
      "fiyat": 2499,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "advanced-monthly-app-store-tr.month"
+     "kimlik": "advanced-monthly-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Advanced Monthly (App Store TR)"
+     ]
     },
     {
-     "ad": "Advanced Yearly (App Store TR)",
+     "ad": "Advanced Yıllık",
      "donem": "year",
      "fiyat": 24999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "advanced-yearly-app-store-tr.year"
+     "kimlik": "advanced-yearly-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Advanced Yearly (App Store TR)"
+     ]
     }
    ]
   },
@@ -4191,12 +4518,16 @@
    "renk": "#CC2424",
    "paketler": [
     {
-     "ad": "Mobile Security Monthly (App Store TR)",
+     "ad": "Mobile Security Aylık",
      "donem": "month",
      "fiyat": 2999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "mobile-security-monthly-app-store-tr.month"
+     "not": "",
+     "kimlik": "mobile-security-monthly-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Mobile Security Monthly (App Store TR)"
+     ]
     },
     {
      "ad": "Trend Micro VPN",
@@ -4207,12 +4538,16 @@
      "kimlik": "trend-micro-vpn.year"
     },
     {
-     "ad": "Mobile Security Yearly (App Store TR)",
+     "ad": "Mobile Security Yıllık",
      "donem": "year",
      "fiyat": 29999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "mobile-security-yearly-app-store-tr.year"
+     "not": "",
+     "kimlik": "mobile-security-yearly-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Mobile Security Yearly (App Store TR)"
+     ]
     },
     {
      "ad": "Maximum Security (1 cihaz)",
@@ -4255,12 +4590,17 @@
      "kimlik": "security-suite-pro-6-cihaz.year"
     },
     {
-     "ad": "1 Year License (App Store TR)",
+     "ad": "1 Yıllık Lisans",
      "donem": "year",
      "fiyat": 199999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "1-year-license-app-store-tr.year"
+     "kimlik": "1-year-license-app-store-tr.year",
+     "yer": "app_store",
+     "okuma_adi": "1 Year License (App Store TR)",
+     "eski_adlar": [
+      "1 Year License (App Store TR)"
+     ]
     }
    ]
   },
@@ -4273,39 +4613,52 @@
    "renk": "#0C3CFC",
    "paketler": [
     {
-     "ad": "VPN — 12 Months (App Store TR)",
+     "ad": "VPN — 12 Aylık",
      "donem": "year",
      "fiyat": 199999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "vpn-12-months-app-store-tr.year"
+     "not": "",
+     "kimlik": "vpn-12-months-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "VPN — 12 Months (App Store TR)"
+     ]
     },
     {
-     "ad": "Mobile Security — 12 Months (App Store TR)",
+     "ad": "Mobile Security — 12 Aylık",
      "donem": "year",
      "fiyat": 299999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "mobile-security-12-months-app-store-tr.year",
      "gecmis": [
       {
        "fiyat": 249999,
        "degisti": "2026-12"
       }
+     ],
+     "yer": "app_store",
+     "eski_adlar": [
+      "Mobile Security — 12 Months (App Store TR)"
      ]
     },
     {
-     "ad": "Total — 12 months 5 devices (App Store TR)",
+     "ad": "Total — 12 Aylık 5 cihaz",
      "donem": "year",
      "fiyat": 599999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "total-12-months-5-devices-app-store-tr.year",
      "gecmis": [
       {
        "fiyat": 499999,
        "degisti": "2026-12"
       }
+     ],
+     "yer": "app_store",
+     "okuma_adi": "Total — 12 months 5 devices (App Store TR)",
+     "eski_adlar": [
+      "Total — 12 months 5 devices (App Store TR)"
      ]
     }
    ]
@@ -4319,52 +4672,76 @@
    "renk": "#3C3C3C",
    "paketler": [
     {
-     "ad": "Individual Monthly",
+     "ad": "Bireysel Aylık",
      "donem": "month",
      "fiyat": 22999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "individual-monthly.month"
+     "not": "",
+     "kimlik": "individual-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Individual Monthly"
+     ]
     },
     {
-     "ad": "Family Monthly",
+     "ad": "Aile Aylık",
      "donem": "month",
      "fiyat": 34999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "family-monthly.month"
+     "not": "",
+     "kimlik": "family-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Family Monthly"
+     ]
     },
     {
-     "ad": "Teams Monthly",
+     "ad": "Teams Aylık",
      "donem": "month",
      "fiyat": 129999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "teams-monthly.month"
+     "not": "",
+     "kimlik": "teams-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Teams Monthly"
+     ]
     },
     {
-     "ad": "Individual Annual",
+     "ad": "Bireysel Yıllık",
      "donem": "year",
      "fiyat": 199999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "individual-annual.year"
+     "not": "",
+     "kimlik": "individual-annual.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Individual Annual"
+     ]
     },
     {
-     "ad": "Family Annual",
+     "ad": "Aile Yıllık",
      "donem": "year",
      "fiyat": 299999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "family-annual.year"
+     "not": "",
+     "kimlik": "family-annual.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Family Annual"
+     ]
     },
     {
-     "ad": "Teams Annual",
+     "ad": "Teams Yıllık",
      "donem": "year",
      "fiyat": 1499999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "teams-annual.year"
+     "not": "",
+     "kimlik": "teams-annual.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Teams Annual"
+     ]
     }
    ]
   },
@@ -4403,12 +4780,16 @@
    "renk": "#CC2424",
    "paketler": [
     {
-     "ad": "Premium (App Store TR)",
+     "ad": "Premium",
      "donem": "year",
      "fiyat": 22999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "premium-app-store-tr.year"
+     "not": "",
+     "kimlik": "premium-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Premium (App Store TR)"
+     ]
     }
    ]
   },
@@ -4421,31 +4802,40 @@
    "renk": "#846CFC",
    "paketler": [
     {
-     "ad": "Pass Plus (12 months) — App Store TR",
+     "ad": "Pass Plus (12 Aylık) — App Store TR",
      "donem": "year",
      "fiyat": 136999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "pass-plus-12-months-app-store-tr.year",
      "gecmis": [
       {
        "fiyat": 149999,
        "degisti": "2026-12"
       }
+     ],
+     "yer": "app_store",
+     "eski_adlar": [
+      "Pass Plus (12 months) — App Store TR"
      ]
     },
     {
-     "ad": "Proton Unlimited (12 months) — App Store TR",
+     "ad": "Proton Sınırsız (12 Aylık) — App Store TR",
      "donem": "year",
      "fiyat": 454999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "proton-unlimited-12-months-app-store-tr.year",
      "gecmis": [
       {
        "fiyat": 299900,
        "degisti": "2026-12"
       }
+     ],
+     "yer": "app_store",
+     "okuma_adi": "Proton Unlimited (12 months) — App Store TR",
+     "eski_adlar": [
+      "Proton Unlimited (12 months) — App Store TR"
      ]
     }
    ]
@@ -4459,36 +4849,54 @@
    "renk": "#3C54FC",
    "paketler": [
     {
-     "ad": "1-month plan (App Store TR)",
+     "ad": "1 Aylık Paket",
      "donem": "month",
      "fiyat": 29999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "1-month-plan-app-store-tr.month"
+     "not": "",
+     "kimlik": "1-month-plan-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1-month plan (App Store TR)"
+     ]
     },
     {
-     "ad": "12-Month Plan (App Store TR)",
+     "ad": "12 Aylık Paket",
      "donem": "year",
      "fiyat": 45999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "12-month-plan-app-store-tr.year"
+     "not": "",
+     "kimlik": "12-month-plan-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "12-Month Plan (App Store TR)"
+     ]
     },
     {
-     "ad": "1-year plan / best price (App Store TR)",
+     "ad": "1 Yıllık Paket / en uygun fiyat",
      "donem": "year",
      "fiyat": 99999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "1-year-plan-best-price-app-store-tr.year"
+     "not": "",
+     "kimlik": "1-year-plan-best-price-app-store-tr.year",
+     "yer": "app_store",
+     "okuma_adi": "1-year plan / best price (App Store TR)",
+     "eski_adlar": [
+      "1-year plan / best price (App Store TR)"
+     ]
     },
     {
-     "ad": "30 Day Subscription (App Store TR)",
+     "ad": "30 Günlük Abonelik",
      "donem": "month",
      "fiyat": 3599,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "30-day-subscription-app-store-tr.month"
+     "kimlik": "30-day-subscription-app-store-tr.month",
+     "yer": "app_store",
+     "okuma_adi": "30 Day Subscription (App Store TR)",
+     "eski_adlar": [
+      "30 Day Subscription (App Store TR)"
+     ]
     }
    ]
   },
@@ -4501,52 +4909,76 @@
    "renk": "#E43C3C",
    "paketler": [
     {
-     "ad": "1-Month Subscription (App Store TR)",
+     "ad": "1 Aylık Abonelik",
      "donem": "month",
      "fiyat": 23999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "1-month-subscription-app-store-tr.month"
+     "not": "",
+     "kimlik": "1-month-subscription-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1-Month Subscription (App Store TR)"
+     ]
     },
     {
-     "ad": "1-Month Plan Basic (App Store TR)",
+     "ad": "1 Aylık Paket Temel",
      "donem": "month",
      "fiyat": 59999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "1-month-plan-basic-app-store-tr.month"
+     "not": "",
+     "kimlik": "1-month-plan-basic-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1-Month Plan Basic (App Store TR)"
+     ]
     },
     {
-     "ad": "12-Month Subscription (App Store TR)",
+     "ad": "12 Aylık Abonelik",
      "donem": "year",
      "fiyat": 179999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "12-month-subscription-app-store-tr.year"
+     "not": "",
+     "kimlik": "12-month-subscription-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "12-Month Subscription (App Store TR)"
+     ]
     },
     {
-     "ad": "12-Month Plan Basic (App Store TR)",
+     "ad": "12 Aylık Paket Temel",
      "donem": "year",
      "fiyat": 399999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "12-month-plan-basic-app-store-tr.year"
+     "not": "",
+     "kimlik": "12-month-plan-basic-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "12-Month Plan Basic (App Store TR)"
+     ]
     },
     {
-     "ad": "12-Month Subscription alternatif (App Store TR)",
+     "ad": "12 Aylık Abonelik alternatif",
      "donem": "year",
      "fiyat": 449999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "12-month-subscription-alternatif-app-store-tr.year"
+     "not": "",
+     "kimlik": "12-month-subscription-alternatif-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "12-Month Subscription alternatif (App Store TR)"
+     ]
     },
     {
-     "ad": "1-Week Subscription (App Store TR)",
+     "ad": "1 Haftalık Abonelik",
      "donem": "week",
      "fiyat": 22999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "1-week-subscription-app-store-tr.week"
+     "kimlik": "1-week-subscription-app-store-tr.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1-Week Subscription (App Store TR)"
+     ]
     }
    ]
   },
@@ -4559,28 +4991,42 @@
    "renk": "#24B4B4",
    "paketler": [
     {
-     "ad": "1 Month Unlimited VPN (App Store TR)",
+     "ad": "1 Aylık Sınırsız VPN",
      "donem": "month",
      "fiyat": 29999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "1-month-unlimited-vpn-app-store-tr.month"
+     "not": "",
+     "kimlik": "1-month-unlimited-vpn-app-store-tr.month",
+     "yer": "app_store",
+     "okuma_adi": "1 Month Unlimited VPN (App Store TR)",
+     "eski_adlar": [
+      "1 Month Unlimited VPN (App Store TR)"
+     ]
     },
     {
-     "ad": "12 Months Unlimited VPN (App Store TR)",
+     "ad": "12 Aylık Sınırsız VPN",
      "donem": "year",
      "fiyat": 159900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "12-months-unlimited-vpn-app-store-tr.year"
+     "not": "",
+     "kimlik": "12-months-unlimited-vpn-app-store-tr.year",
+     "yer": "app_store",
+     "okuma_adi": "12 Months Unlimited VPN (App Store TR)",
+     "eski_adlar": [
+      "12 Months Unlimited VPN (App Store TR)"
+     ]
     },
     {
-     "ad": "1 Month (App Store TR)",
+     "ad": "1 Aylık",
      "donem": "month",
      "fiyat": 39999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "1-month-app-store-tr.month"
+     "kimlik": "1-month-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1 Month (App Store TR)"
+     ]
     }
    ]
   },
@@ -4593,59 +5039,77 @@
    "renk": "#6C54FC",
    "paketler": [
     {
-     "ad": "VPN Plus (App Store TR)",
+     "ad": "VPN Plus",
      "donem": "month",
      "fiyat": 37990,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "vpn-plus-app-store-tr.month",
      "gecmis": [
       {
        "fiyat": 29999,
        "degisti": "2026-12"
       }
+     ],
+     "yer": "app_store",
+     "eski_adlar": [
+      "VPN Plus (App Store TR)"
      ]
     },
     {
-     "ad": "Proton Unlimited (App Store TR)",
+     "ad": "Proton Sınırsız",
      "donem": "month",
      "fiyat": 48990,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "proton-unlimited-app-store-tr.month",
      "gecmis": [
       {
        "fiyat": 37900,
        "degisti": "2026-12"
       }
+     ],
+     "yer": "app_store",
+     "okuma_adi": "Proton Unlimited (App Store TR)",
+     "eski_adlar": [
+      "Proton Unlimited (App Store TR)"
      ]
     },
     {
-     "ad": "VPN Plus (App Store TR) (yıllık)",
+     "ad": "VPN Plus (yıllık)",
      "donem": "year",
      "fiyat": 319900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "vpn-plus-app-store-tr-yillik.year",
      "gecmis": [
       {
        "fiyat": 254999,
        "degisti": "2026-12"
       }
+     ],
+     "yer": "app_store",
+     "eski_adlar": [
+      "VPN Plus (App Store TR) (yıllık)"
      ]
     },
     {
-     "ad": "Proton Unlimited (App Store TR) (yıllık)",
+     "ad": "Proton Sınırsız (yıllık)",
      "donem": "year",
      "fiyat": 454999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "proton-unlimited-app-store-tr-yillik.year",
      "gecmis": [
       {
        "fiyat": 299900,
        "degisti": "2026-12"
       }
+     ],
+     "yer": "app_store",
+     "okuma_adi": "Proton Unlimited (App Store TR) (yıllık)",
+     "eski_adlar": [
+      "Proton Unlimited (App Store TR) (yıllık)"
      ]
     }
    ]
@@ -4659,44 +5123,64 @@
    "renk": "#FCCC0C",
    "paketler": [
     {
-     "ad": "1-Month Plan (App Store TR)",
+     "ad": "1 Aylık Paket",
      "donem": "month",
      "fiyat": 4899,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "1-month-plan-app-store-tr.month"
+     "not": "",
+     "kimlik": "1-month-plan-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1-Month Plan (App Store TR)"
+     ]
     },
     {
-     "ad": "12-Month Plan (App Store TR)",
+     "ad": "12 Aylık Paket",
      "donem": "year",
      "fiyat": 41999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "12-month-plan-app-store-tr.year"
+     "not": "",
+     "kimlik": "12-month-plan-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "12-Month Plan (App Store TR)"
+     ]
     },
     {
-     "ad": "12-Month Plan alternatif (App Store TR)",
+     "ad": "12 Aylık Paket alternatif",
      "donem": "year",
      "fiyat": 159900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "12-month-plan-alternatif-app-store-tr.year"
+     "not": "",
+     "kimlik": "12-month-plan-alternatif-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "12-Month Plan alternatif (App Store TR)"
+     ]
     },
     {
-     "ad": "12 month subscription alternatif (App Store TR)",
+     "ad": "12 Aylık Abonelik alternatif",
      "donem": "year",
      "fiyat": 249999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "12-month-subscription-alternatif-app-store-tr.year"
+     "not": "",
+     "kimlik": "12-month-subscription-alternatif-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "12 month subscription alternatif (App Store TR)"
+     ]
     },
     {
-     "ad": "1-Week Plan (App Store TR)",
+     "ad": "1 Haftalık Paket",
      "donem": "week",
      "fiyat": 4299,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "1-week-plan-app-store-tr.week"
+     "kimlik": "1-week-plan-app-store-tr.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1-Week Plan (App Store TR)"
+     ]
     }
    ]
   },
@@ -4709,34 +5193,49 @@
    "renk": "#CC9C3C",
    "paketler": [
     {
-     "ad": "30 day subscription (App Store TR)",
+     "ad": "30 Günlük Abonelik",
      "donem": "month",
      "fiyat": 27900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "30-day-subscription-app-store-tr.month",
      "gecmis": [
       {
        "fiyat": 24499,
        "degisti": "2026-12"
       }
+     ],
+     "yer": "app_store",
+     "okuma_adi": "30 day subscription (App Store TR)",
+     "eski_adlar": [
+      "30 day subscription (App Store TR)"
      ]
     },
     {
-     "ad": "30 day subscription alternatif (App Store TR)",
+     "ad": "30 Günlük Abonelik alternatif",
      "donem": "month",
      "fiyat": 27900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "30-day-subscription-alternatif-app-store-tr.month"
+     "not": "",
+     "kimlik": "30-day-subscription-alternatif-app-store-tr.month",
+     "yer": "app_store",
+     "okuma_adi": "30 day subscription alternatif (App Store TR)",
+     "eski_adlar": [
+      "30 day subscription alternatif (App Store TR)"
+     ]
     },
     {
-     "ad": "30 days subscription (App Store TR)",
+     "ad": "30 Günlük Abonelik (2)",
      "donem": "month",
      "fiyat": 24499,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "30-days-subscription-app-store-tr.month"
+     "kimlik": "30-days-subscription-app-store-tr.month",
+     "yer": "app_store",
+     "okuma_adi": "30 days subscription (App Store TR)",
+     "eski_adlar": [
+      "30 days subscription (App Store TR)"
+     ]
     }
    ]
   },
@@ -4749,36 +5248,52 @@
    "renk": "#6CB43C",
    "paketler": [
     {
-     "ad": "1-Month Subscription (App Store TR)",
+     "ad": "1 Aylık Abonelik",
      "donem": "month",
      "fiyat": 39999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "1-month-subscription-app-store-tr.month"
+     "not": "",
+     "kimlik": "1-month-subscription-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1-Month Subscription (App Store TR)"
+     ]
     },
     {
-     "ad": "1-Month Subscription alternatif (App Store TR)",
+     "ad": "1 Aylık Abonelik alternatif",
      "donem": "month",
      "fiyat": 49999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "1-month-subscription-alternatif-app-store-tr.month"
+     "not": "",
+     "kimlik": "1-month-subscription-alternatif-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1-Month Subscription alternatif (App Store TR)"
+     ]
     },
     {
-     "ad": "1 Year Subscription (App Store TR)",
+     "ad": "1 Yıllık Abonelik",
      "donem": "year",
      "fiyat": 99999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "1-year-subscription-app-store-tr.year"
+     "not": "",
+     "kimlik": "1-year-subscription-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1 Year Subscription (App Store TR)"
+     ]
     },
     {
-     "ad": "IPVanish 1 Week Subscription (App Store TR)",
+     "ad": "IPVanish 1 Haftalık Abonelik",
      "donem": "week",
      "fiyat": 14999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "ipvanish-1-week-subscription-app-store-tr.week"
+     "kimlik": "ipvanish-1-week-subscription-app-store-tr.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "IPVanish 1 Week Subscription (App Store TR)"
+     ]
     }
    ]
   },
@@ -4791,36 +5306,52 @@
    "renk": "#0C0C24",
    "paketler": [
     {
-     "ad": "Monthly Subscription (App Store TR)",
+     "ad": "Aylık Abonelik",
      "donem": "month",
      "fiyat": 19999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "monthly-subscription-app-store-tr.month"
+     "not": "",
+     "kimlik": "monthly-subscription-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Monthly Subscription (App Store TR)"
+     ]
     },
     {
-     "ad": "Pro Monthly (App Store TR)",
+     "ad": "Pro Aylık",
      "donem": "month",
      "fiyat": 49999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-monthly-app-store-tr.month"
+     "not": "",
+     "kimlik": "pro-monthly-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Pro Monthly (App Store TR)"
+     ]
     },
     {
-     "ad": "Yearly Pro alternatif (App Store TR)",
+     "ad": "Yıllık Pro alternatif",
      "donem": "year",
      "fiyat": 149999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "yearly-pro-alternatif-app-store-tr.year"
+     "not": "",
+     "kimlik": "yearly-pro-alternatif-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Yearly Pro alternatif (App Store TR)"
+     ]
     },
     {
-     "ad": "Pro Yearly (App Store TR)",
+     "ad": "Pro Yıllık",
      "donem": "year",
      "fiyat": 249999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-yearly-app-store-tr.year"
+     "not": "",
+     "kimlik": "pro-yearly-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Pro Yearly (App Store TR)"
+     ]
     }
    ]
   },
@@ -4833,60 +5364,91 @@
    "renk": "#545454",
    "paketler": [
     {
-     "ad": "Monthly - 8.99 (App Store TR)",
+     "ad": "Aylık - 8.99",
      "donem": "month",
      "fiyat": 39999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "monthly-8-99-app-store-tr.month"
+     "not": "",
+     "kimlik": "monthly-8-99-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Monthly - 8.99 (App Store TR)"
+     ]
     },
     {
-     "ad": "Monthly - 10.99 (App Store TR)",
+     "ad": "Aylık - 10.99",
      "donem": "month",
      "fiyat": 59999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "monthly-10-99-app-store-tr.month"
+     "not": "",
+     "kimlik": "monthly-10-99-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Monthly - 10.99 (App Store TR)"
+     ]
     },
     {
-     "ad": "Black Friday Cyber Monday (App Store TR)",
+     "ad": "Black Friday Cyber Monday",
      "donem": "year",
      "fiyat": 199999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "black-friday-cyber-monday-app-store-tr.year"
+     "not": "",
+     "kimlik": "black-friday-cyber-monday-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Black Friday Cyber Monday (App Store TR)"
+     ]
     },
     {
-     "ad": "Annual Default (App Store TR)",
+     "ad": "Yıllık",
      "donem": "year",
      "fiyat": 399999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "annual-default-app-store-tr.year"
+     "not": "",
+     "kimlik": "annual-default-app-store-tr.year",
+     "yer": "app_store",
+     "okuma_adi": "Annual Default (App Store TR)",
+     "eski_adlar": [
+      "Annual Default (App Store TR)"
+     ]
     },
     {
-     "ad": "Monthly (App Store TR)",
+     "ad": "Aylık",
      "donem": "month",
      "fiyat": 3699,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "monthly-app-store-tr.month"
+     "kimlik": "monthly-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Monthly (App Store TR)"
+     ]
     },
     {
-     "ad": "Unlimited data for any 5 devices (App Store TR)",
+     "ad": "Sınırsız veri, 5 cihaz",
      "donem": "month",
      "fiyat": 1899,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "unlimited-data-for-any-5-devices-app-store-tr.month"
+     "kimlik": "unlimited-data-for-any-5-devices-app-store-tr.month",
+     "yer": "app_store",
+     "okuma_adi": "Unlimited data for any 5 devices (App Store TR)",
+     "eski_adlar": [
+      "Unlimited data for any 5 devices (App Store TR)"
+     ]
     },
     {
-     "ad": "Unlimited data for any 5 devices (yıllık) (App Store TR)",
+     "ad": "Sınırsız veri, 5 cihaz (yıllık)",
      "donem": "year",
      "fiyat": 12999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "unlimited-data-for-any-5-devices-app-store-tr.year"
+     "kimlik": "unlimited-data-for-any-5-devices-app-store-tr.year",
+     "yer": "app_store",
+     "okuma_adi": "Unlimited data for any 5 devices (yıllık) (App Store TR)",
+     "eski_adlar": [
+      "Unlimited data for any 5 devices (yıllık) (App Store TR)"
+     ]
     }
    ]
   },
@@ -4899,36 +5461,52 @@
    "renk": "#848484",
    "paketler": [
     {
-     "ad": "Plus Monthly (App Store TR)",
+     "ad": "Plus Aylık",
      "donem": "month",
      "fiyat": 49999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "plus-monthly-app-store-tr.month"
+     "not": "",
+     "kimlik": "plus-monthly-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Plus Monthly (App Store TR)"
+     ]
     },
     {
-     "ad": "Business (App Store TR)",
+     "ad": "Business",
      "donem": "month",
      "fiyat": 129999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "business-app-store-tr.month"
+     "not": "",
+     "kimlik": "business-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Business (App Store TR)"
+     ]
     },
     {
-     "ad": "Plus Yearly (App Store TR)",
+     "ad": "Plus Yıllık",
      "donem": "year",
      "fiyat": 499999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "plus-yearly-app-store-tr.year"
+     "not": "",
+     "kimlik": "plus-yearly-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Plus Yearly (App Store TR)"
+     ]
     },
     {
-     "ad": "Business (App Store TR) (yıllık)",
+     "ad": "Business (yıllık)",
      "donem": "year",
      "fiyat": 1299999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "business-app-store-tr-yillik.year"
+     "not": "",
+     "kimlik": "business-app-store-tr-yillik.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Business (App Store TR) (yıllık)"
+     ]
     }
    ]
   },
@@ -4941,60 +5519,88 @@
    "renk": "#0C9C24",
    "paketler": [
     {
-     "ad": "Personal Monthly (App Store TR)",
+     "ad": "Personal Aylık",
      "donem": "month",
      "fiyat": 35999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "personal-monthly-app-store-tr.month"
+     "not": "",
+     "kimlik": "personal-monthly-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Personal Monthly (App Store TR)"
+     ]
     },
     {
-     "ad": "Personal Monthly alternatif (App Store TR)",
+     "ad": "Personal Aylık alternatif",
      "donem": "month",
      "fiyat": 40999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "personal-monthly-alternatif-app-store-tr.month"
+     "not": "",
+     "kimlik": "personal-monthly-alternatif-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Personal Monthly alternatif (App Store TR)"
+     ]
     },
     {
-     "ad": "Premium (App Store TR)",
+     "ad": "Premium",
      "donem": "month",
      "fiyat": 45999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "premium-app-store-tr.month"
+     "not": "",
+     "kimlik": "premium-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Premium (App Store TR)"
+     ]
     },
     {
-     "ad": "Personal (App Store TR)",
+     "ad": "Personal",
      "donem": "year",
      "fiyat": 350000,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "personal-app-store-tr.year"
+     "not": "",
+     "kimlik": "personal-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Personal (App Store TR)"
+     ]
     },
     {
-     "ad": "Professional Weekly (App Store TR)",
+     "ad": "Professional Haftalık",
      "donem": "week",
      "fiyat": 15499,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "professional-weekly-app-store-tr.week"
+     "not": "",
+     "kimlik": "professional-weekly-app-store-tr.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Professional Weekly (App Store TR)"
+     ]
     },
     {
-     "ad": "Starter (yıllık) (App Store TR)",
+     "ad": "Starter (yıllık)",
      "donem": "year",
      "fiyat": 75999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "starter-yillik-app-store-tr.year"
+     "kimlik": "starter-yillik-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Starter (yıllık) (App Store TR)"
+     ]
     },
     {
-     "ad": "Advanced (yıllık) (App Store TR)",
+     "ad": "Advanced (yıllık)",
      "donem": "year",
      "fiyat": 539900,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "advanced-yillik-app-store-tr.year"
+     "kimlik": "advanced-yillik-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Advanced (yıllık) (App Store TR)"
+     ]
     }
    ]
   },
@@ -5007,20 +5613,28 @@
    "renk": "#E43C3C",
    "paketler": [
     {
-     "ad": "Pro Monthly (App Store TR)",
+     "ad": "Pro Aylık",
      "donem": "month",
      "fiyat": 24999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-monthly-app-store-tr.month"
+     "not": "",
+     "kimlik": "pro-monthly-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Pro Monthly (App Store TR)"
+     ]
     },
     {
-     "ad": "Pro Yearly (App Store TR)",
+     "ad": "Pro Yıllık",
      "donem": "year",
      "fiyat": 199900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-yearly-app-store-tr.year"
+     "not": "",
+     "kimlik": "pro-yearly-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Pro Yearly (App Store TR)"
+     ]
     }
    ]
   },
@@ -5033,36 +5647,52 @@
    "renk": "#0C6CFC",
    "paketler": [
     {
-     "ad": "My Notes (Monthly) — eklenti",
+     "ad": "My Notes (Aylık) — eklenti",
      "donem": "month",
      "fiyat": 45900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "my-notes-monthly-eklenti.month"
+     "not": "",
+     "kimlik": "my-notes-monthly-eklenti.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "My Notes (Monthly) — eklenti"
+     ]
     },
     {
-     "ad": "Zoom Workplace Pro (Monthly)",
+     "ad": "Zoom Workplace Pro (Aylık)",
      "donem": "month",
      "fiyat": 77900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "zoom-workplace-pro-monthly.month"
+     "not": "",
+     "kimlik": "zoom-workplace-pro-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Zoom Workplace Pro (Monthly)"
+     ]
     },
     {
-     "ad": "My Notes (Annual) — eklenti",
+     "ad": "My Notes (Yıllık) — eklenti",
      "donem": "year",
      "fiyat": 459900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "my-notes-annual-eklenti.year"
+     "not": "",
+     "kimlik": "my-notes-annual-eklenti.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "My Notes (Annual) — eklenti"
+     ]
     },
     {
-     "ad": "Zoom Workplace Pro (Annual)",
+     "ad": "Zoom Workplace Pro (Yıllık)",
      "donem": "year",
      "fiyat": 779999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "zoom-workplace-pro-annual.year"
+     "not": "",
+     "kimlik": "zoom-workplace-pro-annual.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Zoom Workplace Pro (Annual)"
+     ]
     }
    ]
   },
@@ -5237,28 +5867,40 @@
    "renk": "#B40C0C",
    "paketler": [
     {
-     "ad": "Acrobat Premium - Monthly",
+     "ad": "Acrobat Premium - Aylık",
      "donem": "month",
      "fiyat": 4299,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "acrobat-premium-monthly.month"
+     "not": "",
+     "kimlik": "acrobat-premium-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Acrobat Premium - Monthly"
+     ]
     },
     {
-     "ad": "PDF Edit and Convert Monthly",
+     "ad": "PDF Edit and Convert Aylık",
      "donem": "month",
      "fiyat": 6699,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pdf-edit-and-convert-monthly.month"
+     "not": "",
+     "kimlik": "pdf-edit-and-convert-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "PDF Edit and Convert Monthly"
+     ]
     },
     {
-     "ad": "Acrobat Premium - Monthly (2. SKU)",
+     "ad": "Acrobat Premium - Aylık (2. SKU)",
      "donem": "month",
      "fiyat": 7299,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "acrobat-premium-monthly-2-sku.month"
+     "not": "",
+     "kimlik": "acrobat-premium-monthly-2-sku.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Acrobat Premium - Monthly (2. SKU)"
+     ]
     },
     {
      "ad": "AI Assistant for Acrobat — eklenti",
@@ -5269,12 +5911,16 @@
      "kimlik": "ai-assistant-for-acrobat-eklenti.month"
     },
     {
-     "ad": "Acrobat Premium - Monthly (3. SKU)",
+     "ad": "Acrobat Premium - Aylık (3. SKU)",
      "donem": "month",
      "fiyat": 24999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "acrobat-premium-monthly-3-sku.month"
+     "not": "",
+     "kimlik": "acrobat-premium-monthly-3-sku.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Acrobat Premium - Monthly (3. SKU)"
+     ]
     },
     {
      "ad": "Acrobat Standard",
@@ -5293,12 +5939,16 @@
      "kimlik": "acrobat-pro.month"
     },
     {
-     "ad": "Adobe Acrobat Pro - Monthly",
+     "ad": "Adobe Acrobat Pro - Aylık",
      "donem": "month",
      "fiyat": 69999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "adobe-acrobat-pro-monthly.month"
+     "not": "",
+     "kimlik": "adobe-acrobat-pro-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Adobe Acrobat Pro - Monthly"
+     ]
     },
     {
      "ad": "Acrobat Studio",
@@ -5309,28 +5959,40 @@
      "kimlik": "acrobat-studio.month"
     },
     {
-     "ad": "Acrobat Premium - Yearly",
+     "ad": "Acrobat Premium - Yıllık",
      "donem": "year",
      "fiyat": 31999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "acrobat-premium-yearly.year"
+     "not": "",
+     "kimlik": "acrobat-premium-yearly.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Acrobat Premium - Yearly"
+     ]
     },
     {
-     "ad": "Acrobat Premium - Yearly (2. SKU)",
+     "ad": "Acrobat Premium - Yıllık (2. SKU)",
      "donem": "year",
      "fiyat": 49999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "acrobat-premium-yearly-2-sku.year"
+     "not": "",
+     "kimlik": "acrobat-premium-yearly-2-sku.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Acrobat Premium - Yearly (2. SKU)"
+     ]
     },
     {
-     "ad": "Acrobat Premium - Yearly (3. SKU)",
+     "ad": "Acrobat Premium - Yıllık (3. SKU)",
      "donem": "year",
      "fiyat": 119999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "acrobat-premium-yearly-3-sku.year"
+     "not": "",
+     "kimlik": "acrobat-premium-yearly-3-sku.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Acrobat Premium - Yearly (3. SKU)"
+     ]
     },
     {
      "ad": "Acrobat Standard (yıllık peşin)",
@@ -5383,44 +6045,64 @@
    "renk": "#0C243C",
    "paketler": [
     {
-     "ad": "Adobe Design Mobile - Monthly (paket)",
+     "ad": "Adobe Design Mobile - Aylık (paket)",
      "donem": "month",
      "fiyat": 10999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "adobe-design-mobile-monthly-paket.month"
+     "not": "",
+     "kimlik": "adobe-design-mobile-monthly-paket.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Adobe Design Mobile - Monthly (paket)"
+     ]
     },
     {
-     "ad": "Ps Mobile & Web Monthly (ek SKU 2)",
+     "ad": "Ps Mobile & Web Aylık (ek SKU 2)",
      "donem": "month",
      "fiyat": 17999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "ps-mobile-web-monthly-ek-sku-2.month"
+     "not": "",
+     "kimlik": "ps-mobile-web-monthly-ek-sku-2.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Ps Mobile & Web Monthly (ek SKU 2)"
+     ]
     },
     {
-     "ad": "Photoshop on the iPad - Monthly",
+     "ad": "Photoshop on the iPad - Aylık",
      "donem": "month",
      "fiyat": 18999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "photoshop-on-the-ipad-monthly.month"
+     "not": "",
+     "kimlik": "photoshop-on-the-ipad-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Photoshop on the iPad - Monthly"
+     ]
     },
     {
-     "ad": "Photoshop Mobile Firefly Monthly",
+     "ad": "Photoshop Mobile Firefly Aylık",
      "donem": "month",
      "fiyat": 24999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "photoshop-mobile-firefly-monthly.month"
+     "not": "",
+     "kimlik": "photoshop-mobile-firefly-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Photoshop Mobile Firefly Monthly"
+     ]
     },
     {
-     "ad": "Photoshop Mobile & Web Monthly",
+     "ad": "Photoshop Mobile & Web Aylık",
      "donem": "month",
      "fiyat": 34999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "photoshop-mobile-web-monthly.month"
+     "not": "",
+     "kimlik": "photoshop-mobile-web-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Photoshop Mobile & Web Monthly"
+     ]
     },
     {
      "ad": "Photoshop (tek uygulama, masaüstü+web+mobil)",
@@ -5431,44 +6113,64 @@
      "kimlik": "photoshop-tek-uygulama-masaustu-plus-web-plus-mobil.month"
     },
     {
-     "ad": "Ps Mobile & Web Monthly (ek SKU)",
+     "ad": "Ps Mobile & Web Aylık (ek SKU)",
      "donem": "month",
      "fiyat": 149999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "ps-mobile-web-monthly-ek-sku.month"
+     "not": "",
+     "kimlik": "ps-mobile-web-monthly-ek-sku.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Ps Mobile & Web Monthly (ek SKU)"
+     ]
     },
     {
-     "ad": "Photoshop on the iPad - Yearly",
+     "ad": "Photoshop on the iPad - Yıllık",
      "donem": "year",
      "fiyat": 94999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "photoshop-on-the-ipad-yearly.year"
+     "not": "",
+     "kimlik": "photoshop-on-the-ipad-yearly.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Photoshop on the iPad - Yearly"
+     ]
     },
     {
-     "ad": "Adobe Design Mobile - Yearly (paket)",
+     "ad": "Adobe Design Mobile - Yıllık (paket)",
      "donem": "year",
      "fiyat": 109999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "adobe-design-mobile-yearly-paket.year"
+     "not": "",
+     "kimlik": "adobe-design-mobile-yearly-paket.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Adobe Design Mobile - Yearly (paket)"
+     ]
     },
     {
-     "ad": "Photoshop Mobile Firefly Yearly",
+     "ad": "Photoshop Mobile Firefly Yıllık",
      "donem": "year",
      "fiyat": 249999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "photoshop-mobile-firefly-yearly.year"
+     "not": "",
+     "kimlik": "photoshop-mobile-firefly-yearly.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Photoshop Mobile Firefly Yearly"
+     ]
     },
     {
-     "ad": "Photoshop Mobile & Web Yearly",
+     "ad": "Photoshop Mobile & Web Yıllık",
      "donem": "year",
      "fiyat": 299999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "photoshop-mobile-web-yearly.year"
+     "not": "",
+     "kimlik": "photoshop-mobile-web-yearly.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Photoshop Mobile & Web Yearly"
+     ]
     },
     {
      "ad": "Photoshop (tek uygulama, yıllık peşin)",
@@ -5497,12 +6199,16 @@
    "renk": "#E40C0C",
    "paketler": [
     {
-     "ad": "Premiere Mobile Monthly",
+     "ad": "Premiere Mobile Aylık",
      "donem": "month",
      "fiyat": 34999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "premiere-mobile-monthly.month"
+     "not": "",
+     "kimlik": "premiere-mobile-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Premiere Mobile Monthly"
+     ]
     },
     {
      "ad": "Premiere Pro (tek uygulama)",
@@ -5513,12 +6219,16 @@
      "kimlik": "premiere-pro-tek-uygulama.month"
     },
     {
-     "ad": "Premiere Mobile Yearly",
+     "ad": "Premiere Mobile Yıllık",
      "donem": "year",
      "fiyat": 299999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "premiere-mobile-yearly.year"
+     "not": "",
+     "kimlik": "premiere-mobile-yearly.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Premiere Mobile Yearly"
+     ]
     },
     {
      "ad": "Premiere Pro (tek uygulama, yıllık peşin)",
@@ -5547,28 +6257,40 @@
    "renk": "#0C0C24",
    "paketler": [
     {
-     "ad": "Express Subscription - Monthly",
+     "ad": "Express Abonelik - Aylık",
      "donem": "month",
      "fiyat": 3499,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "express-subscription-monthly.month"
+     "not": "",
+     "kimlik": "express-subscription-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Express Subscription - Monthly"
+     ]
     },
     {
-     "ad": "Adobe Express Monthly",
+     "ad": "Adobe Express Aylık",
      "donem": "month",
      "fiyat": 9799,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "adobe-express-monthly.month"
+     "not": "",
+     "kimlik": "adobe-express-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Adobe Express Monthly"
+     ]
     },
     {
-     "ad": "Adobe Design Mobile - Monthly (paket)",
+     "ad": "Adobe Design Mobile - Aylık (paket)",
      "donem": "month",
      "fiyat": 10999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "adobe-design-mobile-monthly-paket.month"
+     "not": "",
+     "kimlik": "adobe-design-mobile-monthly-paket.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Adobe Design Mobile - Monthly (paket)"
+     ]
     },
     {
      "ad": "Adobe Express Premium (web)",
@@ -5579,44 +6301,64 @@
      "kimlik": "adobe-express-premium-web.month"
     },
     {
-     "ad": "Adobe Express - Yearly",
+     "ad": "Adobe Express - Yıllık",
      "donem": "year",
      "fiyat": 34999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "adobe-express-yearly.year"
+     "not": "",
+     "kimlik": "adobe-express-yearly.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Adobe Express - Yearly"
+     ]
     },
     {
-     "ad": "Adobe Express Yearly",
+     "ad": "Adobe Express Yıllık",
      "donem": "year",
      "fiyat": 94999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "adobe-express-yearly.year.2"
+     "not": "",
+     "kimlik": "adobe-express-yearly.year.2",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Adobe Express Yearly"
+     ]
     },
     {
-     "ad": "Adobe Design Mobile - Yearly (paket)",
+     "ad": "Adobe Design Mobile - Yıllık (paket)",
      "donem": "year",
      "fiyat": 109999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "adobe-design-mobile-yearly-paket.year"
+     "not": "",
+     "kimlik": "adobe-design-mobile-yearly-paket.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Adobe Design Mobile - Yearly (paket)"
+     ]
     },
     {
-     "ad": "Adobe Express Yearly (2. SKU)",
+     "ad": "Adobe Express Yıllık (2. SKU)",
      "donem": "year",
      "fiyat": 119999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "adobe-express-yearly-2-sku.year"
+     "not": "",
+     "kimlik": "adobe-express-yearly-2-sku.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Adobe Express Yearly (2. SKU)"
+     ]
     },
     {
-     "ad": "Adobe Express Premium - Annual",
+     "ad": "Adobe Express Premium - Yıllık",
      "donem": "year",
      "fiyat": 449999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "adobe-express-premium-annual.year"
+     "not": "",
+     "kimlik": "adobe-express-premium-annual.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Adobe Express Premium - Annual"
+     ]
     },
     {
      "ad": "Adobe Express Premium (web, yıllık peşin)",
@@ -5846,52 +6588,76 @@
    "renk": "#9C2424",
    "paketler": [
     {
-     "ad": "Remini Lite Weekly",
+     "ad": "Remini Lite Haftalık",
      "donem": "week",
      "fiyat": 9999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "remini-lite-weekly.week"
+     "not": "",
+     "kimlik": "remini-lite-weekly.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Remini Lite Weekly"
+     ]
     },
     {
-     "ad": "Remini Lite Weekly (2)",
+     "ad": "Remini Lite Haftalık (2)",
      "donem": "week",
      "fiyat": 11999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "remini-lite-weekly-2.week"
+     "not": "",
+     "kimlik": "remini-lite-weekly-2.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Remini Lite Weekly (2)"
+     ]
     },
     {
-     "ad": "Remini Pro Weekly (3)",
+     "ad": "Remini Pro Haftalık (3)",
      "donem": "week",
      "fiyat": 19999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "remini-pro-weekly-3.week"
+     "not": "",
+     "kimlik": "remini-pro-weekly-3.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Remini Pro Weekly (3)"
+     ]
     },
     {
-     "ad": "Remini Pro Weekly (2)",
+     "ad": "Remini Pro Haftalık (2)",
      "donem": "week",
      "fiyat": 21999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "remini-pro-weekly-2.week"
+     "not": "",
+     "kimlik": "remini-pro-weekly-2.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Remini Pro Weekly (2)"
+     ]
     },
     {
-     "ad": "Remini Pro Weekly",
+     "ad": "Remini Pro Haftalık",
      "donem": "week",
      "fiyat": 24999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "remini-pro-weekly.week"
+     "not": "",
+     "kimlik": "remini-pro-weekly.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Remini Pro Weekly"
+     ]
     },
     {
-     "ad": "Remini Lite Weekly (3)",
+     "ad": "Remini Lite Haftalık (3)",
      "donem": "week",
      "fiyat": 29999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "remini-lite-weekly-3.week"
+     "not": "",
+     "kimlik": "remini-lite-weekly-3.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Remini Lite Weekly (3)"
+     ]
     }
    ]
   },
@@ -5952,32 +6718,36 @@
      "donem": "month",
      "fiyat": 8799,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "vsco-plus.month"
+     "not": "",
+     "kimlik": "vsco-plus.month",
+     "yer": "app_store"
     },
     {
      "ad": "VSCO Pro",
      "donem": "month",
      "fiyat": 29999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "vsco-pro.month"
+     "not": "",
+     "kimlik": "vsco-pro.month",
+     "yer": "app_store"
     },
     {
      "ad": "VSCO Plus (yıllık)",
      "donem": "year",
      "fiyat": 99999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "vsco-plus-yillik.year"
+     "not": "",
+     "kimlik": "vsco-plus-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "VSCO Pro (yıllık)",
      "donem": "year",
      "fiyat": 149999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "vsco-pro-yillik.year"
+     "not": "",
+     "kimlik": "vsco-pro-yillik.year",
+     "yer": "app_store"
     }
    ]
   },
@@ -6549,12 +7319,16 @@
    "renk": "#9C3CFC",
    "paketler": [
     {
-     "ad": "Personal Plan - Monthly (App Store TR)",
+     "ad": "Personal Paket - Aylık",
      "donem": "month",
      "fiyat": 38999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "personal-plan-monthly-app-store-tr.month"
+     "not": "",
+     "kimlik": "personal-plan-monthly-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Personal Plan - Monthly (App Store TR)"
+     ]
     }
    ]
   },
@@ -6601,52 +7375,76 @@
    "renk": "#0C6CE4",
    "paketler": [
     {
-     "ad": "Monthly Subscription (App Store TR)",
+     "ad": "Aylık Abonelik",
      "donem": "month",
      "fiyat": 3499,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "monthly-subscription-app-store-tr.month"
+     "not": "",
+     "kimlik": "monthly-subscription-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Monthly Subscription (App Store TR)"
+     ]
     },
     {
-     "ad": "Monthly Premium Plan (App Store TR)",
+     "ad": "Aylık Premium Paket",
      "donem": "month",
      "fiyat": 8490,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "monthly-premium-plan-app-store-tr.month"
+     "not": "",
+     "kimlik": "monthly-premium-plan-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Monthly Premium Plan (App Store TR)"
+     ]
     },
     {
-     "ad": "Annual Subscription (App Store TR)",
+     "ad": "Yıllık Abonelik",
      "donem": "year",
      "fiyat": 9999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "annual-subscription-app-store-tr.year"
+     "not": "",
+     "kimlik": "annual-subscription-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Annual Subscription (App Store TR)"
+     ]
     },
     {
-     "ad": "12 Months Premium (App Store TR)",
+     "ad": "12 Aylık Premium",
      "donem": "year",
      "fiyat": 50900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "12-months-premium-app-store-tr.year"
+     "not": "",
+     "kimlik": "12-months-premium-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "12 Months Premium (App Store TR)"
+     ]
     },
     {
-     "ad": "12 Months Premium alternatif (App Store TR)",
+     "ad": "12 Aylık Premium alternatif",
      "donem": "year",
      "fiyat": 109900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "12-months-premium-alternatif-app-store-tr.year"
+     "not": "",
+     "kimlik": "12-months-premium-alternatif-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "12 Months Premium alternatif (App Store TR)"
+     ]
     },
     {
-     "ad": "12 Months Premium Plus (App Store TR)",
+     "ad": "12 Aylık Premium Plus",
      "donem": "year",
      "fiyat": 152999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "12-months-premium-plus-app-store-tr.year"
+     "not": "",
+     "kimlik": "12-months-premium-plus-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "12 Months Premium Plus (App Store TR)"
+     ]
     }
    ]
   },
@@ -6659,60 +7457,88 @@
    "renk": "#FCCC0C",
    "paketler": [
     {
-     "ad": "Memrise Examprep Monthly",
+     "ad": "Memrise Examprep Aylık",
      "donem": "month",
      "fiyat": 99999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "memrise-examprep-monthly.month"
+     "not": "",
+     "kimlik": "memrise-examprep-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Memrise Examprep Monthly"
+     ]
     },
     {
-     "ad": "Memrise Advanced Speaking Monthly",
+     "ad": "Memrise Advanced Speaking Aylık",
      "donem": "month",
      "fiyat": 119999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "memrise-advanced-speaking-monthly.month"
+     "not": "",
+     "kimlik": "memrise-advanced-speaking-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Memrise Advanced Speaking Monthly"
+     ]
     },
     {
-     "ad": "Memrise Advanced Speaking Annual",
+     "ad": "Memrise Advanced Speaking Yıllık",
      "donem": "year",
      "fiyat": 799999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "memrise-advanced-speaking-annual.year"
+     "not": "",
+     "kimlik": "memrise-advanced-speaking-annual.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Memrise Advanced Speaking Annual"
+     ]
     },
     {
-     "ad": "Memrise Examprep Annual",
+     "ad": "Memrise Examprep Yıllık",
      "donem": "year",
      "fiyat": 1999999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "memrise-examprep-annual.year"
+     "not": "",
+     "kimlik": "memrise-examprep-annual.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Memrise Examprep Annual"
+     ]
     },
     {
-     "ad": "Language Learning (App Store TR)",
+     "ad": "Language Learning",
      "donem": "month",
      "fiyat": 43999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "language-learning-app-store-tr.month"
+     "kimlik": "language-learning-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Language Learning (App Store TR)"
+     ]
     },
     {
-     "ad": "Language Learning (yıllık) (App Store TR)",
+     "ad": "Language Learning (yıllık)",
      "donem": "year",
      "fiyat": 186999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "language-learning-app-store-tr.year"
+     "kimlik": "language-learning-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Language Learning (yıllık) (App Store TR)"
+     ]
     },
     {
-     "ad": "Pro (yıllık) (App Store TR)",
+     "ad": "Pro (yıllık)",
      "donem": "year",
      "fiyat": 191999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "pro-yillik-app-store-tr.year"
+     "kimlik": "pro-yillik-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Pro (yıllık) (App Store TR)"
+     ]
     }
    ]
   },
@@ -6747,32 +7573,36 @@
      "donem": "month",
      "fiyat": 60900,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "plus.month"
+     "not": "",
+     "kimlik": "plus.month",
+     "yer": "app_store"
     },
     {
      "ad": "Pro",
      "donem": "month",
      "fiyat": 80999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro.month"
+     "not": "",
+     "kimlik": "pro.month",
+     "yer": "app_store"
     },
     {
      "ad": "Plus (yıllık)",
      "donem": "year",
      "fiyat": 579999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "plus-yillik.year"
+     "not": "",
+     "kimlik": "plus-yillik.year",
+     "yer": "app_store"
     },
     {
      "ad": "Pro (yıllık)",
      "donem": "year",
      "fiyat": 779999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-yillik.year"
+     "not": "",
+     "kimlik": "pro-yillik.year",
+     "yer": "app_store"
     }
    ]
   },
@@ -6979,30 +7809,36 @@
      "donem": "year",
      "fiyat": 135999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "telegram-premium.year"
+     "not": "",
+     "kimlik": "telegram-premium.year",
+     "yer": "app_store"
     },
     {
      "ad": "Telegram Premium (One Week)",
      "donem": "week",
      "fiyat": 6999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "telegram-premium-one-week.week",
      "gecmis": [
       {
        "fiyat": 5999,
        "degisti": "2026-12"
       }
-     ]
+     ],
+     "yer": "app_store"
     },
     {
-     "ad": "Telegram Premium (aylık, iOS)",
+     "ad": "Telegram Premium (aylık)",
      "donem": "month",
      "fiyat": null,
      "tarih": "",
      "not": "",
-     "kimlik": "telegram-premium-aylik-ios.month"
+     "kimlik": "telegram-premium-aylik-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Telegram Premium (aylık, iOS)"
+     ]
     }
    ]
   },
@@ -7019,32 +7855,36 @@
      "donem": "month",
      "fiyat": 37999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "plus.month"
+     "not": "",
+     "kimlik": "plus.month",
+     "yer": "app_store"
     },
     {
      "ad": "Premium",
      "donem": "month",
      "fiyat": 174999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "premium.month"
+     "not": "",
+     "kimlik": "premium.month",
+     "yer": "app_store"
     },
     {
      "ad": "Super",
      "donem": "month",
      "fiyat": 589999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "super.month"
+     "not": "",
+     "kimlik": "super.month",
+     "yer": "app_store"
     },
     {
      "ad": "Ultra",
      "donem": "month",
      "fiyat": 1149999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "ultra.month"
+     "not": "",
+     "kimlik": "ultra.month",
+     "yer": "app_store"
     }
    ]
   },
@@ -7061,16 +7901,18 @@
      "donem": "month",
      "fiyat": 4799,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "snapchat-plus.month"
+     "not": "",
+     "kimlik": "snapchat-plus.month",
+     "yer": "app_store"
     },
     {
      "ad": "Snapchat+ Aile",
      "donem": "month",
      "fiyat": 7999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "snapchat-plus-aile.month"
+     "not": "",
+     "kimlik": "snapchat-plus-aile.month",
+     "yer": "app_store"
     },
     {
      "ad": "Snapchat+ (yıllık)",
@@ -7141,28 +7983,42 @@
      "kimlik": "premium.month"
     },
     {
-     "ad": "7 Days Premium (App Store TR)",
+     "ad": "7 Günlük Premium",
      "donem": "week",
      "fiyat": 12999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "7-days-premium-app-store-tr.week"
+     "kimlik": "7-days-premium-app-store-tr.week",
+     "yer": "app_store",
+     "okuma_adi": "7 Days Premium (App Store TR)",
+     "eski_adlar": [
+      "7 Days Premium (App Store TR)"
+     ]
     },
     {
-     "ad": "7 Days Premium Plus (App Store TR)",
+     "ad": "7 Günlük Premium Plus",
      "donem": "week",
      "fiyat": 29999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "7-days-premium-plus-app-store-tr.week"
+     "kimlik": "7-days-premium-plus-app-store-tr.week",
+     "yer": "app_store",
+     "okuma_adi": "7 Days Premium Plus (App Store TR)",
+     "eski_adlar": [
+      "7 Days Premium Plus (App Store TR)"
+     ]
     },
     {
-     "ad": "1 Month Premium Plus (App Store TR)",
+     "ad": "1 Aylık Premium Plus",
      "donem": "month",
      "fiyat": 59999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "1-month-premium-plus-app-store-tr.month"
+     "kimlik": "1-month-premium-plus-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1 Month Premium Plus (App Store TR)"
+     ]
     }
    ]
   },
@@ -7205,8 +8061,9 @@
      "donem": "year",
      "fiyat": 43999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "reddit-premium.year"
+     "not": "",
+     "kimlik": "reddit-premium.year",
+     "yer": "app_store"
     },
     {
      "ad": "Reddit Premium (aylık)",
@@ -7307,12 +8164,16 @@
    "renk": "#FC9C0C",
    "paketler": [
     {
-     "ad": "Meta Verified Standard",
+     "ad": "Meta Verified Standart",
      "donem": "month",
      "fiyat": 25999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "meta-verified-standard.month"
+     "not": "",
+     "kimlik": "meta-verified-standard.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Meta Verified Standard"
+     ]
     },
     {
      "ad": "Instagram Plus (Meta One)",
@@ -7337,8 +8198,9 @@
      "donem": "month",
      "fiyat": 5599,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "facebook-plus.month"
+     "not": "",
+     "kimlik": "facebook-plus.month",
+     "yer": "app_store"
     }
    ]
   },
@@ -7427,60 +8289,73 @@
    "renk": "#6C24FC",
    "paketler": [
     {
-     "ad": "Basic",
+     "ad": "Temel",
      "donem": "month",
      "fiyat": 59999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "basic.month"
+     "not": "",
+     "kimlik": "basic.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Basic"
+     ]
     },
     {
      "ad": "Plus",
      "donem": "month",
      "fiyat": 179999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "plus.month"
+     "not": "",
+     "kimlik": "plus.month",
+     "yer": "app_store"
     },
     {
      "ad": "Pro",
      "donem": "month",
      "fiyat": 229999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro.month"
+     "not": "",
+     "kimlik": "pro.month",
+     "yer": "app_store"
     },
     {
      "ad": "Business",
      "donem": "month",
      "fiyat": 399999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "business.month"
+     "not": "",
+     "kimlik": "business.month",
+     "yer": "app_store"
     },
     {
      "ad": "Ultra",
      "donem": "month",
      "fiyat": 799999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "ultra.month"
+     "not": "",
+     "kimlik": "ultra.month",
+     "yer": "app_store"
     },
     {
-     "ad": "Basic (yıllık)",
+     "ad": "Temel (yıllık)",
      "donem": "year",
      "fiyat": 599999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "basic-yillik.year"
+     "not": "",
+     "kimlik": "basic-yillik.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Basic (yıllık)"
+     ]
     },
     {
      "ad": "Plus (yıllık)",
      "donem": "year",
      "fiyat": 1499999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "plus-yillik.year"
+     "not": "",
+     "kimlik": "plus-yillik.year",
+     "yer": "app_store"
     }
    ]
   },
@@ -7493,20 +8368,28 @@
    "renk": "#FC840C",
    "paketler": [
     {
-     "ad": "US Premium Plus Monthly",
+     "ad": "US Premium Plus Aylık",
      "donem": "month",
      "fiyat": 11499,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "us-premium-plus-monthly.month"
+     "not": "",
+     "kimlik": "us-premium-plus-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "US Premium Plus Monthly"
+     ]
     },
     {
-     "ad": "US Plus Monthly",
+     "ad": "US Plus Aylık",
      "donem": "month",
      "fiyat": 5399,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "us-plus-monthly.month"
+     "not": "",
+     "kimlik": "us-plus-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "US Plus Monthly"
+     ]
     }
    ]
   },
@@ -7555,16 +8438,18 @@
      "donem": "year",
      "fiyat": 24999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "muud-premium-12-aylik.year"
+     "not": "",
+     "kimlik": "muud-premium-12-aylik.year",
+     "yer": "app_store"
     },
     {
      "ad": "Muud Müzik Premium Haftalık",
      "donem": "week",
      "fiyat": 699,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "muud-muzik-premium-haftalik.week"
+     "not": "",
+     "kimlik": "muud-muzik-premium-haftalik.week",
+     "yer": "app_store"
     }
    ]
   },
@@ -7577,20 +8462,28 @@
    "renk": "#FC9C3C",
    "paketler": [
     {
-     "ad": "Premium Monthly",
+     "ad": "Premium Aylık",
      "donem": "month",
      "fiyat": 799,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "premium-monthly.month"
+     "not": "",
+     "kimlik": "premium-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Premium Monthly"
+     ]
     },
     {
-     "ad": "250GB Monthly",
+     "ad": "250GB Aylık",
      "donem": "month",
      "fiyat": 6499,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "250gb-monthly.month"
+     "not": "",
+     "kimlik": "250gb-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "250GB Monthly"
+     ]
     }
    ]
   },
@@ -7603,28 +8496,40 @@
    "renk": "#0C84FC",
    "paketler": [
     {
-     "ad": "Getcontact Premium Monthly",
+     "ad": "Getcontact Premium Aylık",
      "donem": "month",
      "fiyat": 5999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "getcontact-premium-monthly.month"
+     "not": "",
+     "kimlik": "getcontact-premium-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Getcontact Premium Monthly"
+     ]
     },
     {
-     "ad": "Professional Monthly",
+     "ad": "Professional Aylık",
      "donem": "month",
      "fiyat": 11999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "professional-monthly.month"
+     "not": "",
+     "kimlik": "professional-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Professional Monthly"
+     ]
     },
     {
-     "ad": "Getcontact Premium New Yearly",
+     "ad": "Getcontact Premium New Yıllık",
      "donem": "year",
      "fiyat": 54900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "getcontact-premium-new-yearly.year"
+     "not": "",
+     "kimlik": "getcontact-premium-new-yearly.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Getcontact Premium New Yearly"
+     ]
     }
    ]
   },
@@ -7637,20 +8542,28 @@
    "renk": "#FC540C",
    "paketler": [
     {
-     "ad": "All Languages – 12-month plan",
+     "ad": "All Languages – 12 Aylık Paket",
      "donem": "year",
      "fiyat": 339900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "all-languages-12-month-plan.year"
+     "not": "",
+     "kimlik": "all-languages-12-month-plan.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "All Languages – 12-month plan"
+     ]
     },
     {
-     "ad": "German 1 year",
+     "ad": "German 1 Yıllık",
      "donem": "year",
      "fiyat": 94999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "german-1-year.year"
+     "not": "",
+     "kimlik": "german-1-year.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "German 1 year"
+     ]
     }
    ]
   },
@@ -7663,12 +8576,16 @@
    "renk": "#FC6C0C",
    "paketler": [
     {
-     "ad": "Annual Subscription",
+     "ad": "Yıllık Abonelik",
      "donem": "year",
      "fiyat": 24999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "annual-subscription.year"
+     "not": "",
+     "kimlik": "annual-subscription.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Annual Subscription"
+     ]
     },
     {
      "ad": "Headspace",
@@ -7689,48 +8606,64 @@
    "renk": "#3C2454",
    "paketler": [
     {
-     "ad": "Meditopia Premium Annual",
+     "ad": "Meditopia Premium Yıllık",
      "donem": "year",
      "fiyat": 159999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "meditopia-premium-annual.year",
      "gecmis": [
       {
        "fiyat": 129999,
        "degisti": "2026-12"
       }
+     ],
+     "yer": "app_store",
+     "eski_adlar": [
+      "Meditopia Premium Annual"
      ]
     },
     {
-     "ad": "Meditopia Premium Monthly",
+     "ad": "Meditopia Premium Aylık",
      "donem": "month",
      "fiyat": 35900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
+     "not": "",
      "kimlik": "meditopia-premium-monthly.month",
      "gecmis": [
       {
        "fiyat": 28900,
        "degisti": "2026-12"
       }
+     ],
+     "yer": "app_store",
+     "eski_adlar": [
+      "Meditopia Premium Monthly"
      ]
     },
     {
-     "ad": "Meditopia Premium Weekly",
+     "ad": "Meditopia Premium Haftalık",
      "donem": "week",
      "fiyat": 999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "meditopia-premium-weekly.week"
+     "not": "",
+     "kimlik": "meditopia-premium-weekly.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Meditopia Premium Weekly"
+     ]
     },
     {
-     "ad": "Meditopia Premium Annual Promo",
+     "ad": "Meditopia Premium Yıllık Promo",
      "donem": "year",
      "fiyat": 17999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "meditopia-premium-annual-promo.year"
+     "not": "",
+     "kimlik": "meditopia-premium-annual-promo.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Meditopia Premium Annual Promo"
+     ]
     }
    ]
   },
@@ -7743,28 +8676,42 @@
    "renk": "#0CCC9C",
    "paketler": [
     {
-     "ad": "CamScanner Premium(1 week)",
+     "ad": "CamScanner Premium (1 Haftalık)",
      "donem": "week",
      "fiyat": 29999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "camscanner-premium-1-week.week"
+     "not": "",
+     "kimlik": "camscanner-premium-1-week.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "CamScanner Premium(1 week)"
+     ]
     },
     {
-     "ad": "Premium Account(1 Month)",
+     "ad": "Premium Hesap (1 Aylık)",
      "donem": "month",
      "fiyat": 7299,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "premium-account-1-month.month"
+     "not": "",
+     "kimlik": "premium-account-1-month.month",
+     "yer": "app_store",
+     "okuma_adi": "Premium Account(1 Month)",
+     "eski_adlar": [
+      "Premium Account(1 Month)"
+     ]
     },
     {
-     "ad": "Premium Account(1 year)",
+     "ad": "Premium Hesap (1 Yıllık)",
      "donem": "year",
      "fiyat": 43999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "premium-account-1-year.year"
+     "not": "",
+     "kimlik": "premium-account-1-year.year",
+     "yer": "app_store",
+     "okuma_adi": "Premium Account(1 year)",
+     "eski_adlar": [
+      "Premium Account(1 year)"
+     ]
     }
    ]
   },
@@ -7777,36 +8724,52 @@
    "renk": "#0CE4FC",
    "paketler": [
     {
-     "ad": "Creator Monthly",
+     "ad": "Creator Aylık",
      "donem": "month",
      "fiyat": 99999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "creator-monthly.month"
+     "not": "",
+     "kimlik": "creator-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Creator Monthly"
+     ]
     },
     {
-     "ad": "HeyGen Creator Weekly",
+     "ad": "HeyGen Creator Haftalık",
      "donem": "week",
      "fiyat": 44999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "heygen-creator-weekly.week"
+     "not": "",
+     "kimlik": "heygen-creator-weekly.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "HeyGen Creator Weekly"
+     ]
     },
     {
-     "ad": "Starter Monthly",
+     "ad": "Starter Aylık",
      "donem": "month",
      "fiyat": 44999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "starter-monthly.month"
+     "not": "",
+     "kimlik": "starter-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Starter Monthly"
+     ]
     },
     {
-     "ad": "Team Monthly",
+     "ad": "Team Aylık",
      "donem": "month",
      "fiyat": 349999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "team-monthly.month"
+     "not": "",
+     "kimlik": "team-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Team Monthly"
+     ]
     }
    ]
   },
@@ -7819,20 +8782,28 @@
    "renk": "#242424",
    "paketler": [
     {
-     "ad": "Manus Basic - Monthly",
+     "ad": "Manus Temel - Aylık",
      "donem": "month",
      "fiyat": 99999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "manus-basic-monthly.month"
+     "not": "",
+     "kimlik": "manus-basic-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Manus Basic - Monthly"
+     ]
     },
     {
-     "ad": "Manus Plus - Monthly",
+     "ad": "Manus Plus - Aylık",
      "donem": "month",
      "fiyat": 199999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "manus-plus-monthly.month"
+     "not": "",
+     "kimlik": "manus-plus-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Manus Plus - Monthly"
+     ]
     }
    ]
   },
@@ -7845,12 +8816,17 @@
    "renk": "#242424",
    "paketler": [
     {
-     "ad": "Weekly PRO access (free trial)",
+     "ad": "Haftalık PRO access (ücretsiz deneme)",
      "donem": "week",
      "fiyat": 24999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "weekly-pro-access-free-trial.week"
+     "not": "",
+     "kimlik": "weekly-pro-access-free-trial.week",
+     "yer": "app_store",
+     "okuma_adi": "Weekly PRO access (free trial)",
+     "eski_adlar": [
+      "Weekly PRO access (free trial)"
+     ]
     }
    ]
   },
@@ -7863,20 +8839,28 @@
    "renk": "#242424",
    "paketler": [
     {
-     "ad": "Captions Basic - weekly",
+     "ad": "Captions Temel - Haftalık",
      "donem": "week",
      "fiyat": 19999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "captions-basic-weekly.week"
+     "not": "",
+     "kimlik": "captions-basic-weekly.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Captions Basic - weekly"
+     ]
     },
     {
-     "ad": "Caption Basic - yearly",
+     "ad": "Caption Temel - Yıllık",
      "donem": "year",
      "fiyat": 199999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "caption-basic-yearly.year"
+     "not": "",
+     "kimlik": "caption-basic-yearly.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Caption Basic - yearly"
+     ]
     }
    ]
   },
@@ -7889,20 +8873,28 @@
    "renk": "#FC2454",
    "paketler": [
     {
-     "ad": "InShot Pro - Monthly",
+     "ad": "InShot Pro - Aylık",
      "donem": "month",
      "fiyat": 22999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "inshot-pro-monthly.month"
+     "not": "",
+     "kimlik": "inshot-pro-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "InShot Pro - Monthly"
+     ]
     },
     {
-     "ad": "InShot Pro - Yearly",
+     "ad": "InShot Pro - Yıllık",
      "donem": "year",
      "fiyat": 79999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "inshot-pro-yearly.year"
+     "not": "",
+     "kimlik": "inshot-pro-yearly.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "InShot Pro - Yearly"
+     ]
     }
    ]
   },
@@ -7915,20 +8907,28 @@
    "renk": "#FC2454",
    "paketler": [
     {
-     "ad": "Monthly Auto-renew VIP",
+     "ad": "Aylık VIP",
      "donem": "month",
      "fiyat": 39999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "monthly-auto-renew-vip.month"
+     "not": "",
+     "kimlik": "monthly-auto-renew-vip.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Monthly Auto-renew VIP"
+     ]
     },
     {
-     "ad": "Weekly Auto-renew VIP",
+     "ad": "Haftalık VIP",
      "donem": "week",
      "fiyat": 39999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "weekly-auto-renew-vip.week"
+     "not": "",
+     "kimlik": "weekly-auto-renew-vip.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Weekly Auto-renew VIP"
+     ]
     }
    ]
   },
@@ -7941,20 +8941,28 @@
    "renk": "#FC9CE4",
    "paketler": [
     {
-     "ad": "BeautyPlus Pro - Annual",
+     "ad": "BeautyPlus Pro - Yıllık",
      "donem": "year",
      "fiyat": 99999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "beautyplus-pro-annual.year"
+     "not": "",
+     "kimlik": "beautyplus-pro-annual.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "BeautyPlus Pro - Annual"
+     ]
     },
     {
-     "ad": "BeautyPlus Pro - Monthly",
+     "ad": "BeautyPlus Pro - Aylık",
      "donem": "month",
      "fiyat": 29999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "beautyplus-pro-monthly.month"
+     "not": "",
+     "kimlik": "beautyplus-pro-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "BeautyPlus Pro - Monthly"
+     ]
     }
    ]
   },
@@ -7967,20 +8975,28 @@
    "renk": "#546CFC",
    "paketler": [
     {
-     "ad": "Ultimate - Monthly",
+     "ad": "Ultimate - Aylık",
      "donem": "month",
      "fiyat": 32999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "ultimate-monthly.month"
+     "not": "",
+     "kimlik": "ultimate-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Ultimate - Monthly"
+     ]
     },
     {
-     "ad": "Transfer plan - Monthly",
+     "ad": "Transfer Paket - Aylık",
      "donem": "month",
      "fiyat": 79999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "transfer-plan-monthly.month"
+     "not": "",
+     "kimlik": "transfer-plan-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Transfer plan - Monthly"
+     ]
     }
    ]
   },
@@ -7993,12 +9009,16 @@
    "renk": "#FC3C0C",
    "paketler": [
     {
-     "ad": "WPS VIP Monthly",
+     "ad": "WPS VIP Aylık",
      "donem": "month",
      "fiyat": 2699,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "wps-vip-monthly.month"
+     "not": "",
+     "kimlik": "wps-vip-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "WPS VIP Monthly"
+     ]
     }
    ]
   },
@@ -8011,36 +9031,54 @@
    "renk": "#0C0C6C",
    "paketler": [
     {
-     "ad": "VeePN: Weekly trial",
+     "ad": "VeePN: Haftalık Deneme",
      "donem": "week",
      "fiyat": 59999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "veepn-weekly-trial.week"
+     "not": "",
+     "kimlik": "veepn-weekly-trial.week",
+     "yer": "app_store",
+     "okuma_adi": "VeePN: Weekly trial",
+     "eski_adlar": [
+      "VeePN: Weekly trial"
+     ]
     },
     {
-     "ad": "Weekly Offer",
+     "ad": "Haftalık Teklif",
      "donem": "week",
      "fiyat": 19999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "weekly-offer.week"
+     "not": "",
+     "kimlik": "weekly-offer.week",
+     "yer": "app_store",
+     "okuma_adi": "Weekly Offer",
+     "eski_adlar": [
+      "Weekly Offer"
+     ]
     },
     {
-     "ad": "Weekly VeePN Premium",
+     "ad": "Haftalık VeePN Premium",
      "donem": "week",
      "fiyat": 6599,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "weekly-veepn-premium.week"
+     "not": "",
+     "kimlik": "weekly-veepn-premium.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Weekly VeePN Premium"
+     ]
     },
     {
-     "ad": "Annual VPN Subscription",
+     "ad": "Yıllık VPN Abonelik",
      "donem": "year",
      "fiyat": 45999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "annual-vpn-subscription.year"
+     "not": "",
+     "kimlik": "annual-vpn-subscription.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Annual VPN Subscription"
+     ]
     }
    ]
   },
@@ -8053,28 +9091,40 @@
    "renk": "#24E484",
    "paketler": [
     {
-     "ad": "Blinkist Premium (1 Year)",
+     "ad": "Blinkist Premium (1 Yıllık)",
      "donem": "year",
      "fiyat": 20999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "blinkist-premium-1-year.year"
+     "not": "",
+     "kimlik": "blinkist-premium-1-year.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Blinkist Premium (1 Year)"
+     ]
     },
     {
-     "ad": "Blinkist Premium (1 Month)",
+     "ad": "Blinkist Premium (1 Aylık)",
      "donem": "month",
      "fiyat": 4399,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "blinkist-premium-1-month.month"
+     "not": "",
+     "kimlik": "blinkist-premium-1-month.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Blinkist Premium (1 Month)"
+     ]
     },
     {
-     "ad": "Blinkist Premium (1 year, 2. fiyat)",
+     "ad": "Blinkist Premium (1 Yıllık, 2. fiyat)",
      "donem": "year",
      "fiyat": 45999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "blinkist-premium-1-year-2-fiyat.year"
+     "not": "",
+     "kimlik": "blinkist-premium-1-year-2-fiyat.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Blinkist Premium (1 year, 2. fiyat)"
+     ]
     }
    ]
   },
@@ -8087,20 +9137,28 @@
    "renk": "#8424FC",
    "paketler": [
     {
-     "ad": "Weekly VIP Access",
+     "ad": "Haftalık VIP Access",
      "donem": "week",
      "fiyat": 2399,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "weekly-vip-access.week"
+     "not": "",
+     "kimlik": "weekly-vip-access.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Weekly VIP Access"
+     ]
     },
     {
-     "ad": "Monthly VIP Access",
+     "ad": "Aylık VIP Access",
      "donem": "month",
      "fiyat": 5899,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "monthly-vip-access.month"
+     "not": "",
+     "kimlik": "monthly-vip-access.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Monthly VIP Access"
+     ]
     }
    ]
   },
@@ -8113,28 +9171,37 @@
    "renk": "#6C24FC",
    "paketler": [
     {
-     "ad": "Praktika Premium Annual",
+     "ad": "Praktika Premium Yıllık",
      "donem": "year",
      "fiyat": 99999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "praktika-premium-annual.year"
+     "not": "",
+     "kimlik": "praktika-premium-annual.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Praktika Premium Annual"
+     ]
     },
     {
-     "ad": "Praktika Premium, 1 month",
+     "ad": "Praktika Premium, 1 Aylık",
      "donem": "month",
      "fiyat": 29999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "praktika-premium-1-month.month"
+     "not": "",
+     "kimlik": "praktika-premium-1-month.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Praktika Premium, 1 month"
+     ]
     },
     {
      "ad": "Praktika Premium Year",
      "donem": "year",
      "fiyat": 249999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "praktika-premium-year.year"
+     "not": "",
+     "kimlik": "praktika-premium-year.year",
+     "yer": "app_store"
     }
    ]
   },
@@ -8147,28 +9214,40 @@
    "renk": "#2454FC",
    "paketler": [
     {
-     "ad": "Annual Premium",
+     "ad": "Yıllık Premium",
      "donem": "year",
      "fiyat": 249999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "annual-premium.year"
+     "not": "",
+     "kimlik": "annual-premium.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Annual Premium"
+     ]
     },
     {
-     "ad": "Monthly Premium Plus",
+     "ad": "Aylık Premium Plus",
      "donem": "month",
      "fiyat": 129999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "monthly-premium-plus.month"
+     "not": "",
+     "kimlik": "monthly-premium-plus.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Monthly Premium Plus"
+     ]
     },
     {
-     "ad": "Monthly Subscription",
+     "ad": "Aylık Abonelik",
      "donem": "month",
      "fiyat": 14499,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "monthly-subscription.month"
+     "not": "",
+     "kimlik": "monthly-subscription.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Monthly Subscription"
+     ]
     }
    ]
   },
@@ -8181,20 +9260,28 @@
    "renk": "#3C249C",
    "paketler": [
     {
-     "ad": "VIP Membership Yearly",
+     "ad": "VIP Üyelik Yıllık",
      "donem": "year",
      "fiyat": 269900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "vip-membership-yearly.year"
+     "not": "",
+     "kimlik": "vip-membership-yearly.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "VIP Membership Yearly"
+     ]
     },
     {
-     "ad": "Pro VIP Membership Monthly",
+     "ad": "Pro VIP Üyelik Aylık",
      "donem": "month",
      "fiyat": 61900,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "pro-vip-membership-monthly.month"
+     "not": "",
+     "kimlik": "pro-vip-membership-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Pro VIP Membership Monthly"
+     ]
     }
    ]
   },
@@ -8207,12 +9294,16 @@
    "renk": "#3CE4FC",
    "paketler": [
     {
-     "ad": "12 months",
+     "ad": "12 Aylık",
      "donem": "year",
      "fiyat": 41999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "12-months.year"
+     "not": "",
+     "kimlik": "12-months.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "12 months"
+     ]
     }
    ]
   },
@@ -8225,20 +9316,29 @@
    "renk": "#E4E4FC",
    "paketler": [
     {
-     "ad": "1 Month Badoo Premium",
+     "ad": "1 Aylık Badoo Premium",
      "donem": "month",
      "fiyat": 5999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "1-month-badoo-premium.month"
+     "not": "",
+     "kimlik": "1-month-badoo-premium.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "1 Month Badoo Premium"
+     ]
     },
     {
-     "ad": "7 Days Premium (App Store TR)",
+     "ad": "7 Günlük Premium",
      "donem": "week",
      "fiyat": 1999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "7-days-premium-app-store-tr.week"
+     "kimlik": "7-days-premium-app-store-tr.week",
+     "yer": "app_store",
+     "okuma_adi": "7 Days Premium (App Store TR)",
+     "eski_adlar": [
+      "7 Days Premium (App Store TR)"
+     ]
     }
    ]
   },
@@ -8251,44 +9351,65 @@
    "renk": "#0C84FC",
    "paketler": [
     {
-     "ad": "2400 Mins/Month (Annually)",
+     "ad": "2400 Mins/Month (Yıllık)",
      "donem": "year",
      "fiyat": 499999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "2400-mins-month-annually.year"
+     "not": "",
+     "kimlik": "2400-mins-month-annually.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "2400 Mins/Month (Annually)"
+     ]
     },
     {
-     "ad": "300 Minutes (Monthly)",
+     "ad": "300 Minutes (Aylık)",
      "donem": "month",
      "fiyat": 49999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "300-minutes-monthly.month"
+     "not": "",
+     "kimlik": "300-minutes-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "300 Minutes (Monthly)"
+     ]
     },
     {
-     "ad": "2400 Mins (Monthly)",
+     "ad": "2400 Mins (Aylık)",
      "donem": "month",
      "fiyat": 89999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "2400-mins-monthly.month"
+     "not": "",
+     "kimlik": "2400-mins-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "2400 Mins (Monthly)"
+     ]
     },
     {
-     "ad": "3000 Minutes (Monthly)",
+     "ad": "3000 Minutes (Aylık)",
      "donem": "month",
      "fiyat": 42999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "3000-minutes-monthly.month"
+     "not": "",
+     "kimlik": "3000-minutes-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "3000 Minutes (Monthly)"
+     ]
     },
     {
-     "ad": "2400 Mins/Month (Yearly)",
+     "ad": "2400 Mins/Month (Yıllık) (2)",
      "donem": "year",
      "fiyat": 249999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "2400-mins-month-yearly.year"
+     "not": "",
+     "kimlik": "2400-mins-month-yearly.year",
+     "yer": "app_store",
+     "okuma_adi": "2400 Mins/Month (Yearly)",
+     "eski_adlar": [
+      "2400 Mins/Month (Yearly)"
+     ]
     },
     {
      "ad": "300 Minutes/Month (Yearly)",
@@ -8309,20 +9430,28 @@
    "renk": "#0C2454",
    "paketler": [
     {
-     "ad": "Plus Monthly",
+     "ad": "Plus Aylık",
      "donem": "month",
      "fiyat": 59999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "plus-monthly.month"
+     "not": "",
+     "kimlik": "plus-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Plus Monthly"
+     ]
     },
     {
-     "ad": "Plus Annual",
+     "ad": "Plus Yıllık",
      "donem": "year",
      "fiyat": 599999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "plus-annual.year"
+     "not": "",
+     "kimlik": "plus-annual.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Plus Annual"
+     ]
     },
     {
      "ad": "Pro Monthly",
@@ -8359,12 +9488,16 @@
    "renk": "#243CFC",
    "paketler": [
     {
-     "ad": "Premium Monthly",
+     "ad": "Premium Aylık",
      "donem": "month",
      "fiyat": 29999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "premium-monthly.month"
+     "not": "",
+     "kimlik": "premium-monthly.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Premium Monthly"
+     ]
     }
    ]
   },
@@ -8377,28 +9510,40 @@
    "renk": "#FC3C6C",
    "paketler": [
     {
-     "ad": "Lingokids Monthly Subscription",
+     "ad": "Lingokids Aylık Abonelik",
      "donem": "month",
      "fiyat": 19999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "lingokids-monthly-subscription.month"
+     "not": "",
+     "kimlik": "lingokids-monthly-subscription.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Lingokids Monthly Subscription"
+     ]
     },
     {
-     "ad": "Lingokids Monthly Plan",
+     "ad": "Lingokids Aylık Paket",
      "donem": "month",
      "fiyat": 9799,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "lingokids-monthly-plan.month"
+     "not": "",
+     "kimlik": "lingokids-monthly-plan.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Lingokids Monthly Plan"
+     ]
     },
     {
-     "ad": "Plus Yearly Membership",
+     "ad": "Plus Yıllık Üyelik",
      "donem": "year",
      "fiyat": 58999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "plus-yearly-membership.year"
+     "not": "",
+     "kimlik": "plus-yearly-membership.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Plus Yearly Membership"
+     ]
     }
    ]
   },
@@ -8411,20 +9556,28 @@
    "renk": "#E4243C",
    "paketler": [
     {
-     "ad": "Annual Subscription",
+     "ad": "Yıllık Abonelik",
      "donem": "year",
      "fiyat": 38990,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "annual-subscription.year"
+     "not": "",
+     "kimlik": "annual-subscription.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Annual Subscription"
+     ]
     },
     {
-     "ad": "Weekly Subscription",
+     "ad": "Haftalık Abonelik",
      "donem": "week",
      "fiyat": 1899,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "weekly-subscription.week"
+     "not": "",
+     "kimlik": "weekly-subscription.week",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Weekly Subscription"
+     ]
     },
     {
      "ad": "Premium",
@@ -8615,20 +9768,28 @@
    "renk": "#2F6FE0",
    "paketler": [
     {
-     "ad": "Illustrator on iPad (aylık, iOS)",
+     "ad": "Illustrator on iPad (aylık)",
      "donem": "month",
      "fiyat": 6699,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "illustrator-on-ipad-aylik-ios.month"
+     "not": "",
+     "kimlik": "illustrator-on-ipad-aylik-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Illustrator on iPad (aylık, iOS)"
+     ]
     },
     {
-     "ad": "Illustrator on iPad (yıllık, iOS)",
+     "ad": "Illustrator on iPad (yıllık)",
      "donem": "year",
      "fiyat": 84999,
      "tarih": "2026-11",
-     "not": "App Store TR (iOS)",
-     "kimlik": "illustrator-on-ipad-yillik-ios.year"
+     "not": "",
+     "kimlik": "illustrator-on-ipad-yillik-ios.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Illustrator on iPad (yıllık, iOS)"
+     ]
     }
    ]
   },
@@ -8837,20 +9998,28 @@
      "kimlik": "firefly-premium-50-000-kredi-yillik-pesin.year"
     },
     {
-     "ad": "Firefly Mobile Monthly (iOS)",
+     "ad": "Firefly Mobile Aylık",
      "donem": "month",
      "fiyat": 22999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "firefly-mobile-monthly-ios.month"
+     "not": "",
+     "kimlik": "firefly-mobile-monthly-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Firefly Mobile Monthly (iOS)"
+     ]
     },
     {
-     "ad": "Firefly Mobile Yearly (iOS)",
+     "ad": "Firefly Mobile Yıllık",
      "donem": "year",
      "fiyat": 229999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "firefly-mobile-yearly-ios.year"
+     "not": "",
+     "kimlik": "firefly-mobile-yearly-ios.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Firefly Mobile Yearly (iOS)"
+     ]
     }
    ]
   },
@@ -8863,20 +10032,28 @@
    "renk": "#2F6FE0",
    "paketler": [
     {
-     "ad": "Photoshop Express Monthly (iOS)",
+     "ad": "Photoshop Express Aylık",
      "donem": "month",
      "fiyat": 3299,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "photoshop-express-monthly-ios.month"
+     "not": "",
+     "kimlik": "photoshop-express-monthly-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Photoshop Express Monthly (iOS)"
+     ]
     },
     {
-     "ad": "Ps Express + Adobe Express (yıllık, iOS)",
+     "ad": "Ps Express + Adobe Express (yıllık)",
      "donem": "year",
      "fiyat": 199999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "ps-express-plus-adobe-express-yillik-ios.year"
+     "not": "",
+     "kimlik": "ps-express-plus-adobe-express-yillik-ios.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Ps Express + Adobe Express (yıllık, iOS)"
+     ]
     }
    ]
   },
@@ -8889,28 +10066,40 @@
    "renk": "#2F6FE0",
    "paketler": [
     {
-     "ad": "Adobe Scan Plus - Monthly (iOS)",
+     "ad": "Adobe Scan Plus - Aylık",
      "donem": "month",
      "fiyat": 14999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "adobe-scan-plus-monthly-ios.month"
+     "not": "",
+     "kimlik": "adobe-scan-plus-monthly-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Adobe Scan Plus - Monthly (iOS)"
+     ]
     },
     {
-     "ad": "Adobe Scan Plus - Yearly (iOS)",
+     "ad": "Adobe Scan Plus - Yıllık",
      "donem": "year",
      "fiyat": 59999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "adobe-scan-plus-yearly-ios.year"
+     "not": "",
+     "kimlik": "adobe-scan-plus-yearly-ios.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Adobe Scan Plus - Yearly (iOS)"
+     ]
     },
     {
-     "ad": "Premium (App Store TR)",
+     "ad": "Premium",
      "donem": "month",
      "fiyat": 7299,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "premium-app-store-tr.month"
+     "kimlik": "premium-app-store-tr.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Premium (App Store TR)"
+     ]
     }
    ]
   },
@@ -8949,28 +10138,40 @@
    "renk": "#0C3C9C",
    "paketler": [
     {
-     "ad": "Premium (aylık, iOS)",
+     "ad": "Premium (aylık)",
      "donem": "month",
      "fiyat": 3399,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "premium-aylik-ios.month"
+     "not": "",
+     "kimlik": "premium-aylik-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Premium (aylık, iOS)"
+     ]
     },
     {
-     "ad": "Reklamsız / Ad Free (aylık, iOS)",
+     "ad": "Reklamsız / Ad Free (aylık)",
      "donem": "month",
      "fiyat": 4699,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "reklamsiz-ad-free-aylik-ios.month"
+     "not": "",
+     "kimlik": "reklamsiz-ad-free-aylik-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Reklamsız / Ad Free (aylık, iOS)"
+     ]
     },
     {
-     "ad": "Reklamsız / Ad Free (yıllık, iOS)",
+     "ad": "Reklamsız / Ad Free (yıllık)",
      "donem": "year",
      "fiyat": 22999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "reklamsiz-ad-free-yillik-ios.year"
+     "not": "",
+     "kimlik": "reklamsiz-ad-free-yillik-ios.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Reklamsız / Ad Free (yıllık, iOS)"
+     ]
     }
    ]
   },
@@ -8983,20 +10184,28 @@
    "renk": "#0C84FC",
    "paketler": [
     {
-     "ad": "WINDY PRO (aylık, iOS)",
+     "ad": "WINDY PRO (aylık)",
      "donem": "month",
      "fiyat": 11999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "windy-pro-aylik-ios.month"
+     "not": "",
+     "kimlik": "windy-pro-aylik-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "WINDY PRO (aylık, iOS)"
+     ]
     },
     {
-     "ad": "WINDY PRO access (App Store TR)",
+     "ad": "WINDY PRO access",
      "donem": "year",
      "fiyat": 149999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "windy-pro-access-app-store-tr.year"
+     "kimlik": "windy-pro-access-app-store-tr.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "WINDY PRO access (App Store TR)"
+     ]
     }
    ]
   },
@@ -9009,28 +10218,40 @@
    "renk": "#FC540C",
    "paketler": [
     {
-     "ad": "AccuWeather Premium (aylık, iOS)",
+     "ad": "AccuWeather Premium (aylık)",
      "donem": "month",
      "fiyat": 4999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "accuweather-premium-aylik-ios.month"
+     "not": "",
+     "kimlik": "accuweather-premium-aylik-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "AccuWeather Premium (aylık, iOS)"
+     ]
     },
     {
-     "ad": "AccuWeather Premium (yıllık, iOS)",
+     "ad": "AccuWeather Premium (yıllık)",
      "donem": "year",
      "fiyat": 39999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "accuweather-premium-yillik-ios.year"
+     "not": "",
+     "kimlik": "accuweather-premium-yillik-ios.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "AccuWeather Premium (yıllık, iOS)"
+     ]
     },
     {
-     "ad": "AccuWeather Premium+ (aylık, iOS)",
+     "ad": "AccuWeather Premium+ (aylık)",
      "donem": "month",
      "fiyat": 22999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "accuweather-premium-plus-aylik-ios.month"
+     "not": "",
+     "kimlik": "accuweather-premium-plus-aylik-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "AccuWeather Premium+ (aylık, iOS)"
+     ]
     }
    ]
   },
@@ -9043,20 +10264,28 @@
    "renk": "#0C6C84",
    "paketler": [
     {
-     "ad": "Reklamsız (Ad-free) aylık, iOS",
+     "ad": "Reklamsız (Ad-free) aylık",
      "donem": "month",
      "fiyat": 2699,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "reklamsiz-ad-free-aylik-ios.month"
+     "not": "",
+     "kimlik": "reklamsiz-ad-free-aylik-ios.month",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Reklamsız (Ad-free) aylık, iOS"
+     ]
     },
     {
-     "ad": "Reklamsız (Ad-free) yıllık, iOS",
+     "ad": "Reklamsız (Ad-free) yıllık",
      "donem": "year",
      "fiyat": 17999,
      "tarih": "2026-12",
-     "not": "App Store TR (iOS)",
-     "kimlik": "reklamsiz-ad-free-yillik-ios.year"
+     "not": "",
+     "kimlik": "reklamsiz-ad-free-yillik-ios.year",
+     "yer": "app_store",
+     "eski_adlar": [
+      "Reklamsız (Ad-free) yıllık, iOS"
+     ]
     }
    ]
   },
