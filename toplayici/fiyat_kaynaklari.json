@@ -1,0 +1,1640 @@
+{
+ "Netflix": {
+  "app_store": 363590051,
+  "uygulama": "Netflix",
+  "google_play": "com.netflix.mediaclient",
+  "web": [
+   {
+    "url": "https://help.netflix.com/tr/node/24926/tr",
+    "paketler": [
+     {
+      "ad": "Temel",
+      "donem": "month",
+      "desen": "Temel plan: Ayda ([\\d.,]*\\d) TL"
+     },
+     {
+      "ad": "Standart",
+      "donem": "month",
+      "desen": "Standart plan: Ayda ([\\d.,]*\\d) TL"
+     },
+     {
+      "ad": "Özel (Premium)",
+      "donem": "month",
+      "desen": "Premium plan: Ayda ([\\d.,]*\\d) TL"
+     }
+    ]
+   }
+  ]
+ },
+ "TV+": {
+  "app_store": 835880015,
+  "uygulama": "TV+ Movies, Series & Live TV",
+  "google_play": "com.turkcell.ott",
+  "web": [
+   {
+    "url": "https://tvplus.com.tr/tv-plus-nedir",
+    "paketler": [
+     {
+      "ad": "TV+ Premium x HBO Max",
+      "donem": "month",
+      "desen": "TV\\+ Paketi /? ?Aylık ([\\d.,]*\\d)₺"
+     },
+     {
+      "ad": "Yıllık TV+ Premium x HBO Max",
+      "donem": "year",
+      "desen": "TV\\+ Paketi /? ?Yıllık (?:[\\d.,]+₺ )?([\\d.,]*\\d)₺ Yıllık paket al"
+     }
+    ]
+   }
+  ]
+ },
+ "Spotify": {
+  "app_store": 324684580,
+  "uygulama": "Spotify: Music and Podcasts",
+  "google_play": "com.spotify.music",
+  "web": [
+   {
+    "url": "https://www.spotify.com/tr-tr/premium/",
+    "paketler": [
+     {
+      "ad": "Premium Bireysel",
+      "donem": "month",
+      "desen": "Premium Bireysel İlk.{0,60}?ayda ₺([\\d.,]*\\d)"
+     },
+     {
+      "ad": "Premium Öğrenci",
+      "donem": "month",
+      "desen": "Premium Öğrenci İlk.{0,60}?ayda ₺([\\d.,]*\\d)"
+     },
+     {
+      "ad": "Premium Duo",
+      "donem": "month",
+      "desen": "Premium Duo ₺([\\d.,]*\\d) ?/ ?ay"
+     },
+     {
+      "ad": "Premium Aile",
+      "donem": "month",
+      "desen": "Premium Aile ₺([\\d.,]*\\d) ?/ ?ay"
+     }
+    ]
+   }
+  ]
+ },
+ "YouTube Premium": {
+  "app_store": 544007664,
+  "uygulama": "YouTube",
+  "google_play": "com.google.android.youtube",
+  "web": [
+   {
+    "url": "https://www.youtube.com/premium?gl=TR&hl=tr",
+    "paketler": [
+     {
+      "ad": "Premium Bireysel",
+      "donem": "month",
+      "desen": "Bireysel Aylık veya yıllık.{0,60}?Başlangıç fiyatı: ₺([\\d.,]*\\d)"
+     },
+     {
+      "ad": "Premium Aile",
+      "donem": "month",
+      "desen": "Aile Aylık ₺([\\d.,]*\\d)"
+     },
+     {
+      "ad": "Premium Öğrenci",
+      "donem": "month",
+      "desen": "Öğrenci Aylık ₺([\\d.,]*\\d)"
+     },
+     {
+      "ad": "Premium Lite",
+      "donem": "month",
+      "desen": "Premium Lite(?: %\\d+ tasarruf edin)? Aylık ₺([\\d.,]*\\d)"
+     }
+    ]
+   }
+  ]
+ },
+ "Apple TV+": {},
+ "Gemini": {
+  "app_store": 6477489729,
+  "uygulama": "Google Gemini",
+  "google_play": "com.google.android.apps.bard",
+  "web": [
+   {
+    "url": "https://one.google.com/intl/tr_tr/about/google-ai-plans/",
+    "paketler": [
+     {
+      "ad": "Google AI Plus",
+      "donem": "month",
+      "desen": "Google AI Plus ₺([\\d.,]*\\d)/ay 400 GB"
+     },
+     {
+      "ad": "Google AI Pro (5 TB)",
+      "donem": "month",
+      "desen": "Google AI Pro ₺([\\d.,]*\\d)/ay 5 TB"
+     },
+     {
+      "ad": "Google AI Ultra (5x)",
+      "donem": "month",
+      "desen": "Google AI Ultra 5x ₺([\\d.,]*\\d)/ay"
+     },
+     {
+      "ad": "Google AI Ultra (20x)",
+      "donem": "month",
+      "desen": "Google AI Ultra 20x ₺([\\d.,]*\\d)/ay"
+     }
+    ]
+   },
+   {
+    "url": "https://one.google.com/about/plans?hl=tr",
+    "paketler": [
+     {
+      "ad": "Google AI Plus (2 TB)",
+      "donem": "month",
+      "desen": "Google AI Plus \\(2 TB\\) ₺([\\d.,]*\\d)/ay"
+     }
+    ]
+   }
+  ]
+ },
+ "TorBox": {},
+ "Amazon Prime": {
+  "app_store": 545519333,
+  "uygulama": "Amazon Prime Video",
+  "google_play": "com.amazon.avod.thirdpartyclient",
+  "web": [
+   {
+    "url": "https://www.amazon.com.tr/prime",
+    "paketler": [
+     {
+      "ad": "Prime",
+      "donem": "month",
+      "desen": "Prime sadece ([\\d.,]*\\d)₺/ay"
+     }
+    ]
+   }
+  ]
+ },
+ "Apple Music": {
+  "web": [
+   {
+    "url": "https://www.apple.com/tr/apple-music/",
+    "paketler": [
+     {
+      "ad": "Bireysel",
+      "donem": "month",
+      "desen": "Bireysel Ayda sadece ([\\d.,]*\\d) TL"
+     },
+     {
+      "ad": "Öğrenci",
+      "donem": "month",
+      "desen": "Öğrenci Ayda sadece ([\\d.,]*\\d) TL"
+     },
+     {
+      "ad": "Aile",
+      "donem": "month",
+      "desen": "Aile Ayda sadece ([\\d.,]*\\d) TL"
+     }
+    ]
+   }
+  ]
+ },
+ "ESET": {
+  "app_store": 6748311693,
+  "uygulama": "ESET Mobile Security",
+  "google_play": "com.eset.ems2.gp"
+ },
+ "Perplexity": {
+  "app_store": 1668000334,
+  "uygulama": "Perplexity: AI Agent & Search",
+  "google_play": "ai.perplexity.app.android"
+ },
+ "Avast": {
+  "app_store": 1276551855,
+  "uygulama": "Avast Mobile Security, Privacy",
+  "google_play": "com.avast.android.mobilesecurity"
+ },
+ "AVG": {
+  "app_store": 1473934066,
+  "uygulama": "AVG Mobile Security",
+  "google_play": "com.antivirus"
+ },
+ "Microsoft 365": {
+  "app_store": 586447913,
+  "uygulama": "Microsoft Word",
+  "google_play": "com.microsoft.office.word",
+  "web": [
+   {
+    "url": "https://www.microsoft.com/tr-tr/microsoft-365/buy/compare-all-microsoft-365-products",
+    "paketler": [
+     {
+      "ad": "Microsoft 365 Bireysel",
+      "donem": "month",
+      "desen": "Microsoft 365 Bireysel Abonelik ₺[\\d.,]+/yıl.{0,80}?satın alın:? ₺([\\d.,]*\\d)/ay"
+     },
+     {
+      "ad": "Microsoft 365 Bireysel (yıllık)",
+      "donem": "year",
+      "desen": "Microsoft 365 Bireysel Abonelik ₺([\\d.,]*\\d)/yıl"
+     },
+     {
+      "ad": "Microsoft 365 Aile (1-6 kişi)",
+      "donem": "month",
+      "desen": "Microsoft 365 Aile Abonelik ₺[\\d.,]+/yıl.{0,80}?satın alın:? ₺([\\d.,]*\\d)/ay"
+     },
+     {
+      "ad": "Microsoft 365 Aile (1-6 kişi) (yıllık)",
+      "donem": "year",
+      "desen": "Microsoft 365 Aile Abonelik ₺([\\d.,]*\\d)/yıl"
+     },
+     {
+      "ad": "Microsoft 365 Premium",
+      "donem": "month",
+      "desen": "Microsoft 365 Premium Abonelik ₺[\\d.,]+/yıl.{0,80}?satın alın:? ₺([\\d.,]*\\d)/ay"
+     },
+     {
+      "ad": "Microsoft 365 Premium (yıllık)",
+      "donem": "year",
+      "desen": "Microsoft 365 Premium Abonelik ₺([\\d.,]*\\d)/yıl"
+     }
+    ]
+   }
+  ]
+ },
+ "Moviebase": {
+  "app_store": 6795568303,
+  "uygulama": "Moviebase: TV & Movie Tracker",
+  "google_play": "com.moviebase"
+ },
+ "Norton": {
+  "app_store": 1278474169,
+  "uygulama": "Norton 360 Mobile Security VPN",
+  "google_play": "com.symantec.mobilesecurity",
+  "web": [
+   {
+    "url": "https://tr.norton.com/products",
+    "paketler": [
+     {
+      "ad": "Norton AntiVirus Plus (1 cihaz)",
+      "donem": "year",
+      "desen": "AntiVirus Plus 1 Yıl ₺ ?([\\d.,]*\\d)"
+     },
+     {
+      "ad": "Norton 360 Standart (1 cihaz)",
+      "donem": "year",
+      "desen": "Norton 360 Standart 1 Yıl 2 Yıl ₺ ?([\\d.,]*\\d)"
+     },
+     {
+      "ad": "Norton 360 Deluxe (5 cihaz)",
+      "donem": "year",
+      "desen": "Norton 360 Deluxe 1 Yıl 2 Yıl ₺ ?([\\d.,]*\\d)"
+     },
+     {
+      "ad": "Norton 360 Premium (10 cihaz)",
+      "donem": "year",
+      "desen": "Norton 360 Premium 1 Yıl 2 Yıl ₺ ?([\\d.,]*\\d)"
+     }
+    ]
+   }
+  ]
+ },
+ "Norton Cleaner": {
+  "app_store": 6743531865,
+  "uygulama": "Norton Cleaner: Phone Cleanup",
+  "google_play": "com.symantec.cleansweep"
+ },
+ "CapCut": {
+  "app_store": 1500855883,
+  "uygulama": "CapCut: Video & Photo Editor",
+  "google_play": "com.lemon.lvoverseas"
+ },
+ "Disney+": {
+  "app_store": 1446075923,
+  "uygulama": "Disney+",
+  "google_play": "com.disney.disneyplus",
+  "web": [
+   {
+    "url": "https://www.disneyplus.com/tr-tr",
+    "paketler": [
+     {
+      "ad": "Disney+ Reklamlı",
+      "donem": "month",
+      "desen": "Disney\\+ Reklamlı Disney\\+ Reklamsız SEÇ ([\\d.,]*\\d) TL / ay"
+     },
+     {
+      "ad": "Disney+ Reklamsız",
+      "donem": "month",
+      "desen": "SEÇ [\\d.,]+ TL / ay SEÇ ([\\d.,]*\\d) TL / ay"
+     },
+     {
+      "ad": "Disney+ Reklamlı (yıllık)",
+      "donem": "year",
+      "desen": "12 ay izle\\d? ([\\d.,]*\\d) TL / yıl"
+     },
+     {
+      "ad": "Disney+ Reklamsız (yıllık)",
+      "donem": "year",
+      "desen": "12 ay izle\\d? [\\d.,]+ TL / yıl ([\\d.,]*\\d) TL / yıl"
+     }
+    ]
+   }
+  ]
+ },
+ "Picsart": {
+  "app_store": 587366035,
+  "uygulama": "Picsart AI Photo Editor, Video",
+  "google_play": "com.picsart.studio"
+ },
+ "Magnific": {
+  "app_store": 1664092086,
+  "uygulama": "Magnific - AI Video Generator",
+  "google_play": "com.freepikcompany.freepik"
+ },
+ "Hepsiburada": {},
+ "Pazarama": {},
+ "Google One": {
+  "app_store": 1451784328,
+  "uygulama": "Google One",
+  "google_play": "com.google.android.apps.subscriptions.red",
+  "web": [
+   {
+    "url": "https://one.google.com/about/",
+    "paketler": [
+     {
+      "ad": "Lite 30 GB",
+      "donem": "month",
+      "desen": "Lite ₺([\\d.,]*\\d)/ay 30 GB"
+     },
+     {
+      "ad": "Basic 100 GB",
+      "donem": "month",
+      "desen": "Basic ₺([\\d.,]*\\d)/ay 100 GB"
+     },
+     {
+      "ad": "Standard 200 GB",
+      "donem": "month",
+      "desen": "Standard ₺([\\d.,]*\\d)/ay 200 GB"
+     }
+    ]
+   },
+   {
+    "url": "https://one.google.com/intl/tr_tr/about/google-ai-plans/",
+    "paketler": [
+     {
+      "ad": "Google AI Plus (400 GB veya 2 TB)",
+      "donem": "month",
+      "desen": "Google AI Plus ₺([\\d.,]*\\d)/ay 400 GB"
+     },
+     {
+      "ad": "Google AI Pro 5 TB",
+      "donem": "month",
+      "desen": "Google AI Pro ₺([\\d.,]*\\d)/ay 5 TB"
+     },
+     {
+      "ad": "Google AI Ultra 5x 20 TB",
+      "donem": "month",
+      "desen": "Google AI Ultra 5x ₺([\\d.,]*\\d)/ay"
+     },
+     {
+      "ad": "Google AI Ultra 20x 30 TB",
+      "donem": "month",
+      "desen": "Google AI Ultra 20x ₺([\\d.,]*\\d)/ay"
+     }
+    ]
+   },
+   {
+    "url": "https://one.google.com/about/plans?hl=tr",
+    "paketler": [
+     {
+      "ad": "Google AI Plus 2 TB",
+      "donem": "month",
+      "desen": "Google AI Plus \\(2 TB\\) ₺([\\d.,]*\\d)/ay"
+     }
+    ]
+   }
+  ]
+ },
+ "ChatGPT": {
+  "app_store": 6448311069,
+  "uygulama": "ChatGPT",
+  "google_play": "com.openai.chatgpt"
+ },
+ "Higgsfield": {
+  "app_store": 6827161500,
+  "uygulama": "Higgsfield: AI Video Maker",
+  "google_play": "com.higgs.fieldwbf15"
+ },
+ "Max": {
+  "app_store": 1666653815,
+  "uygulama": "HBO Max: Watch Movies & TV",
+  "google_play": "com.wbd.stream"
+ },
+ "Exxen": {
+  "app_store": 1543402064,
+  "uygulama": "Exxen",
+  "google_play": "com.exxen.android"
+ },
+ "GAİN": {
+  "app_store": 1516180910,
+  "uygulama": "GAİN",
+  "google_play": "com.trgain.mikrogain"
+ },
+ "TOD": {
+  "app_store": 1585841527,
+  "uygulama": "TOD by beIN",
+  "google_play": "com.digiturk.tod.mobil"
+ },
+ "MUBI": {
+  "app_store": 626148774,
+  "uygulama": "MUBI: Stream Great Cinema",
+  "google_play": "com.mubi"
+ },
+ "beIN CONNECT": {
+  "app_store": 603336861,
+  "uygulama": "beIN CONNECT",
+  "google_play": "com.digiturk.iq.mobil"
+ },
+ "Deezer": {
+  "app_store": 292738169,
+  "uygulama": "Deezer: Music & Podcast Player",
+  "google_play": "deezer.android.app",
+  "web": [
+   {
+    "url": "https://www.deezer.com/tr/offers",
+    "paketler": [
+     {
+      "ad": "Premium",
+      "donem": "month",
+      "desen": "(?i)PREM[İIiı]UM 1 hesap.{0,60}?ayda ([\\d.,]*\\d) TL"
+     },
+     {
+      "ad": "Duo",
+      "donem": "month",
+      "desen": "(?i)DUO 2 hesap.{0,60}?ayda ([\\d.,]*\\d) TL"
+     },
+     {
+      "ad": "Aile",
+      "donem": "month",
+      "desen": "(?i)FAM[İIiı]LY 6 hesap.{0,60}?ayda ([\\d.,]*\\d) TL"
+     }
+    ]
+   }
+  ]
+ },
+ "Fizy": {
+  "app_store": 404239912,
+  "uygulama": "fizy: Music & Audiobook",
+  "google_play": "com.turkcell.gncplay",
+  "web": [
+   {
+    "url": "https://fizy.com/neden-premium/",
+    "paketler": [
+     {
+      "ad": "fizy Bireysel",
+      "donem": "month",
+      "desen": "Bireysel Müzik.{0,80}?ayda ₺([\\d.,]*\\d)"
+     },
+     {
+      "ad": "fizy Öğrenci",
+      "donem": "month",
+      "desen": "Öğrenci Müzik.{0,80}?ayda ₺([\\d.,]*\\d)"
+     },
+     {
+      "ad": "fizy Duo",
+      "donem": "month",
+      "desen": "Duo Müzik.{0,80}?ayda ₺([\\d.,]*\\d)"
+     },
+     {
+      "ad": "fizy Aile",
+      "donem": "month",
+      "desen": "Aile Müzik.{0,80}?ayda ₺([\\d.,]*\\d)"
+     },
+     {
+      "ad": "fizy Premium +",
+      "donem": "month",
+      "desen": "Premium \\+.{0,80}?Ayda sadece ([\\d.,]*\\d) ?TL"
+     }
+    ]
+   }
+  ]
+ },
+ "Storytel": {
+  "app_store": 348177651,
+  "uygulama": "Storytel - Audiobooks Library",
+  "google_play": "grit.storytel.app",
+  "web": [
+   {
+    "url": "https://www.storytel.com/tr/subscriptions",
+    "paketler": [
+     {
+      "ad": "Sınırsız",
+      "donem": "month",
+      "desen": "Sınırsız abonelik bedeli ₺([\\d.,]*\\d) ?/ay"
+     },
+     {
+      "ad": "Sınırsız Yıllık",
+      "donem": "year",
+      "desen": "Sınırsız Yıllık.{0,90}?₺([\\d.,]*\\d) ?/yıl"
+     },
+     {
+      "ad": "Aile (2 hesap)",
+      "donem": "month",
+      "desen": "Aile \\(2 hesap\\).{0,90}?₺([\\d.,]*\\d) ?/ay"
+     },
+     {
+      "ad": "Aile (3 hesap)",
+      "donem": "month",
+      "desen": "Aile \\(3 hesap\\).{0,90}?₺([\\d.,]*\\d) ?/ay"
+     }
+    ]
+   }
+  ]
+ },
+ "S Sport+": {
+  "app_store": 1363881973,
+  "uygulama": "S Sport Plus",
+  "google_play": "com.ssportplus.dice"
+ },
+ "Claude": {
+  "app_store": 6473753684,
+  "uygulama": "Claude by Anthropic",
+  "google_play": "com.anthropic.claude"
+ },
+ "Midjourney": {},
+ "Canva": {
+  "app_store": 897446215,
+  "uygulama": "Canva: AI Video & Photo Editor",
+  "google_play": "com.canva.editor"
+ },
+ "Runway": {
+  "app_store": 1665024375,
+  "uygulama": "Runway: AI Image & Video",
+  "google_play": "com.runwayml.prod"
+ },
+ "VEED": {
+  "app_store": 6776691383,
+  "uygulama": "VEED - AI Video Creation",
+  "google_play": "com.apps.natautm.mnf"
+ },
+ "Google Workspace": {
+  "web": [
+   {
+    "url": "https://workspace.google.com/pricing?hl=tr",
+    "paketler": [
+     {
+      "ad": "Business Starter",
+      "donem": "month",
+      "desen": "Starter 3 ay.{0,60}?₺[\\d.,]+₺([\\d.,]*\\d)\\*"
+     },
+     {
+      "ad": "Business Standard",
+      "donem": "month",
+      "desen": "Standard 3 ay.{0,60}?₺[\\d.,]+₺([\\d.,]*\\d)\\*"
+     },
+     {
+      "ad": "Business Plus",
+      "donem": "month",
+      "desen": "Plus 3 ay.{0,60}?₺[\\d.,]+₺([\\d.,]*\\d)\\*"
+     }
+    ]
+   }
+  ]
+ },
+ "Google Cloud": {},
+ "Google Ads": {},
+ "Google Drive": {},
+ "Steam": {},
+ "Epic Games": {},
+ "PlayStation": {
+  "web": [
+   {
+    "url": "https://www.playstation.com/tr-tr/ps-plus/",
+    "paketler": [
+     {
+      "ad": "PS Plus Essential",
+      "donem": "month",
+      "desen": "ESSENTIAL aboneliğine dahildir(?:(?!aboneliğine).){0,260}?1 Aylık Plan ([\\d.,]*\\d) TL her ay"
+     },
+     {
+      "ad": "PS Plus Essential (yıllık)",
+      "donem": "year",
+      "desen": "ESSENTIAL aboneliğine dahildir(?:(?!aboneliğine).){0,120}?12 Aylık Plan ([\\d.,]*\\d) TL"
+     },
+     {
+      "ad": "PS Plus Extra",
+      "donem": "month",
+      "desen": "EXTRA aboneliğine dahildir(?:(?!aboneliğine).){0,260}?1 Aylık Plan ([\\d.,]*\\d) TL her ay"
+     },
+     {
+      "ad": "PS Plus Extra (yıllık)",
+      "donem": "year",
+      "desen": "EXTRA aboneliğine dahildir(?:(?!aboneliğine).){0,120}?12 Aylık Plan ([\\d.,]*\\d) TL"
+     },
+     {
+      "ad": "PS Plus Deluxe",
+      "donem": "month",
+      "desen": "DELUXE aboneliğine dahildir(?:(?!aboneliğine).){0,260}?1 Aylık Plan ([\\d.,]*\\d) TL her ay"
+     },
+     {
+      "ad": "PS Plus Deluxe (yıllık)",
+      "donem": "year",
+      "desen": "DELUXE aboneliğine dahildir(?:(?!aboneliğine).){0,120}?12 Aylık Plan ([\\d.,]*\\d) TL"
+     }
+    ]
+   }
+  ]
+ },
+ "Lightroom": {
+  "app_store": 878783582,
+  "uygulama": "Lightroom Photo Editor & Video",
+  "google_play": "com.adobe.lrmobile"
+ },
+ "Prequel": {
+  "app_store": 1325756279,
+  "uygulama": "Prequel: Photo & Video Filters",
+  "google_play": "com.prequel.app"
+ },
+ "Paramount+": {},
+ "tabii": {
+  "app_store": 1668441657,
+  "uygulama": "tabii",
+  "google_play": "com.trt.tabii.android",
+  "web": [
+   {
+    "url": "https://www.tabii.com/tr",
+    "paketler": [
+     {
+      "ad": "tabii Premium",
+      "donem": "month",
+      "desen": "PREMIUM ([\\d.,]*\\d)₺"
+     }
+    ]
+   }
+  ]
+ },
+ "Puhu TV": {
+  "app_store": 1139761721,
+  "uygulama": "puhutv",
+  "google_play": "com.dogusdigital.puhutv"
+ },
+ "Crunchyroll": {
+  "app_store": 329913454,
+  "uygulama": "Crunchyroll",
+  "google_play": "com.crunchyroll.crunchyroid"
+ },
+ "Tivibu": {
+  "app_store": 434604895,
+  "uygulama": "Tivibu GO: Live TV & Movies",
+  "google_play": "com.ttnet.tivibucep",
+  "web": [
+   {
+    "url": "https://www.tivibu.com.tr/paketler",
+    "paketler": [
+     {
+      "ad": "Tivibu GO Süper Paket",
+      "donem": "month",
+      "desen": "Sinema, Spor hepsi bir arada Aylık ([\\d.,]*\\d)₺"
+     },
+     {
+      "ad": "Tivibu GO Süper Paket (yıllık)",
+      "donem": "year",
+      "desen": "Sinema, Spor hepsi bir arada Aylık [\\d.,]+₺ Yıllık [\\d.,]+₺ ([\\d.,]*\\d)₺"
+     },
+     {
+      "ad": "Tivibu GO Sinema Paketi",
+      "donem": "month",
+      "desen": "diziler sizinle! Aylık ([\\d.,]*\\d)₺"
+     },
+     {
+      "ad": "Tivibu GO Sinema Paketi (yıllık)",
+      "donem": "year",
+      "desen": "diziler sizinle! Aylık [\\d.,]+₺ Yıllık [\\d.,]+₺ ([\\d.,]*\\d)₺"
+     }
+    ]
+   }
+  ]
+ },
+ "D-Smart": {
+  "app_store": 1108058778,
+  "uygulama": "D-Smart GO",
+  "google_play": "com.dsmart.go.android"
+ },
+ "Digiturk": {},
+ "F1 TV": {
+  "app_store": 1315007279,
+  "uygulama": "F1 TV",
+  "google_play": "com.formulaone.production"
+ },
+ "Strava": {
+  "app_store": 426826309,
+  "uygulama": "Strava: Run, Bike, Walk",
+  "google_play": "com.strava"
+ },
+ "YouTube Music": {
+  "app_store": 1017492454,
+  "uygulama": "YouTube Music: Songs, Podcasts",
+  "google_play": "com.google.android.apps.youtube.music",
+  "web": [
+   {
+    "url": "https://www.youtube.com/musicpremium?gl=TR&hl=tr",
+    "paketler": [
+     {
+      "ad": "Music Premium Bireysel (web)",
+      "donem": "month",
+      "desen": "Bireysel Aylık veya yıllık.{0,60}?Başlangıç fiyatı: ₺([\\d.,]*\\d)"
+     },
+     {
+      "ad": "Music Premium Aile (web)",
+      "donem": "month",
+      "desen": "Aile Aylık ₺([\\d.,]*\\d)"
+     },
+     {
+      "ad": "Music Premium Öğrenci (web)",
+      "donem": "month",
+      "desen": "Öğrenci Aylık ₺([\\d.,]*\\d)"
+     }
+    ]
+   }
+  ]
+ },
+ "Tidal": {},
+ "SoundCloud": {
+  "app_store": 336353151,
+  "uygulama": "SoundCloud: The Music You Love",
+  "google_play": "com.soundcloud.android"
+ },
+ "Microsoft Copilot": {
+  "app_store": 541164041,
+  "uygulama": "Microsoft Copilot",
+  "web": [
+   {
+    "url": "https://www.microsoft.com/tr-tr/microsoft-365/buy/compare-all-microsoft-365-products",
+    "paketler": [
+     {
+      "ad": "Microsoft 365 Bireysel (Copilot sınırlı)",
+      "donem": "year",
+      "desen": "Microsoft 365 Bireysel Abonelik ₺([\\d.,]*\\d)/yıl"
+     },
+     {
+      "ad": "Microsoft 365 Premium (Copilot dahil)",
+      "donem": "year",
+      "desen": "Microsoft 365 Premium Abonelik ₺([\\d.,]*\\d)/yıl"
+     }
+    ]
+   }
+  ]
+ },
+ "GitHub Copilot": {
+  "app_store": 1477376905,
+  "uygulama": "GitHub",
+  "google_play": "com.github.android"
+ },
+ "Cursor": {},
+ "Grok": {
+  "app_store": 6670324846,
+  "uygulama": "Grok - AI Assistant",
+  "google_play": "ai.x.grok"
+ },
+ "Poe": {
+  "app_store": 1640745955,
+  "uygulama": "Poe – Fast AI Chat",
+  "google_play": "com.poe.android"
+ },
+ "Suno": {
+  "app_store": 6480136315,
+  "uygulama": "Suno: Songs & Music Maker",
+  "google_play": "com.suno.android",
+  "web": [
+   {
+    "url": "https://suno.com/pricing",
+    "paketler": [
+     {
+      "ad": "Pro",
+      "donem": "month",
+      "desen": "commercial use rights\\. ₺([\\d.,]*\\d) ?₺[\\d.,]+ ?/ ?month"
+     },
+     {
+      "ad": "Pro (yıllık)",
+      "donem": "year",
+      "desen": "Billed ₺([\\d.,]*\\d)/year Get Pro"
+     },
+     {
+      "ad": "Premier",
+      "donem": "month",
+      "desen": "more credits\\. ₺([\\d.,]*\\d) ?₺[\\d.,]+ ?/ ?month"
+     },
+     {
+      "ad": "Premier (yıllık)",
+      "donem": "year",
+      "desen": "Billed ₺([\\d.,]*\\d)/year Get Premier"
+     }
+    ]
+   }
+  ]
+ },
+ "ElevenLabs": {
+  "app_store": 6743162587,
+  "uygulama": "ElevenLabs: AI Voice Generator",
+  "google_play": "io.elevenlabs.coreapp"
+ },
+ "Leonardo AI": {
+  "app_store": 1662773014,
+  "uygulama": "Leonardo.Ai - Image Generator",
+  "google_play": "ai.leonardo.leonardo"
+ },
+ "DeepL": {
+  "app_store": 1552407475,
+  "uygulama": "DeepL Translate",
+  "google_play": "com.deepl.mobiletranslator"
+ },
+ "Grammarly": {
+  "app_store": 1158877342,
+  "uygulama": "Grammarly: AI Keyboard & Voice",
+  "google_play": "com.grammarly.android.keyboard"
+ },
+ "Character.AI": {
+  "app_store": 1671705818,
+  "uygulama": "Character AI: Chat, Talk, Text",
+  "google_play": "ai.character.app"
+ },
+ "Lovable": {
+  "app_store": 6757471107,
+  "uygulama": "Lovable: Build Apps With AI",
+  "google_play": "dev.lovable.build"
+ },
+ "Kling AI": {
+  "app_store": 6738049229,
+  "uygulama": "Kling AI: AI Image&Video Maker",
+  "google_play": "kling.ai.video.chat"
+ },
+ "Pika": {
+  "app_store": 6680155400,
+  "uygulama": "Pika - AI Video",
+  "google_play": "com.higgs.ai.image.generator"
+ },
+ "iCloud+": {
+  "web": [
+   {
+    "url": "https://support.apple.com/tr-tr/108047",
+    "paketler": [
+     {
+      "ad": "iCloud+ 50 GB",
+      "donem": "month",
+      "desen": "Türkiye\\S* \\(TRY\\)(?: (?:50 GB|200 GB|2 TB|6 TB|12 TB)?:? ?[\\d.,]+ TL){0}(?: (?:50 GB|200 GB|2 TB|6 TB|12 TB):)? ([\\d.,]*\\d) TL"
+     },
+     {
+      "ad": "iCloud+ 200 GB",
+      "donem": "month",
+      "desen": "Türkiye\\S* \\(TRY\\)(?: (?:50 GB|200 GB|2 TB|6 TB|12 TB)?:? ?[\\d.,]+ TL){1}(?: (?:50 GB|200 GB|2 TB|6 TB|12 TB):)? ([\\d.,]*\\d) TL"
+     },
+     {
+      "ad": "iCloud+ 2 TB",
+      "donem": "month",
+      "desen": "Türkiye\\S* \\(TRY\\)(?: (?:50 GB|200 GB|2 TB|6 TB|12 TB)?:? ?[\\d.,]+ TL){2}(?: (?:50 GB|200 GB|2 TB|6 TB|12 TB):)? ([\\d.,]*\\d) TL"
+     },
+     {
+      "ad": "iCloud+ 6 TB",
+      "donem": "month",
+      "desen": "Türkiye\\S* \\(TRY\\)(?: (?:50 GB|200 GB|2 TB|6 TB|12 TB)?:? ?[\\d.,]+ TL){3}(?: (?:50 GB|200 GB|2 TB|6 TB|12 TB):)? ([\\d.,]*\\d) TL"
+     },
+     {
+      "ad": "iCloud+ 12 TB",
+      "donem": "month",
+      "desen": "Türkiye\\S* \\(TRY\\)(?: (?:50 GB|200 GB|2 TB|6 TB|12 TB)?:? ?[\\d.,]+ TL){4}(?: (?:50 GB|200 GB|2 TB|6 TB|12 TB):)? ([\\d.,]*\\d) TL"
+     }
+    ]
+   }
+  ]
+ },
+ "Dropbox": {
+  "app_store": 327630330,
+  "uygulama": "Dropbox: Cloud File Storage",
+  "google_play": "com.dropbox.android"
+ },
+ "MEGA": {
+  "app_store": 706857885,
+  "uygulama": "MEGA: Encrypted Cloud Storage",
+  "google_play": "mega.privacy.android.app"
+ },
+ "pCloud": {
+  "app_store": 692002098,
+  "uygulama": "pCloud - Cloud Storage",
+  "google_play": "com.pcloud.pcloud"
+ },
+ "Proton Drive": {
+  "app_store": 1509667851,
+  "uygulama": "Proton Drive: Cloud Storage",
+  "google_play": "me.proton.android.drive"
+ },
+ "OneDrive": {
+  "app_store": 477537958,
+  "uygulama": "Microsoft OneDrive",
+  "google_play": "com.microsoft.skydrive",
+  "web": [
+   {
+    "url": "https://www.microsoft.com/tr-tr/microsoft-365/buy/compare-all-microsoft-365-products",
+    "paketler": [
+     {
+      "ad": "Microsoft 365 Bireysel (1 TB)",
+      "donem": "month",
+      "desen": "Microsoft 365 Bireysel Abonelik ₺[\\d.,]+/yıl.{0,80}?satın alın:? ₺([\\d.,]*\\d)/ay"
+     },
+     {
+      "ad": "Microsoft 365 Bireysel (1 TB) (yıllık)",
+      "donem": "year",
+      "desen": "Microsoft 365 Bireysel Abonelik ₺([\\d.,]*\\d)/yıl"
+     },
+     {
+      "ad": "Microsoft 365 Aile (6 kişiye kadar, 2 TB)",
+      "donem": "month",
+      "desen": "Microsoft 365 Aile Abonelik ₺[\\d.,]+/yıl.{0,80}?satın alın:? ₺([\\d.,]*\\d)/ay"
+     },
+     {
+      "ad": "Microsoft 365 Aile (6 kişiye kadar, 2 TB) (yıllık)",
+      "donem": "year",
+      "desen": "Microsoft 365 Aile Abonelik ₺([\\d.,]*\\d)/yıl"
+     },
+     {
+      "ad": "Microsoft 365 Premium (2 TB)",
+      "donem": "month",
+      "desen": "Microsoft 365 Premium Abonelik ₺[\\d.,]+/yıl.{0,80}?satın alın:? ₺([\\d.,]*\\d)/ay"
+     },
+     {
+      "ad": "Microsoft 365 Premium (2 TB) (yıllık)",
+      "donem": "year",
+      "desen": "Microsoft 365 Premium Abonelik ₺([\\d.,]*\\d)/yıl"
+     }
+    ]
+   },
+   {
+    "url": "https://www.microsoft.com/tr-tr/microsoft-365/onedrive/online-cloud-storage",
+    "paketler": [
+     {
+      "ad": "Microsoft 365 Temel (100 GB) (yıllık)",
+      "donem": "year",
+      "desen": "Microsoft 365 Temel ₺([\\d.,]*\\d) ?/ ?yıl"
+     }
+    ]
+   }
+  ]
+ },
+ "Box": {
+  "app_store": 290853822,
+  "uygulama": "Box: The power of Content + AI",
+  "google_play": "com.boxaeye.app"
+ },
+ "Kaspersky": {
+  "app_store": 1089969624,
+  "uygulama": "VPN & Security by Kaspersky"
+ },
+ "Bitdefender": {
+  "app_store": 1255893012,
+  "uygulama": "Bitdefender Mobile Security",
+  "google_play": "com.bitdefender.security"
+ },
+ "McAfee": {
+  "app_store": 724596345,
+  "uygulama": "McAfee: Stay Secure & Private",
+  "google_play": "com.wsandroid.suite"
+ },
+ "Malwarebytes": {},
+ "Trend Micro": {
+  "app_store": 630442428,
+  "uygulama": "Trend Micro Mobile Security"
+ },
+ "F-Secure": {
+  "app_store": 572847748,
+  "uygulama": "F-Secure: Total Security & VPN",
+  "google_play": "com.fsecure.ms.safe"
+ },
+ "1Password": {
+  "app_store": 1511601750,
+  "uygulama": "1Password: Password Manager",
+  "google_play": "com.onepassword.android"
+ },
+ "Bitwarden": {
+  "app_store": 1137397744,
+  "uygulama": "Bitwarden Password Manager",
+  "google_play": "com.x8bit.bitwarden"
+ },
+ "LastPass": {
+  "app_store": 324613447,
+  "uygulama": "LastPass Password Manager",
+  "google_play": "com.lastpass.lpandroid"
+ },
+ "Proton Pass": {
+  "app_store": 6443490629,
+  "uygulama": "Proton Pass - Password Manager",
+  "google_play": "proton.android.pass"
+ },
+ "NordVPN": {
+  "app_store": 905953485,
+  "uygulama": "NordVPN: VPN Fast & Secure",
+  "google_play": "com.nordvpn.android"
+ },
+ "ExpressVPN": {
+  "app_store": 886492891,
+  "uygulama": "ExpressVPN: Ultra Secure VPN",
+  "google_play": "com.expressvpn.vpn"
+ },
+ "Surfshark": {
+  "app_store": 1391782046,
+  "uygulama": "Surfshark: VPN Unlimited",
+  "google_play": "com.surfshark.vpnclient.android"
+ },
+ "Proton VPN": {
+  "app_store": 1437005085,
+  "uygulama": "Proton VPN: Fast & Secure",
+  "google_play": "ch.protonvpn.android"
+ },
+ "CyberGhost": {
+  "app_store": 583009522,
+  "uygulama": "CyberGhost: Safe & Private VPN",
+  "google_play": "de.mobileconcepts.cyberghost"
+ },
+ "Mullvad": {
+  "app_store": 1488466513,
+  "uygulama": "Mullvad VPN",
+  "google_play": "net.mullvad.mullvadvpn"
+ },
+ "IPVanish": {
+  "app_store": 763638165,
+  "uygulama": "IPVanish VPN: Fast & Secure",
+  "google_play": "com.ixolit.ipvanish"
+ },
+ "Windscribe": {
+  "app_store": 1129435228,
+  "uygulama": "VPN & Ad Blocker – Windscribe",
+  "google_play": "com.windscribe.vpn"
+ },
+ "TunnelBear": {
+  "app_store": 564842283,
+  "uygulama": "TunnelBear: Safe and Fast VPN",
+  "google_play": "com.tunnelbear.android"
+ },
+ "Notion": {
+  "app_store": 1232780281,
+  "uygulama": "Notion: notes, tasks, AI",
+  "google_play": "notion.id"
+ },
+ "Evernote": {
+  "app_store": 281796108,
+  "uygulama": "Evernote - AI Notes Organizer",
+  "google_play": "com.evernote",
+  "web": [
+   {
+    "url": "https://evernote.com/en-us/compare-plans",
+    "paketler": [
+     {
+      "ad": "Starter (yıllık)",
+      "donem": "year",
+      "desen": "Starter ₺[\\d.,]+ ?/ ?month Pay ₺([\\d.,]*\\d) ?/ ?year"
+     },
+     {
+      "ad": "Advanced (yıllık)",
+      "donem": "year",
+      "desen": "Advanced ₺[\\d.,]+ ?/ ?month Pay ₺([\\d.,]*\\d) ?/ ?year"
+     }
+    ]
+   }
+  ]
+ },
+ "Todoist": {
+  "app_store": 572688855,
+  "uygulama": "Todoist: To Do List & Calendar",
+  "google_play": "com.todoist"
+ },
+ "Zoom": {
+  "app_store": 546505307,
+  "uygulama": "Zoom Workplace",
+  "google_play": "us.zoom.videomeetings"
+ },
+ "Adobe Creative Cloud": {},
+ "Adobe Acrobat": {
+  "app_store": 469337564,
+  "uygulama": "Acrobat Reader: PDF Editor",
+  "google_play": "com.adobe.reader"
+ },
+ "Adobe Photoshop": {
+  "app_store": 1457771281,
+  "uygulama": "Adobe Photoshop"
+ },
+ "Adobe Premiere Pro": {
+  "app_store": 6742757464,
+  "uygulama": "Adobe Premiere: Video Editor",
+  "google_play": "com.adobe.premiere"
+ },
+ "Adobe Express": {
+  "app_store": 1051937863,
+  "uygulama": "Adobe Express: Create Anything",
+  "google_play": "com.adobe.spark.post"
+ },
+ "Figma": {
+  "app_store": 1152747299,
+  "uygulama": "Figma",
+  "google_play": "com.figma.mirror"
+ },
+ "Trello": {
+  "app_store": 461504587,
+  "uygulama": "Trello: Daily Task Tracker",
+  "google_play": "com.trello"
+ },
+ "Miro": {
+  "app_store": 1180074773,
+  "uygulama": "Miro: your visual workspace",
+  "google_play": "com.realtimeboard"
+ },
+ "Zapier": {},
+ "Zoho": {},
+ "LinkedIn Premium": {
+  "app_store": 288429040,
+  "uygulama": "LinkedIn: Job Search & Career",
+  "google_play": "com.linkedin.android"
+ },
+ "Videoleap": {
+  "app_store": 1255135442,
+  "uygulama": "Videoleap - AI Video Editor",
+  "google_play": "com.lightricks.videoleap"
+ },
+ "Remini": {
+  "app_store": 1470373330,
+  "uygulama": "Remini - AI Photo Enhancer",
+  "google_play": "com.bigwinepot.nwdn.international"
+ },
+ "FaceApp": {
+  "app_store": 1180884341,
+  "uygulama": "FaceApp: Perfect Face Editor",
+  "google_play": "io.faceapp"
+ },
+ "Facetune": {
+  "app_store": 1149994032,
+  "uygulama": "Facetune: Video & Photo Editor",
+  "google_play": "com.lightricks.facetune.free"
+ },
+ "VSCO": {
+  "app_store": 588013838,
+  "uygulama": "VSCO: Photo Editor",
+  "google_play": "com.vsco.cam"
+ },
+ "Photoroom": {
+  "app_store": 1455009060,
+  "uygulama": "Photoroom: AI Photo & Video",
+  "google_play": "com.photoroom.app"
+ },
+ "Epidemic Sound": {
+  "app_store": 1551131470,
+  "uygulama": "Epidemic Sound Music for Video",
+  "google_play": "com.epidemicsound.player"
+ },
+ "Artlist": {},
+ "Envato Elements": {},
+ "Trendyol Plus": {},
+ "Yemeksepeti Pro": {},
+ "Getir": {
+  "app_store": 995280265,
+  "uygulama": "getir: groceries, food&beyond",
+  "google_play": "com.getir"
+ },
+ "Uber One": {
+  "app_store": 368677368,
+  "uygulama": "Uber: Rides, eats, and more",
+  "google_play": "com.ubercab"
+ },
+ "Xbox Game Pass": {
+  "web": [
+   {
+    "url": "https://www.xbox.com/tr-TR/xbox-game-pass",
+    "paketler": [
+     {
+      "ad": "Xbox Game Pass Essential",
+      "donem": "month",
+      "desen": "Essential ₺([\\d.,]*\\d) ödeyin"
+     },
+     {
+      "ad": "Xbox Game Pass Premium",
+      "donem": "month",
+      "desen": "Premium ₺([\\d.,]*\\d) ödeyin"
+     },
+     {
+      "ad": "Xbox Game Pass Ultimate",
+      "donem": "month",
+      "desen": "Ultimate ₺([\\d.,]*\\d) ödeyin"
+     },
+     {
+      "ad": "PC Game Pass",
+      "donem": "month",
+      "desen": "Yalnızca bilgisayar ₺([\\d.,]*\\d) ödeyin"
+     }
+    ]
+   }
+  ]
+ },
+ "Nintendo Switch Online": {},
+ "EA Play": {},
+ "Ubisoft+": {},
+ "Apple Arcade": {},
+ "GeForce NOW": {},
+ "Discord Nitro": {},
+ "Roblox Premium": {},
+ "Twitch": {
+  "app_store": 460177396,
+  "uygulama": "Twitch: Live Streaming",
+  "google_play": "tv.twitch.android.app"
+ },
+ "Apple One": {},
+ "Duolingo": {
+  "app_store": 570060128,
+  "uygulama": "Duolingo: Language & Chess",
+  "google_play": "com.duolingo"
+ },
+ "Coursera Plus": {
+  "app_store": 736535961,
+  "uygulama": "Coursera: Grow your career",
+  "google_play": "org.coursera.android"
+ },
+ "Udemy": {
+  "app_store": 562413829,
+  "uygulama": "Udemy Online Video Courses",
+  "google_play": "com.udemy.android"
+ },
+ "MasterClass": {},
+ "Busuu": {
+  "app_store": 379968583,
+  "uygulama": "Busuu: Language Learning",
+  "google_play": "com.busuu.android.enc"
+ },
+ "Memrise": {
+  "app_store": 635966718,
+  "uygulama": "Memrise: Language Learning App",
+  "google_play": "com.memrise.android.memrisecompanion"
+ },
+ "Quizlet": {
+  "app_store": 546473125,
+  "uygulama": "Quizlet: AI-powered flashcards",
+  "google_play": "com.quizlet.quizletandroid"
+ },
+ "Codecademy": {},
+ "Fitbit Premium": {
+  "app_store": 462638897,
+  "uygulama": "Google Health (Fitbit)",
+  "google_play": "com.fitbit.FitbitMobile"
+ },
+ "Calm": {
+  "app_store": 571800810,
+  "uygulama": "Calm: Sleep & Meditation",
+  "google_play": "com.calm.android"
+ },
+ "MyFitnessPal": {
+  "app_store": 341232718,
+  "uygulama": "MyFitnessPal: Calorie Counter",
+  "google_play": "com.myfitnesspal.android",
+  "web": [
+   {
+    "url": "https://www.myfitnesspal.com/premium",
+    "paketler": [
+     {
+      "ad": "Premium",
+      "donem": "month",
+      "desen": "Monthly Plan.{0,80}?TRY ([\\d.,]*\\d)/ ?month"
+     },
+     {
+      "ad": "Premium (yıllık)",
+      "donem": "year",
+      "desen": "TRY ([\\d.,]*\\d)/ ?year"
+     }
+    ]
+   }
+  ]
+ },
+ "GitHub": {
+  "app_store": 1477376905,
+  "uygulama": "GitHub",
+  "google_play": "com.github.android"
+ },
+ "JetBrains": {},
+ "Cloudflare": {
+  "app_store": 1423538627,
+  "uygulama": "1.1.1.1: Faster Internet",
+  "google_play": "com.cloudflare.onedotonedotonedotone"
+ },
+ "Hostinger": {},
+ "Telegram Premium": {
+  "app_store": 686449807,
+  "uygulama": "Telegram Messenger",
+  "google_play": "org.telegram.messenger"
+ },
+ "X Premium": {
+  "app_store": 333903271,
+  "uygulama": "X",
+  "google_play": "com.twitter.android"
+ },
+ "Snapchat+": {
+  "app_store": 447188370,
+  "uygulama": "Snapchat: Chat with friends",
+  "google_play": "com.snapchat.android"
+ },
+ "Tinder": {
+  "app_store": 547702041,
+  "uygulama": "Tinder Dating App: Meet & Date",
+  "google_play": "com.tinder"
+ },
+ "Bumble": {
+  "app_store": 930441707,
+  "uygulama": "Bumble Dating app: Chat & Date",
+  "google_play": "com.bumble.app"
+ },
+ "Hinge": {
+  "app_store": 595287172,
+  "uygulama": "Hinge Dating App: Meet & Date",
+  "google_play": "co.hinge.app"
+ },
+ "Reddit Premium": {
+  "app_store": 1064216828,
+  "uygulama": "Reddit",
+  "google_play": "com.reddit.frontpage"
+ },
+ "Truecaller": {},
+ "Turkcell": {},
+ "Vodafone": {},
+ "Türk Telekom": {},
+ "Superonline": {},
+ "TurkNet": {},
+ "Google Play": {},
+ "Instagram": {
+  "app_store": 389801252,
+  "uygulama": "Instagram",
+  "google_play": "com.instagram.android"
+ },
+ "Facebook": {
+  "app_store": 284882215,
+  "uygulama": "Facebook",
+  "google_play": "com.facebook.katana"
+ },
+ "WhatsApp": {
+  "app_store": 310633997,
+  "uygulama": "WhatsApp",
+  "google_play": "com.whatsapp"
+ },
+ "Meta One": {},
+ "TopView": {
+  "app_store": 6755100356,
+  "uygulama": "Topview: AI Video Studio",
+  "google_play": "com.topview.aigc"
+ },
+ "Audible": {
+  "app_store": 379693831,
+  "uygulama": "Audible: Audiobooks & Podcasts",
+  "google_play": "com.audible.application"
+ },
+ "Muud": {
+  "app_store": 416551514,
+  "uygulama": "Muud: Müzik dinle & indir",
+  "google_play": "com.ttnet.muzik",
+  "web": [
+   {
+    "url": "https://www.muud.com.tr/",
+    "paketler": [
+     {
+      "ad": "Muud Müzik Premium",
+      "donem": "month",
+      "desen": "Tek Kişilik Paket Aylık ([\\d.,]*\\d) ?TL"
+     },
+     {
+      "ad": "Muud Müzik Premium Öğrenci",
+      "donem": "month",
+      "desen": "Öğrencilere Özel Paket Aylık ([\\d.,]*\\d) ?TL"
+     },
+     {
+      "ad": "Muud Müzik Premium Aile",
+      "donem": "month",
+      "desen": "5 Kişilik Paket Aylık ([\\d.,]*\\d) ?TL"
+     },
+     {
+      "ad": "Muud Müzik Premium Duo",
+      "donem": "month",
+      "desen": "\\+1 kullanıcı Aylık ([\\d.,]*\\d) ?TL"
+     },
+     {
+      "ad": "Muud Premium 12 Aylık",
+      "donem": "year",
+      "desen": "12 Ay Geçerli Paket Aylık ([\\d.,]*\\d) ?TL"
+     }
+    ]
+   }
+  ]
+ },
+ "Lifebox": {
+  "app_store": 665036334,
+  "uygulama": "lifebox: Storage & Backup",
+  "google_play": "tr.com.turkcell.akillidepo"
+ },
+ "Getcontact": {
+  "app_store": 1010631459,
+  "uygulama": "Getcontact: Spam Caller ID",
+  "google_play": "app.source.getcontact"
+ },
+ "Babbel": {
+  "app_store": 829587759,
+  "uygulama": "Babbel - Language Learning",
+  "google_play": "com.babbel.mobile.android.en"
+ },
+ "Headspace": {
+  "app_store": 493145008,
+  "uygulama": "Headspace: Sleep & Meditation",
+  "google_play": "com.getsomeheadspace.android"
+ },
+ "Meditopia": {
+  "app_store": 1190294015,
+  "uygulama": "Meditopia: Sleep, Meditation",
+  "google_play": "app.meditasyon"
+ },
+ "CamScanner": {
+  "app_store": 388627783,
+  "uygulama": "CamScanner - PDF Scanner App",
+  "google_play": "com.intsig.camscanner"
+ },
+ "HeyGen": {
+  "app_store": 6711356409,
+  "uygulama": "AI Video Generator - HeyGen",
+  "google_play": "ai.video.generator"
+ },
+ "Manus": {
+  "app_store": 6740909540,
+  "uygulama": "Manus - AI Agent & Automation",
+  "google_play": "tech.butterfly.app"
+ },
+ "ChatOn": {
+  "app_store": 1661308505,
+  "uygulama": "ChatOn AI - Chat Bot Assistant",
+  "google_play": "ai.chat.gpt.bot"
+ },
+ "Captions": {
+  "app_store": 1541407007,
+  "uygulama": "Captions: AI Edits Your Video",
+  "google_play": "com.nocap.captions"
+ },
+ "InShot": {
+  "app_store": 997362197,
+  "uygulama": "InShot - AI Video Editor",
+  "google_play": "com.camerasideas.instashot"
+ },
+ "Meitu": {
+  "app_store": 416048305,
+  "uygulama": "Meitu: AI Photo & Video Editor",
+  "google_play": "com.mt.mtxx.mtxx"
+ },
+ "BeautyPlus": {
+  "app_store": 622434129,
+  "uygulama": "BeautyPlus-Selfie Photo Editor",
+  "google_play": "com.commsource.beautyplus"
+ },
+ "WeTransfer": {
+  "app_store": 1569379048,
+  "uygulama": "WeTransfer: Transfer Files",
+  "google_play": "com.wetransfer.transfer"
+ },
+ "WPS Office": {
+  "app_store": 1491101673,
+  "uygulama": "WPS Office-AI Doc, PDF, Sheet",
+  "google_play": "cn.wps.moffice_eng"
+ },
+ "VeePN": {
+  "app_store": 1246703610,
+  "uygulama": "VPN Proxy Master Turbo | VeePN",
+  "google_play": "free.vpn.unblock.proxy.vpn.master.pro"
+ },
+ "Blinkist": {
+  "app_store": 568839295,
+  "uygulama": "Blinkist: Book Summaries Daily",
+  "google_play": "com.blinkslabs.blinkist.android"
+ },
+ "Smule": {
+  "app_store": 509993510,
+  "uygulama": "Smule: Sing Karaoke & Music",
+  "google_play": "com.smule.singandroid"
+ },
+ "Praktika": {
+  "app_store": 1624701477,
+  "uygulama": "Praktika – AI Language Tutor",
+  "google_play": "ai.praktika.android"
+ },
+ "Speak": {
+  "app_store": 1286609883,
+  "uygulama": "Speak: Language Learning",
+  "google_play": "com.selabs.speak"
+ },
+ "HelloTalk": {
+  "app_store": 557130558,
+  "uygulama": "HelloTalk - Language Learning",
+  "google_play": "com.hellotalk"
+ },
+ "YAZIO": {
+  "app_store": 946099227,
+  "uygulama": "AI Calorie Counter by Yazio",
+  "google_play": "com.yazio.android"
+ },
+ "Badoo": {
+  "app_store": 351331194,
+  "uygulama": "Badoo: Dating app & Friends",
+  "google_play": "com.badoo.mobile"
+ },
+ "Transkriptor": {
+  "app_store": 1610386353,
+  "uygulama": "Transkriptor - Speech to Text",
+  "google_play": "com.transkriptor.app"
+ },
+ "Gamma": {
+  "app_store": 6768404578,
+  "uygulama": "Gamma: AI Slides & Design",
+  "google_play": "app.gamma.mobile"
+ },
+ "Speechify": {
+  "app_store": 1209815023,
+  "uygulama": "Speechify – Text to Speech",
+  "google_play": "com.cliffweitzman.speechify2"
+ },
+ "Lingokids": {
+  "app_store": 1002043426,
+  "uygulama": "Lingokids: Games & Shows",
+  "google_play": "es.monkimun.lingokids"
+ },
+ "Bundle": {
+  "app_store": 830521905,
+  "uygulama": "Bundle News: Breaking & Local",
+  "google_play": "com.dwarfplanet.bundle"
+ },
+ "idefix": {
+  "web": [
+   {
+    "url": "https://www.idefix.com/premium",
+    "paketler": [
+     {
+      "ad": "idefix Premium",
+      "donem": "month",
+      "desen": "Sonraki Aylarda ([\\d.,]*\\d) TL"
+     },
+     {
+      "ad": "idefix Premium (yıllık)",
+      "donem": "year",
+      "desen": "Premium Yıllık Paket(?: Avantajlı Fiyat)? ([\\d.,]*\\d) TL"
+     }
+    ]
+   }
+  ]
+ },
+ "Adobe Audition": {},
+ "Adobe Animate": {},
+ "Adobe Dreamweaver": {},
+ "Adobe InCopy": {},
+ "Adobe Illustrator (iPad)": {},
+ "Adobe Substance 3D": {},
+ "Adobe Stock": {},
+ "Adobe Firefly": {
+  "app_store": 6742595426,
+  "uygulama": "Adobe Firefly"
+ },
+ "Photoshop Express": {
+  "app_store": 331975235,
+  "uygulama": "Photoshop Express Photo Editor",
+  "google_play": "com.adobe.psmobile"
+ },
+ "Adobe Scan": {
+  "app_store": 1199564834,
+  "uygulama": "Adobe Scan: PDF & OCR Scanner",
+  "google_play": "com.adobe.scan.android"
+ },
+ "Windy": {
+  "app_store": 1161387262,
+  "uygulama": "Windy.com: Weather & Radar",
+  "google_play": "com.windyty.android"
+ },
+ "The Weather Channel": {
+  "app_store": 295646461,
+  "uygulama": "Weather - The Weather Channel",
+  "google_play": "com.weather.Weather"
+ },
+ "Windy.app": {
+  "app_store": 997079492,
+  "uygulama": "Windy.app — Wind, Tides, Radar",
+  "google_play": "co.windyapp.android"
+ },
+ "AccuWeather": {
+  "app_store": 300048137,
+  "uygulama": "AccuWeather Weather Forecast",
+  "google_play": "com.accuweather.android"
+ },
+ "Hava Durumu Radar": {
+  "app_store": 545993260,
+  "uygulama": "Weather & Radar",
+  "google_play": "de.wetteronline.wetterapp"
+ },
+ "Shahid": {
+  "app_store": 879915134,
+  "uygulama": "MBC Shahid",
+  "google_play": "net.mbc.shahid"
+ },
+ "Theatre Clix": {},
+ "Frink": {
+  "app_store": 1538561803,
+  "uygulama": "Frink - Kahve Üyeliği",
+  "google_play": "com.tiac.frink"
+ }
+}
