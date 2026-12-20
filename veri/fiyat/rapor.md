@@ -3,7 +3,7 @@
 Öneridir; yayındaki katalog değişmedi.
 
 - Servis: 223 · paket: 749
-- Doğrulandı (aynı): 411 · değişti: 1 · sana sorulacak: 22 · okunamadı: 315
+- Doğrulandı (aynı): 431 · değişti: 1 · sana sorulacak: 16 · okunamadı: 301
 
 ## Değişenler (1)
 
@@ -11,25 +11,19 @@
 |---|---|---|---|---|---|---|
 | Google One | Google AI Plus 2 TB (yıllık) | yıllık | ₺3.649,99 | - | ₺4.999,99 |  |
 
-## Sana sorulacaklar (22)
+## Sana sorulacaklar (16)
 
 | Servis | Paket | Dönem | Katalogda | Web | App Store | Not |
 |---|---|---|---|---|---|---|
 | AVG | Ultimate | yıllık | ₺479,00 | - | ₺199,99 | değişim çok büyük |
 | Picsart | Pro (yıllık) | yıllık | ₺239,99 | - | ₺999,99 | değişim çok büyük |
 | Picsart | Pro (haftalık) | haftalık | ₺49,99 | - | ₺104,99 | değişim çok büyük |
-| Max | Standart | aylık | ₺229,90 | - | ₺259,90 | App Store fiyatı farklı; katalogdaki web fiyatı olabilir |
-| Max | Özel | aylık | ₺299,90 | - | ₺349,90 | App Store fiyatı farklı; katalogdaki web fiyatı olabilir |
-| Max | Standart (yıllık) | yıllık | ₺2.299,00 | - | ₺2.599,99 | App Store fiyatı farklı; katalogdaki web fiyatı olabilir |
-| Max | Özel (yıllık) | yıllık | ₺2.999,00 | - | ₺3.549,99 | App Store fiyatı farklı; katalogdaki web fiyatı olabilir |
 | Google Workspace | Business Starter | aylık | - | ₺71,20 | - | fiyatı yoktu |
 | Google Workspace | Business Standard | aylık | - | ₺142,40 | - | fiyatı yoktu |
 | Google Workspace | Business Plus | aylık | - | ₺223,70 | - | fiyatı yoktu |
 | GitHub Copilot | Copilot Pro (iOS) | aylık | ₺299,99 | - | ₺26,99 | değişim çok büyük; Google Play aralığının çok dışında |
 | Kling AI | Standard Membership | haftalık | ₺79,99 | - | - | App Store'da aynı adla birkaç fiyat: ₺69,99, ₺99,99 |
 | NordVPN | 1-month plan (App Store TR) | aylık | ₺299,99 | - | - | App Store'da aynı adla birkaç fiyat: ₺44,99, ₺64,99, ₺132,99 |
-| Adobe Acrobat | Acrobat Studio | aylık | ₺839,00 | - | ₺1.499,99 | App Store fiyatı farklı; katalogdaki web fiyatı olabilir |
-| Adobe Acrobat | Acrobat Premium - Yearly | yıllık | ₺319,99 | - | - | App Store'da aynı adla birkaç fiyat: ₺1.499,99, ₺3.999,99 |
 | LinkedIn Premium | Career | aylık | - | - | ₺109,99 | fiyatı yoktu; yalnız App Store'da var |
 | LinkedIn Premium | Business | aylık | - | - | ₺219,99 | fiyatı yoktu; yalnız App Store'da var |
 | MyFitnessPal | Premium | aylık | - | ₺26,99 | - | fiyatı yoktu |
@@ -38,7 +32,7 @@
 | HeyGen | HeyGen Creator Weekly | haftalık | ₺449,99 | - | ₺49.999,99 | değişim çok büyük; Google Play aralığının çok dışında |
 | HeyGen | Starter Monthly | aylık | ₺449,99 | - | ₺49.999,99 | değişim çok büyük; Google Play aralığının çok dışında |
 
-## Katalogda olmayan paketler (151)
+## Katalogda olmayan paketler (150)
 
 - TV+: Aylık Premium TV+ (aylık) ₺169,99
 - Prime Video: Prime (aylık) ₺99,90
@@ -127,7 +121,6 @@
 - TunnelBear: Unlimited data for any 5 devices (yıllık) ₺129,99
 - Evernote: Starter (yıllık) (yıllık) ₺759,99
 - Evernote: Advanced (yıllık) (yıllık) ₺5.399,00
-- Adobe Acrobat: Adobe Acrobat Studio - Yearly (yıllık) ₺12.999,99
 - LinkedIn Premium: Premium Career (yıllık) ₺659,99
 - LinkedIn Premium: Premium Business (yıllık) ₺1.799,99
 - Videoleap: Videoleap Subscription (aylık) ₺219,99
@@ -192,9 +185,10 @@
 - Shahid: VIP | Sports (aylık) ₺309,99
 - Shahid: VIP | Sports (yıllık) ₺3.299,99
 
-## Hiçbir paketi doğrulanamayan servisler (79)
+## Hiçbir paketi doğrulanamayan servisler (77)
 
-Apple TV+, TorBox, Prime Video, ESET, Avast, CapCut, Magnific, Hepsiburada, Pazarama, Higgsfield, Exxen, TOD, beIN CONNECT, Midjourney, Google Drive, Epic Games, Prequel, Paramount+, Puhu TV, Tidal, Cursor, DeepL, Character.AI, Lovable, Malwarebytes, Bitwarden, Adobe Creative Cloud, Figma, Trello, Miro, Zapier, Zoho, Videoleap, FaceApp, Facetune, Photoroom, Epidemic Sound, Artlist, Envato Elements, Trendyol Plus, Yemeksepeti Pro, Uber One, Nintendo Switch Online, EA Play, Ubisoft+, Apple Arcade, GeForce NOW, Discord Nitro, Roblox Premium, Twitch, Apple One, Duolingo, Coursera Plus, MasterClass, Memrise, Quizlet, Codecademy, Fitbit Premium, Calm, GitHub, JetBrains, Cloudflare, Hostinger, X Premium, Tinder, Bumble, Hinge, Truecaller, Facebook, WhatsApp, Meta One, InShot, Adobe Audition, Adobe Animate, Adobe Dreamweaver, Adobe InCopy, Adobe Illustrator (iPad), Adobe Substance 3D, Adobe Stock
+Apple TV+, TorBox, Prime Video, ESET, Avast, CapCut, Hepsiburada, Pazarama, Higgsfield, Exxen, TOD, beIN CONNECT, Midjourney, Google Drive, Epic Games, Prequel, Paramount+, Puhu TV, Tidal, Cursor, DeepL, Character.AI, Lovable, Malwarebytes, Bitwarden, Figma, Trello, Miro, Zapier, Zoho, Videoleap, FaceApp, Facetune, Photoroom, Epidemic Sound, Artlist, Envato Elements, Trendyol Plus, Yemeksepeti Pro, Uber One, Nintendo Switch Online, EA Play, Ubisoft+, Apple Arcade, GeForce NOW, Discord Nitro, Roblox Premium, Twitch, Apple One, Duolingo, Coursera Plus, MasterClass, Memrise, Quizlet, Codecademy, Fitbit Premium, Calm, GitHub, JetBrains, Cloudflare, Hostinger, X Premium, Tinder, Bumble, Hinge, Truecaller, Facebook, WhatsApp, Meta One, InShot, Adobe Audition, Adobe Animate, Adobe Dreamweaver, Adobe InCopy, Adobe Illustrator (iPad), Adobe Substance 3D, Adobe Stock
 
-## Okuma hataları (0)
+## Okuma hataları (1)
 
+- Max (web): Reklamlı Temel: bulunamadı

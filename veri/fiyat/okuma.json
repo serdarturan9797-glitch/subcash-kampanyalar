@@ -873,7 +873,24 @@
     1849900
    ]
   ],
-  "google_play": null
+  "google_play": null,
+  "web": [
+   {
+    "ad": "Premium",
+    "donem": "month",
+    "fiyat": 67500
+   },
+   {
+    "ad": "Plus",
+    "donem": "month",
+    "fiyat": 151800
+   },
+   {
+    "ad": "Pro",
+    "donem": "month",
+    "fiyat": 371000
+   }
+  ]
  },
  "Hepsiburada": {
   "okundu": "2026-12-20",
@@ -1138,7 +1155,9 @@
  },
  "Max": {
   "okundu": "2026-12-20",
-  "hata": {},
+  "hata": {
+   "web": "Reklamlı Temel: bulunamadı"
+  },
   "app_store": [
    [
     "Standard",
@@ -1160,6 +1179,18 @@
   "google_play": [
    4399,
    420336
+  ],
+  "web": [
+   {
+    "ad": "Standart",
+    "donem": "month",
+    "fiyat": 25990
+   },
+   {
+    "ad": "Özel",
+    "donem": "month",
+    "fiyat": 34990
+   }
   ]
  },
  "Exxen": {
@@ -1799,6 +1830,18 @@
   "google_play": [
    1399,
    2652999
+  ],
+  "web": [
+   {
+    "ad": "Lightroom (1 TB)",
+    "donem": "month",
+    "fiyat": 40900
+   },
+   {
+    "ad": "Fotoğrafçılık planı (Lightroom + Photoshop)",
+    "donem": "month",
+    "fiyat": 66900
+   }
   ]
  },
  "Prequel": {
@@ -4066,48 +4109,85 @@
  },
  "Adobe Creative Cloud": {
   "okundu": "2026-12-20",
-  "hata": {}
+  "hata": {},
+  "web": [
+   {
+    "ad": "Creative Cloud Pro (Bireysel)",
+    "donem": "month",
+    "fiyat": 229900
+   },
+   {
+    "ad": "Fotoğrafçılık planı (Photography)",
+    "donem": "month",
+    "fiyat": 66900
+   }
+  ]
  },
  "Adobe Acrobat": {
   "okundu": "2026-12-20",
   "hata": {},
   "app_store": [
    [
-    "Acrobat Premium - Weekly",
-    49999
+    "Adobe ExportPDF",
+    6299
    ],
    [
-    "Acrobat Premium",
-    49999
+    "Adobe PDF Pack",
+    26499
    ],
    [
-    "Acrobat Premium",
-    79999
+    "PDF Pack - Doc Creator",
+    2699
    ],
    [
-    "Acrobat Premium",
-    39999
+    "Adobe Acrobat Pro",
+    6499
    ],
    [
-    "Acrobat Premium - Yearly",
-    149999
+    "Adobe CreatePDF",
+    1299
    ],
    [
-    "Acrobat Premium - Yearly",
-    399999
+    "Adobe Acrobat Premium",
+    3499
    ],
    [
-    "Adobe Acrobat Studio - Yearly",
-    1299999
+    "Adobe Acrobat Premium",
+    24999
    ],
    [
-    "Adobe Acrobat Studio - Monthly",
-    149999
+    "Adobe Acrobat Premium",
+    5499
+   ],
+   [
+    "Premium - Edit & Create PDF",
+    6899
+   ],
+   [
+    "PDF Edit and Convert Monthly",
+    6699
    ]
   ],
   "google_play": [
    423,
    1460999
+  ],
+  "web": [
+   {
+    "ad": "Acrobat Standard",
+    "donem": "month",
+    "fiyat": 50900
+   },
+   {
+    "ad": "Acrobat Pro",
+    "donem": "month",
+    "fiyat": 66900
+   },
+   {
+    "ad": "Acrobat Studio",
+    "donem": "month",
+    "fiyat": 83900
+   }
   ]
  },
  "Adobe Photoshop": {
@@ -4154,6 +4234,13 @@
     "Photoshop on the iPad: Yearly",
     94999
    ]
+  ],
+  "web": [
+   {
+    "ad": "Photoshop (tek uygulama, masaüstü+web+mobil)",
+    "donem": "month",
+    "fiyat": 76900
+   }
   ]
  },
  "Adobe Premiere Pro": {
@@ -4172,6 +4259,13 @@
   "google_play": [
    38836,
    299999
+  ],
+  "web": [
+   {
+    "ad": "Premiere Pro (tek uygulama)",
+    "donem": "month",
+    "fiyat": 76900
+   }
   ]
  },
  "Adobe Express": {
@@ -7100,6 +7194,23 @@
     "3,000 Credits",
     1499999
    ]
+  ],
+  "web": [
+   {
+    "ad": "Firefly Standard (2.000 kredi) (aylık taahhütsüz)",
+    "donem": "month",
+    "fiyat": 33900
+   },
+   {
+    "ad": "Firefly Pro (4.000 kredi) (aylık taahhütsüz)",
+    "donem": "month",
+    "fiyat": 66900
+   },
+   {
+    "ad": "Firefly Pro Plus (10.000 kredi) (aylık taahhütsüz)",
+    "donem": "month",
+    "fiyat": 169900
+   }
   ]
  },
  "Photoshop Express": {

@@ -1,5 +1,6 @@
 """Ortak yardımcılar: sayfa indirme (nazik: tanıtıcı kimlik, bekleme, yeniden deneme), gerektiğinde tarayıcıyla açma, HTML'den düz metin."""
 import html as _html
+import os
 import re
 import time
 import urllib.parse
@@ -47,10 +48,14 @@ class Tarayici:
         if self._b is None:
             from playwright.sync_api import sync_playwright
             self._p = sync_playwright().start()
+            # TARAYICI_PENCERE=1 (aylık fiyat görevi, sahibinin bilgisayarı): bazı siteler (Max, Canva...) gizli tarayıcıya sayfayı
+            # göstermiyor; ekran dışında açılan olağan bir pencere görüyor. GitHub'da ekran yok: orada hep gizli.
+            pencere = os.environ.get("TARAYICI_PENCERE") == "1"
+            ayar = {"headless": not pencere, "args": ["--window-position=-2400,0", "--window-size=1300,900"] if pencere else []}
             try:
-                self._b = self._p.chromium.launch(channel="chrome", headless=True)
+                self._b = self._p.chromium.launch(channel="chrome", **ayar)
             except Exception:
-                self._b = self._p.chromium.launch(headless=True)
+                self._b = self._p.chromium.launch(**ayar)
         # bazı siteler tanımadığı tarayıcı kimliğini geri çeviriyor: tarayıcıda olağan Chrome kimliği
         return self._b.new_page(locale="tr-TR", user_agent=KIMLIK.replace(" SubCashKampanya/0.1", ""))
 

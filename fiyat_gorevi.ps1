@@ -3,7 +3,7 @@
 # YALNIZ bu iş için ayrılmış kopyada çalışır (fiyat_gorevi_kur.ps1 hazırlar): başlarken GitHub'daki son hâle döner.
 # Okuma, sınama ya da denetim başarısızsa hiçbir şey gönderilmez; yayındaki fiyatlar kalır.
 $ErrorActionPreference = "Continue"
-$env:PYTHONUTF8 = "1"; $env:GIT_TERMINAL_PROMPT = "0"; $env:GCM_INTERACTIVE = "never"
+$env:PYTHONUTF8 = "1"; $env:TARAYICI_PENCERE = "1"; $env:GIT_TERMINAL_PROMPT = "0"; $env:GCM_INTERACTIVE = "never"
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 Set-Location $PSScriptRoot
 $masa = Join-Path ([Environment]::GetFolderPath("Desktop")) "SubCash Fiyatlar"

@@ -1454,30 +1454,30 @@
     "ad": "Premium",
     "donem": "month",
     "eski": 67500,
-    "web": null,
+    "web": 67500,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 67500,
     "neden": ""
    },
    {
     "ad": "Plus",
     "donem": "month",
     "eski": 151800,
-    "web": null,
+    "web": 151800,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 151800,
     "neden": ""
    },
    {
     "ad": "Pro",
     "donem": "month",
     "eski": 371000,
-    "web": null,
+    "web": 371000,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 371000,
     "neden": ""
    },
    {
@@ -1901,42 +1901,42 @@
    {
     "ad": "Standart",
     "donem": "month",
-    "eski": 22990,
-    "web": null,
+    "eski": 25990,
+    "web": 25990,
     "app_store": 25990,
-    "durum": "SUPHELI",
+    "durum": "AYNI",
     "yeni": 25990,
-    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
+    "neden": ""
    },
    {
     "ad": "Özel",
     "donem": "month",
-    "eski": 29990,
-    "web": null,
+    "eski": 34990,
+    "web": 34990,
     "app_store": 34990,
-    "durum": "SUPHELI",
+    "durum": "AYNI",
     "yeni": 34990,
-    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
+    "neden": ""
    },
    {
     "ad": "Standart (yıllık)",
     "donem": "year",
-    "eski": 229900,
+    "eski": 259999,
     "web": null,
     "app_store": 259999,
-    "durum": "SUPHELI",
+    "durum": "AYNI",
     "yeni": 259999,
-    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
+    "neden": ""
    },
    {
     "ad": "Özel (yıllık)",
     "donem": "year",
-    "eski": 299900,
+    "eski": 354999,
     "web": null,
     "app_store": 354999,
-    "durum": "SUPHELI",
+    "durum": "AYNI",
     "yeni": 354999,
-    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
+    "neden": ""
    }
   ],
   "yeni_paketler": [],
@@ -1945,7 +1945,9 @@
    4399,
    420336
   ],
-  "hata": {}
+  "hata": {
+   "web": "Reklamlı Temel: bulunamadı"
+  }
  },
  {
   "id": "Exxen",
@@ -3116,10 +3118,10 @@
     "ad": "Lightroom (1 TB)",
     "donem": "month",
     "eski": 40900,
-    "web": null,
+    "web": 40900,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 40900,
     "neden": ""
    },
    {
@@ -3136,10 +3138,10 @@
     "ad": "Fotoğrafçılık planı (Lightroom + Photoshop)",
     "donem": "month",
     "eski": 66900,
-    "web": null,
+    "web": 66900,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 66900,
     "neden": ""
    },
    {
@@ -6892,10 +6894,10 @@
     "ad": "Fotoğrafçılık planı (Photography)",
     "donem": "month",
     "eski": 66900,
-    "web": null,
+    "web": 66900,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 66900,
     "neden": ""
    },
    {
@@ -6942,10 +6944,10 @@
     "ad": "Creative Cloud Pro (Bireysel)",
     "donem": "month",
     "eski": 229900,
-    "web": null,
+    "web": 229900,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 229900,
     "neden": ""
    },
    {
@@ -7083,9 +7085,9 @@
     "donem": "month",
     "eski": 6699,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "app_store": 6699,
+    "durum": "AYNI",
+    "yeni": 6699,
     "neden": ""
    },
    {
@@ -7114,35 +7116,35 @@
     "eski": 24999,
     "web": null,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "durum": "AYNI",
+    "yeni": 24999,
+    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
     "ad": "Acrobat Standard",
     "donem": "month",
     "eski": 50900,
-    "web": null,
+    "web": 50900,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 50900,
     "neden": ""
    },
    {
     "ad": "Acrobat Pro",
     "donem": "month",
     "eski": 66900,
-    "web": null,
+    "web": 66900,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 66900,
     "neden": ""
    },
    {
     "ad": "Adobe Acrobat Pro - Monthly",
     "donem": "month",
     "eski": 69999,
-    "web": null,
+    "web": 66900,
     "app_store": null,
     "durum": "OKUNAMADI",
     "yeni": null,
@@ -7152,11 +7154,11 @@
     "ad": "Acrobat Studio",
     "donem": "month",
     "eski": 83900,
-    "web": null,
-    "app_store": 149999,
-    "durum": "SUPHELI",
-    "yeni": 149999,
-    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
+    "web": 83900,
+    "app_store": null,
+    "durum": "AYNI",
+    "yeni": 83900,
+    "neden": ""
    },
    {
     "ad": "Acrobat Premium - Yearly",
@@ -7164,9 +7166,9 @@
     "eski": 31999,
     "web": null,
     "app_store": null,
-    "durum": "SUPHELI",
+    "durum": "OKUNAMADI",
     "yeni": null,
-    "neden": "App Store'da aynı adla birkaç fiyat: ₺1.499,99, ₺3.999,99"
+    "neden": ""
    },
    {
     "ad": "Acrobat Premium - Yearly (2. SKU)",
@@ -7174,9 +7176,9 @@
     "eski": 49999,
     "web": null,
     "app_store": null,
-    "durum": "AYNI",
-    "yeni": 49999,
-    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
    },
    {
     "ad": "Acrobat Premium - Yearly (3. SKU)",
@@ -7239,24 +7241,46 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Adobe Acrobat Studio - Yearly",
-    "donem": "year",
-    "fiyatlar": [
-     1299999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
-    "ad": "Acrobat Premium",
-    "fiyat": 39999,
+    "ad": "Adobe ExportPDF",
+    "fiyat": 6299,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Acrobat Premium",
-    "fiyat": 79999,
+    "ad": "Adobe PDF Pack",
+    "fiyat": 26499,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "PDF Pack - Doc Creator",
+    "fiyat": 2699,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Adobe Acrobat Pro",
+    "fiyat": 6499,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Adobe CreatePDF",
+    "fiyat": 1299,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Adobe Acrobat Premium",
+    "fiyat": 3499,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Adobe Acrobat Premium",
+    "fiyat": 5499,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Premium - Edit & Create PDF",
+    "fiyat": 6899,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -7324,10 +7348,10 @@
     "ad": "Photoshop (tek uygulama, masaüstü+web+mobil)",
     "donem": "month",
     "eski": 76900,
-    "web": null,
+    "web": 76900,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 76900,
     "neden": ""
    },
    {
@@ -7424,10 +7448,10 @@
     "ad": "Premiere Pro (tek uygulama)",
     "donem": "month",
     "eski": 76900,
-    "web": null,
+    "web": 76900,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 76900,
     "neden": ""
    },
    {
@@ -12607,10 +12631,10 @@
     "ad": "Firefly Standard (2.000 kredi) (aylık taahhütsüz)",
     "donem": "month",
     "eski": 33900,
-    "web": null,
+    "web": 33900,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 33900,
     "neden": ""
    },
    {
@@ -12637,10 +12661,10 @@
     "ad": "Firefly Pro (4.000 kredi) (aylık taahhütsüz)",
     "donem": "month",
     "eski": 66900,
-    "web": null,
+    "web": 66900,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 66900,
     "neden": ""
    },
    {
@@ -12667,10 +12691,10 @@
     "ad": "Firefly Pro Plus (10.000 kredi) (aylık taahhütsüz)",
     "donem": "month",
     "eski": 169900,
-    "web": null,
+    "web": 169900,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 169900,
     "neden": ""
    },
    {

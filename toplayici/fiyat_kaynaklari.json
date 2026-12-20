@@ -346,7 +346,30 @@
  "Magnific": {
   "app_store": 1664092086,
   "uygulama": "Magnific - AI Video Generator",
-  "google_play": "com.freepikcompany.freepik"
+  "google_play": "com.freepikcompany.freepik",
+  "web": [
+   {
+    "url": "https://www.magnific.com/pricing?origin=magnific_web",
+    "paketler": [
+     {
+      "ad": "Premium",
+      "donem": "month",
+      "desen": "Premium For creatives exploring AI tools and stock content TRY ([\\d.,]*\\d) TRY"
+     },
+     {
+      "ad": "Plus",
+      "donem": "month",
+      "desen": "For individuals who want Relax mode generations and full AI access TRY ([\\d.,]*\\d) TRY"
+     },
+     {
+      "ad": "Pro",
+      "donem": "month",
+      "desen": "For professionals scaling content production.{0,60}?TRY ([\\d.,]*\\d) TRY"
+     }
+    ],
+    "pencere": true
+   }
+  ]
  },
  "Hepsiburada": {},
  "Pazarama": {},
@@ -425,7 +448,30 @@
  "Max": {
   "app_store": 1666653815,
   "uygulama": "HBO Max: Watch Movies & TV",
-  "google_play": "com.wbd.stream"
+  "google_play": "com.wbd.stream",
+  "web": [
+   {
+    "url": "https://www.hbomax.com/tr/tr",
+    "paketler": [
+     {
+      "ad": "Standart",
+      "donem": "month",
+      "desen": "Paket Seçin Standart ₺([\\d.,]*\\d) / ay"
+     },
+     {
+      "ad": "Özel",
+      "donem": "month",
+      "desen": "Paket Seçin Özel ₺([\\d.,]*\\d) / ay"
+     },
+     {
+      "ad": "Reklamlı Temel",
+      "donem": "month",
+      "desen": "Reklamlı Temel ₺([\\d.,]*\\d) ₺[\\d.,]+ / ay"
+     }
+    ],
+    "pencere": true
+   }
+  ]
  },
  "Exxen": {
   "app_store": 1543402064,
@@ -645,7 +691,25 @@
  "Lightroom": {
   "app_store": 878783582,
   "uygulama": "Lightroom Photo Editor & Video",
-  "google_play": "com.adobe.lrmobile"
+  "google_play": "com.adobe.lrmobile",
+  "web": [
+   {
+    "url": "https://www.adobe.com/creativecloud/pro/plans.html",
+    "paketler": [
+     {
+      "ad": "Lightroom (1 TB)",
+      "donem": "month",
+      "desen": "Lightroom Editing and organization ₺([\\d.,]*\\d)/mo"
+     },
+     {
+      "ad": "Fotoğrafçılık planı (Lightroom + Photoshop)",
+      "donem": "month",
+      "desen": "Photography Photo toolkit ₺([\\d.,]*\\d)/mo"
+     }
+    ],
+    "pencere": true
+   }
+  ]
  },
  "Prequel": {
   "app_store": 1325756279,
@@ -1107,20 +1171,88 @@
   "uygulama": "Zoom Workplace",
   "google_play": "us.zoom.videomeetings"
  },
- "Adobe Creative Cloud": {},
+ "Adobe Creative Cloud": {
+  "web": [
+   {
+    "url": "https://www.adobe.com/creativecloud/plans.html",
+    "paketler": [
+     {
+      "ad": "Creative Cloud Pro (Bireysel)",
+      "donem": "month",
+      "desen": "Creative Cloud Pro Best value ₺([\\d.,]*\\d)/mo"
+     },
+     {
+      "ad": "Fotoğrafçılık planı (Photography)",
+      "donem": "month",
+      "desen": "Photography ₺([\\d.,]*\\d)/mo"
+     }
+    ],
+    "pencere": true
+   }
+  ]
+ },
  "Adobe Acrobat": {
   "app_store": 469337564,
   "uygulama": "Acrobat Reader: PDF Editor",
-  "google_play": "com.adobe.reader"
+  "google_play": "com.adobe.reader",
+  "web": [
+   {
+    "url": "https://www.adobe.com/acrobat/plans.html",
+    "paketler": [
+     {
+      "ad": "Acrobat Standard",
+      "donem": "month",
+      "desen": "Acrobat Standard ₺([\\d.,]*\\d)/mo"
+     },
+     {
+      "ad": "Acrobat Pro",
+      "donem": "month",
+      "desen": "Acrobat Pro ₺([\\d.,]*\\d)/mo"
+     },
+     {
+      "ad": "Acrobat Studio",
+      "donem": "month",
+      "desen": "Acrobat Studio ₺([\\d.,]*\\d)/mo"
+     }
+    ],
+    "pencere": true
+   }
+  ]
  },
  "Adobe Photoshop": {
   "app_store": 1457771281,
-  "uygulama": "Adobe Photoshop"
+  "uygulama": "Adobe Photoshop",
+  "web": [
+   {
+    "url": "https://www.adobe.com/creativecloud/plans.html",
+    "paketler": [
+     {
+      "ad": "Photoshop (tek uygulama, masaüstü+web+mobil)",
+      "donem": "month",
+      "desen": "Select Photoshop ₺([\\d.,]*\\d)/mo"
+     }
+    ],
+    "pencere": true
+   }
+  ]
  },
  "Adobe Premiere Pro": {
   "app_store": 6742757464,
   "uygulama": "Adobe Premiere: Video Editor",
-  "google_play": "com.adobe.premiere"
+  "google_play": "com.adobe.premiere",
+  "web": [
+   {
+    "url": "https://www.adobe.com/creativecloud/plans.html",
+    "paketler": [
+     {
+      "ad": "Premiere Pro (tek uygulama)",
+      "donem": "month",
+      "desen": "Adobe Premiere ₺([\\d.,]*\\d)/mo"
+     }
+    ],
+    "pencere": true
+   }
+  ]
  },
  "Adobe Express": {
   "app_store": 1051937863,
@@ -1589,7 +1721,30 @@
  "Adobe Stock": {},
  "Adobe Firefly": {
   "app_store": 6742595426,
-  "uygulama": "Adobe Firefly"
+  "uygulama": "Adobe Firefly",
+  "web": [
+   {
+    "url": "https://www.adobe.com/tr/products/firefly/plans.html",
+    "paketler": [
+     {
+      "ad": "Firefly Standard (2.000 kredi) (aylık taahhütsüz)",
+      "donem": "month",
+      "desen": "Firefly Standard Başlangıç planı ₺([\\d.,]*\\d)/ay"
+     },
+     {
+      "ad": "Firefly Pro (4.000 kredi) (aylık taahhütsüz)",
+      "donem": "month",
+      "desen": "Firefly Pro Zahmetsiz oluşturma ₺([\\d.,]*\\d)/ay"
+     },
+     {
+      "ad": "Firefly Pro Plus (10.000 kredi) (aylık taahhütsüz)",
+      "donem": "month",
+      "desen": "Firefly Pro Plus Geniş ölçekte oluşturun ₺([\\d.,]*\\d)/ay"
+     }
+    ],
+    "pencere": true
+   }
+  ]
  },
  "Photoshop Express": {
   "app_store": 331975235,

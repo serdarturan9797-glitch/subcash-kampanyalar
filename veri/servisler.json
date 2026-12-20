@@ -853,7 +853,7 @@
      "ad": "Premium",
      "donem": "month",
      "fiyat": 67500,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "",
      "kimlik": "premium.month"
     },
@@ -861,7 +861,7 @@
      "ad": "Plus",
      "donem": "month",
      "fiyat": 151800,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "",
      "kimlik": "plus.month"
     },
@@ -869,7 +869,7 @@
      "ad": "Pro",
      "donem": "month",
      "fiyat": 371000,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "",
      "kimlik": "pro.month"
     },
@@ -1998,7 +1998,7 @@
      "ad": "Lightroom (1 TB)",
      "donem": "month",
      "fiyat": 40900,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "yıllık taahhütlü",
      "kimlik": "lightroom-1-tb.month"
     },
@@ -2014,7 +2014,7 @@
      "ad": "Fotoğrafçılık planı (Lightroom + Photoshop)",
      "donem": "month",
      "fiyat": 66900,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "yıllık taahhütlü",
      "kimlik": "fotografcilik-plani-lightroom-plus-photoshop.month"
     },
@@ -4603,7 +4603,7 @@
      "ad": "Fotoğrafçılık planı (Photography)",
      "donem": "month",
      "fiyat": 66900,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "yıllık taahhütlü",
      "kimlik": "fotografcilik-plani-photography.month"
     },
@@ -4643,7 +4643,7 @@
      "ad": "Creative Cloud Pro (Bireysel)",
      "donem": "month",
      "fiyat": 229900,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "yıllık taahhütlü",
      "kimlik": "creative-cloud-pro-bireysel.month"
     },
@@ -4757,7 +4757,7 @@
      "ad": "PDF Edit and Convert Monthly",
      "donem": "month",
      "fiyat": 6699,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "pdf-edit-and-convert-monthly.month"
     },
@@ -4781,7 +4781,7 @@
      "ad": "Acrobat Premium - Monthly (3. SKU)",
      "donem": "month",
      "fiyat": 24999,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "App Store TR (iOS)",
      "kimlik": "acrobat-premium-monthly-3-sku.month"
     },
@@ -4789,7 +4789,7 @@
      "ad": "Acrobat Standard",
      "donem": "month",
      "fiyat": 50900,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "yıllık taahhütlü",
      "kimlik": "acrobat-standard.month"
     },
@@ -4797,7 +4797,7 @@
      "ad": "Acrobat Pro",
      "donem": "month",
      "fiyat": 66900,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "yıllık taahhütlü",
      "kimlik": "acrobat-pro.month"
     },
@@ -4813,7 +4813,7 @@
      "ad": "Acrobat Studio",
      "donem": "month",
      "fiyat": 83900,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "yıllık taahhütlü",
      "kimlik": "acrobat-studio.month"
     },
@@ -4935,7 +4935,7 @@
      "ad": "Photoshop (tek uygulama, masaüstü+web+mobil)",
      "donem": "month",
      "fiyat": 76900,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "yıllık taahhütlü",
      "kimlik": "photoshop-tek-uygulama-masaustu-plus-web-plus-mobil.month"
     },
@@ -5017,7 +5017,7 @@
      "ad": "Premiere Pro (tek uygulama)",
      "donem": "month",
      "fiyat": 76900,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "yıllık taahhütlü",
      "kimlik": "premiere-pro-tek-uygulama.month"
     },
@@ -8098,7 +8098,7 @@
      "ad": "Firefly Standard (2.000 kredi) (aylık taahhütsüz)",
      "donem": "month",
      "fiyat": 33900,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "",
      "kimlik": "firefly-standard-2-000-kredi-aylik-taahhutsuz.month"
     },
@@ -8122,7 +8122,7 @@
      "ad": "Firefly Pro (4.000 kredi) (aylık taahhütsüz)",
      "donem": "month",
      "fiyat": 66900,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "",
      "kimlik": "firefly-pro-4-000-kredi-aylik-taahhutsuz.month"
     },
@@ -8146,7 +8146,7 @@
      "ad": "Firefly Pro Plus (10.000 kredi) (aylık taahhütsüz)",
      "donem": "month",
      "fiyat": 169900,
-     "tarih": "2026-11",
+     "tarih": "2026-12",
      "not": "",
      "kimlik": "firefly-pro-plus-10-000-kredi-aylik-taahhutsuz.month"
     },
