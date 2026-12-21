@@ -1,6 +1,6 @@
-# Abonelik kampanyaları (130 etkin)
+# Abonelik kampanyaları (131 etkin)
 
-Toplama: 2026-12-14T21:18:37 · ⚠️ okunamadı, önceki veri: Hadi, Papara, Paraf, Pazarama, Pep, Türkiye Finans, Ziraat Katılım, İstanbulkart · biten: 14 · elenen (abonelikle ilgisiz): 581 · denetimde elenen: 4
+Toplama: 2026-12-21T12:57:45 · ⚠️ okunamadı, önceki veri: Hadi, Opet, Papara, Paraf, Pazarama, Pep, Poca, Ziraat Katılım, İstanbulkart, Şekerbank · biten: 14 · elenen (abonelikle ilgisiz): 591 · denetimde elenen: 4
 
 ## Denetim: yayına çıkmayanlar
 
@@ -9,7 +9,7 @@ Kurallar: yüzde ödülün oranı 0 / okunamadıysa ya da kampanyada hiç servis
 - ⛔ Maximum · MACFit'lerde Maximum Kart'ınıza Yeni ve Yıllık Üyeliklerde İlk Aya Özel İndirim Ayrıcalığı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.maximum.com.tr/kampanyalar/macfitlerde-maximum-kartiniza-yeni-ve-yillik-uyeliklerde-ilk-aya-ozel-indirim))
 - ⛔ Anadolubank · O'Wellness'dan Avantajlı Spor Üyelikleri! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/o-wellness-dan-avantajli-spor-uyelikleri))
 - ⛔ Anadolubank · Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati))
-- ⛔ Anadolubank · Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/studio-plus-dan-3-aylik-ucretsiz-abonelik-firsati))
+- ⛔ Anadolubank · Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/studio-plus-039-dan-3-aylik-ucretsiz-abonelik-firsati))
 
 ## Denetim: tarihi olmayan, yayında kalanlar (elle bakılmalı)
 
@@ -20,6 +20,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - ⚠️ Paycell · PlayStation Network’te anında %20 nakit iade! ([kaynak](https://paycell.com.tr/kampanyalar/playstation-networkte-yuzde-20-nakit-iade))
 - ⚠️ Paycell · STEAM’de 200 TL Nakit İade! ([kaynak](https://paycell.com.tr/kampanyalar/steamde-200-tlye-varan-nakit-iade))
 - ⚠️ Paycell · Epic Games Store’da 200 TL Nakit İade! ([kaynak](https://paycell.com.tr/kampanyalar/paycell-kart-ile-epic-gamesde-200-tlye-varan-hediyeler))
+- ⚠️ Paycell · Dijital Platformlarda Anında %50 Nakit İade! ([kaynak](https://paycell.com.tr/kampanyalar/paycell-kart-ile-dijital-platformlarda-hediye))
 - ⚠️ Maximum · ​İş Bankası kart sahiplerine 12 aya varan Amazon Prime üyeliği! ([kaynak](https://www.maximum.com.tr/kampanyalar/12-aya-varan-amazon-prime-uyeligi))
 - ⚠️ Maximum · İş Bankası Visa Logolu Kartlarınız ile Hepsiburada Premium Üyelerine Özel 50 TL İndirim Fırsatı! ([kaynak](https://www.maximum.com.tr/kampanyalar/is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim))
 - ⚠️ Pep · Youtube üyeliğinin %50’si PeP’ten! ([kaynak](https://www.peple.com.tr/kampanya/youtube-uyeliginin-psi-pepten/))
@@ -36,7 +37,6 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - ⚠️ Türk Telekom · YouTube Ek Paketlerine YouTube Premium! ([kaynak](https://bireysel.turktelekom.com.tr/mobil/kampanyalar/aylik-youtube-ek-paketi-alanlara-ozel-youtube-premium-kampanyasi))
 - ⚠️ Vodafone · Storytel üyeliğinizin 2. ayı Vodafone’dan hediye! ([kaynak](https://www.vodafone.com.tr/kampanyalar/storytel-firsati))
 - ⚠️ Vodafone · Sınırsız ChatGPT Paketi ([kaynak](https://www.vodafone.com.tr/kampanyalar/chatgpt-kampanyasi))
-- ⚠️ Vodafone · 3 Ay Amazon Prime Üyeliği Vodafone'dan ([kaynak](https://www.vodafone.com.tr/kampanyalar/amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan))
 - ⚠️ Vodafone · FindMyKids'de 12 ay hediye abonelik ([kaynak](https://www.vodafone.com.tr/kampanyalar/findmykids-kampanyasi))
 
 ## Uygulamada karşılığı olmayan servis adları
@@ -47,11 +47,11 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 
 ### Anadolubank · Anadolubank Mastercard'ınız ile Google Play harcamalarınızda %50 indirim kazanın!
 - **Servisler:** — · mağaza: Google Play
-- **Ödül:** NAKIT %50 · ayda en çok 255 TL; tek işlemde en az 257 TL; ayda 1 işlem · yenilenme: aylik
+- **Ödül:** NAKIT %50 · ayda en çok 256 TL; tek işlemde en az 257 TL; ayda 1 işlem · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** ?
 - **Kanal:** Google Play
 - **Şartlar:** kart başına
-- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 255 TL (TCMB 14.12.2026 alış kuru), iade zamanı
+- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 18.12.2026 alış kuru), iade zamanı
 - [Kaynak](https://www.anadolubank.com.tr/kampanya/anadolubank-mastercard-039-iniz-ile-google-play-harcamalarinizda-50-indirim-kazanin)
 
 ### Anadolubank · Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı!
@@ -69,17 +69,19 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, kişi başına
+- **Ön koşul:** Son 10 Gün
 - **Kart:** Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira
 - ⚠️ **Kontrol:** kanal belirsiz
 - [Kaynak](https://www.bankkart.com.tr/kampanyalar/hobi-ve-oyuncak/bankkart-genclilere-dijital-platform-odemelerinde-50-jest-lira)
 
 ### Bankkart · Mastercard Logolu Bankkart'ınızla Google Play'de %50 İndirim
 - **Servisler:** — · mağaza: Google Play
-- **Ödül:** NAKIT %50 · ayda en çok 255 TL; tek işlemde en az 257 TL; ayda 1 işlem · yenilenme: aylik
+- **Ödül:** NAKIT %50 · ayda en çok 256 TL; tek işlemde en az 257 TL; ayda 1 işlem · yenilenme: aylik
 - **Dönem:** 2026-10-13 → 2026-12-31 · **İade:** hemen
 - **Kanal:** Google Play
 - **Şartlar:** kart başına
-- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 255 TL (TCMB 14.12.2026 alış kuru)
+- **Ön koşul:** Son 10 Gün
+- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 18.12.2026 alış kuru)
 - [Kaynak](https://www.bankkart.com.tr/kampanyalar/e-ticaret/mastercard-logolu-bankkartinizla-google-playde-50-indirim)
 
 ### Bonus · 18 yaşından küçük çocuğunu ilk kez Ailem alanına ekleyenlere özel, Theatre Clıx platformunda 1 aylık abonelik hediye!
@@ -112,12 +114,13 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - ⚠️ **Kontrol:** ödül değeri, kanal belirsiz, iade zamanı
 - [Kaynak](https://www.chippin.com/kampanyalar#5KAZNT31YB10XB6ZJTI2PHXHVPUWVLUK)
 
-### Chippin · Digiturk'ten, Chippin'e özel Yıldız Dolu Full Paket 199 TL/Ay
+### Chippin · Digiturk'ten, Chippin'e özel Yıldız Dolu Full Paket 259 TL /Ay başlayan fiyatlarla
 - **Servisler:** beIN CONNECT, Digiturk
 - **Ödül:** INDIRIM ? · sınır yok/okunamadı
 - **Dönem:** 2026-06-05 → 2026-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
+- **Kart:** Kutusuz Genç Paketi (Cep & Tablet): Kredi kartıyla 259 TL/ay
 - ⚠️ **Kontrol:** ödül değeri, kanal belirsiz, iade zamanı
 - [Kaynak](https://www.chippin.com/kampanyalar#O2LC1BE8UCJBFBUFOVVUA5YJNR49Z90Y)
 
@@ -231,14 +234,14 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** App Store, Google Play — Ödeme App Store / Google Play üzerinden
 - **Sorulacak:** Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** önce katıl, kişi başına
-- **Ön koşul:** SON 17 GÜN
+- **Ön koşul:** SON 10 GÜN
 - **Kart:** Maximum Genç Kart
 - ⚠️ **Kontrol:** ödül değeri, iade zamanı
 - [Kaynak](https://www.maximum.com.tr/kampanyalar/maximumdan-s-sport-plusta-ayricalik-firsati)
 
 ### Maximum · İş Bankası Visa Logolu Kartlarınız ile Hepsiburada Premium Üyelerine Özel 50 TL İndirim Fırsatı!
 - **Servisler:** Hepsiburada
-- **Ödül:** PUAN 50 TL (Maxipuan) · en az 45.000 TL; kişi başı bir kez
+- **Ödül:** PUAN 50 TL (Maxipuan) · en az 45.000 TL; kişi başı bir kez · yenilenme: kampanya
 - **Dönem:** ? → ? · **İade:** hemen
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)
@@ -254,7 +257,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** önce katıl, kişi başına, kartlar için ortak limit
-- **Ön koşul:** SON 137 GÜN
+- **Ön koşul:** SON 130 GÜN
 - **Kart:** Maximum Genç Kart
 - ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.maximum.com.tr/kampanyalar/12-aya-varan-amazon-prime-uyeligi)
@@ -281,11 +284,11 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 
 ### N Kolay · Mastercard® logolu N Kolay banka kartınla tek seferde yapacağın 5$ ve üzeri Google Play harcamalarında %50 indirim!
 - **Servisler:** — · mağaza: Google Play
-- **Ödül:** NAKIT %50 · ayda en çok 255 TL; tek işlemde en az 257 TL; ayda 1 işlem · yenilenme: aylik
+- **Ödül:** NAKIT %50 · ayda en çok 256 TL; tek işlemde en az 257 TL; ayda 1 işlem · yenilenme: aylik
 - **Dönem:** ? → ? · **İade:** ?
 - **Kanal:** Google Play
 - **Şartlar:** kart başına
-- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 255 TL (TCMB 14.12.2026 alış kuru), bitiş tarihi, iade zamanı, tarih yok (bitmiş olabilir)
+- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 18.12.2026 alış kuru), bitiş tarihi, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.nkolay.com/kampanyalar/google-play-kampanyasi)
 
 ### N Kolay · N Kolay Extra’dan, Yapay Zekâ Harcamana İade!
@@ -348,7 +351,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - ⚠️ **Kontrol:** iade zamanı
 - [Kaynak](https://www.nkolay.com/kampanyalar/s-sport-plus-uyelik-hediye)
 
-### N Kolay · Passo Taraftar banka kartınla beIN CONNECT paketlerinde 1.500 TL’ye varan avantaj!
+### N Kolay · Passo Taraftar banka kartınla beIN CONNECT paketlerinde 1.500 TL avantaj!
 - **Servisler:** beIN CONNECT
 - **Ödül:** NAKIT 888 TL · toplam en çok 1.500 TL · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
@@ -525,6 +528,17 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Sorulacak:** Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, ödeme: Faturana Yansıt (Turkcell hattı), Turkcell müşterisi
 - [Kaynak](https://paycell.com.tr/kampanyalar/app-store-da-250-tl-hediye-para)
+
+### Paycell · Dijital Platformlarda Anında %50 Nakit İade!
+- **Servisler:** Storytel, S Sport+, Deezer, Exxen, Fizy, MUBI, GAİN, TV+, TOD
+- **Ödül:** NAKIT %50 · toplam en çok 50 TL; kişi başı bir kez · yenilenme: kampanya
+- **Dönem:** ? → ? · **İade:** hemen
+- **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
+- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
+- **Şartlar:** önce katıl, yalnız ilk ödeme, telefon numarası başına, kartlar için ortak limit
+- **Kart:** Kampanya sanal ya da fiziksel Paycell Kart’lar ile Fizy, TV+, Storytel, Max, Exxen, GAIN, TOD, S Sport+, Mubi ve Deezer’da üyelik yapılması ya da mevcut üyelik bedelinin Paycell Kart ile ödenmesi duru
+- ⚠️ **Kontrol:** bitiş tarihi, kanal belirsiz, tarih yok (bitmiş olabilir)
+- [Kaynak](https://paycell.com.tr/kampanyalar/paycell-kart-ile-dijital-platformlarda-hediye)
 
 ### Paycell · Epic Games Store’da 200 TL Nakit İade!
 - **Servisler:** Epic Games
@@ -776,12 +790,11 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 
 ### Petrol Ofisi · LPG Müşterilerine Özel TOD Süper Lig Paketi Hediye!
 - **Servisler:** TOD
-- **Ödül:** BEDAVA_DONEM %5 · tek işlemde en az 1.000 TL; kişi başı bir kez
-- **Dönem:** 2026-11-02 → 2026-12-31 · **İade:** hemen
+- **Ödül:** BEDAVA_DONEM %5 · tek işlemde en az 1.000 TL
+- **Dönem:** 2026-11-02 → 2026-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
-- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Bu kurumun yeni müşterisi misin?
-- **Şartlar:** yeni müşteri, önce katıl
-- ⚠️ **Kontrol:** üst sınır, kanal belirsiz
+- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)
+- ⚠️ **Kontrol:** üst sınır, kanal belirsiz, iade zamanı
 - [Kaynak](https://www.petrolofisi.com.tr/kampanyalar/lpg-musterilerine-ozel-tod-super-lig-paketi-hediye)
 
 ### QNB · QNB Kredi Kartı'nızla Dijital Platform Harcamalarına %20 İndirim Fırsatı!
@@ -842,7 +855,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 ### TKPAY · Yapay zeka harcamalarınızın 200 TL’si bizden!
 - **Servisler:** ChatGPT, Claude, Gemini
 - **Ödül:** NAKIT 200 TL · toplam en çok 200 TL; en az 400 TL · yenilenme: kampanya
-- **Dönem:** ? → 2026-12-31 · **İade:** ertesi ayın 15. iş günü
+- **Dönem:** ? → 2027-02-01 · **İade:** ertesi ayın 15. iş günü
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
 - [Kaynak](https://tkpay.com/tr/campaign/yapay-zeka-nakit-iade)
 
@@ -943,7 +956,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 ### Turkcell · TV+ Avantajlı Aylık Paket
 - **Servisler:** TV+
 - **Ödül:** NAKIT %80 · sınır yok/okunamadı · yenilenme: aylik
-- **Dönem:** ? → 2026-12-31 · **İade:** ?
+- **Dönem:** ? → 2027-01-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, Turkcell müşterisi
@@ -953,7 +966,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 ### Turkcell · TV+ Avantajlı Yıllık Paket
 - **Servisler:** TV+
 - **Ödül:** NAKIT %80 · sınır yok/okunamadı · yenilenme: aylik
-- **Dönem:** ? → 2026-12-31 · **İade:** ?
+- **Dönem:** ? → 2027-01-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, Turkcell müşterisi
@@ -1013,7 +1026,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 ### Türk Telekom · Muud ve Tivibu GO’da Mobil Ödeme ile Harca, Kullanım Bedeli Ödeme!
 - **Servisler:** Tivibu, Muud
 - **Ödül:** PUAN ? (Puan) · sınır yok/okunamadı · yenilenme: kampanya
-- **Dönem:** ? → 2026-12-31 · **İade:** ?
+- **Dönem:** ? → 2027-06-30 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** ödeme: Faturana Yansıt
@@ -1149,12 +1162,12 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 
 ### Vakıf Katılım · Google Play Harcamalarında %50 İade!
 - **Servisler:** — · mağaza: Google Play
-- **Ödül:** NAKIT %50 · ayda en çok 255 TL; en az 257 TL; ayda 1 işlem · yenilenme: aylik
+- **Ödül:** NAKIT %50 · ayda en çok 256 TL; en az 257 TL; ayda 1 işlem · yenilenme: aylik
 - **Dönem:** 2026-10-20 → 2026-12-31 · **İade:** hemen
 - **Kanal:** Google Play
 - **Sorulacak:** Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, kart başına
-- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 255 TL (TCMB 14.12.2026 alış kuru)
+- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 18.12.2026 alış kuru)
 - [Kaynak](https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/google-play-harcamalarinda-50-iade)
 
 ### Vakıf Katılım · Vakıf Katılımlı Olanlara tabii’den Premium Üyelik!
@@ -1180,13 +1193,13 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 
 ### Vodafone · 3 Ay Amazon Prime Üyeliği Vodafone'dan
 - **Servisler:** Amazon Prime
-- **Ödül:** INDIRIM ? · kişi başı bir kez
-- **Dönem:** ? → ? · **İade:** ?
+- **Ödül:** INDIRIM 300 TL · kişi başı bir kez
+- **Dönem:** 2026-11-05 → 2026-12-25 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
-- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
+- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, ödeme: Faturana Yansıt
 - **Ön koşul:** Kampanyadan, 13 Şubat 2026 itibariyle Vodafone'a son 30 gün içerisinde hattını taşıyarak veya yeni hat alarak gelen, faturasız hattan faturalı hatta geçen ya da aktif Vodafone Bireysel Faturalı abonesi olan herkes faydalanabilir.
-- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
+- ⚠️ **Kontrol:** kanal belirsiz, iade zamanı
 - [Kaynak](https://www.vodafone.com.tr/kampanyalar/amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan)
 
 ### Vodafone · FindMyKids'de 12 ay hediye abonelik
@@ -1375,8 +1388,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Paycell · Turkcell Mağazalarında Aksesuar Alımına 36 Aya Kadar Taksit Fırsatı! (başlık ilgisiz)
 - Paycell · Pasaj’da 36 Aya Varan Taksitle Alışveriş İmkanı! (başlık ilgisiz)
 - Paycell · Paycell Kart'la Trendyol'da 250 TL nakit iade! (servis yok)
-- Paycell · TR Karekod Harcamanıza 100 TL Nakit İade! (başlık ilgisiz)
-- Paycell · Trendyol’da %3.99 ‘dan başlayan avantajlı oranlar Paycell Alışveriş Limiti fırsatı! (servis yok)
+- Paycell · Trendyol’da 36 Aya Varan Taksit Fırsatı (başlık ilgisiz)
 - Paycell · PUBG Kart ile Anında 50 TL Nakit İade! (servis yok)
 - Paycell · Turkcell Otomatik Ödeme Talimatınıza Hediye! (servis yok)
 - Tami · Starbucks® Mobil’de Toplam 500 TL Nakit İade Kazan! (servis yok)
@@ -1393,6 +1405,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Tami · English Time’da 1 Kur veya 30 Saat İş İngilizcesi Hediye! (servis yok)
 - Tami · Sigortam.net’ten %10’a Varan İndirim ve Ücretsiz Finansal Rapor Fırsatı! (başlık ilgisiz)
 - Tami · zulaoyun.com'da 20.000'e varan Zula Altın hediye! (başlık ilgisiz)
+- Uption · İstanbulkart Harcamalarına %25 Nakit İade! (servis yok)
 - Uption · LC Waikiki'de 500 TL İndirim Kuponu! (servis yok)
 - Uption · Pamukkale Otobüs Biletlerinde 600 TL İndirim! (başlık ilgisiz)
 - Uption · Yemeksepeti’nde 150 TL İndirim Kuponu! (servis yok)
@@ -1462,8 +1475,8 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Vodafone Pay · Red'lilere Özel Seçili Online Alışverişe 200TL Nakit İade! (servis yok)
 - Vodafone Pay · Vodafone Pay ile yapacağın Kolay Paket yüklemelerine %20 nakit iade! (servis yok)
 - Vodafone Pay · Vodafone Pay ile yapacağın Elektrik, Su ve Doğalgaz fatura ödemelerine %10 nakit iade! (servis yalnız anılmış)
+- Bonus · TROY logolu Garanti BBVA bireysel kartlarda 2.000 TL - 1.000.000 TL arası dıjıtal.gıb.gov.tr'den yapılan Gelir Vergisi ödemelerinize 4 taksit! (başlık ilgisiz)
 - Bonus · 2.000 TL - 1.000.000 TL arası dıjıtal.gıb.gov.tr'den yapılan Gelir Vergisi ödemelerinize 3 taksit! (başlık ilgisiz)
-- Bonus · 1.000.000 TL - 5.000.000 TL arası dıjıtal.gıb.gov.tr'den yapılan Gelir Vergisi ödemelerinize ücretsiz 2 taksit! (başlık ilgisiz)
 - Bonus · Bonus Parkorman'da %10 bonus! (servis yok)
 - Bonus · Seçili yemek platformlarında 300 TL bonus kazanma fırsatı! (servis yok)
 - Bonus · Seçili E-ticaret platformlarında toplamda 500 TL bonus fırsatı! (servis yok)
@@ -1472,12 +1485,13 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Maximum · Maximum'dan MACFit’te 1000 TL İndirim Fırsatı! (servis yok)
 - Maximum · Maximum Eğlence Günleri (servis yok)
 - World · Yapı Kredi Yayınları’nda peşin fiyatına 4 aya varan taksit! (başlık ilgisiz)
-- Axess · CarrefourSA’nın dijital cüzdanı Payfour’dan tek seferde yapacağınız 3.000 TL ve üzeri ilk yüklemenize 150 TL chip-para! (servis yok)
 - Axess · Kampanyalar (servis yok)
+- Axess · CarrefourSA’nın dijital cüzdanı Payfour’dan tek seferde yapacağınız 3.000 TL ve üzeri ilk yüklemenize 150 TL chip-para! (servis yok)
 - QNB · QNB Dijital Ödeme Çözümleriyle 750 TL İndirim Fırsatı! (servis yok)
 - QNB · Trendyol'da peşin fiyatına 6 taksit! (başlık ilgisiz)
 - QNB · n11’de peşin fiyatına 3 taksit! (başlık ilgisiz)
 - QNB · Yargıcı'da Peşin Fiyatına 5 Taksit! (başlık ilgisiz)
+- QNB · Fenerium’da 500 TL ParaPuan ve 6 taksit! (başlık ilgisiz)
 - VakıfBank · Dijital Ekstre ile doğayı birlikte koruyalım! (servis yok)
 - Bankkart · EBSCOhost'ta Ücretsiz Dijital Kütüphane (servis yok)
 - ON Dijital · ON Dijital’de Yeni Müşterilere Özel Vadeli Hesap Faizi! (servis yalnız anılmış)
@@ -1517,8 +1531,8 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Hadi · Kahvelerin Hadi Kartı’ndan! (GEÇMŞİ KAMPANYA) (başlık ilgisiz)
 - Getirfinans · ocak ayı boyunca günlük hesapta ek %2 faizle kazan! (servis yok)
 - Getirfinans · getirmarket ve bitaksi'de %3 getirpara (başlık ilgisiz)
-- Getirfinans · aylık %2,89'dan başlayan avantajlı faizlerle ₺650.000'ye varan kredi fırsatı! (servis yok)
 - Getirfinans · kahve harcamalarına %20 nakit iade! (başlık ilgisiz)
+- Getirfinans · getirfinans'la yurt dışında da avantajlısın! (servis yok)
 - Getirfinans · Samsonite’ta peşin fiyatına 6 taksit (başlık ilgisiz)
 - Getirfinans · Under Armour’da peşin fiyatına 6 taksit (başlık ilgisiz)
 - Getirfinans · Mavi’de peşin fiyatına 6 taksit (başlık ilgisiz)
@@ -1531,10 +1545,11 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Getirfinans · Nine West'te peşin fiyatına 6 taksit (başlık ilgisiz)
 - Getirfinans · Doğtaş'ta peşin fiyatına 9 taksit (başlık ilgisiz)
 - Getirfinans · adL'de peşin fiyatına 6 taksit (başlık ilgisiz)
-- Getirfinans · arkadaşını getir ₺500'ye kadar getirpara kazan! (başlık ilgisiz)
-- Getirfinans · arkadaşını getir ₺500'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · aylık %2,89'dan başlayan avantajlı faizlerle ₺650.000'ye varan kredi fırsatı! (servis yok)
+- Getirfinans · arkadaşını getir ₺500'ye kadar getirpara kazan! (başlık ilgisiz)
+- Getirfinans · arkadaşını getir ₺500'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · otomatik fatura ödeme talimatına ₺500'ye varan getirpara kazan (servis yok)
+- Getirfinans · aylık %2,89'dan başlayan avantajlı faizlerle ₺650.000'ye varan kredi fırsatı! (servis yok)
 - Getirfinans · arkadaşını getir %3,24'ten başlayan faizlerle ₺650.000 kredi fırsatı kazan! (başlık ilgisiz)
 - Getirfinans · arkadaşını getir ₺500'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · aylık %2,89'dan başlayan faizlerle ₺650.000'ye kadar kredi fırsatı! (servis yok)
@@ -1550,17 +1565,17 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Getirfinans · arkadaşını getir %2,99 faizli ₺650.000 kredi fırsatı kazan! (başlık ilgisiz)
 - Getirfinans · arkadaşını getir ₺500'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · arkadaşını getir ₺500'ye kadar getirpara kazan! (başlık ilgisiz)
-- Getirfinans · "yatırım" koduyla getirfinanslı ol, ilk döviz veya kıymetli maden işlemine ₺1.100 getirpara kazan! (başlık ilgisiz)
-- Getirfinans · arkadaşını getir ₺500'ye kadar getirpara kazan! (başlık ilgisiz)
-- Getirfinans · bilet.com'da otobüs biletlerinde geçerli ₺500 indirim kazan! (başlık ilgisiz)
-- Getirfinans · "market" koduyla getirfinanslı ol, anında ₺1.000 getirpara kazan! (başlık ilgisiz)
-- Getirfinans · "obilet1000" koduyla getirfinanslı ol, obilet'te ₺1.000 indirim kazan! (başlık ilgisiz)
 - Getirfinans · "hoplagit" kodu ile getirfinanslı ol, ₺750'ye kadar %50 cashback kazan! (servis yok)
+- Getirfinans · "yatırım" koduyla getirfinanslı ol, ilk döviz veya kıymetli maden işlemine ₺1.100 getirpara kazan! (başlık ilgisiz)
+- Getirfinans · "fashfed1000" koduyla getirfinanslı ol, FashFed'de ₺1.000 indirim kazan! (servis yok)
+- Getirfinans · bilet.com'da otobüs biletlerinde geçerli ₺500 indirim kazan! (başlık ilgisiz)
+- Getirfinans · bilet.com'da otobüs biletlerinde geçerli ₺750 indirim kazan! (başlık ilgisiz)
+- Getirfinans · "market" koduyla getirfinanslı ol, anında ₺1.000 getirpara kazan! (başlık ilgisiz)
 - Getirfinans · 'biletix500' kodu ile müşteri ol, biletix'te geçerli ₺500 hediye çeki kazan! (başlık ilgisiz)
 - Getirfinans · bilet.com'da uçak biletlerinde geçerli ₺850 indirim kazan! (başlık ilgisiz)
+- Getirfinans · arkadaşını getir ₺500'ye kadar getirpara kazan! (başlık ilgisiz)
+- Getirfinans · "obilet1000" koduyla getirfinanslı ol, obilet'te ₺1.000 indirim kazan! (başlık ilgisiz)
 - Getirfinans · tamadres.com'da kitap alımında geçerli ₺500 indirim kazan! (servis yok)
-- Getirfinans · "fashfed1000" koduyla getirfinanslı ol, FashFed'de ₺1.000 indirim kazan! (servis yok)
-- Getirfinans · bilet.com'da otobüs biletlerinde geçerli ₺750 indirim kazan! (başlık ilgisiz)
 - Getirfinans · okula dönüşe özel kahveden yapay zekaya en sevdiğin markalarda harcadıkça kazan! (başlık ilgisiz)
 - Getirfinans · ücretsiz kripto para platform ödemeleri (servis yok)
 - Getirfinans · Kaffee Schutz'ta ₺500 hediye çeki kazan (servis yok)
@@ -1573,13 +1588,13 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Getirfinans · arkadaşını getir ₺1.500'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · arkadaşını getir ₺2.500'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · "obiletyaz" koduyla getirfinanslı ol, hesap kartınla obilet'te yapacağın ilk harcamada ₺1.000 nakit iade kazan! (başlık ilgisiz)
-- Getirfinans · getiryemek'te 5 siparişine toplam ₺1.500 nakit iade! (servis yok)
 - Getirfinans · "yatırım" koduyla getirfinanslı ol, ilk altın veya döviz işlemine ₺950 getirpara kazan! (başlık ilgisiz)
 - Getirfinans · yaz boyunca Kuzeyden damacanalar ₺10 (servis yok)
+- Getirfinans · 30-31 Ağustos'a özel arkadaşını getir ₺3.750'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · yaz boyunca kuzeyden siparişlerinde ₺1.000 indirim! (servis yok)
 - Getirfinans · 'biletix500' kodu ile müşteri ol, biletix'te geçerli ₺500 hediye çeki kazan! (başlık ilgisiz)
+- Getirfinans · getiryemek'te 5 siparişine toplam ₺1.500 nakit iade! (servis yok)
 - Getirfinans · "market" koduyla getirfinanslı ol, anında ₺1.000 getirpara kazan! (başlık ilgisiz)
-- Getirfinans · 30-31 Ağustos'a özel arkadaşını getir ₺3.750'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · getirfinans'la yurt dışında da avantajlısın (servis yok)
 - Getirfinans · Beymen'de peşin fiyatına 4 taksit (başlık ilgisiz)
 - Getirfinans · Eylül boyunca günlük hesapta yıllık %42 yerine %45 faizle kazan! (servis yok)
@@ -1592,9 +1607,9 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Getirfinans · arkadaşını getir ₺2.500'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · hafta sonuna özel hem sana hem arkadaşına ₺600 getirpara! (servis yok)
 - Getirfinans · getirmarket'te ₺850 indirim kazan! (başlık ilgisiz)
-- Getirfinans · arkadaşını getir ₺2.500'ye kadar getirpara kazan! (başlık ilgisiz)
-- Getirfinans · "obiletyaz" koduyla getirfinanslı ol, ₺500 hediye çeki kazan! üstelik ödemeni hesap kartınla yaparsan ek ₺500 nakit iade. (başlık ilgisiz)
 - Getirfinans · "yatırım" koduyla getirfinanslı ol, ilk altın veya döviz işlemine ₺1.500 getirpara kazan! (başlık ilgisiz)
+- Getirfinans · "obiletyaz" koduyla getirfinanslı ol, ₺500 hediye çeki kazan! üstelik ödemeni hesap kartınla yaparsan ek ₺500 nakit iade. (başlık ilgisiz)
+- Getirfinans · arkadaşını getir ₺2.500'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · "biletinial" koduyla getirfinanslı olanlara özel kredi fırsatı! (başlık ilgisiz)
 - Getirfinans · aylık %2,69'dan başlayan faizlerle ₺150.000 kredi fırsatı! (servis yok)
 - Getirfinans · arkadaşını getir ₺2.500'ye kadar getirpara kazan! (başlık ilgisiz)
@@ -1608,11 +1623,11 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Getirfinans · arkadaşını getir ₺1.750'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · aylık %2,29'dan başlayan faizlerle ₺75.000 kredi fırsatı! (servis yok)
 - Getirfinans · arkadaşını getir ₺2.500'ye kadar getirpara kazan! (başlık ilgisiz)
-- Getirfinans · arkadaşını getir ₺1.750'ye kadar getirpara kazan! (başlık ilgisiz)
-- Getirfinans · 5 damacana siparişinde %75 indirim kazan! (servis yok)
 - Getirfinans · her anlık fatura ödemene ₺500 toplamda ₺1.500 getirpara kazan! (servis yok)
-- Getirfinans · getirmarket'te ₺750 indirim kazan! (başlık ilgisiz)
+- Getirfinans · 5 damacana siparişinde %75 indirim kazan! (servis yok)
+- Getirfinans · arkadaşını getir ₺1.750'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · 'getirpara' koduyla getirfinanslı ol, ₺750'ye kadar getirpara kazan! (servis yok)
+- Getirfinans · getirmarket'te ₺750 indirim kazan! (başlık ilgisiz)
 - Getirfinans · 26-30 Haziran'da kredi faiz oranları eriyor! (servis yok)
 - Getirfinans · obilet'ten uçak bileti, seçili otobüs bileti veya araç kiralama işlemlerinde geçerli ₺1.000 hediye çeki kazan! (başlık ilgisiz)
 - Getirfinans · bu kredi gol olur! (servis yok)
@@ -1620,12 +1635,11 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Getirfinans · arkadaşını getir ₺2.500'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · bu kredi gol olur! (servis yok)
 - Getirfinans · turnuvaya özel bugün arkadaşını getir ₺3.000'ye kadar getirpara kazan! (başlık ilgisiz)
-- Getirfinans · arkadaşını getir %0,99 faizli ₺20.000 kredi fırsatı kazan! (başlık ilgisiz)
 - Getirfinans · ilk altın veya döviz işlemine ₺950 getirpara kazan! (başlık ilgisiz)
+- Getirfinans · arkadaşını getir %0,99 faizli ₺20.000 kredi fırsatı kazan! (başlık ilgisiz)
 - Getirfinans · arkadaşını getir ₺500'ye kadar getirpara kazan! (başlık ilgisiz)
 - Getirfinans · aylık %2,49 sabit faizli 6 ay vadeli ₺100.000 kredi fırsatı! (servis yok)
 - Getirfinans · arkadaşını getir ₺1.500'ye kadar getirpara kazan! (başlık ilgisiz)
-- Getirfinans · getirfinans'la yurt dışında da avantaj seninle (servis yok)
 - İstanbulkart · Kart Bedelin İade, Kargon Bizden: İstanbulkart Plus’a Geçmenin Tam Zamanı! (servis yok)
 - İstanbulkart · İstanbulkart Plus’la BİM’de 200 TL’ye varan iade! (servis yok)
 - İstanbulkart · Yeme-içme harcamalarında %10 iade kazan! (servis yok)
@@ -1649,6 +1663,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Kuveyt Türk · Kuveyt Türk Mobil'den Pratik BES Planınıza 2.000 TL Hediye! (servis yok)
 - Kuveyt Türk · Yeni Sağlam Kart Troy'lulara Özel Vade Farksız 5 Aya Varan Taksit İmkanı! (başlık ilgisiz)
 - Kuveyt Türk · Akaryakıt'ta 900 TL'ye Varan İndirim! (başlık ilgisiz)
+- Kuveyt Türk · Monster Notebook’ta 10.000 TL’ye Varan İndirim ve 12 Taksit Fırsatı! (başlık ilgisiz)
 - Kuveyt Türk · Kuveyt Türk Kartları ile Espressolab Online Mağazada %15 İndirim (servis yok)
 - Kuveyt Türk · E-ticaret Harcamalarınıza 2.000 TL'ye Varan Altın Puan! (başlık ilgisiz)
 - Kuveyt Türk · Troy'a Özel 2.49 Kâr Payı Fırsatı! (servis yok)
@@ -1723,8 +1738,13 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Türkiye Finans · Kampanyalar (servis yok)
 - Türkiye Finans · Kampanyalar (servis yok)
 - Türkiye Finans · Kampanyalar (servis yok)
+- Türkiye Finans · Kampanyalar (servis yok)
+- Türkiye Finans · Kampanyalar (servis yok)
+- Türkiye Finans · Kampanyalar (servis yok)
+- Türkiye Finans · Kampanyalar (servis yok)
 - Albaraka Türk · 3 Ay Ertelemeli, %1,99 Kâr Payı Oranıyla Pratik Finansman Kart! (servis yok)
 - Albaraka Türk · Albaraka'da Masraflara Son! (servis yok)
+- Albaraka Türk · Pasaport Harcı ve Defter Bedeli Ödemelerinizde Vade Farksız 3 Taksit Fırsatı! (başlık ilgisiz)
 - Albaraka Türk · Görüntülü Görüşmeyle Müşterimiz Olun, 15.000 TL’ye Varan Ödül Kazanın! (servis yok)
 - Albaraka Türk · Yurt Dışı Çıkış Harcı Kampanyası (servis yok)
 - Albaraka Türk · Vade Farksız 150.000 TL’ye Varan Destek! (servis yok)
@@ -1755,6 +1775,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Albaraka Türk · Dijital Katılma Hesabı’na Özel Paylaşım Oranları! (servis yok)
 - Albaraka Türk · Taksitlio.com Alışveriş Finansmanı (başlık ilgisiz)
 - Albaraka Türk · albaFX’te Karma Düzey 1 Ücretsiz! (servis yok)
+- Albaraka Türk · BES Ek Katkı Payı Ödemelerinize Vade Farksız 4 Taksit Kampanyası (başlık ilgisiz)
 - Albaraka Türk · Dijitale Özel Konut ve Taşıt Finansmanı Kampanyası (servis yok)
 - Albaraka Türk · albaFX’te %0,05 Komisyon Dönemi Başladı! (servis yok)
 - Albaraka Türk · Trend Kredi Kart Kırtasiye Harcamaları İndirim Kampanyası! (servis yok)
@@ -1790,10 +1811,11 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Vakıf Katılım · Espressolab Hediye Kahve Kampanyası (başlık ilgisiz)
 - Vakıf Katılım · Vakıf Katılım Taksit Sistemiyle Herkesin Aklı Honda! (başlık ilgisiz)
 - Vakıf Katılım · TROY’dan D&R’da 1.000 TL’ye Varan İndirim! (servis yok)
+- Vakıf Katılım · LC Waikiki’de 500 TL İndirim! (servis yok)
 - Vakıf Katılım · Yemeksepeti’nde 150 TL İndirim! (servis yok)
 - Vakıf Katılım · TROY’dan PttAVM’de 1.000 TL’ye Varan İndirim! (servis yok)
-- Vakıf Katılım · TROY’dan getir’de 500 TL’ye Varan İndirim! (servis yok)
 - Vakıf Katılım · AVVA’da Tüm İndirimlere Ek %10 İndirim! (servis yalnız anılmış)
+- Vakıf Katılım · TROY’dan getir’de 500 TL’ye Varan İndirim! (servis yok)
 - Vakıf Katılım · Vakıf Katılımlı Olanlara BİM’den 500 TL Hediye Çeki! (servis yalnız anılmış)
 - Vakıf Katılım · TROY’dan Turkcell Pasaj’da 500 TL İndirim! (servis yok)
 - Vakıf Katılım · Martı Süper Üye Paketi Alımlarında 200 TL İndirim! (servis yalnız anılmış)
@@ -1820,6 +1842,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Emlak Katılım · Emlak Katılım Paraf ile İGDAŞ Fatura Ödemelerinizde Vade Farksız 3 Taksit Fırsatı! (başlık ilgisiz)
 - Emlak Katılım · Emlak Katılım Debit Kart ile İlk Harcamanızın Yarısı Nakit İade! (servis yok)
 - Emlak Katılım · Emlak Katılım Kartlarına Özel Aksuvital’de %30 İndirim! (servis yok)
+- Emlak Katılım · Emlak Katılım Paraf 5.000 TL ve Üzeri Harcamanıza 2.500 TL Hediye! (servis yok)
 - Emlak Katılım · Enterprise Araç Kiralamalarında %35 İndirim Fırsatı! (servis yok)
 - Emlak Katılım · RentGo'da %40 İndirim Fırsatı! (servis yok)
 - Emlak Katılım · Emlak Katılım Paraf ve Emlak Katılım Debit ile Biletinial Etkinliklerinde %20 İndirim! (başlık ilgisiz)
@@ -1827,8 +1850,8 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Emlak Katılım · Hızlı Çiçek’te Tüm İndirimlere Ek %20 İndirim Fırsatı! (servis yok)
 - Emlak Katılım · Modanisa’da Tüm İndirimlere Ek %15 İndirim Fırsatı! (servis yok)
 - Emlak Katılım · Marina Mayo’da Tüm Ürünlerde %15 İndirim! (servis yok)
-- Emlak Katılım · Sachane’de %20 İndirim! (servis yok)
 - Emlak Katılım · Petidi.com’da Emlak Katılım Kartlarına Özel %10 İndirim Fırsatı! (servis yok)
+- Emlak Katılım · Sachane’de %20 İndirim! (servis yok)
 - Emlak Katılım · Dynoas’da Emlak Katılım Kartlarına Özel %40 İndirim Fırsatı! (servis yok)
 - Dünya Katılım · Birikimlerinize Güneş Açsın! (servis yok)
 - Dünya Katılım · Hediyeniz Altın Olsun, Fiziki Altın Alana Altın Hediye! (başlık ilgisiz)
