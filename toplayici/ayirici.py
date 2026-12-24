@@ -192,6 +192,103 @@ def cumleler(metin: str) -> list[str]:
     return out
 
 
+def asil_metin(baslik: str, metin: str) -> str:
+    """Sayfa metnine menü, çerez penceresi ve alt bilgi karışmışsa yalnız kampanyanın kendisini verir: uzun cümlelerin en çok
+    izlediği başlık satırından, ilk uzun menü dizisine kadar. Karışmamış metin olduğu gibi döner."""
+    satirlar = [x.strip() for x in metin.split("\n")]
+    ilk = [x for x in satirlar if len(re.sub(r"^[•\-\s]+", "", x)) > 2][1:40]
+    if len(ilk) <= 12 or (sum(len(x) < 35 for x in ilk) / len(ilk) <= 0.6 and not any("çerez" in kucuk(x) for x in ilk)):
+        return metin
+    uzun = [len(x) >= 100 or (len(x) >= 60 and x.endswith(".")) for x in satirlar]
+    b = re.sub(r"\W+", "", kucuk(baslik))
+    yerler = [i for i, x in enumerate(satirlar) if b and re.sub(r"\W+", "", kucuk(x)).startswith(b)]
+    # başlık yalnız en üstteyse (ya da ardından cümle gelmiyorsa) uzun cümlelerin en sık olduğu yer
+    yer = max(yerler, key=lambda i: (sum(uzun[i + 1:i + 26]), i), default=0)
+    if sum(uzun[yer + 1:yer + 26]) < 2:
+        yer = max(range(len(satirlar)), key=lambda i: (sum(uzun[i + 1:i + 26]) if uzun[i] else 0, -i))
+        if not uzun[yer]:
+            return metin
+        yer = max(yer - 1, 0)
+    out, dizi, gordu = [satirlar[yer]], 0, 0
+    for x, u in zip(satirlar[yer + 1:], uzun[yer + 1:]):
+        dizi, gordu = (0, gordu + 1) if u else (dizi + 1, gordu)
+        out.append(x)
+        if gordu and dizi >= 8:
+            out = out[:-dizi]
+            break
+    # çok az cümle kaldıysa (kısa sayfa, başka kampanyaların listesi) kesmek zarar verir
+    yeterli = sum(len(x) >= 100 or (len(x) >= 60 and x.endswith(".")) for x in out) >= 3 and any(re.search(r"koşul|şart|detay", kucuk(x)) for x in out)
+    return "\n".join(out) if yeterli else metin
+
+
+# banka sayfalarının şablonundan kalan, koşul olmayan satırlar
+_SABLON = re.compile(r"(?:sayfa görüntüsü|shortdescription|sayfa içeriği|paylaş:?|sektör:|size gelen kodu hatalı girdiniz.*)$")
+
+
+def tumceler(metin: str) -> list[str]:
+    """Küçük harfli tek tek cümleler (bir satırda birkaç cümle olabilir). "15. İş gününde", "7. günü" bölünmez."""
+    return [kucuk(c) for x in cumleler(metin) for c in re.split(r"(?<=[^\W\d][.!])\s+(?=[A-ZÇĞİÖŞÜ])|(?<=[^\W\d][.!])\s*$", x) if c]
+
+
+# "… geçerli değildir", "… dahil değildir", "… kapsamı dışındadır", "… kullanılamaz"
+_OLUMSUZ = re.compile(r"geçerli değil|geçerli olma|geçersiz|dahil değil|dahil edilme|kapsamında değil|kapsam[a-zçğıöşü]* dışı|kullanılamaz|değerlendirilmez|sayılmaz")
+
+
+def magaza_okuma(cumle: list[str]) -> tuple[list[str], list[str], bool, str | None]:
+    """Ödeme yeri cümle cümle: (geçerli mağazalar, geçersiz sayılan mağazalar, servisin kendisi de geçerli mi, istisna cümlesi).
+    Yalnız adın geçmesi yetmez: "Google Play ve App Store üzerinden ödemeler geçerli değildir" mağazayı eler."""
+    var, yok, kendisi, istisna = set(), set(), False, None
+    for c in cumle:
+        m = magazalar(c)
+        if not m:
+            continue
+        if re.search(r"bakiyesi|indir\b|tanımı yapabilir", c):
+            continue   # "Google Play bakiyesiyle ödenen", "App Store'da indir", "Faturana Yansıt tanımı yapabilirsiniz": ödeme yeri değil
+        if "istisna" in c:
+            istisna = c
+        elif _OLUMSUZ.search(c):
+            # "Diğer platformlar (ör: iTunes, Google Play, Apple TV vb.)": örnek listesi, bütün mağazalar
+            yok |= set(MAGAZALAR) if re.search(r"diğer platformlar|itunes|uygulama mağaza", c) else set(m)
+        else:
+            var |= set(m)
+            # "… mağaza üzerinden yapılan harcamalar da dahildir" ya da mağazalar servislerle birlikte sayılıyor: servisin kendisi de geçerli
+            kendisi |= bool(re.search(r"kampanyaya dahildir", c)) or len(servisler(c)) >= 2
+    return [x for x in MAGAZALAR if x in var - yok], [x for x in MAGAZALAR if x in yok], kendisi, istisna
+
+
+def iade_zamani(cumle: list[str], baslangic: str | None, yil: int) -> dict:
+    """İadenin ne zaman yattığı. Yalnız yatışı anlatan cümlelere bakılır; geri alma, son kullanma, kart yenileme ve katılım
+    cümleleri karışmaz. Ertesi ay yatıyor ama günü yazmıyorsa gün boş kalır."""
+    od = {"tip": None, "gun": None, "is_gunu": False, "tarih": None}
+    ty = "\n".join(c for c in cumle if re.search(
+        r"yatırıl|yüklen|yükleme|hesab[ıa] geç|aktarıl|tanımlan|iade edil|yansıtıl(?:ır|acak)|iade[^.]{0,200}yansır", c)
+        and not re.search(r"katılım talebi|geri al|iptal|yenilen|geçerlidir|geçerli olacak|kullanım süresi|harcama süresi|kullanıla(?:bilir|caktır)$"
+                          r"|(?:fatura|kapsamında|paket)[a-zçğıöşü]* (?:yansıtılarak|tanımlanan)", c))
+    mt = re.search(r"(\d{1,2})\s+" + AY + r"\s+(\d{4}) tarihi(?:nde\b|ne kadar)", ty)
+    mt2 = re.search(r"(\d{2})\.(\d{2})\.(\d{4}) tarihi(?:nde\b|ne kadar)", ty)
+    tarih = _tarih(mt.group(1), mt.group(2), mt.group(3), yil) if mt else \
+        datetime.date(int(mt2.group(3)), int(mt2.group(2)), int(mt2.group(1))).isoformat() if mt2 else None
+    mn = re.search(r"(?:takip eden|takiben|bir sonraki|sonraki|ertesi) (?:her )?(?:takvim )?ayın (?:en geç )?(?:ilk )?(\d+)\.?\s*(iş )?gün", ty) \
+        or re.search(r"ayın kapanışını takip eden (?:ilk )?(\d+)\.?\s*(iş )?gün", ty)
+    mg = re.search(r"(\d+)\s*(iş )?gün(?:ü)? (?:içerisinde|içinde|sonra)|(\d+)\s*(iş )?gününde", ty)
+    if tarih and (not baslangic or tarih >= baslangic):
+        od["tip"], od["tarih"] = "SABIT_TARIH", tarih
+    elif mn:
+        od["tip"], od["gun"], od["is_gunu"] = "ERTESI_AY_GUNU", int(mn.group(1)), bool(mn.group(2))
+    elif re.search(r"takip eden ay(?: içerisinde| içinde)", ty):
+        od["tip"] = "ERTESI_AY_GUNU"
+    elif mg:
+        od["tip"], od["gun"], od["is_gunu"] = "HARCAMADAN_SONRA", int(mg.group(1) or mg.group(3)), bool(mg.group(2) or mg.group(4))
+    elif re.search(r"ertesi gün", ty):
+        od["tip"], od["gun"] = "HARCAMADAN_SONRA", 1
+    # \b: "oranında", "alanından", "zamanında" içinde de "anında" geçer
+    elif re.search(r"\banında\b|dakika içinde|işlem sonrası|işlem esnasında|gerçekleştiği gün\b|aynı gün içerisinde", ty) \
+            or any(re.search(r"\banında\b", c) and re.search(r"iade|nakit|indirim|puan", c)
+                   and not re.search(r"yenilen|katılım talebi|indirim[^.]{0,20}işlem anında", c) for c in cumle):
+        od["tip"] = "HEMEN"
+    return od
+
+
 def _tl(satir: str) -> float | None:
     """Bir kademenin tutarı: "en fazla X TL" varsa o, yoksa satırdaki ilk "X TL"."""
     m = re.search(r"(?:en fazla|maksimum)\s+" + SAYI + r"\s*(?:tl|₺)", satir) or re.search(SAYI + r"\s*(?:tl|₺)", satir)
@@ -297,6 +394,8 @@ SORU = {
 def ayir(ham: dict, bugun: datetime.date) -> dict:
     baslik, metin = ham["baslik"], ham["metin"]
     t = kucuk(metin)
+    asil = asil_metin(baslik, metin)   # ödeme yeri, iade zamanı ve koşullar menü / çerez yazısından okunmaz
+    cumle = tumceler(asil)
     kontrol: list[str] = []
     k: dict = {
         "id": ham["kurum"].lower() + ":" + ham["url"].rstrip("/").rsplit("/", 1)[-1],
@@ -306,7 +405,8 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     # --- servisler ve mağaza
     # oyun içi alım servisleri (PUBG…) kampanyayı tek başına ilgili yapmaz; ama ilgili bir kampanyanın listesinde geçiyorsa yazılır
     # ("Steam, Epic Games, PlayStation Store, XBOX ve PUBG gibi")
-    s, m = servisler(t), magazalar(t)
+    s = servisler(t)
+    m, m_yok, kendisi, istisna = magaza_okuma(cumle)
     if not any(x in OYUN_PLATFORMLARI for x in s):
         s = [x for x in s if x not in ABONELIK_DEGIL]
     k["servisler"] = s
@@ -467,8 +567,10 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     yil = bugun.year
     bas = son = None
     # "01.12.2026 - 31.12.2026", "01.12.2026 09:00 ile 31.12.2026 23:59"
-    m1 = re.search(r"(\d{2})\.(\d{2})\.(\d{4})(?:\s+\d{1,2}:\d{2})?\s*(?:[-–]|ile)\s*(\d{2})\.(\d{2})\.(\d{4})", t)
-    m2 = re.search(r"(\d{1,2})\s*" + AY + r"?\s*(\d{4})?\s*[-–]\s*(\d{1,2})\s+" + AY + r"\s*(\d{4})?", t)
+    # ("3.01.2027" gibi tek haneli gün de olur; "15 Nisan 2026 ve 15 Mayıs 2026 tarihleri arasında")
+    m1 = re.search(r"(?<!\d)(\d{1,2})\.(\d{2})\.(\d{4})(?:\s+\d{1,2}:\d{2})?\s*(?:[-–]|ile|ve)\s*(\d{1,2})\.(\d{2})\.(\d{4})", t)
+    m2 = re.search(r"(\d{1,2})\s*" + AY + r"?\s*(\d{4})?\s*[-–]\s*(\d{1,2})\s+" + AY + r"\s*(\d{4})?", t) \
+        or re.search(r"(\d{1,2})\s+" + AY + r"\s+(\d{4})\s+(?:ile|ve)\s+(\d{1,2})\s+" + AY + r"\s+(\d{4}) tarihleri arasında", t)
     if m1:
         bas = datetime.date(int(m1.group(3)), int(m1.group(2)), int(m1.group(1))).isoformat()
         son = datetime.date(int(m1.group(6)), int(m1.group(5)), int(m1.group(4))).isoformat()
@@ -486,6 +588,17 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
             son = datetime.date(int(m3.group(3)), int(m3.group(2)), int(m3.group(1))).isoformat()
         else:
             son = _tarih(m3.group(1), m3.group(2), m3.group(3), yil)
+    if not son:
+        # "Kampanya bitiş tarihi: 31.12.2026", "Kampanya 31.12.2026 tarihleri arasında", "31 Aralık 2026 saat 23:59'da sona erecektir",
+        # tek günlük: "Kampanya 16 Aralık 2026 saat 18:00-23:59 arasında geçerli"
+        m4 = re.search(r"bitiş tarihi:?\s*(\d{1,2})\.(\d{2})\.(\d{4})", t) or re.search(r"kampanya (\d{1,2})\.(\d{2})\.(\d{4}) tarihleri arasında", t)
+        m5 = re.search(r"(\d{1,2})\s+" + AY + r"\s+(\d{4}) (?:saat \d{1,2}[:.]\d{2}\S*|tarihinde) sona er", t)
+        m6 = re.search(r"kampanya (\d{1,2})\s+" + AY + r"\s+(\d{4}) saat \d{1,2}[:.]\d{2}\s*[-–]\s*\d{1,2}[:.]\d{2} arasında geçerli", t)
+        if m4:
+            son = datetime.date(int(m4.group(3)), int(m4.group(2)), int(m4.group(1))).isoformat()
+        elif m5 or m6:
+            son = _tarih(*(m5 or m6).groups()[:3], yil)
+            bas = bas or (son if m6 else None)
     k["donem"] = {"baslangic": bas, "bitis": son}
     if not son:
         kontrol.append("bitiş tarihi")
@@ -504,6 +617,14 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         # "Google Play, App Store, Spotify, Netflix… gibi anlaşmalı markalarda Faturana Yansıt ile": mağazalar da servisin kendisi de
         kanal["kanallar"] = ["direct", "google_play", "app_store"]
         kanal["not"] = "Anlaşmalı markalarda Faturana Yansıt ile ödeme (servisin kendisi ya da mağaza)"
+    elif kanal["kanallar"] is None and m and kendisi:
+        # "App Store ve Google Play üzerinden yapılan harcamalar da kampanyaya dahildir": servisin sitesi de mağaza da
+        kanal["kanallar"], kanal["not"] = ["direct"] + m, "Servisin kendi sitesinden de " + " / ".join(MAGAZA_ADI[x] for x in m) + " üzerinden de geçerli"
+    elif kanal["kanallar"] is None and m_yok and not m:
+        kanal["kanallar"], kanal["not"] = ["direct"], "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz"
+        if istisna:
+            kanal["not"] += " (istisnası var)"
+            kontrol.append("ödeme yerinde istisna: " + istisna[:160])
     elif kanal["kanallar"] is None and m:
         # ödeme bir mağaza üzerinden tarif ediliyor ("App Store üzerinden Faturana Yansıt ile ilk üyelik ödemesi")
         kanal["kanallar"], kanal["not"] = m, "Ödeme " + " / ".join({"app_store": "App Store", "google_play": "Google Play"}[x] for x in m) + " üzerinden"
@@ -541,27 +662,12 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     k["uygunluk"] = uy
 
     # --- iade ne zaman gelir
-    od = {"tip": None, "gun": None, "is_gunu": False, "tarih": None}
-    # yalnız iadenin yatışını anlatan cümlelere bak ("son 90 gün içinde transfer" gibi ön koşullar karışmasın)
-    ty = " ".join(c for c in (kucuk(x) for x in cumleler(metin)) if re.search(r"yatırıl|yüklen|(?:iade|ödül|puan|bonus)[a-zçğıöşü ]{0,20}yükleme|hesab[ıa] geç|aktarıl|tanımlan|iade edil", c)
-                  and not re.search(r"katılım talebi", c))   # a join sentence ("katılım talebin anında iletilir") is not about the payout
-    mt = re.search(r"(\d{1,2})\s+" + AY + r"\s+(\d{4}) tarihinde [a-zçğıöşü ]*yüklen", ty)
-    mn = re.search(r"(?:takip eden ayın|takiben (?:her )?ayın) (?:en geç )?(\d+)\.?\s*(iş )?gün", ty)
-    mg = re.search(r"(\d+)\s*(iş )?gün(?:ü)? içerisinde|(\d+)\s*(iş )?gün içinde", ty)
-    if mt:
-        od["tip"], od["tarih"] = "SABIT_TARIH", _tarih(mt.group(1), mt.group(2), mt.group(3), yil)
-    elif mn:
-        od["tip"], od["gun"], od["is_gunu"] = "ERTESI_AY_GUNU", int(mn.group(1)), bool(mn.group(2))
-    elif mg:
-        g = mg.group(1) or mg.group(3)
-        od["tip"], od["gun"], od["is_gunu"] = "HARCAMADAN_SONRA", int(g), bool(mg.group(2) or mg.group(4))
-    elif re.search(r"anında|dakika içinde|işlem sonrası|aynı gün içerisinde", ty or t):
-        od["tip"] = "HEMEN"
-    else:
+    od = iade_zamani(cumle, bas, yil)
+    if not od["tip"]:
         kontrol.append("iade zamanı")
     k["odeme"] = od
 
-    k["kosullar"] = cumleler(metin)[1:40]
+    k["kosullar"] = [c for c in cumleler(asil)[1:] if not _SABLON.match(kucuk(c))][:39]
     # okunamayan / kişiye bağlı şartlar uygulamada kullanıcıya sorulur ("Kullan" derken): kod + soru
     sor = []
     if kanal["belirsiz"]:
@@ -583,7 +689,9 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         k["sorulacak"].append({"kod": "kademe", "soru": "Bu kampanyada ilk ödemen mi?",
                                "secenekler": [{"cevap": "Evet, ilk ödeme", "kosul": "ILK_ODEME"}, {"cevap": "Hayır", "kosul": "SONRAKI_ODEMELER"}]})
     k["kontrol"] = kontrol
-    k["bitti"] = bool(son and son < bugun.isoformat())
+    # sayfanın kendisi "Bu Kampanya Sona Ermiştir" / "Kampanya Süresi Dolmuştur" diyorsa tarih okunamasa da bitmiştir
+    k["bitti"] = bool(son and son < bugun.isoformat()) or bool(
+        re.search(r"(?m)^(?:bu )?kampanya(?:nın)? (?:süresi )?(?:sona er(?:di|miştir)|dol(?:du|muştur))[.!]?\s*$", t))
     return k
 
 

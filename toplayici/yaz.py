@@ -40,7 +40,7 @@ def satir(k: dict) -> str:
                             ({"HAT": "telefon numarası başına", "KART": "kart başına", "KISI": "kişi başına"}.get(l.get("limit_kime") or ""), l.get("limit_kime")),
                             ("kartlar için ortak limit", l.get("ortak_limit"))] if v]
     od = k["odeme"]
-    odeme = {"HEMEN": "hemen", "SABIT_TARIH": f"{od['tarih']} tarihinde", "ERTESI_AY_GUNU": f"ertesi ayın {od['gun']}. {'iş ' if od['is_gunu'] else ''}günü",
+    odeme = {"HEMEN": "hemen", "SABIT_TARIH": f"{od['tarih']} tarihinde", "ERTESI_AY_GUNU": f"ertesi ayın {od['gun']}. {'iş ' if od['is_gunu'] else ''}günü" if od["gun"] else "ertesi ay",
              "HARCAMADAN_SONRA": f"harcamadan {od['gun']} {'iş ' if od['is_gunu'] else ''}gün sonra"}.get(od["tip"], "?")
     return (f"### {k['kurum']} · {k['baslik']}\n"
             f"- **Servisler:** {', '.join(k['servisler']) or '—'}{' · mağaza: ' + ', '.join(KANAL[m] for m in k['magaza_kampanyasi']) if k['magaza_kampanyasi'] else ''}\n"

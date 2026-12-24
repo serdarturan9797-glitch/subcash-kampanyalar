@@ -581,8 +581,8 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": "HARCAMADAN_SONRA",
-    "gun": 35,
+    "tip": null,
+    "gun": null,
     "is_gunu": false,
     "tarih": null
    },
@@ -613,7 +613,9 @@
      "soru": "Bu servise ilk kez mi abone oluyorsun?"
     }
    ],
-   "kontrol": [],
+   "kontrol": [
+    "iade zamanı"
+   ],
    "bitti": false,
    "ilgi": "servis",
    "kopyalar": [
@@ -780,7 +782,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": "HEMEN",
+    "tip": null,
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -808,7 +810,9 @@
      "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
     }
    ],
-   "kontrol": [],
+   "kontrol": [
+    "iade zamanı"
+   ],
    "bitti": false,
    "ilgi": "mağaza",
    "kopyalar": [
@@ -1045,8 +1049,8 @@
     "ortak_limit": true
    },
    "donem": {
-    "baslangic": null,
-    "bitis": null
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
    },
    "kanal": {
     "kanallar": [],
@@ -1102,9 +1106,7 @@
     }
    ],
    "kontrol": [
-    "bitiş tarihi",
-    "kanal belirsiz",
-    "tarih yok (bitmiş olabilir)"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -1150,8 +1152,8 @@
     "ortak_limit": true
    },
    "donem": {
-    "baslangic": null,
-    "bitis": null
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
    },
    "kanal": {
     "kanallar": [
@@ -1205,10 +1207,7 @@
      "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
     }
    ],
-   "kontrol": [
-    "bitiş tarihi",
-    "tarih yok (bitmiş olabilir)"
-   ],
+   "kontrol": [],
    "bitti": false,
    "ilgi": "genel"
   },
@@ -1245,8 +1244,8 @@
     "ortak_limit": true
    },
    "donem": {
-    "baslangic": null,
-    "bitis": null
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
    },
    "kanal": {
     "kanallar": [],
@@ -1302,9 +1301,7 @@
     }
    ],
    "kontrol": [
-    "bitiş tarihi",
-    "kanal belirsiz",
-    "tarih yok (bitmiş olabilir)"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -1537,10 +1534,11 @@
    },
    "kanal": {
     "kanallar": [
+     "direct",
      "google_play"
     ],
     "yalniz_web": false,
-    "not": "Ödeme Google Play üzerinden",
+    "not": "Servisin kendi sitesinden de Google Play üzerinden de geçerli",
     "belirsiz": false
    },
    "uygunluk": {
@@ -1556,7 +1554,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": "HEMEN",
+    "tip": null,
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -1601,7 +1599,8 @@
     }
    ],
    "kontrol": [
-    "ödül değeri"
+    "ödül değeri",
+    "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -1745,8 +1744,8 @@
     "ortak_limit": true
    },
    "donem": {
-    "baslangic": null,
-    "bitis": null
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
    },
    "kanal": {
     "kanallar": [],
@@ -1803,9 +1802,7 @@
    ],
    "kontrol": [
     "harcama kademeli (500 TL–999 TL → 100 TL; 1.000 TL ve üzeri → 200 TL): şimdilik en düşük kademe sayıldı",
-    "bitiş tarihi",
-    "kanal belirsiz",
-    "tarih yok (bitmiş olabilir)"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -1843,8 +1840,8 @@
     "ortak_limit": true
    },
    "donem": {
-    "baslangic": null,
-    "bitis": null
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
    },
    "kanal": {
     "kanallar": [],
@@ -1901,9 +1898,7 @@
    ],
    "kontrol": [
     "harcama kademeli (500 TL–999 TL → 100 TL; 1.000 TL ve üzeri → 200 TL): şimdilik en düşük kademe sayıldı",
-    "bitiş tarihi",
-    "kanal belirsiz",
-    "tarih yok (bitmiş olabilir)"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -1949,8 +1944,8 @@
     "ortak_limit": true
    },
    "donem": {
-    "baslangic": null,
-    "bitis": null
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
    },
    "kanal": {
     "kanallar": [],
@@ -2006,9 +2001,7 @@
     }
    ],
    "kontrol": [
-    "bitiş tarihi",
-    "kanal belirsiz",
-    "tarih yok (bitmiş olabilir)"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "genel"
@@ -3610,12 +3603,10 @@
     "bitis": "2026-12-31"
    },
    "kanal": {
-    "kanallar": [
-     "google_play"
-    ],
+    "kanallar": [],
     "yalniz_web": false,
-    "not": "Ödeme Google Play üzerinden",
-    "belirsiz": false
+    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
+    "belirsiz": true
    },
    "uygunluk": {
     "yeni_musteri": false,
@@ -3646,8 +3637,15 @@
     "Kampanya dönemi süresince yapılan kampanya kapsamındaki üyelik satın alma işleminde herhangi bir değişiklik (iptal/iade vs.) nakit iade kazanma durumunu etkileyebilir. Söz konusu üyelik satın alma iptali/iadesi hallerinde (iptal/iade kısmi olsa dahi) UPT Ödeme Hiz. ve Elektronik Para A.Ş. nakit iadeyi geri alma hak ve yetkisine sahiptir.",
     "UPT Ödeme Hiz. ve Elektronik Para A.Ş. kampanya koşullarında değişiklik yapma hakkını saklı tutar."
    ],
-   "sorulacak": [],
-   "kontrol": [],
+   "sorulacak": [
+    {
+     "kod": "kanal",
+     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
+    }
+   ],
+   "kontrol": [
+    "kanal belirsiz"
+   ],
    "bitti": false,
    "ilgi": "servis"
   },
@@ -4457,11 +4455,10 @@
    },
    "kanal": {
     "kanallar": [
-     "app_store",
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme App Store / Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz",
     "belirsiz": false
    },
    "uygunluk": {
@@ -4483,45 +4480,23 @@
     "tarih": null
    },
    "kosullar": [
-    "BİREYSEL",
-    "TİCARİ",
-    "Maximum Kart'a Başvurun",
-    "Maximum Dünyası",
-    "Geri",
-    "Maximum Dünyası",
-    "Maximum Kartlar",
-    "Maximum Kart",
-    "Maximum Gold Kart",
-    "Maximum Genç Kart",
-    "Maximum Platinum Kart",
-    "Maximum Aidatsız Kart",
-    "Maximum Sanal Kart",
-    "Maximum Pati Kart",
-    "MaxSticker Kart",
-    "Maximum Kredi Kartı",
-    "Temassız Özellikli Kredi Kartı",
-    "Hemen Başvur",
-    "Logolu Maximum Kartlar",
-    "Maximum TEMA Kart",
-    "Maximum Göztepe Kart",
-    "Maximum Samsunspor Kart",
-    "Büyük Kulüp Platinum Kart",
-    "Trabzonspor Maximum Kart",
-    "Mersin Üniversitesini Geliştirme Vakfı (MÜGEV) Maximum Kart",
-    "Maximum Fenerbahçe Kart",
-    "Ön Ödemeli Kartlar",
-    "Maximum Gaming Kart",
-    "MaxiPara Kart",
-    "Dijital Bankamatik Kartı",
-    "1907 Fenerbahçe Maximum Gaming Kart",
-    "Doğasever Maxipara Kart",
-    "Bankamatik Kartları",
-    "Alışveriş keyfini ve hayatı maksimumda yaşamak isteyenlerin kartı!",
-    "Maximum Kart ile Türkiye çapında sayısı 440.000’i aşan Maximum üye işyerinde alışverişlerinizden MaxiPuan kazanıp, biriktirdiğiniz MaxiPuanları Maximum üye işyerlerinde kullanabilirsiniz.",
-    "Hemen Başvur",
-    "Maximum Özellikleri",
-    "Geri",
-    "Maximum Özellikleri"
+    "S Sport Plus yıllık pakete yeni üye olan Maximum Kart sahiplerine, yıllık paket 2.799 TL yerine 1.999 TL!",
+    "28 Eylül - 31 Aralık 2026 tarihleri arasında kampanyaya katılıp size özel üretilen kod ile yeni S Sport Plus yıllık üyeliğinizi 2.799 TL yerine 1.999 TL'ye başlatabilirsiniz!",
+    "EuroLeague, LaLiga, Bundesliga, Serie A, NBA, UFC, ATP Masters 1000, NFL, NASCAR, MotoGP ve dünyanın önde gelen birçok spor organizasyonunu S Sport Plus ayrıcalığıyla ister Smart TV’den ister webten ister cepten 2.799 TL yerine 1.999 TL’ye 1 yıl izleyebilirsiniz.",
+    "Kodunuzu almak için İşCep'te ilgili kampanya sayfasında yer alan “KATIL” butonuna tıklamanız gerekmektedir. İndirim kodunuz telefonunuza SMS ile gönderilecektir.",
+    "İndirim Kodu Kullanımı: Kampanya kodu ile ssportplus.com üzerinden ‘’Hemen Üye Ol’’ butonuyla hesap bilgilerinizi oluşturduktan sonraki adımda ‘Promosyon Kodu’ alanına kodunuzu ve ödeme bilginizi girerek üyelik başlatmanız yeterlidir. S Sport Plus üzerinde hesap oluşturmuş ancak aktif ücretli üyeliği bulunmayan S Sport Plus kullanıcısı iseniz ssportplus.com üzerinden üye girişi yaptıktan sonra kilitli gördüğünüz içeriklerden birine tıklayıp ‘Promosyon Kodu’ alanına kodunuzu ve ödeme bilgilerinizi girerek üyeliğinizi başlatabilirsiniz. İndirim kodu ile yapılan yıllık üyeliklerde kartınıza 2.299 TL yansıtılacaktır. İlgili işlem kartınızın dönem içi hareketlerine girdikten sonra 300 TL ayrıca indirim yapılacaktır.",
+    "Kampanyaya dahil olan kartlar: İş Bankası Maximum ve Maximiles özellikli bireysel kredi kartları",
+    "Kampanyaya dâhil olmayan kartlar ve işlemler: Aidatsız Kartlar, Bankamatik, MaxiPara Kartlar, Ticari Kartlar, Vadematik Kart ile yapılan işlemler, Maximum Fırsat, MaxiPuan, PazaramaPuan ve MaxiMil kullanılarak yapılan alışverişler, ürün iptal ve iade işlemleri",
+    "Kampanya koşulları:",
+    "Kampanyadan yararlanabilmek için İş Bankası kredi kartı bilgilerinizle birlikte kampanya kodunun kullanılması gerekmektedir. 300 TL İş Bankası indirimi için promosyon kodunuzu aktif etmeden önce İş Bankası kartınızı S Sport Plus üye girişi sonrası Üyelik Bilgileri-Paket Bilgisi-Kart Ekle adımlarından eklemeniz ve ana kart olarak seçim yapmanız gerekmektedir. Aksi takdirde üyeliğinizde farklı bir banka kartı ana kart olarak kayıtlı ise sadece promosyon kodunun yıllık indiriminden faydalanabilirsiniz.",
+    "İndirim kodu ile yeni yapılan yıllık üyeliklerde kartınıza 2.299 TL yansıtılacaktır. İlgili işlem kartınızın dönem içi hareketlerine girdikten sonra 300 TL ayrıca indirim yapılacaktır. Tüm indirimler sonrası başlattığınız S Sport Plus yıllık paket üyeliğiniz, otomatik yenileme özelliğiyle takip eden dönem için güncel fiyatlar ile yenilenir.",
+    "Bir müşteri kampanyadan yalnızca bir defa ödül kazanabilir.",
+    "SMS ile iletilen kodların son kullanım tarihi 31.12.2026’dır. Bu tarihe kadar kullanılmayan kodlar geçersiz hale gelecektir.",
+    "Kampanya sadece yeni S Sport Plus yıllık paket üyeliklerinde geçerlidir.",
+    "Kodlar sadece www.ssportplus.com üzerinden yapılacak üyeliklerde geçerli olup, App Store ve Play Store üzerinden gerçekleştirilecek S Sport Plus üyeliklerinde geçerli değildir.",
+    "Kampanyada geçerli promosyon kodu bir kez kullanabilir. Kampanya S Sport Plus'ın devam eden diğer indirim ve kampanyaları ile birleştirilemez.",
+    "Kampanya kodlarının kullanımı ile ilgili sorularınız için 08505324777 numaralı S Sport Plus Whatsapp Destek Hattı ya da destek@ssportplus.com mail adresi üzerinden S Sport Plus Müşteri Hizmetleri ekibiyle iletişime geçebilirsiniz.",
+    "Türkiye İş Bankası A.Ş. ve S Sport Plus kampanyayı değiştirme ve iptal etme hakkını saklı tutar. Kampanya, diğer kampanyalarla birleştirilemez."
    ],
    "sorulacak": [
     {
@@ -4601,45 +4576,28 @@
     "tarih": null
    },
    "kosullar": [
-    "İş Bankası kart sahiplerine 12 aya varan Amazon Prime üyeliği!",
-    "BİREYSEL",
-    "TİCARİ",
-    "Maximum Kart'a Başvurun",
-    "Maximum Dünyası",
-    "Geri",
-    "Maximum Dünyası",
-    "Maximum Kartlar",
-    "Maximum Kart",
-    "Maximum Gold Kart",
-    "Maximum Genç Kart",
-    "Maximum Platinum Kart",
-    "Maximum Aidatsız Kart",
-    "Maximum Sanal Kart",
-    "Maximum Pati Kart",
-    "MaxSticker Kart",
-    "Maximum Kredi Kartı",
-    "Temassız Özellikli Kredi Kartı",
-    "Hemen Başvur",
-    "Logolu Maximum Kartlar",
-    "Maximum TEMA Kart",
-    "Maximum Göztepe Kart",
-    "Maximum Samsunspor Kart",
-    "Büyük Kulüp Platinum Kart",
-    "Trabzonspor Maximum Kart",
-    "Mersin Üniversitesini Geliştirme Vakfı (MÜGEV) Maximum Kart",
-    "Maximum Fenerbahçe Kart",
-    "Ön Ödemeli Kartlar",
-    "Maximum Gaming Kart",
-    "MaxiPara Kart",
-    "Dijital Bankamatik Kartı",
-    "1907 Fenerbahçe Maximum Gaming Kart",
-    "Doğasever Maxipara Kart",
-    "Bankamatik Kartları",
-    "Alışveriş keyfini ve hayatı maksimumda yaşamak isteyenlerin kartı!",
-    "Maximum Kart ile Türkiye çapında sayısı 440.000’i aşan Maximum üye işyerinde alışverişlerinizden MaxiPuan kazanıp, biriktirdiğiniz MaxiPuanları Maximum üye işyerlerinde kullanabilirsiniz.",
-    "Hemen Başvur",
-    "Maximum Özellikleri",
-    "Geri"
+    "Kampanya Ayrıntıları",
+    "Kampanyaya katılan müşterilerimizin 12 aya varan Amazon Prime üyeliği İş Bankası’ndan!",
+    "İşCep’ten ya da Maximum Mobil’den kampanyaya katılın, SMS ile gönderilecek kişiye özel link üzerinden Amazon Prime üyeliğinizi hemen başlatın! Mevcut durumda Amazon Prime üyesi iseniz üyeliğiniz ücretsiz olarak devam etsin!",
+    "Bankamatik Kart’ı ya da Maximum Kart’ı olan müşterilerimiz 6 ay; Maximiles, Maximiles Select, Maximiles Black sahibi müşterilerimiz 12 aylık Amazon Prime üyeliği kazanacaktır.",
+    "Katılmak için: Maximum Mobil’de ya da İşCep'te “Kampanyalar” bölümünden ilgili kampanyadaki “KATIL” butonuna tıklamanız yeterlidir. Katılımınızı kampanya dönemi içinde dilediğiniz zaman yapabilirsiniz.",
+    "Kampanyaya dahil olan kartlar: İş Bankası Maximum ve Maximiles özellikli bireysel kredi kartları, Bankamatik Kart",
+    "Kampanyaya dahil olmayan kartlar: Aidatsız Kartlar, MaxiPara Kartlar, Ticari Kartlar, Vadematik Kart kampanyaya dâhil değildir.",
+    "Kampanya koşulları:",
+    "1) Kampanya kart bazında değil, müşteri bazındadır.",
+    "2) Bir müşteri kampanyadan yalnızca bir defa ödül kazanabilir.",
+    "3) Bankamatik Kart’ı ya da Maximum Kart’ı olan müşterilerimiz 6 aylık Amazon Prime üyeliği kazanacaktır.",
+    "4) Maximiles, Maximiles Select, Maximiles Black ya da Privia Black’i olan müşterilerimiz 12 aylık Amazon Prime üyeliği kazanacaktır.",
+    "5) Bankamatik Kartı ya da kredi kartı ile kampanyaya katılım tarihinden önceki son 3 aylık dönemde en az bir adet alışveriş işlemi bulunan müşterilerimize link gönderilecektir.",
+    "6) Ek kartlar kampanyaya dahil değildir. Müşterilerimize gönderilecek Amazon Prime üyeliği kodları (6 ay, 12 ay), müşterilerimizin kampanyaya katıldıkları tarihte sahip oldukları asıl kartların türleri dikkate alınarak belirlenecektir.",
+    "7) Kart tipine göre kazanılan Amazon Prime üyeliğini içeren link SMS ile gönderilecektir.",
+    "8) SMS ile iletilen linklerin son kullanım tarihi 30.04.2027’dir. İletilen Amazon Prime üyeliğinin bu tarihe kadar aktif edilmesi gerekmektedir.",
+    "9) Kampanya kapsamında kazanılan Amazon Prime üyeliği, Amazon tarafından sunulan 1 aylık ücretsiz deneme süresi ile birleştirilemez.",
+    "10) Türkiye İş Bankası A.Ş.'nin kampanyayı değiştirme ve iptal etme hakkı saklıdır. Diğer kampanyalarla birleştirilemez.",
+    "“Prime'a kaydol” seçeneğine tıklayarak, İş Bankası teklif koşullarını ve Amazon Hizmet Kullanım Koşullarını kabul etmiş olursunuz.",
+    "Promosyon dönemi boyunca Amazon Prime üyeliği için sizden ücret alınmayacaktır. Promosyon süresinin sonunda varsayılan ödeme yönteminiz ile veya diğer herhangi bir ödeme yöntemi ile Amazon Prime için 99,90 TL tahsil edilecektir. Amazon Prime aboneliğiniz iptal edilene kadar devam eder. Hesabınızı ziyaret ederek istediğiniz zaman iptal edebilirsiniz. Yenileme tarihinden aboneliğinizi iptal ederseniz bir sonraki abonelik dönemi için ücretlendirilmezsiniz. Amazon Prime'ın iptal ve iade politikası hakkında daha fazla bilgi için:",
+    "https://www.amazon.com.tr/gp/help/customer/display.html/ref=ap_desktop_footer_cou?ie=UTF8&nodeId=201909000",
+    "Amazon, bu aboneliğin fiyatını dilediği zaman değiştirebilir."
    ],
    "sorulacak": [
     {
@@ -4660,121 +4618,6 @@
     "bitiş tarihi",
     "kanal belirsiz",
     "iade zamanı",
-    "tarih yok (bitmiş olabilir)"
-   ],
-   "bitti": false,
-   "ilgi": "servis"
-  },
-  {
-   "id": "maximum:is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim",
-   "kurum": "Maximum",
-   "baslik": "İş Bankası Visa Logolu Kartlarınız ile Hepsiburada Premium Üyelerine Özel 50 TL İndirim Fırsatı!",
-   "kaynak": "https://www.maximum.com.tr/kampanyalar/is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim",
-   "gorsel": null,
-   "servisler": [
-    "Hepsiburada"
-   ],
-   "magaza_kampanyasi": [],
-   "odul": {
-    "tur": "PUAN",
-    "birim": "Maxipuan",
-    "deger_tipi": "SABIT",
-    "oran": null,
-    "tutar": 50.0,
-    "kademeler": []
-   },
-   "limitler": {
-    "toplam_tavan": null,
-    "aylik_tavan": null,
-    "islem_tavani": null,
-    "harcama_tabani": null,
-    "en_az_harcama": 45000.0,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": true,
-    "ilk_harcama": false,
-    "yenilenme": "KAMPANYA",
-    "limit_kime": "KISI",
-    "ortak_limit": false
-   },
-   "donem": {
-    "baslangic": null,
-    "bitis": null
-   },
-   "kanal": {
-    "kanallar": [],
-    "yalniz_web": false,
-    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
-    "belirsiz": true
-   },
-   "uygunluk": {
-    "yeni_musteri": false,
-    "servise_yeni": false,
-    "odeme_yolu": null,
-    "operator": null,
-    "katilim_gerekli": false,
-    "kimlik_dogrulama": false,
-    "odeme_yoluna_yeni": false,
-    "on_kosul": null,
-    "kart_notu": "Maximum Genç Kart",
-    "birlesmez": false
-   },
-   "odeme": {
-    "tip": "HEMEN",
-    "gun": null,
-    "is_gunu": false,
-    "tarih": null
-   },
-   "kosullar": [
-    "BİREYSEL",
-    "TİCARİ",
-    "Maximum Kart'a Başvurun",
-    "Maximum Dünyası",
-    "Geri",
-    "Maximum Dünyası",
-    "Maximum Kartlar",
-    "Maximum Kart",
-    "Maximum Gold Kart",
-    "Maximum Genç Kart",
-    "Maximum Platinum Kart",
-    "Maximum Aidatsız Kart",
-    "Maximum Sanal Kart",
-    "Maximum Pati Kart",
-    "MaxSticker Kart",
-    "Maximum Kredi Kartı",
-    "Temassız Özellikli Kredi Kartı",
-    "Hemen Başvur",
-    "Logolu Maximum Kartlar",
-    "Maximum TEMA Kart",
-    "Maximum Göztepe Kart",
-    "Maximum Samsunspor Kart",
-    "Büyük Kulüp Platinum Kart",
-    "Trabzonspor Maximum Kart",
-    "Mersin Üniversitesini Geliştirme Vakfı (MÜGEV) Maximum Kart",
-    "Maximum Fenerbahçe Kart",
-    "Ön Ödemeli Kartlar",
-    "Maximum Gaming Kart",
-    "MaxiPara Kart",
-    "Dijital Bankamatik Kartı",
-    "1907 Fenerbahçe Maximum Gaming Kart",
-    "Doğasever Maxipara Kart",
-    "Bankamatik Kartları",
-    "Alışveriş keyfini ve hayatı maksimumda yaşamak isteyenlerin kartı!",
-    "Maximum Kart ile Türkiye çapında sayısı 440.000’i aşan Maximum üye işyerinde alışverişlerinizden MaxiPuan kazanıp, biriktirdiğiniz MaxiPuanları Maximum üye işyerlerinde kullanabilirsiniz.",
-    "Hemen Başvur",
-    "Maximum Özellikleri",
-    "Geri",
-    "Maximum Özellikleri"
-   ],
-   "sorulacak": [
-    {
-     "kod": "kanal",
-     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
-    }
-   ],
-   "kontrol": [
-    "bitiş tarihi",
-    "kanal belirsiz",
     "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
@@ -5055,10 +4898,10 @@
     "birlesmez": true
    },
    "odeme": {
-    "tip": null,
+    "tip": "SABIT_TARIH",
     "gun": null,
     "is_gunu": false,
-    "tarih": null
+    "tarih": "2027-01-14"
    },
    "kosullar": [
     "VakıfBank bireysel kredi kartları ile 1-31 Aralık 2026 tarihleri arasında Netflix, HBO Max, Bein Connect, Exxen, Tabii, Youtube Premium, Amazon Prime Video, Gain, Spotify, Fizy ve Apple TV üzerinden yapacağınız abonelik ödemelerinizin %25’i değerinde, her işlemde en fazla 50 TL Worldpuan, toplam 200 TL'ye varan Worldpuan hediye edilecektir.",
@@ -5085,8 +4928,7 @@
     }
    ],
    "kontrol": [
-    "kanal belirsiz",
-    "iade zamanı"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "genel"
@@ -5130,11 +4972,12 @@
    },
    "kanal": {
     "kanallar": [
+     "direct",
      "app_store",
      "google_play"
     ],
     "yalniz_web": false,
-    "not": "Ödeme App Store / Google Play üzerinden",
+    "not": "Servisin kendi sitesinden de App Store / Google Play üzerinden de geçerli",
     "belirsiz": false
    },
    "uygunluk": {
@@ -5150,8 +4993,8 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
-    "gun": null,
+    "tip": "ERTESI_AY_GUNU",
+    "gun": 7,
     "is_gunu": false,
     "tarih": null
    },
@@ -5180,9 +5023,7 @@
     "Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar."
    ],
    "sorulacak": [],
-   "kontrol": [
-    "iade zamanı"
-   ],
+   "kontrol": [],
    "bitti": false,
    "ilgi": "servis"
   },
@@ -5226,10 +5067,10 @@
    },
    "kanal": {
     "kanallar": [
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz",
     "belirsiz": false
    },
    "uygunluk": {
@@ -5245,8 +5086,8 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
-    "gun": null,
+    "tip": "ERTESI_AY_GUNU",
+    "gun": 7,
     "is_gunu": false,
     "tarih": null
    },
@@ -5275,9 +5116,7 @@
     "Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar."
    ],
    "sorulacak": [],
-   "kontrol": [
-    "iade zamanı"
-   ],
+   "kontrol": [],
    "bitti": false,
    "ilgi": "genel"
   },
@@ -5322,10 +5161,10 @@
    },
    "kanal": {
     "kanallar": [
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz",
     "belirsiz": false
    },
    "uygunluk": {
@@ -5341,8 +5180,8 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
-    "gun": null,
+    "tip": "ERTESI_AY_GUNU",
+    "gun": 7,
     "is_gunu": false,
     "tarih": null
    },
@@ -5369,9 +5208,7 @@
     "Enpara, kampanya koşullarında değişiklik yapma hakkını saklı tutar."
    ],
    "sorulacak": [],
-   "kontrol": [
-    "iade zamanı"
-   ],
+   "kontrol": [],
    "bitti": false,
    "ilgi": "genel"
   },
@@ -5430,8 +5267,8 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
-    "gun": null,
+    "tip": "ERTESI_AY_GUNU",
+    "gun": 7,
     "is_gunu": false,
     "tarih": null
    },
@@ -5466,8 +5303,7 @@
    ],
    "kontrol": [
     "ödül değeri",
-    "kanal belirsiz",
-    "iade zamanı"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -5511,10 +5347,10 @@
    },
    "kanal": {
     "kanallar": [
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz",
     "belirsiz": false
    },
    "uygunluk": {
@@ -5587,7 +5423,7 @@
     "aylik_tavan": 256.0,
     "islem_tavani": null,
     "harcama_tabani": null,
-    "en_az_harcama": 257.0,
+    "en_az_harcama": 258.0,
     "tek_islemde": true,
     "aylik_islem_siniri": 1,
     "musteri_basina_bir_kez": false,
@@ -5621,17 +5457,15 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": "HEMEN",
+    "tip": null,
     "gun": null,
     "is_gunu": false,
     "tarih": null
    },
    "kosullar": [
-    "Paylaş",
     "Kampanya Dönemi",
     "13 Ekim - 31 Aralık 2026",
     "Son 10 Gün",
-    "Sektör:",
     "Diğer",
     "Mastercard logolu bireysel Bankkart'a özel Google Play’de yapılan 5$ ve üzeri harcamalarda geçerli %50 indirim.",
     "Kampanya Koşulları:",
@@ -5642,7 +5476,8 @@
    ],
    "sorulacak": [],
    "kontrol": [
-    "üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 18.12.2026 alış kuru)"
+    "üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 23.12.2026 alış kuru)",
+    "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "mağaza"
@@ -5714,45 +5549,22 @@
     "tarih": "2027-01-07"
    },
    "kosullar": [
-    "Paylaş",
-    "Kampanya Dönemi",
-    "01 - 31 Aralık 2026",
-    "Son 10 Gün",
-    "Kart Numarası ile Katıl",
-    "TCKN ile Katıl",
-    "CEP TELEFONU NUMARANIZ",
-    "501",
-    "504",
-    "505",
-    "506",
-    "507",
-    "530",
-    "531",
-    "532",
-    "533",
-    "534",
-    "535",
-    "536",
-    "537",
-    "538",
-    "539",
-    "541",
-    "542",
-    "543",
-    "544",
-    "545",
-    "546",
-    "548",
-    "549",
-    "550",
-    "551",
-    "552",
-    "553",
-    "554",
-    "555",
-    "556",
-    "561",
-    "KARTINIZIN SON 6 HANESİ"
+    "Diğer",
+    "Kampanya Koşulları:",
+    "Bankkart Gençlilere özel; Bankkart Genç Kredi Kartınız ile Netflix, Youtube Premium, Spotify, Amazon Prime, Exxen, Disney Plus ve Gain platformlarından yapacağınız 30 TL ve üzeri ödemelerinizde %50 , toplam 500 TL Jest Lira kazanabilirsiniz.",
+    "Kampanya 1-31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanyadan yararlanabilmek için işlem öncesinde Bankkart Mobil' den veya bankkart.com.tr' den kampanyaya katılmanız gerekmektedir.",
+    "Kampanya müşteri bazındadır ve bir müşteri en fazla 500 TL Jest Lira kazanabilecektir.",
+    "Jest Liralar kampanya koşullarını yerine getiren müşterilerimizin kartlarına 7 Ocak 2027 tarihinde yüklenecektir.",
+    "Bankkart Genç kredi kartınız ile yaptığınız alışverişlerinizi hesap kesim tarihine kadar dilediğiniz zaman, kazandığınız Jest Liralarınız ile ödeyebilirsiniz. Ayrıntılı bilgi için tıklayınız.",
+    "Kazanılan Jest Liralar Bankkart anlaşmalı üye işyerlerinde de kullanılabilir.",
+    "Bankkart Genç kartınızın kredi kartı özelliği ile yapılacak işlemler dikkate alınacaktır.",
+    "Kazanılan Jest Liralar Bankkart Prestij ve Bankkart Prestij Plus kredi kartları için sunulan Katlanan Jest Lira özelliği kapsamında da kullanılabilir. Bankkart Prestij/Bankkart Prestij Plus kredi kartları ve Katlanan Jest Lira özelliğine ilişkin ayrıntılı bilgi için tıklayınız.",
+    "Kampanya Bankkart Genç kredi kartı sahibi müşterilerimiz için geçerlidir. Bankkart Jest, Bankkart Başak, Bankkart Ticari, Bankkart Business ve Bankkart Jest Ücretsiz kartlar ile yapılacak işlemler kampanyaya dahil değildir.",
+    "Karta para yükleme, nakit çekim, ön provizyon, iade, iptal ve Jest Lira kullanım işlemleri dahil değildir.",
+    "Kampanya döneminde yapılan işlemlerin iade edilmesi durumunda kazanılan Jest Liralar geri alınacaktır. Müşterinin Jest Kumbarasında yeterli Jest Lira bulunmaması durumunda kalan tutar hesap özetine borç yansıtılacaktır.",
+    "Kampanya başka kampanyalarla birleştirilemez.",
+    "T.C. Ziraat Bankası A.Ş. kampanya koşullarının tamamında değişiklik yapma ve kampanyayı durdurma hakkına sahiptir."
    ],
    "sorulacak": [
     {
@@ -5825,7 +5637,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
+    "tip": "ERTESI_AY_GUNU",
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -5858,8 +5670,7 @@
     }
    ],
    "kontrol": [
-    "kanal belirsiz",
-    "iade zamanı"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -5919,7 +5730,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
+    "tip": "ERTESI_AY_GUNU",
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -5952,8 +5763,7 @@
     }
    ],
    "kontrol": [
-    "kanal belirsiz",
-    "iade zamanı"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -6013,7 +5823,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
+    "tip": "ERTESI_AY_GUNU",
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -6046,8 +5856,7 @@
     }
    ],
    "kontrol": [
-    "kanal belirsiz",
-    "iade zamanı"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -6107,7 +5916,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
+    "tip": "ERTESI_AY_GUNU",
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -6140,8 +5949,7 @@
     }
    ],
    "kontrol": [
-    "kanal belirsiz",
-    "iade zamanı"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -6201,7 +6009,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
+    "tip": "ERTESI_AY_GUNU",
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -6234,8 +6042,7 @@
     }
    ],
    "kontrol": [
-    "kanal belirsiz",
-    "iade zamanı"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -6295,7 +6102,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
+    "tip": "ERTESI_AY_GUNU",
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -6328,8 +6135,7 @@
     }
    ],
    "kontrol": [
-    "kanal belirsiz",
-    "iade zamanı"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -6389,7 +6195,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
+    "tip": "ERTESI_AY_GUNU",
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -6422,8 +6228,7 @@
     }
    ],
    "kontrol": [
-    "kanal belirsiz",
-    "iade zamanı"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -6487,7 +6292,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
+    "tip": "ERTESI_AY_GUNU",
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -6515,9 +6320,7 @@
      "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
     }
    ],
-   "kontrol": [
-    "iade zamanı"
-   ],
+   "kontrol": [],
    "bitti": false,
    "ilgi": "mağaza",
    "kopyalar": [
@@ -6562,7 +6365,7 @@
    },
    "donem": {
     "baslangic": null,
-    "bitis": null
+    "bitis": "2026-12-31"
    },
    "kanal": {
     "kanallar": [],
@@ -6583,7 +6386,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
+    "tip": "ERTESI_AY_GUNU",
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -6616,10 +6419,7 @@
     }
    ],
    "kontrol": [
-    "bitiş tarihi",
-    "kanal belirsiz",
-    "iade zamanı",
-    "tarih yok (bitmiş olabilir)"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -6679,7 +6479,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
+    "tip": "ERTESI_AY_GUNU",
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -6712,8 +6512,7 @@
     }
    ],
    "kontrol": [
-    "kanal belirsiz",
-    "iade zamanı"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -6756,11 +6555,10 @@
    },
    "kanal": {
     "kanallar": [
-     "app_store",
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme App Store / Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz",
     "belirsiz": false
    },
    "uygunluk": {
@@ -6776,9 +6574,9 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 5,
+    "is_gunu": true,
     "tarih": null
    },
    "kosullar": [
@@ -6807,9 +6605,7 @@
      "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
     }
    ],
-   "kontrol": [
-    "iade zamanı"
-   ],
+   "kontrol": [],
    "bitti": false,
    "ilgi": "servis"
   },
@@ -6857,11 +6653,10 @@
    },
    "kanal": {
     "kanallar": [
-     "app_store",
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme App Store / Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz (istisnası var)",
     "belirsiz": false
    },
    "uygunluk": {
@@ -6877,7 +6672,7 @@
     "birlesmez": true
    },
    "odeme": {
-    "tip": "HARCAMADAN_SONRA",
+    "tip": "ERTESI_AY_GUNU",
     "gun": 1,
     "is_gunu": true,
     "tarih": null
@@ -6917,7 +6712,9 @@
     "Hayat Finans Mobil"
    ],
    "sorulacak": [],
-   "kontrol": [],
+   "kontrol": [
+    "ödeme yerinde istisna: tabii ödemeleri istisna kapsamında olup, tabii abonelik ödemelerinde yalnızca google play store üzerinden gerçekleştirilen ödemeler kampanya kapsamındadır."
+   ],
    "bitti": false,
    "ilgi": "genel"
   },
@@ -6975,11 +6772,12 @@
    },
    "kanal": {
     "kanallar": [
+     "direct",
      "app_store",
      "google_play"
     ],
     "yalniz_web": false,
-    "not": "Ödeme App Store / Google Play üzerinden",
+    "not": "Servisin kendi sitesinden de App Store / Google Play üzerinden de geçerli",
     "belirsiz": false
    },
    "uygunluk": {
@@ -6995,51 +6793,25 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
+    "tip": "HEMEN",
     "gun": null,
     "is_gunu": false,
     "tarih": null
    },
    "kosullar": [
-    "CEPTETEB Kredi Kartlarına Dijital Platformlarda %50 Puan Fırsatı! | CEPTETEB",
-    "Çerez Ayarları",
-    "Herhangi bir web sitesini ziyaret ettiğinizde site, internet tarayıcınız aracılığıyla bilgisayarınıza veya mobil cihazınıza \"çerez\" adı verilen tanımlama dosyaları bırakır. Tercihleriniz ve cihazınız hakkında birtakım bilgileri kapsayan çerezler, internet sitesinin ziyaretinizle ilgili bilgileri hatırlamasına ve web sitesinin beklediğiniz şekilde çalışmasına yardımcı olur. Bilgiler çoğunlukla sizi doğrudan tanımlamaz ancak size daha kişiselleştirilmiş bir web deneyimi sunar. Dilerseniz bazı çerez türlerine izin vermemeyi seçebilirsiniz. Ancak bazı çerez türlerine izin vermediğiniz durumda web site deneyiminiz ve sunabildiğimiz hizmetler bu durumdan etkilenebilir. Daha fazla bilgi edinmek ve varsayılan ayarları değiştirmek için çerez başlıklarına tıklayabilirsiniz.",
-    "Zorunlu Çerezler ✔",
-    "Zorunlu Çerezler",
-    "Web sitemizde gezinebilmeniz ve web sitemizin size sunduğu temel özelliklerinden faydalanabilmeniz için zorunlu olarak sunulan çerezlerdir. Bu çerezler olmadan web sitemizi sağlıklı bir şekilde görüntüleyemez ve özelliklerinden faydalanmazsınız. Bunlar geçici çerezler olup, tarayıcınızı kapattığınız anda silinmektedir.",
-    "Etkilenen Çerezler:",
-    "__RequestVerificationToken",
-    "ASP.NET_SessionId",
-    "elementor",
-    "accordion",
-    "sessionid",
-    "dtCookie",
-    "btnMainPageMarifetliPopupClicked",
-    "BIGipServercookiewarden-content-https.app~cookiewarden-content-https_pool",
-    "İstatistik Çerezleri ×",
-    "İstatistik Çerezleri",
-    "Web sitemizin performansını arttırmamıza ve kullanıcı deneyimini iyileştirmemize yardımcı olan istatistik çerezleri; kullanıcıların sayfalarımızı ziyaret sıklığı, sayfalarımızda geçirdiği toplam zaman, alınan hataların kaynağı gibi kullanım verileri hakkında bilgi sağlamaktadır.",
-    "Etkilenen Çerezler:",
-    "__utma",
-    "__utmc",
-    "__utmz",
-    "Kapalı İstatistik Çerezleri Açık",
-    "Pazarlama Çerezleri ×",
-    "Pazarlama Çerezleri",
-    "Bankamızın bilgisi dahilinde kullanılan üçüncü parti tedarikçilere ait çerezlerdir. Bu çerezlerle birlikte müşteri deneyimi artırılmakta, kişiselleştirilmiş reklamlar sunulabilmekte ve yayınlanan reklamların takibi, performans ölçümleri ve hedeflemeleri yapılabilmektedir.",
-    "Etkilenen Çerezler:",
-    "_ga_BBP19N91YP",
-    "Kapalı Pazarlama Çerezleri Açık",
-    "Hepsini Reddet Güncel Ayarları Kaydet Hepsine İzin Ver",
-    "Web sitemizde çerezler kullanılmaktadır. Çerez Politika ’mızı inceleyerek çerezler hakkında detaylı bilgi alabilir, \"Kişiselleştir\" ile çerezleri yönetebilirsiniz. Pazarlama çerezlerine \"Kabul Ediyorum\" seçeneği ile de izin verebilirsiniz.",
-    "Hepsini Reddet Kişiselleştir Kabul Ediyorum",
-    "Web sitemizde daha iyi bir deneyim yaşamak için güncel bir tarayıcı kullanmanızı öneririz. Detaylı bilgi için tıklayınız.",
-    "En Yakın ATM",
-    "Ürün Hizmet ve Ücretleri",
-    "Parolamı Al/Unuttum",
-    "HESAP AÇ",
-    "İHTİYAÇ KREDİSİ",
-    "KREDİ KARTI"
+    "CEPTETEB Dijital Kredi Kartı’na aylık 300 TL’ye kadar Puan fırsatı!",
+    "Kredi Kartına BaşvUR",
+    "Kampanya Detayları:",
+    "Kampanyamız 01 Şubat 2025 tarihinden itibaren App Store, Apple Music, iTunes, Netflix, Google Play, Gain, Microsoft Store, fizy, Spotify, Youtube Premium, Deezer, GoDaddy, ChatGPT, LinkedIn, BluTV, Bein Connect, XBOX ve S Sport Plus Amazon Prime, MUBI, Exxen ve TV Plus üzerinden CEPTETEB Kredi Kartı ve CEPTETEB Dijital Kredi Kartı ile yapacağın harcamalarda geçerlidir.",
+    "1 Ocak 2026 tarihinden itibaren dijital platform üyelik harcamalarınızda %50 puan, her ay toplam 300 TL puan kazanabilirsiniz.",
+    "Kampanya Amazon Prime, MUBI, Exxen ve TV Plus platformlarında 1 Kasım 2022 tarihi itibari ile geçerlidir. Belirtilen tarihten önce yapılan harcamalar kampanyaya dahil değildir.",
+    "Operatörler üzerinden faturalandırılan fizy üyeliklerinde yapılan harcamalar kampanyaya dahil değildir. Kampanya App Store ve Google Play veya www.fizy.com üzerinden fizy uygulamasına CEPTETEB Dijital Kredi Kartı tanımlanarak yapılan işlemlerde geçerlidir.",
+    "1 Ocak 2026 tarihinden itibaren kampanya kapsamında bir müşteri aylık olarak en fazla 300 TL, kampanya süresince en fazla 3.600 TL tutarında puan kazanabilir.",
+    "1 Ocak 2026 tarihinden itibaren Kampanyamızdan yararlanmak için ilgili CEPTETEB Dijital Kredi Kartı’na ait kesilmiş son ekstrenin en az 25.000 TL olması gerekmektedir.",
+    "Kampanyamıza sanal kartlar dahildir. CEPTETEB ek kartları kampanyadan yararlanabilir. Ek kartların yaptığı harcamalar asıl karta sayılacaktır, ek kartlar kampanyaya ayrıca dahil değildir. 1 Ocak 2026 tarihinden itibaren kendi adına hem ek kart hem ana kart sahibi isen yine toplamda en fazla aylık 300 TL, kampanya süresince en fazla 3.600 TL tutarında puan kazanabilirsiniz.",
+    "Kampanya şartları dahilinde taksitli olarak gerçekleştirilen işlemlerde toplam alışveriş tutarı üzerinden tek sefer puan kazanılabilir. Her taksit için ayrıca puan kazanılmayacaktır. Harcamanın yapıldığı ay toplam tutar üzerinden kampanya kapsamında kazanılan puan yansıtılacaktır.",
+    "Kazanılan puan, işleminizin gerçekleştiği gün kartınıza yansıtılacaktır. Kullanılmayan puanlar yükleme tarihinden 15 gün sonra geri alınacaktır.",
+    "TEB kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar."
    ],
    "sorulacak": [
     {
@@ -7049,7 +6821,6 @@
    ],
    "kontrol": [
     "bitiş tarihi",
-    "iade zamanı",
     "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
@@ -7111,9 +6882,9 @@
     "birlesmez": true
    },
    "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 2,
+    "is_gunu": true,
     "tarih": null
    },
    "kosullar": [
@@ -7148,8 +6919,7 @@
     }
    ],
    "kontrol": [
-    "kanal belirsiz",
-    "iade zamanı"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -7209,9 +6979,9 @@
     "birlesmez": true
    },
    "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 2,
+    "is_gunu": true,
     "tarih": null
    },
    "kosullar": [
@@ -7247,8 +7017,7 @@
     }
    ],
    "kontrol": [
-    "kanal belirsiz",
-    "iade zamanı"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -7413,7 +7182,7 @@
     "birlesmez": true
    },
    "odeme": {
-    "tip": "HEMEN",
+    "tip": null,
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -7461,7 +7230,8 @@
    ],
    "kontrol": [
     "ödül değeri",
-    "kanal belirsiz"
+    "kanal belirsiz",
+    "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -7606,11 +7376,10 @@
    },
    "kanal": {
     "kanallar": [
-     "app_store",
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme App Store / Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz",
     "belirsiz": false
    },
    "uygunluk": {
@@ -7626,9 +7395,9 @@
     "birlesmez": true
    },
    "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 2,
+    "is_gunu": true,
     "tarih": null
    },
    "kosullar": [
@@ -7666,9 +7435,7 @@
     "Kazandığın iade/hediyeyi market, akaryakıt, kozmetik, giyim gibi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin."
    ],
    "sorulacak": [],
-   "kontrol": [
-    "iade zamanı"
-   ],
+   "kontrol": [],
    "bitti": false,
    "ilgi": "servis"
   },
@@ -7806,10 +7573,10 @@
    },
    "kanal": {
     "kanallar": [
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz",
     "belirsiz": false
    },
    "uygunluk": {
@@ -7900,11 +7667,10 @@
    },
    "kanal": {
     "kanallar": [
-     "app_store",
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme App Store / Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz",
     "belirsiz": false
    },
    "uygunluk": {
@@ -7920,9 +7686,9 @@
     "birlesmez": true
    },
    "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 2,
+    "is_gunu": true,
     "tarih": null
    },
    "kosullar": [
@@ -7959,9 +7725,7 @@
     "Kazandığın iade/hediyeyi market, akaryakıt, kozmetik, giyim gibi dilediğin sektörde yapacağın alışverişlerde kullanabilirsin."
    ],
    "sorulacak": [],
-   "kontrol": [
-    "iade zamanı"
-   ],
+   "kontrol": [],
    "bitti": false,
    "ilgi": "servis"
   },
@@ -8006,10 +7770,10 @@
    },
    "kanal": {
     "kanallar": [
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz",
     "belirsiz": false
    },
    "uygunluk": {
@@ -8079,7 +7843,7 @@
     "aylik_tavan": 256.0,
     "islem_tavani": null,
     "harcama_tabani": null,
-    "en_az_harcama": 257.0,
+    "en_az_harcama": 258.0,
     "tek_islemde": true,
     "aylik_islem_siniri": 1,
     "musteri_basina_bir_kez": false,
@@ -8090,7 +7854,7 @@
    },
    "donem": {
     "baslangic": null,
-    "bitis": null
+    "bitis": "2026-12-31"
    },
    "kanal": {
     "kanallar": [
@@ -8113,8 +7877,8 @@
     "birlesmez": true
    },
    "odeme": {
-    "tip": null,
-    "gun": null,
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 30,
     "is_gunu": false,
     "tarih": null
    },
@@ -8136,124 +7900,10 @@
    ],
    "sorulacak": [],
    "kontrol": [
-    "üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 18.12.2026 alış kuru)",
-    "bitiş tarihi",
-    "iade zamanı",
-    "tarih yok (bitmiş olabilir)"
+    "üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 23.12.2026 alış kuru)"
    ],
    "bitti": false,
    "ilgi": "mağaza"
-  },
-  {
-   "id": "n kolay:nkolay-fx-doviz-altin-kampanyasi",
-   "kurum": "N Kolay",
-   "baslik": "N Kolay FX ile kıymetli maden ve döviz işlemlerin TOD Süper Lig paketi kazandırıyor!",
-   "kaynak": "https://www.nkolay.com/kampanyalar/nkolay-fx-doviz-altin-kampanyasi",
-   "gorsel": "https://cdn.nkolay.com/Photos/2611-fxslider.webp",
-   "servisler": [
-    "Apple TV+",
-    "TOD"
-   ],
-   "magaza_kampanyasi": [],
-   "odul": {
-    "tur": "NAKIT",
-    "birim": "TL",
-    "deger_tipi": null,
-    "oran": null,
-    "tutar": null,
-    "kademeler": []
-   },
-   "limitler": {
-    "toplam_tavan": null,
-    "aylik_tavan": null,
-    "islem_tavani": null,
-    "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": true,
-    "ilk_harcama": false,
-    "yenilenme": null,
-    "limit_kime": "KISI",
-    "ortak_limit": false
-   },
-   "donem": {
-    "baslangic": null,
-    "bitis": null
-   },
-   "kanal": {
-    "kanallar": [],
-    "yalniz_web": false,
-    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
-    "belirsiz": true
-   },
-   "uygunluk": {
-    "yeni_musteri": true,
-    "servise_yeni": false,
-    "odeme_yolu": null,
-    "operator": null,
-    "katilim_gerekli": true,
-    "kimlik_dogrulama": false,
-    "odeme_yoluna_yeni": false,
-    "on_kosul": null,
-    "kart_notu": null,
-    "birlesmez": false
-   },
-   "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
-    "tarih": null
-   },
-   "kosullar": [
-    "Süper lig coşkusunu doyasıya yaşamak için hemen N Kolaylı ol, bu fırsatı kaçırma.",
-    "N Kolay Mobil'i indir",
-    "Kampanya Detay",
-    "Kampanya 2.03.2026 – 31.03.2026 tarihleri arasında geçerlidir.",
-    "Kampanyadan sadece kampanya dönemi içerisinde ilk kez N Kolaylı olacak müşterilerimiz faydalanabilecektir.",
-    "Kurumsal müşteriler kampanyaya katılamayacaktır.",
-    "Kampanyaya katılmak isteyen müşterilerimiz 3050’ye “SUPERLIG boşluk TCKN” yazarak SMS göndermesi gerekmektedir. Şartları sağlasa dahi eğer kampanya katılım SMS göndermemiş müşterilerimiz kampanyadan faydalanamayacaktır.",
-    "Kampanya dönemi içerisinde N Kolay FX üzerinden en az 50.000 TL işlem hacmi (alış veya satış işlemi) gerçekleştirilmesi gerekmektedir. (N Kolay FX’te yer alan tüm pariteler özelindeki döviz veya kıymetli maden işlemleri dahildir. Alış veya satış işlemlerinde işlem hacmi TL tutar üzerinden hesaplanacaktır. Arbitraj işlemlerinde işlem hacmi ise müşteri alış tutarı üzerinden TL’ye çevrilerek hesaplanacaktır.)",
-    "Kampanya şartını sağlayan müşterilere, kampanya şartlarını sağladıkları günden itibaren ilk 5 iş günü içerisinde 1 ay geçerli TOD Süper Lig paket üyeliği hediye edilecektir. TOD üyelik kodu müşterilerimize bankamızda kayıtlı olan telefon numarasına gönderilecektir.",
-    "N Kolay bir Aktif Bank markası olup, Aktif Bank ve Digitürk kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
-    "TOD 1 aylık süper lig paket üyeliği detayları:",
-    "Kampanya kodunun süresi; kodun ilk defa aktifleştirildiği tarihten itibaren 1 aydır. Aktif hale getirilmemiş kodlar için son kullanım süresi 1 Nisan 2026’dır. Bu tarihe kadar geçerli kampanya kodu ile 1 Aylık Trendyol Süper Lig Paketi içerikleri ücretsiz izlenebilecektir.",
-    "Kazanılmış olan kupon kodu ile 2025-26 Süper Lig Futbol sezonu içerisinde oynanacak maç yayınlarını 1 ay boyunca izleme hakkı tanınmaktadır. 1 aylık süre kampanya kodunun aktive edilmesi ile başlayacaktır.",
-    "Kampanya kodunun aktive edilmesi için www.todtv.com.tr sayfası ziyaret edilmeli ve sayfanın en altında yer alan ''KUPON KODU'' alanına ya da https://www.todtv.com.tr/kupon-kodu linkine tıklanarak ilgili alana, sms ile ulaşan “Kupon Kodu” girilmeli ve son olarak da ücretsiz üyelik işlemleri tamamlanmalıdır.",
-    "Kupon kodunun kullanımına ait detaylı yönlendirmeye buradan ulaşabilirsin.",
-    "Aylık Süper Lig Paket’in aktive edilmesi durumunda, ilgili içerikler www.todtv.com.tr ve TOD mobil uygulamalarında ve Smart TV TOD uygulaması üzerinden izlenebilecektir. (Web + Cep + Tablet + Apple TV + Android TV + Smart TV)",
-    "Paket şifreleri, yurt içi TOD servisi için geçerlidir.",
-    "Paket şifreleri nakde çevrilemez, para iadesi yapılamaz ve devredilemez.",
-    "Paket şifreleri tek kullanımlıktır. Kampanya müşteri bazlı olup, her müşteri sadece bir kere yararlanabilecektir.",
-    "Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü sorun, itiraz ve şikâyet ilgili firmanın müşteri hizmetleri kanallarına iletilmelidir. N Kolay, satın alınan ürün ve hizmetlerle ilgili herhangi bir sorumluluk taşımamaktadır."
-   ],
-   "sorulacak": [
-    {
-     "kod": "kanal",
-     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
-    },
-    {
-     "kod": "katilim",
-     "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
-    },
-    {
-     "kod": "yeni_musteri",
-     "soru": "Bu kurumun yeni müşterisi misin?"
-    },
-    {
-     "kod": "odul",
-     "soru": "Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)"
-    }
-   ],
-   "kontrol": [
-    "ödül değeri",
-    "bitiş tarihi",
-    "kanal belirsiz",
-    "iade zamanı",
-    "tarih yok (bitmiş olabilir)"
-   ],
-   "bitti": false,
-   "ilgi": "servis"
   },
   {
    "id": "hadi:dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade",
@@ -8399,11 +8049,10 @@
    },
    "kanal": {
     "kanallar": [
-     "app_store",
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme App Store / Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz",
     "belirsiz": false
    },
    "uygunluk": {
@@ -8478,11 +8127,10 @@
    },
    "kanal": {
     "kanallar": [
-     "app_store",
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme App Store / Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz",
     "belirsiz": false
    },
    "uygunluk": {
@@ -8557,11 +8205,10 @@
    },
    "kanal": {
     "kanallar": [
-     "app_store",
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme App Store / Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz",
     "belirsiz": false
    },
    "uygunluk": {
@@ -8577,7 +8224,7 @@
     "birlesmez": true
    },
    "odeme": {
-    "tip": "HEMEN",
+    "tip": null,
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -8606,7 +8253,8 @@
     }
    ],
    "kontrol": [
-    "ödül değeri"
+    "ödül değeri",
+    "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -8650,11 +8298,10 @@
    },
    "kanal": {
     "kanallar": [
-     "app_store",
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme App Store / Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz",
     "belirsiz": false
    },
    "uygunluk": {
@@ -8747,7 +8394,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": "HEMEN",
+    "tip": null,
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -8779,7 +8426,8 @@
    ],
    "kontrol": [
     "ödül değeri",
-    "kanal belirsiz"
+    "kanal belirsiz",
+    "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -8844,8 +8492,8 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
-    "gun": null,
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 15,
     "is_gunu": false,
     "tarih": null
    },
@@ -8878,8 +8526,7 @@
     }
    ],
    "kontrol": [
-    "kanal belirsiz",
-    "iade zamanı"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "genel"
@@ -8941,10 +8588,10 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": "HEMEN",
+    "tip": "SABIT_TARIH",
     "gun": null,
     "is_gunu": false,
-    "tarih": null
+    "tarih": "2027-01-15"
    },
    "kosullar": [
     "Kampanya 1-31 Aralık 2026 tarihleri arasında geçerlidir.",
@@ -9027,7 +8674,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": "HEMEN",
+    "tip": null,
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -9059,7 +8706,8 @@
    ],
    "kontrol": [
     "ödül değeri",
-    "kanal belirsiz"
+    "kanal belirsiz",
+    "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -9120,8 +8768,8 @@
     "birlesmez": true
    },
    "odeme": {
-    "tip": null,
-    "gun": null,
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 1,
     "is_gunu": false,
     "tarih": null
    },
@@ -9166,8 +8814,7 @@
    ],
    "kontrol": [
     "ödül değeri",
-    "kanal belirsiz",
-    "iade zamanı"
+    "kanal belirsiz"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -9227,7 +8874,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": "HEMEN",
+    "tip": null,
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -9259,7 +8906,8 @@
    ],
    "kontrol": [
     "ödül değeri",
-    "kanal belirsiz"
+    "kanal belirsiz",
+    "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -9319,7 +8967,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": "HEMEN",
+    "tip": null,
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -9352,7 +9000,8 @@
    ],
    "kontrol": [
     "ödül değeri",
-    "kanal belirsiz"
+    "kanal belirsiz",
+    "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -10209,7 +9858,7 @@
     "birlesmez": true
    },
    "odeme": {
-    "tip": "HEMEN",
+    "tip": null,
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -10266,7 +9915,8 @@
    ],
    "kontrol": [
     "üst sınır",
-    "kanal belirsiz"
+    "kanal belirsiz",
+    "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -10326,7 +9976,7 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": "HEMEN",
+    "tip": null,
     "gun": null,
     "is_gunu": false,
     "tarih": null
@@ -10383,7 +10033,8 @@
    ],
    "kontrol": [
     "ödül değeri",
-    "kanal belirsiz"
+    "kanal belirsiz",
+    "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -10474,127 +10125,6 @@
    "ilgi": "servis"
   },
   {
-   "id": "vakıf katılım:vakif-katilimli-olanlara-tabiiden-premium-uyelik",
-   "kurum": "Vakıf Katılım",
-   "baslik": "Vakıf Katılımlı Olanlara tabii’den Premium Üyelik!",
-   "kaynak": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/vakif-katilimli-olanlara-tabiiden-premium-uyelik",
-   "gorsel": "https://www.vakifkatilim.com.tr/documents/Kampanyalar/tabii_ume_2.jpg",
-   "servisler": [
-    "tabii"
-   ],
-   "magaza_kampanyasi": [],
-   "odul": {
-    "tur": "INDIRIM",
-    "birim": "TL",
-    "deger_tipi": null,
-    "oran": null,
-    "tutar": null,
-    "kademeler": []
-   },
-   "limitler": {
-    "toplam_tavan": null,
-    "aylik_tavan": null,
-    "islem_tavani": null,
-    "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": true,
-    "ilk_harcama": false,
-    "yenilenme": "AYLIK",
-    "limit_kime": "KISI",
-    "ortak_limit": false
-   },
-   "donem": {
-    "baslangic": null,
-    "bitis": null
-   },
-   "kanal": {
-    "kanallar": [],
-    "yalniz_web": false,
-    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
-    "belirsiz": true
-   },
-   "uygunluk": {
-    "yeni_musteri": false,
-    "servise_yeni": false,
-    "odeme_yolu": null,
-    "operator": null,
-    "katilim_gerekli": false,
-    "kimlik_dogrulama": false,
-    "odeme_yoluna_yeni": false,
-    "on_kosul": null,
-    "kart_notu": null,
-    "birlesmez": false
-   },
-   "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
-    "tarih": null
-   },
-   "kosullar": [
-    "Bildirimler",
-    "Vakıf Katılımlı Olanlara tabii’den Premium Üyelik!",
-    "Uygulamada bulunan 6 kriteri tamamlayın, ödülünüzü alın!",
-    "Her ay ayrıcalıklı indirimler VClub ile Vakıf Katılım Mobil'de!",
-    "Yatırımcı İlişkileri",
-    "Şube ve ATM'ler",
-    "Ürün ve Hizmet Ücretleri",
-    "English",
-    "Kendim İçin",
-    "İşim İçin",
-    "Hakkımızda",
-    "Bildirimler",
-    "Vakıf Katılımlı Olanlara tabii’den Premium Üyelik!",
-    "Uygulamada bulunan 6 kriteri tamamlayın, ödülünüzü alın!",
-    "Her ay ayrıcalıklı indirimler VClub ile Vakıf Katılım Mobil'de!",
-    "İnternet Şube",
-    "Bireysel Giriş",
-    "Kurumsal Giriş",
-    "Müşteri Ol",
-    "SİZE ÖZEL ÇÖZÜMLER",
-    "Bireysel Bankacılık",
-    "Dijital Bankacılık",
-    "Engelsiz Bankacılık",
-    "Vakıf Katılım Taksit Sistemi",
-    "ÜRÜN VE HİZMETLERİMİZ",
-    "Hesaplar",
-    "Yatırım",
-    "Finansmanlar",
-    "Kartlar",
-    "Sigorta ve Emeklilik",
-    "Ödemeler ve Hizmetler",
-    "Kampanyalar",
-    "Hesaplama Araçları",
-    "Başvuru Yap",
-    "Kolay ve Hızlı para transferi FAST Vakıf Katılım'da ücretsiz!",
-    "SİZE ÖZEL ÇÖZÜMLER",
-    "Ticari",
-    "KOBİ",
-    "Dijital Bankacılık"
-   ],
-   "sorulacak": [
-    {
-     "kod": "kanal",
-     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
-    },
-    {
-     "kod": "odul",
-     "soru": "Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)"
-    }
-   ],
-   "kontrol": [
-    "ödül değeri",
-    "bitiş tarihi",
-    "kanal belirsiz",
-    "iade zamanı",
-    "tarih yok (bitmiş olabilir)"
-   ],
-   "bitti": false,
-   "ilgi": "servis"
-  },
-  {
    "id": "vakıf katılım:google-play-harcamalarinda-50-iade",
    "kurum": "Vakıf Katılım",
    "baslik": "Google Play Harcamalarında %50 İade!",
@@ -10617,7 +10147,7 @@
     "aylik_tavan": 256.0,
     "islem_tavani": null,
     "harcama_tabani": null,
-    "en_az_harcama": 257.0,
+    "en_az_harcama": 258.0,
     "tek_islemde": false,
     "aylik_islem_siniri": 1,
     "musteri_basina_bir_kez": false,
@@ -10686,7 +10216,7 @@
     }
    ],
    "kontrol": [
-    "üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 18.12.2026 alış kuru)"
+    "üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 23.12.2026 alış kuru)"
    ],
    "bitti": false,
    "ilgi": "mağaza"
@@ -10754,45 +10284,25 @@
     "tarih": null
    },
    "kosullar": [
-    "Ana içeriğe atla",
-    "Ziraat Dinamik Mobil",
-    "Yepyeni Bir Banka",
-    "Göster",
-    "Daha yüksek erişilebilirlik modunu aç",
-    "Daha yüksek erişilebilirlik modunu kapat",
-    "Oturum Aç",
-    "Hakkımızda",
-    "Ürün ve Hizmet Ücretleri",
-    "Müşteri Ol",
-    "İnternet Bankacılığı Giriş",
-    "Bireysel",
-    "(Bu sayfa yeni pencerede açılacaktır)",
-    "Kurumsal",
-    "(Bu sayfa yeni pencerede açılacaktır)",
-    "Kendim İçin",
-    "İşim İçin",
-    "Mevduat",
-    "Mevduat Keşfet",
-    "Altın Hesapları",
-    "Altın Hesapları",
-    "Vadeli Hesaplar",
-    "Vadeli Hesaplar",
-    "Dinamik Kazandıran Hesap",
-    "Günlük Vadeli Mevduat Hesabı",
-    "Vadeli Türk Lirası Mevduat Hesabı",
-    "Vadesiz Hesaplar",
-    "Vadesiz Hesaplar",
-    "Vadesiz TL Hesap",
-    "Vadesiz Yabancı Para Mevduat Hesabı",
-    "Kartlar",
-    "Kartlar Keşfet",
-    "Kredi Kartı",
-    "Kredi Kartı",
-    "Dijital Kredi Kartı",
-    "Dijital Kredi Kartı",
-    "Banka Kartı",
-    "Banka Kartı",
-    "Dijital Banka Kartı"
+    "Ziraat Dinamik müşterilerine özel TOD Taraftar Paketi+Eğlence Paketi 1 ay ücretsiz!",
+    "Kampanya Geçerlilik Tarihi",
+    "1.12.2026 - 31.12.2026",
+    "Kampanya Koşulları",
+    "Kampanya kapsamında Bankamız müşterisi olan ve 01.12.2026-31.12.2026 tarihleri arasında Bankamıza ait",
+    "kredi kartı ile kampanya dönemi içerisinde",
+    "tek seferde veya",
+    "toplamda en az",
+    "2.500 TL harcama yapan müşterilerimiz",
+    "4 ekran",
+    "1 aylık ücretsiz TOD Taraftar Paketi+ Eğlence Paketi için kampanya kodu kazanacaktır.",
+    "Kampanya koşullarını sağlayan müşterilerimiz, harcamanın gerçekleştiği günü takip eden gün kampanya kodu almaya hak kazanacaktır.",
+    "Kampanya kodlarını alan müşteriler",
+    "1 Ocak 2027 tarihine kadar kampanyadan faydalanabilecektir.",
+    "Kampanya kodları, Trendyol Süper Lig sezonu içerisinde taraftarı olunan takımın Süper Lig maç yayınlarını ve eğlence paketi içeriğini kapsamaktadır.",
+    "Kampanya kapsamında tarafınıza verilen kampanya kodunu aktif hale getirmek için",
+    "todtv.com.tr sayfasının en altında yer alan ''KUPON KODU'' alanına ya da",
+    "https://www.todtv.com.tr/kupon-kodu linki tıklanarak ilgili alana kampanya kodu girilmeli ve ücretsiz üyelik işlemleri tamamlanmalıdır.",
+    "Kupon Kodu girişi yapıldıktan sonra, TOD yeni üyelik oluşturma seçilirse üyelik kaydında kullanılabilecek cep telefonu numarasının halihazırda herhangi bir DIGITURK uydu aboneliğine veya (güncel adıyla) beIN CONNECT platformu aboneliğine kayıtlı olmamalıdır. Cep telef"
    ],
    "sorulacak": [
     {
@@ -10845,7 +10355,7 @@
     "ortak_limit": false
    },
    "donem": {
-    "baslangic": null,
+    "baslangic": "2026-05-04",
     "bitis": "2026-12-31"
    },
    "kanal": {
@@ -10873,45 +10383,22 @@
     "tarih": null
    },
    "kosullar": [
-    "Ana içeriğe atla",
-    "Ziraat Dinamik Mobil",
-    "Yepyeni Bir Banka",
-    "Göster",
-    "Daha yüksek erişilebilirlik modunu aç",
-    "Daha yüksek erişilebilirlik modunu kapat",
-    "Oturum Aç",
-    "Hakkımızda",
-    "Ürün ve Hizmet Ücretleri",
-    "Müşteri Ol",
-    "İnternet Bankacılığı Giriş",
-    "Bireysel",
-    "(Bu sayfa yeni pencerede açılacaktır)",
-    "Kurumsal",
-    "(Bu sayfa yeni pencerede açılacaktır)",
-    "Kendim İçin",
-    "İşim İçin",
-    "Mevduat",
-    "Mevduat Keşfet",
-    "Altın Hesapları",
-    "Altın Hesapları",
-    "Vadeli Hesaplar",
-    "Vadeli Hesaplar",
-    "Dinamik Kazandıran Hesap",
-    "Günlük Vadeli Mevduat Hesabı",
-    "Vadeli Türk Lirası Mevduat Hesabı",
-    "Vadesiz Hesaplar",
-    "Vadesiz Hesaplar",
-    "Vadesiz TL Hesap",
-    "Vadesiz Yabancı Para Mevduat Hesabı",
-    "Kartlar",
-    "Kartlar Keşfet",
-    "Kredi Kartı",
-    "Kredi Kartı",
-    "Dijital Kredi Kartı",
-    "Dijital Kredi Kartı",
-    "Banka Kartı",
-    "Banka Kartı",
-    "Dijital Banka Kartı"
+    "Ziraat Dinamik müşterilerine özel Lifebox 1 yıllık paketlerde %30 indirim!",
+    "Kampanya Geçerlilik Tarihi",
+    "4.05.2026 - 31.12.2026",
+    "Kampanya Koşulları",
+    "Kampanya 31.12.2026 tarihine kadar lifebox adresi üzerinden yıllık paket abonelik alımlarında geçerli olacaktır.",
+    "Kampanyadan faydalanmak için; web sitesine giriş yaptıktan sonra ilgili kodun ödeme adımında bulunan \"İndirim kodu\" alanına girilmesi gerekmektedir.",
+    "lifebox'ı https://lifebox.li/fotograflar adresinden indirebilirsiniz.",
+    "Kampanya yalnızca yıllık paket satın alımlarında geçelidir.",
+    "Kampanyadan yalnızca Ziraat Dinamik Mobil üzerinden indirim kodu alan müşterilerimiz yararlanabilecektir.",
+    "Bu kampanya başka kampanyalar ile birleştirilemez. Her müşteri kampanyadan sadece 1 kez yararlanabilir. Kodlar 31.12.2026 tarihine kadar geçerlidir.",
+    "Kampanya sadece yeni satın alımlarda geçerlidir; abonelik yenilemelerinde kullanılamaz.",
+    "Ziraat Dinamik Banka ve Lifecell Dijital Servisler ve Çözümler A.Ş kampanya koşullarının bir kısmında veya tamamında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
+    "Ziraat Dinamik Banka, satın alınan ürün ve hizmetlere ilişkin herhangi bir sorumluluk kabul etmez.",
+    "Kampanya stoklarla sınırlı olup kampanyadan ilk 10.000 müşterimiz faydalanabilecektir.",
+    "Kampanya kapsamında satın alınan ürün ve hizmetlerle ilgili her türlü soru, itiraz ve şikayetleri lifebox adresindeki iletişim kanallarından iletebilecektir.",
+    "(Bu sayfa yeni pencerede açı"
    ],
    "sorulacak": [
     {
@@ -10960,16 +10447,15 @@
     "ortak_limit": false
    },
    "donem": {
-    "baslangic": null,
-    "bitis": null
+    "baslangic": "2026-01-05",
+    "bitis": "2026-12-31"
    },
    "kanal": {
     "kanallar": [
-     "app_store",
-     "google_play"
+     "direct"
     ],
     "yalniz_web": false,
-    "not": "Ödeme App Store / Google Play üzerinden",
+    "not": "Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz",
     "belirsiz": false
    },
    "uygunluk": {
@@ -10991,45 +10477,18 @@
     "tarih": null
    },
    "kosullar": [
-    "Ana içeriğe atla",
-    "Ziraat Dinamik Mobil",
-    "Yepyeni Bir Banka",
-    "Göster",
-    "Daha yüksek erişilebilirlik modunu aç",
-    "Daha yüksek erişilebilirlik modunu kapat",
-    "Oturum Aç",
-    "Hakkımızda",
-    "Ürün ve Hizmet Ücretleri",
-    "Müşteri Ol",
-    "İnternet Bankacılığı Giriş",
-    "Bireysel",
-    "(Bu sayfa yeni pencerede açılacaktır)",
-    "Kurumsal",
-    "(Bu sayfa yeni pencerede açılacaktır)",
-    "Kendim İçin",
-    "İşim İçin",
-    "Mevduat",
-    "Mevduat Keşfet",
-    "Altın Hesapları",
-    "Altın Hesapları",
-    "Vadeli Hesaplar",
-    "Vadeli Hesaplar",
-    "Dinamik Kazandıran Hesap",
-    "Günlük Vadeli Mevduat Hesabı",
-    "Vadeli Türk Lirası Mevduat Hesabı",
-    "Vadesiz Hesaplar",
-    "Vadesiz Hesaplar",
-    "Vadesiz TL Hesap",
-    "Vadesiz Yabancı Para Mevduat Hesabı",
-    "Kartlar",
-    "Kartlar Keşfet",
-    "Kredi Kartı",
-    "Kredi Kartı",
-    "Dijital Kredi Kartı",
-    "Dijital Kredi Kartı",
-    "Banka Kartı",
-    "Banka Kartı",
-    "Dijital Banka Kartı"
+    "Bankamız müşterilerine özel S Sport Plus'ta yıllık üyelik şimdi 2.799 TL yerine 2.399 TL!",
+    "Kampanya Geçerlilik Tarihi",
+    "5.01.2026 - 31.12.2026",
+    "Kampanya Koşulları",
+    "Kampanyadan yalnızca Ziraat Dinamik Mobil üzerinden indirim kodu alan müşterilerimiz yararlanabilecektir.",
+    "İndirim kodunuzu aldıktan sonra yönlendirilen sayfadan hesap bilgilerinizi tamamlayarak, paket seçimi yapmadan \"Promosyon Kodu\" alanına kodunuzu girerek üyeliğinizi başlatabileceksiniz.",
+    "S Sport Plus hesabı bulunan ancak aktif ücretli üyeliği olmayan kullanıcılar, ssportplus.com üzerinden giriş yaparak herhangi bir kilitli içeriğe tıkladıktan sonra \"Promosyon Kodu\" alanına indirim kodunu girerek üyeliklerini başlatabilecektir.",
+    "İndirim kodları sadece ssportplus.com üzerinden yapılacak üyeliklerde geçerli olacaktır. App Store veya Google Play üzerinden alınan üyeliklerde geçerli değildir.",
+    "Kampanya kapsamında indirim kodu ile S Sport Plus yıllık 2.799 TL yerine 2.399 TL 'ye yıllık kullanılabilecektir. Üyelik iptal edilmediği sürece kampanya süresi sonunda abonelik, güncel fiyatlar üzerinden otomatik olarak yenilenecektir.",
+    "Kampanya kodları tek kullanımlık olup her müşterimiz bu kampanyadan, kampanya süresince sadece bir kez yararlanabilecektir.",
+    "Kampanya S Sport Plus'ın devam eden diğer indirim ve kampanyaları ile birleştirilemez.",
+    "Kampanya stoklarla sınırlı olup kampanyadan, kampanyaya katılacak ilk 1.000 müşterimiz faydalanabil"
    ],
    "sorulacak": [
     {
@@ -11039,9 +10498,7 @@
    ],
    "kontrol": [
     "ödül değeri",
-    "bitiş tarihi",
-    "iade zamanı",
-    "tarih yok (bitmiş olabilir)"
+    "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -11083,13 +10540,10 @@
     "bitis": "2026-12-31"
    },
    "kanal": {
-    "kanallar": [
-     "app_store",
-     "google_play"
-    ],
+    "kanallar": [],
     "yalniz_web": false,
-    "not": "Ödeme App Store / Google Play üzerinden",
-    "belirsiz": false
+    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
+    "belirsiz": true
    },
    "uygunluk": {
     "yeni_musteri": false,
@@ -11110,49 +10564,39 @@
     "tarih": null
    },
    "kosullar": [
-    "Ana içeriğe atla",
-    "Ziraat Dinamik Mobil",
-    "Yepyeni Bir Banka",
-    "Göster",
-    "Daha yüksek erişilebilirlik modunu aç",
-    "Daha yüksek erişilebilirlik modunu kapat",
-    "Oturum Aç",
-    "Hakkımızda",
-    "Ürün ve Hizmet Ücretleri",
-    "Müşteri Ol",
-    "İnternet Bankacılığı Giriş",
-    "Bireysel",
+    "Milyonlarca Şarkı, Podcast ve Sesli Kitap Parmaklarınızın Ucunda fizy Premium'da %20 İndirim Fırsatı",
+    "Kampanya Geçerlilik Tarihi",
+    "25.06.2026 - 31.12.2026",
+    "Kampanya Koşulları",
+    "Kampanya, fizy Premium Aylık Üyelik, fizy Premium Yıllık Üyelik ve fizy Sesli Kitap paketlerinde geçerlidir.",
+    "fizy premium aylık üyelik satın alımlarında ilk bir aylık üyelik bedeli için indirim uygulanır; sonraki aylık üyelik yenilemeleri güncel liste fiyatı üzerinden devam eder.",
+    "Kampanyadan yalnızca Ziraat Dinamik Mobil üzerinden indirim kodu alan müşterilerimiz yararlanabilecektir.",
+    "Kampanya kodu tek kullanımlıktır.",
+    "Kampanyadan ilk 1.000 müşterimiz yararlanabilecektir.",
+    "Kampanya kodları tek kullanımlık olup her müşteri bu kampanyadan, kampanya süresince sadece 1 (bir) kez yararlanabilecektir.",
+    "Ziraat Dinamik Banka ve fizy kampanya koşullarının tamamında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
+    "Ziraat Dinamik Banka, ürün ve hizmetlere ilişkin sorumluluk kabul etmemektedir.",
+    "Kampanya kapsamında satın alınan ürün ve hizmetlere ilişkin tüm soru, itiraz ve şikâyetler için destek@fizy.com adresi üzerinden iletişime geçilebilecektir.",
     "(Bu sayfa yeni pencerede açılacaktır)",
-    "Kurumsal",
-    "(Bu sayfa yeni pencerede açılacaktır)",
-    "Kendim İçin",
-    "İşim İçin",
-    "Mevduat",
-    "Mevduat Keşfet",
-    "Altın Hesapları",
-    "Altın Hesapları",
-    "Vadeli Hesaplar",
-    "Vadeli Hesaplar",
-    "Dinamik Kazandıran Hesap",
-    "Günlük Vadeli Mevduat Hesabı",
-    "Vadeli Türk Lirası Mevduat Hesabı",
-    "Vadesiz Hesaplar",
-    "Vadesiz Hesaplar",
-    "Vadesiz TL Hesap",
-    "Vadesiz Yabancı Para Mevduat Hesabı",
-    "Kartlar",
-    "Kartlar Keşfet",
-    "Kredi Kartı",
-    "Kredi Kartı",
-    "Dijital Kredi Kartı",
-    "Dijital Kredi Kartı",
-    "Banka Kartı",
-    "Banka Kartı",
-    "Dijital Banka Kartı"
+    "App Store'da indir. Bu sayfa yeni pencerede açılacaktır.",
+    "Google Play'de indir. Bu sayfa yeni pencerede açılacaktır.",
+    "Huawei AppGallery'de indir. Bu sayfa yeni pencerede açılacaktır.",
+    "Bize Ulaşın",
+    "Yatırımcı İlişkileri",
+    "Sıkça Sorulan Sorular",
+    "Haberler ve Duyurular",
+    "Hesaplama Araçları",
+    "Planlı Kesintiler ve Çalışmala"
    ],
-   "sorulacak": [],
+   "sorulacak": [
+    {
+     "kod": "kanal",
+     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
+    }
+   ],
    "kontrol": [
     "üst sınır",
+    "kanal belirsiz",
     "iade zamanı"
    ],
    "bitti": false,
@@ -11193,7 +10637,7 @@
     "ortak_limit": false
    },
    "donem": {
-    "baslangic": null,
+    "baslangic": "2026-12-01",
     "bitis": "2026-12-31"
    },
    "kanal": {
@@ -11221,45 +10665,16 @@
     "tarih": null
    },
    "kosullar": [
-    "Ana içeriğe atla",
-    "Ziraat Dinamik Mobil",
-    "Yepyeni Bir Banka",
-    "Göster",
-    "Daha yüksek erişilebilirlik modunu aç",
-    "Daha yüksek erişilebilirlik modunu kapat",
-    "Oturum Aç",
-    "Hakkımızda",
-    "Ürün ve Hizmet Ücretleri",
-    "Müşteri Ol",
-    "İnternet Bankacılığı Giriş",
-    "Bireysel",
-    "(Bu sayfa yeni pencerede açılacaktır)",
-    "Kurumsal",
-    "(Bu sayfa yeni pencerede açılacaktır)",
-    "Kendim İçin",
-    "İşim İçin",
-    "Mevduat",
-    "Mevduat Keşfet",
-    "Altın Hesapları",
-    "Altın Hesapları",
-    "Vadeli Hesaplar",
-    "Vadeli Hesaplar",
-    "Dinamik Kazandıran Hesap",
-    "Günlük Vadeli Mevduat Hesabı",
-    "Vadeli Türk Lirası Mevduat Hesabı",
-    "Vadesiz Hesaplar",
-    "Vadesiz Hesaplar",
-    "Vadesiz TL Hesap",
-    "Vadesiz Yabancı Para Mevduat Hesabı",
-    "Kartlar",
-    "Kartlar Keşfet",
-    "Kredi Kartı",
-    "Kredi Kartı",
-    "Dijital Kredi Kartı",
-    "Dijital Kredi Kartı",
-    "Banka Kartı",
-    "Banka Kartı",
-    "Dijital Banka Kartı"
+    "TOD Taraftar+Eğlence Paketi ayrıcalığı Ziraat Dinamik Pluslı müşterilerimize özel 1 ay ücretsiz!",
+    "Kampanya Geçerlilik Tarihi",
+    "1.12.2026 - 31.12.2026",
+    "Kampanya Koşulları",
+    "Kampanyadan Bankamız Sadakat Programı olan Ziraat Dinamik Plus kapsamında ilgili hedef kriterlerini sağlayarak Plus olma hakkını kazanan müşterilerimiz 4 ekran 1 aylık ücretsiz TOD Taraftar Paketi+ Eğlence Paketi için kampanya kodu kazanacaktır.",
+    "Kampanya kodlarını alan müşteriler 31 Aralık 2026 tarihine kadar kampanyadan faydalanabilecektir.",
+    "Kampanya kodları, Trendyol Süper Lig sezonu içerisinde taraftarı olunan takımın Süper Lig maç yayınlarını ve eğlence paketi içeriğini kapsamaktadır.",
+    "Kampanya kapsamında tarafınıza verilen kampanya kodunu aktif hale getirmek için todtv.com.tr sayfasının en altında yer alan ''KUPON KODU'' alanına ya da https://www.todtv.com.tr/kupon-kodu linki tıklanarak ilgili alana kampanya kodu girilmeli ve ücretsiz üyelik işlemleri tamamlanmalıdır.",
+    "Kupon Kodu girişi yapıldıktan sonra, TOD yeni üyelik oluşturma seçilirse üyelik kaydında kullanılabilecek cep telefonu numarasının halihazırda herhangi bir DIGITURK uydu aboneliğine veya (güncel adıyla) beIN CONNECT platformu aboneliğine kayıtlı olmaması gerekmektedir. Cep telefonu numarası mevcut abonelikte kullanılmış ise kupon kodunu kullanarak başka bir cep telefon numarası ile kayıt olunabilecektir.",
+    "Kampanya kodu aktive edildiği anda sa"
    ],
    "sorulacak": [
     {
@@ -11275,128 +10690,6 @@
     "ödül değeri",
     "kanal belirsiz",
     "iade zamanı"
-   ],
-   "bitti": false,
-   "ilgi": "servis"
-  },
-  {
-   "id": "şekerbank:sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi",
-   "kurum": "Şekerbank",
-   "baslik": "Şekerbank TROY Kartlılara TV+ Premium Yıllık Paketinde %50 özel fiyat uygulaması!",
-   "kaynak": "https://www.sekerbank.com.tr/bireysel/kampanyalar/kart-kampanyalari/sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi",
-   "gorsel": null,
-   "servisler": [
-    "Max",
-    "TV+"
-   ],
-   "magaza_kampanyasi": [],
-   "odul": {
-    "tur": "NAKIT",
-    "birim": "TL",
-    "deger_tipi": "YUZDE",
-    "oran": 50.0,
-    "tutar": null,
-    "kademeler": []
-   },
-   "limitler": {
-    "toplam_tavan": null,
-    "aylik_tavan": null,
-    "islem_tavani": null,
-    "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": false,
-    "ilk_harcama": false,
-    "yenilenme": null,
-    "limit_kime": null,
-    "ortak_limit": false
-   },
-   "donem": {
-    "baslangic": null,
-    "bitis": null
-   },
-   "kanal": {
-    "kanallar": [],
-    "yalniz_web": false,
-    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
-    "belirsiz": true
-   },
-   "uygunluk": {
-    "yeni_musteri": true,
-    "servise_yeni": false,
-    "odeme_yolu": null,
-    "operator": null,
-    "katilim_gerekli": false,
-    "kimlik_dogrulama": false,
-    "odeme_yoluna_yeni": false,
-    "on_kosul": null,
-    "kart_notu": "Şekerbank TROY Kartlılara TV+ Premium Yıllık Paketinde %50 özel fiyat uygulaması!",
-    "birlesmez": true
-   },
-   "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
-    "tarih": null
-   },
-   "kosullar": [
-    "Bu Kampanya Sona Ermiştir",
-    "TV+ Premium x",
-    "HBO Max Yıllık Paket ücretini şimdi ödeyin, TV+ ilk paket alımına özel %50 fiyat",
-    "uygulamasını kaçırmayın!",
-    "TV+’a Üye Olun.",
-    "Yıllık Paketi Seçin.",
-    "Şekerbank TROY Kartınızı Ekleyin.",
-    "Kampanya Kuponunu Seçin ve Uygulayın.",
-    "Kampanya Koşulları:",
-    "Kampanya 15 Nisan 2026 ve 15 Mayıs 2026 tarihleri arasında geçerlidir.",
-    "TV+’tan ilk kez paket alan Şekerbank TROY kart sahibi müşteriler TV+ Premium x HBO Max Standart Yıllık Paketini sepette uygulayabilecekleri %50 özel fiyat uygulamasıyla alma hakkını elde edeceklerdir.",
-    "Mevcutta aylık veya yıllık TV+ üyeliği bulunan kullanıcılar kampanyadan yararlanamaz. Kampanyaya aylık paket alımları dahil değildir. Kampanya, TV+ Premium x HBO Max’e yeni üye olanlar için geçerli olacaktır.",
-    "Kampanya kuponundan yararlanabilmek için TV+ web sitesi üzerinden yapılacak yıllık paket alımlarında, sepet aşamasında ödeme yöntemi olarak Şekerbank TROY logolu kart bilgilerinin girilmesi ve “İndirim Fırsatları” alanında yer alan TROY kampanyasına özel kupon kodunun sepete eklenmesi gerekmektedir.",
-    "Kampanya kapsamında sunulan %50 özel fiyat uygulaması, mevcut güncel fiyat üzerine ek olarak uygulanacaktır.",
-    "Kampanya kapsamında sunulan %50 özel fiyat uygulaması ile TV+ Premium x HBO Max Yıllık üyeliğini 1 yıl boyunca 1.799,99 TL yerine 899,99 TL karşılığında alabileceklerdir. Üyeliğinizi iptal etmediğiniz takdirde kampanya döneminin ardından TV+ yıllık paket üyeliğiniz, otomatik yenileme özelliği ile takip eden dönem için güncel fiyatlar ile yenilenir.",
-    "Kampanyadan yararlanabilmek için ödemenin Şekerbank TROY logolu kartla yapılması gereklidir. Ödeme sayfasında Şekerbank TROY logolu kart seçilmezse kupon uygulanmaz.",
-    "Üyeliğiniz başladıktan sonra TV+’ı cep telefonunuzdan, tabletinizden, bilgisayarınızdan ya da akıllı televizyonunuzdan indirip hemen izlemeye başlayabilirsiniz.",
-    "Kampanya başka kampanya koşulları ile birleştirilemez.",
-    "Kampanya kapsamında sunulan kupon kodları toplam 15.000 adet ile sınırlıdır.",
-    "Her katılımcı, kampanyaya 1 kez katılabilir.",
-    "Kullanıcılar, TV+ uygulama ve yayınlarına ilişkin sorular için 0850 808 0 808 numaralı destek hattıyla ya da destek@tvplus.com.tr üzerinden TV+ Müşteri İlişkileri ekibiyle iletişime geçebilir.",
-    "İptal veya iade edilen paket alımları kampanya kapsamına dâhil değildir.",
-    "Üyeliğin iptal edilmesi durumunda yalnızca kullanıcının ödediği tutar iade edilir; bu durumda kullanıcı kampanyadan yararlanmamış sayılır.",
-    "Kampanyaya katılan tüm kullanıcılar kampanya koşullarını kabul etmiş sayılır.",
-    "Kampanya katılım koşullarını https://tvplus.com.tr/ web sitesi üzerinden takip etmek, ilgili mevzuat uyarınca gerekli bilgilendirmeler yapılmak kaydıyla, kullanıcının sorumluluğundadır.",
-    "TV+ üyeliğe dahil hizmetlerin içeriğinde ve hizmet koşullarında değişiklik yapma hakkını saklı tutar. TV+ Premium x HBO Max Yıllık üyeliğine ilişkin tüm detaylı ve güncel koşullara https://tvplus.com.tr/abonelik adresinden ulaşılabilir. Söz konusu adreste yer alan bilgiler işbu kampanya koşullarının ayrılmaz bir parçasıdır.",
-    "Şekerbank, Bankalararası Kart Merkezi (BKM) ve TV+ kampanyayı istediği zaman değiştirme ve iptal etme hakkını saklı tutar.",
-    "Hizmetin sunulması ve/veya kuponların yansıtılması sırasında oluşabilecek teknik veya operasyonel sorun ve aksaklıklardan Şekerbank, BKM ve iştirakleri sorumlu değildir.",
-    "İnternet sitemizde çerezlerden faydalanılmaktadır. Ayrıntılı bilgi için Çerez Politikamızı inceleyebilirsiniz. X",
-    "Bize Ulaşın",
-    "Şube ve ATM'ler",
-    "Dijital Bankacılık",
-    "Basın Bültenleri ve Duyurular",
-    "Şekerbank’tan Sivasspor taraftarlarına özel ‘Taraftar POS’",
-    "CDP’den Şekerbank’a bu yıl da üç kategoride ‘A’ notu",
-    "Şekerbank records 44% growth in the first nine months of the year",
-    "Şekerbank’tan yılın ilk dokuz ayında yüzde 44 büyüme",
-    "Şekerbank’a 7 uluslararası finans kuruluşundan 170 milyon dolarlık kaynak",
-    "Şekerbank’tan Dünya Kadın Çiftçiler Günü’ne özel masrafsız kredi"
-   ],
-   "sorulacak": [
-    {
-     "kod": "kanal",
-     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
-    },
-    {
-     "kod": "yeni_musteri",
-     "soru": "Bu kurumun yeni müşterisi misin?"
-    }
-   ],
-   "kontrol": [
-    "üst sınır",
-    "bitiş tarihi",
-    "kanal belirsiz",
-    "iade zamanı",
-    "tarih yok (bitmiş olabilir)"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -11424,7 +10717,7 @@
     "aylik_tavan": 256.0,
     "islem_tavani": null,
     "harcama_tabani": null,
-    "en_az_harcama": 257.0,
+    "en_az_harcama": 258.0,
     "tek_islemde": true,
     "aylik_islem_siniri": 1,
     "musteri_basina_bir_kez": false,
@@ -11458,8 +10751,8 @@
     "birlesmez": false
    },
    "odeme": {
-    "tip": null,
-    "gun": null,
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 30,
     "is_gunu": false,
     "tarih": null
    },
@@ -11506,8 +10799,7 @@
    ],
    "sorulacak": [],
    "kontrol": [
-    "üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 18.12.2026 alış kuru)",
-    "iade zamanı"
+    "üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 23.12.2026 alış kuru)"
    ],
    "bitti": false,
    "ilgi": "mağaza"
@@ -11546,7 +10838,7 @@
    },
    "donem": {
     "baslangic": null,
-    "bitis": null
+    "bitis": "2026-12-31"
    },
    "kanal": {
     "kanallar": [
@@ -11618,9 +10910,7 @@
    "sorulacak": [],
    "kontrol": [
     "üst sınır",
-    "bitiş tarihi",
-    "iade zamanı",
-    "tarih yok (bitmiş olabilir)"
+    "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "genel"
@@ -11778,8 +11068,8 @@
     "ortak_limit": false
    },
    "donem": {
-    "baslangic": null,
-    "bitis": null
+    "baslangic": "2023-03-09",
+    "bitis": "2027-12-30"
    },
    "kanal": {
     "kanallar": [],
@@ -11866,10 +11156,8 @@
    ],
    "kontrol": [
     "ödül değeri",
-    "bitiş tarihi",
     "kanal belirsiz",
-    "iade zamanı",
-    "tarih yok (bitmiş olabilir)"
+    "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "servis"
@@ -12027,7 +11315,7 @@
     "ortak_limit": false
    },
    "donem": {
-    "baslangic": null,
+    "baslangic": "2022-10-20",
     "bitis": "2027-08-30"
    },
    "kanal": {
@@ -13135,11 +12423,13 @@
  ],
  "bitenler": [
   "maximum:yapay-zeka-odemenize-maxipuan",
+  "maximum:is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim",
   "maximum:digiturk-yildiz-dolu-paketinde-yillik-aboneliklere-maxipuan",
   "maximum:macfitlerde-genclere-ozel-yillik-uyeliklerde-indirim-firsati",
   "maximum:dijital-platform-odemelerinize-maxipuan-firsati",
   "maximum:amazon-prime-uyeliginiz-maximiles-blackten",
   "enpara:canva-kampanyasi",
+  "n kolay:nkolay-fx-doviz-altin-kampanyasi",
   "n kolay:s-sport-plus-uyelik-500tl-hediye",
   "n kolay:dijital-oyun-harcamasi-iade-kampanyasi",
   "getirfinans:fx-tod-kampanyasi",
@@ -13147,6 +12437,8 @@
   "getirfinans:youtube-1-agustos",
   "getirfinans:nakit-iade-10-temmuz",
   "getirfinans:nakit-iade-21-haziran",
+  "vakıf katılım:vakif-katilimli-olanlara-tabiiden-premium-uyelik",
+  "şekerbank:sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi",
   "pazarama:yeni-pluslilara-tvplus-premiumx-hbo-max-hediye"
  ],
  "elenenler": [
@@ -16146,82 +15438,10 @@
  ],
  "denetim_uyarilar": [
   {
-   "id": "paycell:instagram-ve-x-te-aninda-yuzde-20-nakit-iade",
-   "kurum": "Paycell",
-   "baslik": "Instagram ve X’te anında %20 nakit iade!",
-   "kaynak": "https://paycell.com.tr/kampanyalar/instagram-ve-x-te-aninda-yuzde-20-nakit-iade",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
-   "id": "paycell:yapay-zeka-ve-tasarim-uygulamalarinda-aninda-yuzde20-nakit-iade",
-   "kurum": "Paycell",
-   "baslik": "Yapay zeka ve tasarım uygulamalarında anında %20 nakit iade!",
-   "kaynak": "https://paycell.com.tr/kampanyalar/yapay-zeka-ve-tasarim-uygulamalarinda-aninda-yuzde20-nakit-iade",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
-   "id": "paycell:playstation-networkte-yuzde-20-nakit-iade",
-   "kurum": "Paycell",
-   "baslik": "PlayStation Network’te anında %20 nakit iade!",
-   "kaynak": "https://paycell.com.tr/kampanyalar/playstation-networkte-yuzde-20-nakit-iade",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
-   "id": "paycell:steamde-200-tlye-varan-nakit-iade",
-   "kurum": "Paycell",
-   "baslik": "STEAM’de 200 TL Nakit İade!",
-   "kaynak": "https://paycell.com.tr/kampanyalar/steamde-200-tlye-varan-nakit-iade",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
-   "id": "paycell:paycell-kart-ile-epic-gamesde-200-tlye-varan-hediyeler",
-   "kurum": "Paycell",
-   "baslik": "Epic Games Store’da 200 TL Nakit İade!",
-   "kaynak": "https://paycell.com.tr/kampanyalar/paycell-kart-ile-epic-gamesde-200-tlye-varan-hediyeler",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
-   "id": "paycell:paycell-kart-ile-dijital-platformlarda-hediye",
-   "kurum": "Paycell",
-   "baslik": "Dijital Platformlarda Anında %50 Nakit İade!",
-   "kaynak": "https://paycell.com.tr/kampanyalar/paycell-kart-ile-dijital-platformlarda-hediye",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
    "id": "maximum:12-aya-varan-amazon-prime-uyeligi",
    "kurum": "Maximum",
    "baslik": "​İş Bankası kart sahiplerine 12 aya varan Amazon Prime üyeliği!",
    "kaynak": "https://www.maximum.com.tr/kampanyalar/12-aya-varan-amazon-prime-uyeligi",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
-   "id": "maximum:is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim",
-   "kurum": "Maximum",
-   "baslik": "İş Bankası Visa Logolu Kartlarınız ile Hepsiburada Premium Üyelerine Özel 50 TL İndirim Fırsatı!",
-   "kaynak": "https://www.maximum.com.tr/kampanyalar/is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
-   "id": "pep:youtube-uyeliginin-psi-pepten",
-   "kurum": "Pep",
-   "baslik": "Youtube üyeliğinin %50’si PeP’ten!",
-   "kaynak": "https://www.peple.com.tr/kampanya/youtube-uyeliginin-psi-pepten/",
    "denetim": [
     "başlangıç ve bitiş tarihi yok"
    ]
@@ -16258,69 +15478,6 @@
    "kurum": "N Kolay",
    "baslik": "Dijital yayın platformu harcamalarının %50'si N Kolay Extra'dan!",
    "kaynak": "https://www.nkolay.com/kampanyalar/dijital-platform-odemesi-iade-kampanyasi",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
-   "id": "n kolay:google-play-kampanyasi",
-   "kurum": "N Kolay",
-   "baslik": "Mastercard® logolu N Kolay banka kartınla tek seferde yapacağın 5$ ve üzeri Google Play harcamalarında %50 indirim!",
-   "kaynak": "https://www.nkolay.com/kampanyalar/google-play-kampanyasi",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
-   "id": "n kolay:nkolay-fx-doviz-altin-kampanyasi",
-   "kurum": "N Kolay",
-   "baslik": "N Kolay FX ile kıymetli maden ve döviz işlemlerin TOD Süper Lig paketi kazandırıyor!",
-   "kaynak": "https://www.nkolay.com/kampanyalar/nkolay-fx-doviz-altin-kampanyasi",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
-   "id": "vakıf katılım:vakif-katilimli-olanlara-tabiiden-premium-uyelik",
-   "kurum": "Vakıf Katılım",
-   "baslik": "Vakıf Katılımlı Olanlara tabii’den Premium Üyelik!",
-   "kaynak": "https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/vakif-katilimli-olanlara-tabiiden-premium-uyelik",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
-   "id": "ziraat dinamik:Ziraat-Dinamikli-Spor-Tutkunlarina-Ozel-S-Sport-Plus-Ozel-Indirimi-",
-   "kurum": "Ziraat Dinamik",
-   "baslik": "Ziraat Dinamikli Spor Tutkunlarına Özel S Sport Plus Özel İndirimi!",
-   "kaynak": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Ziraat-Dinamikli-Spor-Tutkunlarina-Ozel-S-Sport-Plus-Ozel-Indirimi-",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
-   "id": "şekerbank:sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi",
-   "kurum": "Şekerbank",
-   "baslik": "Şekerbank TROY Kartlılara TV+ Premium Yıllık Paketinde %50 özel fiyat uygulaması!",
-   "kaynak": "https://www.sekerbank.com.tr/bireysel/kampanyalar/kart-kampanyalari/sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
-   "id": "anadolubank:harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
-   "kurum": "Anadolubank",
-   "baslik": "Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı!",
-   "kaynak": "https://www.anadolubank.com.tr/kampanya/harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
-  },
-  {
-   "id": "türk telekom:aylik-youtube-ek-paketi-alanlara-ozel-youtube-premium-kampanyasi",
-   "kurum": "Türk Telekom",
-   "baslik": "YouTube Ek Paketlerine YouTube Premium!",
-   "kaynak": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/aylik-youtube-ek-paketi-alanlara-ozel-youtube-premium-kampanyasi",
    "denetim": [
     "başlangıç ve bitiş tarihi yok"
    ]
