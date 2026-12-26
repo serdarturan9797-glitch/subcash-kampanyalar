@@ -57,6 +57,13 @@ class OdemeYeri(unittest.TestCase):
             self.assertEqual([], yer(c), c)
 
 
+class TanitimFiyati(unittest.TestCase):
+    def test_ilk_aylar_ucuz_paket_iade_degildir(self):
+        o = oku("Kampanya Fiyatı", "İlk 3 Fatura Dönemi", "199", "TL/AY", "Son 9 Fatura Dönemi", "299", "TL/AY", "Ücret iade edilmez.",
+                "Kampanya dâhilindeki faydaların %80 ve %100 kullanımları bittiğinde bilgilendirmesi yapılacak mı?", baslik="TV+ Avantajlı Aylık Paket")["odul"]
+        self.assertEqual(("INDIRIM", None), (o["tur"], o["oran"]))
+
+
 class IadeGunu(unittest.TestCase):
     def test_ertesi_ayin_gunu(self):
         self.assertEqual(("ERTESI_AY_GUNU", 7, False), iade("• Kazanılan iadeler bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır."))

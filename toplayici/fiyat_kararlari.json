@@ -42,9 +42,9 @@
    "not": "sahibinin kararı 2026-12-20"
   },
   "Google One|google-ai-plus-2-tb-yillik.year": {
-   "karar": "yok_say",
+   "karar": "kabul",
    "fiyat": 499999,
-   "not": "sahibinin kararı 2026-12-20"
+   "not": "sahibi onayladı 2026-12-26"
   },
   "Max|standart.month": {
    "karar": "kabul",
@@ -265,6 +265,26 @@
    "karar": "yok_say",
    "fiyat": 4999999,
    "not": "sahibinin kararı 2026-12-20"
+  },
+  "TOD|super-lig.month": {
+   "karar": "kabul",
+   "fiyat": 199000,
+   "not": "sahibi onayladı 2026-12-26"
+  },
+  "Avast|ultimate-app-store-tr.year": {
+   "karar": "yok_say",
+   "fiyat": 14999,
+   "not": "sahibi onayladı 2026-12-26"
+  },
+  "TOD|spor-dunyasi.month": {
+   "karar": "yok_say",
+   "fiyat": 39900,
+   "not": "sahibi onayladı 2026-12-26"
+  },
+  "X Premium|plus.month": {
+   "karar": "yok_say",
+   "fiyat": 214999,
+   "not": "sahibi onayladı 2026-12-26"
   }
  }
 }

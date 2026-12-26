@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "olusturma": "2026-12-20",
+ "olusturma": "2026-12-26",
  "servisler": [
   {
    "id": "Netflix",
@@ -1269,11 +1269,17 @@
     {
      "ad": "Google AI Plus 2 TB (yıllık)",
      "donem": "year",
-     "fiyat": 364999,
-     "tarih": "2026-11",
+     "fiyat": 499999,
+     "tarih": "2026-12",
      "not": "",
      "kimlik": "google-ai-plus-2-tb-yillik.year",
-     "yer": "app_store"
+     "yer": "app_store",
+     "gecmis": [
+      {
+       "fiyat": 364999,
+       "degisti": "2026-12"
+      }
+     ]
     },
     {
      "ad": "Google AI Pro 5 TB (yıllık)",
@@ -1552,10 +1558,16 @@
     {
      "ad": "Süper Lig",
      "donem": "month",
-     "fiyat": 159000,
-     "tarih": "2026-11",
+     "fiyat": 199000,
+     "tarih": "2026-12",
      "not": "",
-     "kimlik": "super-lig.month"
+     "kimlik": "super-lig.month",
+     "gecmis": [
+      {
+       "fiyat": 159000,
+       "degisti": "2026-12"
+      }
+     ]
     }
    ]
   },

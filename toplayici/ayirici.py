@@ -494,10 +494,15 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
 
     # --- ödül
     odul: dict = {"tur": None, "birim": "TL", "deger_tipi": None, "oran": None, "tutar": None}
+    # "İlk 3 Fatura Dönemi 199 TL/AY, Son 9 Fatura Dönemi 299 TL/AY": tanıtım fiyatıdır, iade değildir; sayfanın sorularındaki
+    # yüzdeler ("faydaların %80 ... kullanımları bittiğinde") oran sayılmaz
+    tanitim = bool(re.search(r"ilk \d+ (?:ay|fatura dönemi)\s+" + SAYI + r"\s*tl\s*/\s*ay[\s\S]{0,40}?(?:son|kalan)(?: \d+)? (?:ay(?:lar)?|fatura dönemi)", t)) and not re.search(r"nakit iade|cashback|hediye para", t)
     if re.search(r"(?:üyelik|üyeliği|abonelik|aboneliği|paket|paketi) hediye|ücretsiz izle|ilk (?:\d+ |bir |iki |üç |dört |altı )?ay(?:ı)? ücretsiz|(?:\d+|bir|iki|üç|dört|altı) ay(?:lık)? (?:ücretsiz|bedava)|(?:\d+|bir|iki|üç|dört|altı) aylık [^.!\n]{0,40}hediye",
                  kucuk(baslik)):
         # başlık bir dönem bedava üyelik veriyor ("tabii Premium Üyeliği Hediye", "S Sport Plus'ı ilk ay ücretsiz izle")
         odul["tur"] = "BEDAVA_DONEM"
+    elif tanitim:
+        odul["tur"] = "INDIRIM"
     elif re.search(r"tk para|mil(?![a-zçğıöşü])|miles", t):
         odul["tur"], odul["birim"] = "PUAN", ("TK Para" if "tk para" in t else "Mil")
     elif re.search(r"parapuan|chip-para|worldpuan|maxipuan|bonus|jest lira|puan", t) and "nakit iade" not in t:
@@ -524,6 +529,8 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         or _oran(r"%\s?(\d+(?:[.,]\d+)?)[^\n%]{0,60}?" + ODUL_SOZ, t) \
         or _oran(r"%\s?(\d+(?:[.,]\d+)?)", kucuk(baslik)) \
         or _oran(r"%\s?(\d+(?:[.,]\d+)?)", t)
+    if tanitim:
+        m_oran = _oran(r"%\s?(\d+(?:[.,]\d+)?)", kucuk(baslik))
     if m_oran:
         odul["deger_tipi"], odul["oran"] = "YUZDE", sayi(m_oran.group(1))
     m_tutar = re.search(SAYI + r"\s*(?:tl|₺)(?:'?[a-zçğıöşü]*)?\s+(?:nakit iade|iade|hediye|indirim|tk para|kazan)", t) \

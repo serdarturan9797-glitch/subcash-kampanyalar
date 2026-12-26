@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-21T12:57:45",
+ "uretim": "2026-12-26T16:40:43",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -638,7 +638,7 @@
    "kurum": "Paycell",
    "baslik": "Spotify Premium Aboneliğinin Yarısı Bizden!",
    "kaynak": "https://paycell.com.tr/kampanyalar/spotify-premium-aboneliginin-yarisi-bizden",
-   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/10/600x600-3.jpg",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/12/600x600-f8abd62e.jpg",
    "servisler": [
     "Spotify"
    ],
@@ -837,7 +837,7 @@
    "kurum": "Paycell",
    "baslik": "Amazon Prime Üyeliğinin Yarısı Bizden!",
    "kaynak": "https://paycell.com.tr/kampanyalar/amazon-prime-uyeliginin-yarisi-bizden",
-   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/06/600x600-15.jpg",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/12/600x600-4d2928be.jpg",
    "servisler": [
     "Amazon Prime"
    ],
@@ -934,7 +934,7 @@
    "kurum": "Paycell",
    "baslik": "Youtube Premium Aboneliğinin Yarısı Bizden!",
    "kaynak": "https://paycell.com.tr/kampanyalar/youtube-premium-aboneliginin-yarisi-bizden",
-   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/06/600x600-14.jpg",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/12/600x600-f882b45c.jpg",
    "servisler": [
     "YouTube Premium"
    ],
@@ -1032,7 +1032,7 @@
    "kurum": "Paycell",
    "baslik": "Instagram ve X’te anında %20 nakit iade!",
    "kaynak": "https://paycell.com.tr/kampanyalar/instagram-ve-x-te-aninda-yuzde-20-nakit-iade",
-   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/06/600x600-1.jpg",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/12/600x600-570b0f78.jpg",
    "servisler": [
     "Instagram",
     "X Premium"
@@ -1063,7 +1063,7 @@
    },
    "donem": {
     "baslangic": "2026-12-01",
-    "bitis": "2027-01-03"
+    "bitis": "2026-12-31"
    },
    "kanal": {
     "kanallar": [],
@@ -1091,7 +1091,7 @@
    },
    "kosullar": [
     "Kampanyaya tüm Paycell müşterileri katılabilir.",
-    "Kampanya 01.12.2026 - 3.01.2027 tarihleri arasında geçerlidir.",
+    "Kampanya 01.12.2026 - 31.12.2026 tarihleri arasında geçerlidir.",
     "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Instagram ve X’te yapılacak doğrulanmış hesap ya da reklam ödemelerinde geçerlidir.",
     "Paycell Kart ile Instagram ve X’te yapılacak doğrulanmış hesap ya da reklam ödemelerinde harcama tutarının %20’si kadar nakit iade kazanılacaktır. Her kullanıcı kampanyadan en fazla 150 TL kazanabilir.",
     "Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.",
@@ -1129,7 +1129,7 @@
    "kurum": "Paycell",
    "baslik": "Yapay zeka ve tasarım uygulamalarında anında %20 nakit iade!",
    "kaynak": "https://paycell.com.tr/kampanyalar/yapay-zeka-ve-tasarim-uygulamalarinda-aninda-yuzde20-nakit-iade",
-   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/03/600x600-27.jpg",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/12/600x600-db9754c1.jpg",
    "servisler": [
     "Perplexity",
     "Midjourney",
@@ -1167,7 +1167,7 @@
    },
    "donem": {
     "baslangic": "2026-12-01",
-    "bitis": "2027-01-03"
+    "bitis": "2026-12-31"
    },
    "kanal": {
     "kanallar": [
@@ -1197,7 +1197,7 @@
    },
    "kosullar": [
     "Kampanyaya tüm Paycell müşterileri katılabilir.",
-    "Kampanya 01.12.2026 - 3.01.2027 tarihleri arasında geçerlidir.",
+    "Kampanya 01.12.2026 - 31.12.2026 tarihleri arasında geçerlidir.",
     "Kampanya sanal ya da fiziksel Paycell Kart’lar ile CapCut, Canva, ChatGPT, Claude, Google Gemini, Midjourney, Perplexity, Runway ML ve Veed’de üyelik yapılması ya da mevcut üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
     "ChatGPT harcamaları için yalnızca chatgpt.com web sitesi üzerinden yapılan aboneliklerde nakit iade kazanımı olacaktır.",
     "Paycell Kart ile CapCut, Canva, ChatGPT, Claude, Google Gemini, Midjourney, Perplexity, Runway ML ve Veed’de üyelik yapılması ya da mevcut üyelik bedelinin Paycell Kart ile ödenmesi durumunda harcama tutarının %20’si kadar nakit iade kazanılacaktır. Her kullanıcı kampanyadan en fazla 250 TL kazanabilir.",
@@ -1628,7 +1628,7 @@
    "kurum": "Paycell",
    "baslik": "2 Ay Ücretsiz YouTube Üyeliği!",
    "kaynak": "https://paycell.com.tr/kampanyalar/paycell-ile-youtube-premium-uyeligi-kazan",
-   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2025/09/600x600-8.jpg",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/12/600x600-850c910f.jpg",
    "servisler": [
     "YouTube Premium",
     "YouTube Music"
@@ -1968,7 +1968,7 @@
    },
    "donem": {
     "baslangic": "2026-12-01",
-    "bitis": "2027-01-03"
+    "bitis": "2026-12-31"
    },
    "kanal": {
     "kanallar": [],
@@ -1996,7 +1996,7 @@
    },
    "kosullar": [
     "Kampanyaya tüm Paycell müşterileri katılabilir.",
-    "Kampanya 01.12.2026 - 3.01.2027 tarihleri arasında geçerlidir.",
+    "Kampanya 01.12.2026 - 31.12.2026 tarihleri arasında geçerlidir.",
     "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Fizy, TV+, Storytel, Max, Exxen, GAIN, TOD, S Sport+, Mubi ve Deezer’da üyelik yapılması ya da mevcut üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
     "Paycell Kart ile Fizy, TV+, Storytel, Max, Exxen, GAIN, TOD, S Sport+, Mubi ve Deezer’da üyelik yapılması ya da mevcut üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır. Her kullanıcı kampanyadan en fazla 50 TL kazanabilir.",
     "Kampanyadan ödül kazanabilmek için harcama yapmadan önce Paycell Mobil Uygulaması üzerinden HEMEN KATIL butonuna basıp kampanyaya katılmanız gerekmektedir.",
@@ -2034,7 +2034,7 @@
    "kurum": "Paycell",
    "baslik": "Netflix Aboneliğinin Yarısı Bizden!",
    "kaynak": "https://paycell.com.tr/kampanyalar/netflix-aboneliginin-yarisi-bizden",
-   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2025/07/600x600-3.jpg",
+   "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/12/600x600-5eced4ce.jpg",
    "servisler": [
     "Netflix"
    ],
@@ -4520,7 +4520,7 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": "SON 10 GÜN",
+    "on_kosul": "SON 5 GÜN",
     "kart_notu": "Maximum Genç Kart",
     "birlesmez": true
    },
@@ -4617,7 +4617,7 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": "SON 130 GÜN",
+    "on_kosul": "SON 125 GÜN",
     "kart_notu": "Maximum Genç Kart",
     "birlesmez": true
    },
@@ -4993,7 +4993,7 @@
    "kurum": "Enpara",
    "baslik": "ChatGPT ve Gemini üyelik ücretlerinizin 250 TL’si bizden!",
    "kaynak": "https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi",
-   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/gemini-chatgpt-%C3%B6deme.png?sfvrsn=1e716cff_2",
+   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/ai-toollar%C4%B1.png?sfvrsn=1e716cff_3",
    "servisler": [
     "ChatGPT",
     "Gemini"
@@ -5009,7 +5009,7 @@
     "kademeler": []
    },
    "limitler": {
-    "toplam_tavan": 2750.0,
+    "toplam_tavan": 3000.0,
     "aylik_tavan": 250.0,
     "islem_tavani": null,
     "harcama_tabani": 500.0,
@@ -5024,7 +5024,7 @@
    },
    "donem": {
     "baslangic": "2026-02-01",
-    "bitis": "2026-12-31"
+    "bitis": "2027-01-31"
    },
    "kanal": {
     "kanallar": [
@@ -5055,20 +5055,20 @@
     "tarih": null
    },
    "kosullar": [
-    "31 Aralık 2026’ya kadar her ay, ChatGPT ve Gemini üyelikleriniz için Enpara Kredi Kartı’nız veya Encard’ınız ile ay boyunca yapacağınız toplam 500 TL’ye kadar olan harcamalarınızın %50’si bizden!",
+    "31 Ocak 2027'ye kadar her ay, ChatGPT ve Gemini üyelikleriniz için Enpara Kredi Kartı’nız veya Encard’ınız ile ay boyunca yapacağınız toplam 500 TL’ye kadar olan harcamalarınızın %50’si bizden!",
     "Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!",
     "Geçerlilik tarihi",
-    "01 Şubat 2026 - 31 Aralık 2026",
+    "01 Şubat 2026 - 31 Ocak 2027",
     "Ayın Enparalıları",
     "Kampanyadan yararlanabilmek için:",
     "Enpara Kredi Kartı’nız veya Encard’ınız ile ChatGPT veya Gemini üyelikleri için harcamanızın olması,",
     "Ödeme yaptığınız her ay, harcama yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli.",
     "Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.",
     "Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız .",
-    "Kampanya 1 Şubat 2026 – 31 Aralık 2026 tarihleri arasında her ay Enpara Kredi Kartı’nız veya Encard’ınız ile ChatGPT ve Gemini üyelik ödemeleri kapsamında yapılan harcamalar için geçerlidir. (Sanal kredi kartı veya Sanal Encard ile yapılan harcamalar da kampanyaya dahildir.)",
+    "Kampanya 1 Şubat 2026 – 31 Ocak 2027 tarihleri arasında her ay Enpara Kredi Kartı’nız veya Encard’ınız ile ChatGPT ve Gemini üyelik ödemeleri kapsamında yapılan harcamalar için geçerlidir. (Sanal kredi kartı veya Sanal Encard ile yapılan harcamalar da kampanyaya dahildir.)",
     "Google Play Store ve App Store üzerinden yapılan harcamalar kampanyaya dahildir.",
     "Kampanyadan yararlanmak için harcama yaptığınız ayın sonuna kadar \"Ayın Enparalısı\" olmanız gerekir.",
-    "Kampanya boyunca toplam 500 TL'ye kadar yapılan harcamalar için %50 iade kazanılır. Ay içinde toplamda 500 TL üzerinde harcama yapılması durumunda, 500 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 250 TL, kampanya bitimine kadar ise toplamda en fazla 2.750 TL iade alınabilir.",
+    "Kampanya boyunca toplam 500 TL'ye kadar yapılan harcamalar için %50 iade kazanılır. Ay içinde toplamda 500 TL üzerinde harcama yapılması durumunda, 500 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 250 TL, kampanya bitimine kadar ise toplamda en fazla 3.000 TL iade alınabilir.",
     "Kampanyaya ChatGPT Go, Plus ve Pro ile Gemini Plus, Pro ve Ultra üyelik paketleri dahildir.",
     "Kampanya boyunca her ay, her platform üzerinden bir üyeliğiniz için iadeye hak kazanabilirsiniz. Aynı platform üzerinden birden fazla üyelik için harcamanızın bulunması durumunda, en yüksek tutarlı olan işleminiz dikkate alınır.",
     "Örnek 1: Şubat ayı içerisinde 719.99 TL tutarında Gemini ve 249.99 TL tutarında ChatGPT harcaması yaptığınızı ve toplam harcama tutarınızın 500 TL üzerinde olduğunu varsayalım. Kampanyadan yararlanıp 9 Mart’ta 250 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.",
@@ -5088,7 +5088,7 @@
    "kurum": "Enpara",
    "baslik": "Dizi, film, müzik keyfinizin 150 TL’si bizden!",
    "kaynak": "https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi",
-   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/dizi-film.png?sfvrsn=113c69ff_1",
+   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/dizi-film-m%C3%BCzik-keyfi.png?sfvrsn=113c69ff_2",
    "servisler": [
     "YouTube Premium",
     "Netflix",
@@ -5105,7 +5105,7 @@
     "kademeler": []
    },
    "limitler": {
-    "toplam_tavan": 1650.0,
+    "toplam_tavan": 1800.0,
     "aylik_tavan": 150.0,
     "islem_tavani": null,
     "harcama_tabani": 300.0,
@@ -5120,7 +5120,7 @@
    },
    "donem": {
     "baslangic": "2026-02-01",
-    "bitis": "2026-12-31"
+    "bitis": "2027-01-31"
    },
    "kanal": {
     "kanallar": [
@@ -5149,19 +5149,19 @@
     "tarih": null
    },
    "kosullar": [
-    "31 Aralık 2026’ya kadar her ay, Netflix, Spotify ve Youtube Premium üyelikleriniz için Enpara Kredi Kartı’nızla ay boyunca yapacağınız toplam 300 TL’ye kadar olan harcamalarınızın %50’si bizden!",
+    "31 Ocak 2027'ye kadar her ay, Netflix, Spotify ve Youtube Premium üyelikleriniz için Enpara Kredi Kartı’nızla ay boyunca yapacağınız toplam 300 TL’ye kadar olan harcamalarınızın %50’si bizden!",
     "Kampanyadan yararlanmak için harcama yaptığınız ay Ayın Enparalısı olmanız yeterli!",
     "Geçerlilik tarihi",
-    "01 Şubat 2026 - 31 Aralık 2026",
+    "01 Şubat 2026 - 31 Ocak 2027",
     "Ayın Enparalıları",
     "Kampanyadan yararlanabilmek için:",
     "Enpara Kredi Kartı’nız ile Netflix, Spotify, Youtube Premium platformları üzerinden harcama yapmanız,",
     "Harcama yaptığınız her ay, harcama yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli.",
     "Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.",
     "Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız .",
-    "Kampanya 1 Şubat 2026 – 31 Aralık 2026 tarihleri arasında her ay Enpara Kredi Kartı ile Netflix, Spotify ve Youtube Premium platformları üzerinden yapılan harcamalar için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)",
+    "Kampanya 1 Şubat 2026 – 31 Ocak 2027 tarihleri arasında her ay Enpara Kredi Kartı ile Netflix, Spotify ve Youtube Premium platformları üzerinden yapılan harcamalar için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)",
     "Kampanyadan yararlanmak için harcama yaptığınız ayın sonuna kadar \"Ayın Enparalısı\" olmanız gerekir.",
-    "Kampanya boyunca toplam 300 TL'ye kadar yapılan harcamalar için %50 iade kazanılır. Ay içinde toplamda 300 TL üzerinde harcama yapılması durumunda, 300 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 150 TL, kampanya bitimine kadar ise toplamda en fazla 1.650 TL iade alınabilir.",
+    "Kampanya boyunca toplam 300 TL'ye kadar yapılan harcamalar için %50 iade kazanılır. Ay içinde toplamda 300 TL üzerinde harcama yapılması durumunda, 300 TL'nin üzerinde kalan kısım için iade yapılmaz. Aylık maksimum 150 TL, kampanya bitimine kadar ise toplamda en fazla 1.800 TL iade alınabilir.",
     "Kampanyaya Netflix, Spotify ve Youtube Premium platformlarında yer alan tüm üyelik paketleri dahildir.",
     "Örnek 1: Şubat ayı içerisinde 99 TL tutarında Spotify ve 289,99 TL tutarında Netflix harcaması yaptığınızı ve toplam harcama tutarınızın 300 TL üzerinde olduğunu varsayalım. Kampanyadan yararlanıp 9 Mart’ta 150 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.",
     "Örnek 2: Şubat ayı içerisinde yalnızca 159.99 TL tutarında Youtube Premium harcaması yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta 80 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.",
@@ -5182,7 +5182,7 @@
    "kurum": "Enpara",
    "baslik": "Oyun keyfinizin 150 TL’si bizden!",
    "kaynak": "https://www.enpara.com/kampanyalar/oyun-kampanyasi",
-   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/oyun.png?sfvrsn=dea68eaa_1",
+   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/oyun-harcamalar%C4%B1.png?sfvrsn=dea68eaa_2",
    "servisler": [
     "PlayStation",
     "Epic Games",
@@ -5200,7 +5200,7 @@
     "kademeler": []
    },
    "limitler": {
-    "toplam_tavan": 1650.0,
+    "toplam_tavan": 1800.0,
     "aylik_tavan": 150.0,
     "islem_tavani": null,
     "harcama_tabani": null,
@@ -5215,7 +5215,7 @@
    },
    "donem": {
     "baslangic": "2026-02-01",
-    "bitis": "2026-12-31"
+    "bitis": "2027-01-31"
    },
    "kanal": {
     "kanallar": [
@@ -5244,21 +5244,21 @@
     "tarih": null
    },
    "kosullar": [
-    "31 Aralık 2026'ya kadar her ay Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) üzerinden Enpara Kredi Kartı’nız ile tek seferde yapacağınız 750 TL ve üzeri ilk harcamanızın 150 TL’si bizden!",
+    "31 Ocak 2027'ye kadar her ay Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) üzerinden Enpara Kredi Kartı’nız ile tek seferde yapacağınız 750 TL ve üzeri ilk harcamanızın 150 TL’si bizden!",
     "Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!",
     "Geçerlilik tarihi",
-    "01 Şubat 2026 - 31 Aralık 2026",
+    "01 Şubat 2026 - 31 Ocak 2027",
     "Ayın Enparalıları",
     "Kampanyadan yararlanabilmek için:",
     "Enpara Kredi Kartı’nız ile Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) platformlarından tek seferde 750 TL ve üzeri bir harcama yapmanız,",
     "Ödeme yaptığınız her ay, harcama yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli. “Ayın Enparalısı” olmanız yeterli.",
     "Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.",
     "Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız .",
-    "Kampanya 1 Şubat 2026 – 31 Aralık 2026 tarihleri arasında her ay Enpara Kredi Kartı ile Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) üzerinden tek seferde yapılan 750 TL ve üzeri ilk harcama için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)",
+    "Kampanya 1 Şubat 2026 – 31 Ocak 2027 tarihleri arasında her ay Enpara Kredi Kartı ile Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) üzerinden tek seferde yapılan 750 TL ve üzeri ilk harcama için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)",
     "Kampanyadan yararlanmak için harcama yaptığınız ayın sonuna kadar \"Ayın Enparalısı\" olmanız gerekir.",
-    "Kampanya boyunca ilgili ay yapılan 750 TL ve üzeri ilk harcama için 150 TL iade kazanılır. Aylık maksimum 150 TL, kampanya bitimine kadar ise toplamda en fazla 1.650 TL iade alınabilir.",
+    "Kampanya boyunca ilgili ay yapılan 750 TL ve üzeri ilk harcama için 150 TL iade kazanılır. Aylık maksimum 150 TL, kampanya bitimine kadar ise toplamda en fazla 1.800 TL iade alınabilir.",
     "Kampanyaya Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) platformlarından yapılan tüm harcamalar dahildir.",
-    "Örneğin; Şubat ayı içerisinde tek seferde 850 TL tutarında Steam harcaması yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta 150 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.<",
+    "Örneğin; Şubat ayı içerisinde tek seferde 850 TL tutarında Steam harcaması yaptığınızı varsayalım. Kampanyadan yararlanıp 9 Mart’ta 150 TL iade alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayında Ayın Enparalısı olmanız gerekir.",
     "Kampanya, Playstation Store, Steam, Epic Games veya Microsoft Store (Xbox) platformlarının kendi mobil uygulamaları ile web siteleri üzerinden Enpara Kredi Kartı ile yaptığınız tüm harcamalarda geçerlidir. Diğer platformlar (ör: iTunes, Google Play, Apple TV vb.) ve ödeme yöntemleri (ör: telekomünikasyon şirketi üzerinden faturalandırma) aracılığıyla yapılan harcamalar kampanyaya dahil değildir.",
     "Kazanılan iadeler bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip eden ilk iş gününde gerçekleştirilir. İade kazanan müşteriler aynı gün mobil bildirim yoluyla bilgilendirilir.",
     "Kampanya kapsamında satın alınan ürün veya ürünlerin iptal veya iade edilmesi ve bu iptal/iade sonrasında alışveriş tutarının 750 TL’nin altına düşmesi durumunda, ilgili alışverişten iade alınmaz. Kampanya kapsamında iadenizin Vadesiz TL hesaplarına yansıtılmasından sonra iptal veya iade edilen alışverişlerden alınan iade tutarı Vadesiz TL hesabından geri tahsil edilir.",
@@ -5275,7 +5275,7 @@
    "kurum": "Enpara",
    "baslik": "Trendyol Plus üyelik ücretiniz bizden :)",
    "kaynak": "https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden",
-   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/trendyolplus.png?sfvrsn=69fab7c3_1",
+   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/trendyol-plus-%C3%BCyeli%C4%9Fi.png?sfvrsn=69fab7c3_2",
    "servisler": [
     "Trendyol Plus"
    ],
@@ -5305,7 +5305,7 @@
    },
    "donem": {
     "baslangic": "2026-10-01",
-    "bitis": "2026-12-31"
+    "bitis": "2027-01-31"
    },
    "kanal": {
     "kanallar": [],
@@ -5334,14 +5334,14 @@
    "kosullar": [
     "Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!",
     "Geçerlilik tarihi",
-    "01 Ekim 2026 - 31 Aralık 2026",
+    "01 Ekim 2026 - 31 Ocak 2027",
     "Ayın Enparalıları",
     "Kampanyadan yararlanabilmek için:",
     "Enpara Kredi Kartı’nız ile Trendyol Plus üyelik ücretini ödemeniz,",
     "Ödeme yaptığınız her ay, ödeme yaptığınız tarihten bağımsız olarak, ayın son gününe kadar “Ayın Enparalısı” olmanız yeterli.",
     "Kampanya boyunca her ay kazandığınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.",
     "Nasıl “Ayın Enparalısı” olabileceğinizi öğrenmek ve “Ayın Enparalısı” uygulamamızla ilgili detaylı bilgi almak için tıklayınız .",
-    "Kampanya 1 Ekim 2026 – 31 Aralık 2026 tarihleri arasında her ay Enpara Kredi Kartı’nız ile yapacağınız Trendyol Plus üyelik ücreti ödemesi için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)",
+    "Kampanya 1 Ekim 2026 – 31 Ocak 2027 tarihleri arasında her ay Enpara Kredi Kartı’nız ile yapacağınız Trendyol Plus üyelik ücreti ödemesi için geçerlidir. (Sanal kredi kartı ile yapılan harcamalar da kampanyaya dahildir.)",
     "Kampanyadan yararlanmak için ödeme yaptığınız ayın sonuna kadar \"Ayın Enparalısı\" olmanız gerekir.",
     "Trendyol’dan yaptığınız alışverişleriniz sırasında sepetinize dahil edilerek yapılan üyelik ücreti ödemeleri kampanya kapsamında değildir. Kampanya sadece alışverişlerinizden bağımsız olarak yapılan üyelik ücret ödemeleri için geçerlidir.",
     "Trendyol Plus üyelik satın alım sürecinde tahsil edilen 1 TL tutarındaki ilk ödeme kampanya kapsamına dahil değildir.",
@@ -5372,7 +5372,7 @@
    "kurum": "Enpara",
    "baslik": "“Öğrenci” paketi üyelik ücretiniz + 500 TL bizden!",
    "kaynak": "https://www.enpara.com/kampanyalar/ogrenci-kampanyasi",
-   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/%C3%B6%C4%9Frenci-aboneli%C4%9Fi.png?sfvrsn=16d98efc_2",
+   "gorsel": "https://www.enpara.com/images/default-source/kampanyalar/%C3%B6%C4%9Frenci-plan%C4%B1.png?sfvrsn=16d98efc_3",
    "servisler": [
     "YouTube Premium",
     "Spotify"
@@ -5403,7 +5403,7 @@
    },
    "donem": {
     "baslangic": "2026-02-01",
-    "bitis": "2026-12-31"
+    "bitis": "2027-01-31"
    },
    "kanal": {
     "kanallar": [
@@ -5432,23 +5432,23 @@
     "tarih": null
    },
    "kosullar": [
-    "Spotify Premium “Öğrenci” veya Youtube Premium “Öğrenci” paketlerinden en az bir tanesine üye olan ve aynı zamanda Encard veya Enpara Kredi Kartı ile aylık en az 7.500 TL harcama yapan öğrencilerin, 31 Aralık 2026’ya kadar her ay, hem “Öğrenci” paketi aylık üyelik ücretlerini hem de ek olarak harcamalarının 500 TL’sini iade ediyoruz.",
+    "Spotify Premium “Öğrenci” veya Youtube Premium “Öğrenci” paketlerinden en az bir tanesine üye olan ve aynı zamanda Encard veya Enpara Kredi Kartı ile aylık en az 7.500 TL harcama yapan öğrencilerin, 31 Ocak 2027'ye kadar her ay, hem “Öğrenci” paketi aylık üyelik ücretlerini hem de ek olarak harcamalarının 500 TL’sini iade ediyoruz.",
     "Geçerlilik tarihi",
-    "01 Şubat 2026 - 31 Aralık 2026",
+    "01 Şubat 2026 - 31 Ocak 2027",
     "Öğrenci Müşterilerimiz",
     "Kampanyadan yararlanabilmek için:",
     "2003 yılı veya sonrasında doğmuş olmanız ve sistemlerimizdeki çalışma durumunuzun “Öğrenci” olarak gözükmesi,",
     "Ay boyunca Enpara Kredi Kartı veya Encard’ınız ile yapacağınız toplam harcamaların en az 7.500 TL olması,",
     "Harcama yaptığınız ay Enpara Kredi Kartı veya Encard’ınız ile en az bir adet Youtube Premium Öğrenci veya Spotify Premium Öğrenci paketi üyeliği ödemesi yapmış olmanız yeterli.",
     "Kampanya boyunca her ay alacağınız iadeler, bir sonraki ayın 7. gününde Vadesiz TL hesabınıza yatırılır.",
-    "Kampanya, 1 Şubat 2026 - 31 Aralık 2026 tarihleri arasında Enpara Kredi Kartı ya da Encard’nızla yapacağınız harcamalar için geçerlidir. (Sanal kredi kartı veya Sanal Encard ile yapılan harcamalar da kampanyaya dahildir.)",
+    "Kampanya, 1 Şubat 2026 - 31 Ocak 2027 tarihleri arasında Enpara Kredi Kartı ya da Encard’nızla yapacağınız harcamalar için geçerlidir. (Sanal kredi kartı veya Sanal Encard ile yapılan harcamalar da kampanyaya dahildir.)",
     "Kampanyadan yararlanabilmek için ay boyunca Enpara Kredi Kartı ya da Encard’ınızla yapacağınız toplam harcamaların en az 7.500 TL olması ve aynı zamanda ay içinde Spotify Premium “Öğrenci” veya Youtube Premium “Öğrenci” paketlerinden en az bir tanesine ödeme yapmanız gerekir.",
     "Kampanya sadece sistemlerimizdeki çalışma durumu “Öğrenci” olan ve 01.01.2003 ve sonrasında doğan müşterilerimiz için geçerlidir. Encard Genç ile yapılan harcamalar kampanya kapsamında değildir.",
     "Kampanya kapsamında satın alınan ürün veya ürünlerin iptal edilmesi durumunda, net harcamalarınızın toplamda 7.500 TL’nin altına düşmesi durumunda kampanyadan yararlanamazsınız.",
     "Aynı ay içerisinde hem Youtube Premium Öğrenci hem de Spotify Premium Öğrenci paketi veya birden çok kez öğrenci paketi üyeliği ödemesi yapmanız durumunda, sadece en yüksek tutarlı bir adet “Öğrenci” paketi üyeliğinize ait ücretin iadesini alırsınız.",
     "Örnek: Şubat ayı boyunca Enpara Kredi Kartı veya Encard’ınız ile toplamda 7.800 TL harcama işlemi yaptığınızı varsayalım. 9 Mart’ta 500 TL ve öğrenci paketi üyelik ücretinizin iadesini alabilmeniz için, 1 Mart’ta sistemlerimizi kontrol ettiğimizde Şubat ayı içerisinde Enpara Kredi Kartı’nız veya Encard’ınız ile en az bir adet Youtube Premium Öğrenci veya Spotify Premium Öğrenci paketi üyeliği ödemesi gerçekleştirmiş olmanız gerekir.",
     "Aylık toplam 7.500 TL harcama tutarına ulaşabilmek için harcamalarınızın bir kısmını Encard’ınız ile bir kısmını ise Enpara Kredi Kartı’nız ile yapabilirsiniz.",
-    "Kampanya boyunca aylık maksimum 500 TL ve 1 adet Öğrenci Paketi üyelik ücreti kadar, kampanya bitimine kadar ise toplamda 5.500 TL ve 11 adet Öğrenci Paketi üyelik ücreti kadar iade kazanılabilir.",
+    "Kampanya boyunca aylık maksimum 500 TL ve 1 adet Öğrenci Paketi üyelik ücreti kadar, kampanya bitimine kadar ise toplamda 6.000 TL ve 12 adet Öğrenci Paketi üyelik ücreti kadar iade kazanılabilir.",
     "Kampanya, Youtube Premium’un kendi web sitesinden ve Spotify’ın mobil uygulamaları ve web siteleri üzerinden Enpara Kredi Kartı’nız veya Encard’ınız ile yaptığınız Öğrenci paketleri harcamalarında geçerlidir. Diğer platformlar (ör: iTunes, Google Play, Apple TV vb.) ve ödeme yöntemleri (ör: telekomünikasyon şirketi üzerinden faturalandırma) aracılığıyla yapılan harcamalar veya öğrenci aboneliği dışındaki paket tutarları kampanyaya dahil değildir.",
     "Ay boyunca yapılan harcamalara ait iadeler bir sonraki takip eden ayın 7. gününde Vadesiz TL hesabınıza yatırılır. Ayın 7. gününün bir tatil gününe denk gelmesi durumunda iadeler takip edilen ilk iş gününde gerçekleştirilir. İade alan müşteriler Enpara tarafından aynı gün gönderilen bir mobil bildirim ile bilgilendirilir.",
     "Kampanya kapsamında satın alınan ürün veya ürünlerin iptal veya iade edilmesi durumunda, oluşan net harcama tutarlarınız kampanya kapsamında değerlendirilir. Kampanya kapsamında iadenizin Vadesiz TL hesaplarına yansıtılmasından sonra iptal veya iade edilen alışverişlerden alınan iade tutarı Vadesiz TL hesabından geri tahsil edilir.",
@@ -5513,7 +5513,7 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": "Son 10 Gün",
+    "on_kosul": "Son 5 Gün",
     "kart_notu": null,
     "birlesmez": false
    },
@@ -5526,7 +5526,7 @@
    "kosullar": [
     "Kampanya Dönemi",
     "13 Ekim - 31 Aralık 2026",
-    "Son 10 Gün",
+    "Son 5 Gün",
     "Diğer",
     "Mastercard logolu bireysel Bankkart'a özel Google Play’de yapılan 5$ ve üzeri harcamalarda geçerli %50 indirim.",
     "Kampanya Koşulları:",
@@ -5600,7 +5600,7 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": "Son 10 Gün",
+    "on_kosul": "Son 5 Gün",
     "kart_notu": "Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira",
     "birlesmez": true
    },
@@ -6643,7 +6643,7 @@
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
-    "kart_notu": "ON Kredi Kartı ChatGPT Kampanyası ON Kredi Kartı Sağlık Sonradan Taksitlendirme Kampanyası ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası ON Extra Bellona Kampanyası Troy Club Üyelerine Özel Kampanya",
+    "kart_notu": "ON Kredi Kartı ChatGPT Kampanyası ON Kredi Kartı Sağlık Sonradan Taksitlendirme Kampanyası Sürpriz Trendyol İndirim Kupon Kampanyası ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası ON Extra Bellona Ka",
     "birlesmez": false
    },
    "odeme": {
@@ -6669,8 +6669,8 @@
     "İadenin yüklenebilmesi için Kredi Kartının açık statüde olması gerekmektedir.",
     "ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
     "Benzer İçerikler",
-    "ON Prestige Hediye Kahve Ayrıcalığı",
-    "Aralık ayına özel favori Starbucks® kahveleriniz ON Prestige’den!"
+    "Modalife Kampanyası",
+    "ON'lulara özel avantajlı alışveriş kredisi Modalife mağazalarında! Modalife mağazalarından yapacağın alışverişe özel %0 faizli, ilk taksiti 3 ay ertelemeli Alışveriş Kredisi ON'da!"
    ],
    "sorulacak": [
     {
@@ -8568,7 +8568,7 @@
    },
    "donem": {
     "baslangic": "2026-09-01",
-    "bitis": "2026-12-31"
+    "bitis": "2027-03-31"
    },
    "kanal": {
     "kanallar": [],
@@ -8595,7 +8595,7 @@
     "tarih": null
    },
    "kosullar": [
-    "1 Eylül 2026 - 31 Aralık 2026",
+    "1 Eylül 2026 - 31 Mart 2027",
     "Kampanya Detayları",
     "İstanbulkart Plus ile; Netflix, HBO Max, YouTube, Disney Plus, Exxen ve Spotify ödemelerini kolayca gerçekleştir, yapacağın her ödemede %50 iade fırsatını kaçırma!",
     "Kampanya Koşulları",
@@ -9234,10 +9234,10 @@
    "magaza_kampanyasi": [],
    "servis_belirsiz": false,
    "odul": {
-    "tur": "NAKIT",
+    "tur": "INDIRIM",
     "birim": "TL",
-    "deger_tipi": "YUZDE",
-    "oran": 80.0,
+    "deger_tipi": null,
+    "oran": null,
     "tutar": null,
     "kademeler": []
    },
@@ -9332,10 +9332,14 @@
     {
      "kod": "katilim",
      "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
+    },
+    {
+     "kod": "odul",
+     "soru": "Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)"
     }
    ],
    "kontrol": [
-    "üst sınır",
+    "ödül değeri",
     "kanal belirsiz",
     "iade zamanı"
    ],
@@ -9354,10 +9358,10 @@
    "magaza_kampanyasi": [],
    "servis_belirsiz": false,
    "odul": {
-    "tur": "NAKIT",
+    "tur": "INDIRIM",
     "birim": "TL",
-    "deger_tipi": "YUZDE",
-    "oran": 80.0,
+    "deger_tipi": null,
+    "oran": null,
     "tutar": null,
     "kademeler": []
    },
@@ -9452,10 +9456,133 @@
     {
      "kod": "katilim",
      "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
+    },
+    {
+     "kod": "odul",
+     "soru": "Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)"
     }
    ],
    "kontrol": [
-    "üst sınır",
+    "ödül değeri",
+    "kanal belirsiz",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
+   "id": "turkcell:tv-plus-ilk-2-ay-ucretsiz-yillik-paket",
+   "kurum": "Turkcell",
+   "baslik": "TV+ İlk 2 Ay Ücretsiz Yıllık Paket",
+   "kaynak": "https://www.turkcell.com.tr/kampanyalar/dijital-servis-kampanyalari/tv-plus/tv-plus-ilk-2-ay-ucretsiz-yillik-paket",
+   "gorsel": null,
+   "servisler": [
+    "TV+"
+   ],
+   "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
+   "odul": {
+    "tur": "BEDAVA_DONEM",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 80.0,
+    "tutar": null,
+    "kademeler": []
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 299.0,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK",
+    "limit_kime": null,
+    "ortak_limit": false
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": "2027-01-31"
+   },
+   "kanal": {
+    "kanallar": [],
+    "yalniz_web": false,
+    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
+    "belirsiz": true
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": "Turkcell",
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "odeme_yoluna_yeni": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "TV+ sana yeter! Apple Original dizi ve filmlerinden HBO Max’in tüm içeriklerine, S Sport dünyasından 150’den fazla canlı TV kanalına ve tabii spor ile Şampiyonlar Ligi heyecanına kadar izlemek istediğin ne varsa tek platformda!",
+    "7 güne kadar geri al izle, içerikleri kaydet ve indir, internet olmasa bile izlemeye devam et. Smart TV’den telefona her yerde TV+ yanında!",
+    "Üstelik TV+'a özel her ay yenilenen 10 GB internet paketi ile birlikte ilk 2 ay ücretsiz, kalan aylar 299 TL/ay!",
+    "31 Ocak 2027 tarihine kadar geçerli.'",
+    "Kampanya Fiyatı",
+    "İlk 2 Fatura Dönemi",
+    "Ücretsiz",
+    "Son 10 Fatura Dönemi",
+    "299",
+    "TL/AY",
+    "Hemen Al",
+    "Kampanya Detayları",
+    "Katılım Kriterleri",
+    "*Turkcell Bireysel Faturalı Ses hattı olan aboneler kampanyadan faydalanabilir.",
+    "* TV+ İlk 2 Ay Ücretsiz Yıllık Paket, içinde Apple Original dizi ve filmleri, HBO Max içerikleri ve TV+'a özel her ay yenilenen 10 GB internet paketi ile birlikte 12 aylık sözünüze istinaden ilk 2 ay ücretsiz, kalan aylar sadece 299 TL/ay'dır. Apple Original dizi ve filmlerini, HBO Max’in ödüllü dizilerini, popüler filmlerini ve çocuk programlarını içeren geniş arşivini; İtalya Serie A, İspanya La Liga, EuroLeague, NBA gibi dünyanın en değerli spor karşılaşmalarını ve tabii spor ile Şampiyonlar Ligi heyecanını izleyebilirsiniz.",
+    "Ayrıca yüzlerce canlı TV kanalını, 7 gün geri sarma özelliğiyle hiçbir yayını kaçırmadan cep telefonunuzdan, tabletinizden, bilgisayarınızdan ve akıllı televizyonlarınızdan izleyebilirsiniz.",
+    "Ücretlendirme",
+    "İlk 2 ay ücretsiz, kalan aylar sadece 299 TL/ay!",
+    "Diğer Satın Alma Seçenekleri",
+    "Turkcell Uygulaması",
+    "Diğer - www.turkcell.com.tr",
+    "Sıkça Sorulan Sorular",
+    "Turkcell bireysel faturalı hat sahiplerinin Turkcell uygulaması ve www.turkcell.com.tr kampanya sayfası üzerinden alım yapacakları TV+ İlk 2 Ay Ücretsiz Yıllık Paketini 12 aylık sözünüze istinaden, ilk 2 ay ücretsiz kalan aylar aylık 299 TL'ye satın alabilecekler.",
+    "Turkcell bireysel faturalı / faturasız hat sahiplerinin Turkcell uygulaması ve www.turkcell.com.tr kampanya sayfası üzerinden alım yapacakları paketi aldıklarında kendilerine bilgilendirme SMS'i gider. Bilgilendirme SMS'i sonrasında kullanıcılar TV+ platformuna üyelik girişi yaparak paket kullanımına başlayabilirler.",
+    "Kampanya her ay yenilenir.",
+    "Türkiye’de geçerlidir.",
+    "Turkcell uygulaması ve www.turkcell.com.tr de yer alan bu kampanya sayfası üzerinden TV+ paketini satın alabilirsiniz.",
+    "Hayır devretmez.",
+    "Evet bilgilendirme yapılır.",
+    "Hayır.",
+    "Hayır, kampanya tarih sınırı var.",
+    "Turkcell faturanıza yansıtılarak veya Mobil Ödeme ile satın alınmış TV+ paketiniz kontrat/taahhüt süresinde iptal edilirse, kontratlı/taahhütlü TV+ paketinizin erken dönem iptali cayma bedeli son faturanıza eklenecektir. Kontrat bitiminde iptal gerçekleştirilmemesi durumunda üyeliğiniz güncel aylık devam paketi üzerinden devam eder.",
+    "TV+ paketini 532 Turkcell Müşteri Hizmetlerini arayarak ya da Turkcell Mağazalarını ziyaret ederek iptal edebilirsiniz.",
+    "SMS gelmez, kalan haklar süre sonuna kadar devam eder.",
+    "Turkcell faturanıza yansıtılarak veya Mobil Ödeme ile satın alınmış TV+ paketleriniz iptal olacak, kontratlı ve taahhütlü TV+ paketlerinizin erken dönem iptali cayma bedeli son faturanıza eklenecektir.",
+    "TV+ Premium x HBO Max’in Aylık veya Yıllık paketine sahip olmanız gerekir. Mevcut TV+ Premium aboneliğiniz varsa, paketinizi HBO Max içerecek şekilde güncelleyebilirsiniz. Bu durumda, baz fiyata göre ek ücret alınabilir ya da eski aboneliğiniz iptal edilip yenisi aktif hale getirilebilir.",
+    "HBO Max’in tüm içerikleriyle TV+’ta yer almasını kapsamaktadır. Ancak bazı yapımlar, kanallar, canlı yayınlar ve tekrar izleme içerikleri TV+’ta olmayabilir; bunlara HBO Max uygulamasından erişebilirsiniz. TV+ Premium x HBO Max paketiniz varsa, tek abonelikle TV+ ve HBO Max Standart plana bir arada erişebilirsiniz.",
+    "TV+ Premium x HBO Max paketine sahipseniz, TV+’ta HBO Max Standard plana erişebilirsiniz. İçerikleri HBO Max Sekmesi, arama veya Film-Dizi-Belgesel/Çocuk kategorilerinden kolayca bulup izleyebilirsiniz.",
+    "Tüm kullanıcıların HBO Max içeriklerini izleyebilmeleri için TV+ Premium x HBO Max Aylık veya Yıllık paketine sahip olmaları gerekmektedir."
+   ],
+   "sorulacak": [
+    {
+     "kod": "kanal",
+     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
+    },
+    {
+     "kod": "katilim",
+     "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
+    }
+   ],
+   "kontrol": [
     "kanal belirsiz",
     "iade zamanı"
    ],
@@ -9906,125 +10033,6 @@
    ],
    "kontrol": [
     "ödül değeri",
-    "kanal belirsiz",
-    "iade zamanı"
-   ],
-   "bitti": false,
-   "ilgi": "servis"
-  },
-  {
-   "id": "turkcell:fizy-kampanyasi",
-   "kurum": "Turkcell",
-   "baslik": "Fizy Kampanyası",
-   "kaynak": "https://www.turkcell.com.tr/kampanyalar/marka-kampanyalari/marka-kampanyalari/fizy-kampanyasi",
-   "gorsel": null,
-   "servisler": [
-    "Fizy"
-   ],
-   "magaza_kampanyasi": [],
-   "servis_belirsiz": false,
-   "odul": {
-    "tur": "INDIRIM",
-    "birim": "TL",
-    "deger_tipi": "YUZDE",
-    "oran": 20.0,
-    "tutar": null,
-    "kademeler": []
-   },
-   "limitler": {
-    "toplam_tavan": null,
-    "aylik_tavan": null,
-    "islem_tavani": null,
-    "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": true,
-    "ilk_harcama": false,
-    "yenilenme": null,
-    "limit_kime": "KISI",
-    "ortak_limit": false
-   },
-   "donem": {
-    "baslangic": null,
-    "bitis": "2026-12-31"
-   },
-   "kanal": {
-    "kanallar": [],
-    "yalniz_web": false,
-    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
-    "belirsiz": true
-   },
-   "uygunluk": {
-    "yeni_musteri": false,
-    "servise_yeni": false,
-    "odeme_yolu": null,
-    "operator": null,
-    "katilim_gerekli": true,
-    "kimlik_dogrulama": false,
-    "odeme_yoluna_yeni": false,
-    "on_kosul": null,
-    "kart_notu": null,
-    "birlesmez": true
-   },
-   "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
-    "tarih": null
-   },
-   "kosullar": [
-    "Fizy’den Turkcell’lilere özel %20 indirim!",
-    "31 Aralık 2026 tarihine kadar geçerli.'",
-    "Kampanya Katılım",
-    "Ücretsiz",
-    "Detaylı Bilgi",
-    "Kampanya Detayları",
-    "Katılım Kriterleri",
-    "Kampanyadan faydalanmak için:",
-    "https://subscribe.fizy.com/ adresine giriş yapın,",
-    "Tercih ettiğiniz üyelik paketini seçin,",
-    "Ödeme ekranında yer alan “İndirim Kodu” alanına kampanya kodunuzu girerek “Uygula” butonuna tıklayın,",
-    "İndirim uygulandıktan sonra ödeme adımını tamamlayın.",
-    "Kampanya Koşulları:",
-    "Kod, sadece https://subscribe.fizy.com/ adresi üzerinden gerçekleştirilen Bireysel Müzik, Bireysel Sesli Kitap ve Bireysel Müzik(1 yıllık) paketleri satın alımlarında kullanılabilir.",
-    "Kampanya kapsamında kazanılan indirim kodlar 31.12.2026 tarihine kadar geçerlidir.",
-    "Kampanyanın daha erken bir tarihte durdurulması, değiştirilmesi ve sona erdirilmesi durumunda indirim kodları da geçerliliğini yitirir.",
-    "Kampanya kapsamında kazanılan haklar devredilemez, bölünemez, başka kampanya veya indirimlerle birleştirilemez.",
-    "Kampanya kodu paraya çevrilemez ve satılamaz.",
-    "Diğer Satın Alma Seçenekleri",
-    "Turkcell Uygulaması",
-    "Diğer - Turkcell uygulamasında Hediye Havuzu'ndan kodunuzu alabilir ve indirimden faydalanabilirsiniz.",
-    "Sıkça Sorulan Sorular",
-    "Özet Bilgiler",
-    "Kampanya kapsamında verilen faydaların limit bilgileri nelerdir? Her müşteri kampanyadan sadece 1 kez yararlanabilir.",
-    "Kampanya faydalarını ne zaman kullanmaya başlarım? Aktiflendiğinde bilgilendirme SMS’i gelir mi? İndirim kodunu hemen kullanabilirsiniz.",
-    "Fizy’den Turkcell’lilere özel Fizy Premium Yıllık Paket’te geçerli %20 indirim!",
-    "Kampanya koşullarını sağlayan bireysel hat sahipleri.",
-    "Turkcell uygulaması Hediye Havuzu'ndan kodunu alarak indirimden faydalanabilirsin.",
-    "Fizy’den Turkcell’lilere özel Fizy Premium Yıllık Paket’te geçerli %20 indirim!",
-    "Kod, https://subscribe.fizy.com/ adresi üzerinden gerçekleştirilen 1 yıllık fizy Premium üyelik satın alımlarında kullanılabilir.",
-    "Kodlar 10 bin adet ile sınırlıdır.",
-    "Alınan indirim kodları tek kullanımlıktır ve 30.12.2026'ya kadar geçerlidir.",
-    "Hayır.",
-    "Alınan indirim kodları tek kullanımlıktır ve 30.12.2026'ya kadar geçerlidir.",
-    "Hayır.",
-    "Her müşteri kampanyadan sadece 1 kez yararlanabilir.",
-    "Hayır.",
-    "Evet. Kampanya şartlarını sağlayan Turkcell bireysel hatlarınızın tümü ile indirim kodu alabilirsiniz."
-   ],
-   "sorulacak": [
-    {
-     "kod": "kanal",
-     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
-    },
-    {
-     "kod": "katilim",
-     "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
-    }
-   ],
-   "kontrol": [
-    "üst sınır",
     "kanal belirsiz",
     "iade zamanı"
    ],
@@ -11761,6 +11769,132 @@
    "ilgi": "servis"
   },
   {
+   "id": "vodafone:3-ay-amazon-prime-uyeligi-vodafonedan",
+   "kurum": "Vodafone",
+   "baslik": "3 Ay Amazon Prime Üyeliği Vodafone'dan",
+   "kaynak": "https://www.vodafone.com.tr/kampanyalar/3-ay-amazon-prime-uyeligi-vodafonedan",
+   "gorsel": "https://cms.vodafone.com.tr/static/img/content/26-01/16/web-sitesi-kampanya-karti_640x427_.jpg",
+   "servisler": [
+    "Amazon Prime"
+   ],
+   "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
+   "odul": {
+    "tur": "INDIRIM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null,
+    "kademeler": []
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null,
+    "limit_kime": null,
+    "ortak_limit": false
+   },
+   "donem": {
+    "baslangic": null,
+    "bitis": null
+   },
+   "kanal": {
+    "kanallar": [],
+    "yalniz_web": false,
+    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
+    "belirsiz": true
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": "Faturana Yansıt",
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "odeme_yoluna_yeni": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Menü alanına geç",
+    "Ana içerik alanına geç",
+    "Footer alanına geç",
+    "Bireysel",
+    "Kurumsal",
+    "Erişilebilirlik Araçları",
+    "En Yakın Mağaza",
+    "Visiting Türkiye",
+    "Arama yap",
+    "Arama",
+    "Online işlemler",
+    "Giriş Yap",
+    "Fatura İnceleme",
+    "Fatura Ödeme",
+    "Otomatik Ödeme Talimatı",
+    "Bakiyem ve Yüklemelerim",
+    "Online İşlemler",
+    "Fatura İnceleme",
+    "Fatura Otomatik Ödeme",
+    "Ev İnterneti İşlemleri",
+    "Kurumsal Giriş",
+    "Tarifeler ve Ek Paketler",
+    "Geri dön",
+    "Faturalı Tarifeler",
+    "Vodafone'lu ol",
+    "Red",
+    "FreeZone",
+    "65 Yaş ve Üzerine Özel Süper65",
+    "16 Yaş Altına Özel İlk Hattım",
+    "Tüm faturalı tarifeler",
+    "Faturasız Kolay Paketler",
+    "Yeni Vodafone'lulara özel",
+    "Vodafone’lulara özel",
+    "Ödemesi Kolay Hat",
+    "Yazlık internet paketleri",
+    "1 & 3 aylık faturasız paketler",
+    "Tüm faturasız paketler",
+    "Tarife Sınırsızlaştırma Dünyası",
+    "Özel Numara Alma"
+   ],
+   "sorulacak": [
+    {
+     "kod": "kanal",
+     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
+    },
+    {
+     "kod": "katilim",
+     "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
+    },
+    {
+     "kod": "odul",
+     "soru": "Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)"
+    }
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "bitiş tarihi",
+    "kanal belirsiz",
+    "iade zamanı",
+    "tarih yok (bitmiş olabilir)"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
    "id": "shell:shell-clubsmart-trendyol-plus-is-birligi.html",
    "kurum": "Shell",
    "baslik": "Shell ClubSmart ile Trendyol Plus’lılara Özel 75 TL Değerinde Smart Puan Hediye!",
@@ -12035,8 +12169,8 @@
     "ortak_limit": false
    },
    "donem": {
-    "baslangic": "2026-06-05",
-    "bitis": "2026-12-31"
+    "baslangic": null,
+    "bitis": "2027-05-31"
    },
    "kanal": {
     "kanallar": [],
@@ -12063,7 +12197,7 @@
     "tarih": null
    },
    "kosullar": [
-    "Kampanya 05 Haziran - 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanya 31.05.2027 tarihine kadar geçerlidir.",
     "Chippin'lilere özel üyelik fiyatları aşağıdaki gibidir:",
     "Kutusuz Genç Paketi (Cep & Tablet): Kredi kartıyla 259 TL/ay",
     "Kutusuz Taraftar Paketi (beIN CONNECT): Kredi kartıyla 479 TL/ay",
@@ -12212,15 +12346,25 @@
   "getirfinans:youtube-1-agustos",
   "getirfinans:nakit-iade-10-temmuz",
   "getirfinans:nakit-iade-21-haziran",
+  "getirfinans:tod-kampanyasi",
+  "getirfinans:oynarken-getirpara",
+  "getirfinans:izlerken-getirpara",
+  "getirfinans:calisirken-getirpara",
+  "getirfinans:kariyerde-getirpara",
+  "getirfinans:dergide-getirpara",
+  "getirfinans:ogrenirken-getirpara",
   "vakıf katılım:vakif-katilimli-olanlara-tabiiden-premium-uyelik",
-  "şekerbank:sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi",
-  "vodafone:amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan",
-  "pazarama:yeni-pluslilara-tvplus-premiumx-hbo-max-hediye"
+  "şekerbank:sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi"
  ],
  "elenenler": [
   {
    "kurum": "Papara",
    "baslik": "CarrefourSA",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Papara",
+   "baslik": "10. Yıl Cashback",
    "neden": "servis yok"
   },
   {
@@ -12232,6 +12376,11 @@
    "kurum": "Papara",
    "baslik": "Kahve Cashback",
    "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Papara",
+   "baslik": "İnternet & TV Faturası",
+   "neden": "servis yok"
   },
   {
    "kurum": "Papara",
@@ -12256,11 +12405,6 @@
   {
    "kurum": "Papara",
    "baslik": "Starbucks",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Papara",
-   "baslik": "İnternet & TV Faturası",
    "neden": "servis yok"
   },
   {
@@ -12356,11 +12500,6 @@
   {
    "kurum": "Paycell",
    "baslik": "Sigortamnet’te İndirim!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Paycell",
-   "baslik": "Paycell ile internetin bitmez!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -12541,6 +12680,11 @@
   {
    "kurum": "Uption",
    "baslik": "LC Waikiki'de 500 TL İndirim Kuponu!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Uption",
+   "baslik": "Trendyol'da Geçerli Sürpriz İndirim Kuponu!",
    "neden": "servis yok"
   },
   {
@@ -12935,12 +13079,12 @@
   },
   {
    "kurum": "Axess",
-   "baslik": "Kampanyalar",
+   "baslik": "CarrefourSA’nın dijital cüzdanı Payfour’dan tek seferde yapacağınız 3.000 TL ve üzeri ilk yüklemenize 150 TL chip-para!",
    "neden": "servis yok"
   },
   {
    "kurum": "Axess",
-   "baslik": "CarrefourSA’nın dijital cüzdanı Payfour’dan tek seferde yapacağınız 3.000 TL ve üzeri ilk yüklemenize 150 TL chip-para!",
+   "baslik": "Kampanyalar",
    "neden": "servis yok"
   },
   {
@@ -12980,7 +13124,12 @@
   },
   {
    "kurum": "ON Dijital",
-   "baslik": "ON Dijital’de Yeni Müşterilere Özel Vadeli Hesap Faizi!",
+   "baslik": "ON Dijital’de Yeni Müşterilere Özel Hoş Geldin Faizi!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "ON Dijital",
+   "baslik": "ON Dijital’de Yeni Müşterilere Özel USD Hoş Geldin Faizi!",
    "neden": "servis yalnız anılmış"
   },
   {
@@ -13026,6 +13175,16 @@
   {
    "kurum": "Hadi",
    "baslik": "A101’de her alışverişte %1'e varan nakit iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Hadi",
+   "baslik": "Kart borcunu güvence altına al, gülüşüne değer kat!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Hadi",
+   "baslik": "Yeni yatırım hesabına hisse işlemlerinde %0 komisyon!",
    "neden": "servis yok"
   },
   {
@@ -13080,11 +13239,6 @@
   },
   {
    "kurum": "Hadi",
-   "baslik": "Çok Kazananlar Kulübü, 2 kat kazandıran kampanyaları ile seninle!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Hadi",
    "baslik": "Giyim Alışverişlerinde Vade Farksız 3 Taksit! Çok Kazananlar Kulübü’ne Özel Vade Farksız 6 Taksit!",
    "neden": "başlık ilgisiz"
   },
@@ -13101,6 +13255,11 @@
   {
    "kurum": "Hadi",
    "baslik": "Hadi Black Kredi Kartı ile Zorlu PSM'nin düzenlediği etkinliklerde %20 indirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Hadi",
+   "baslik": "Çok Kazananlar Kulübü, 2 kat kazandıran kampanyaları ile seninle!",
    "neden": "servis yok"
   },
   {
@@ -13135,6 +13294,16 @@
   },
   {
    "kurum": "Hadi",
+   "baslik": "Çok Kazananlar Kulübü’ne yeniden katıl, 1.000 TL’ye varan hediye bakiye kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Hadi",
+   "baslik": "Sana Özel! Hadi Banka Kartınla 200 TL’ye kadar nakit iade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Hadi",
    "baslik": "A101’lerde meyve sebze alışverişlerinde %2,5 nakit iade!",
    "neden": "servis yok"
   },
@@ -13155,8 +13324,8 @@
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "ocak ayı boyunca günlük hesapta ek %2 faizle kazan!",
-   "neden": "servis yok"
+   "baslik": "kahve harcamalarına %20 nakit iade!",
+   "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Getirfinans",
@@ -13165,8 +13334,8 @@
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "kahve harcamalarına %20 nakit iade!",
-   "neden": "başlık ilgisiz"
+   "baslik": "ocak ayı boyunca günlük hesapta ek %2 faizle kazan!",
+   "neden": "servis yok"
   },
   {
    "kurum": "Getirfinans",
@@ -13300,12 +13469,12 @@
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "\"biletinial\" koduyla getirfinanslı ol, ₺750 anında nakit iade kazan!",
+   "baslik": "\"taraftar\" koduyla getirfinanslı ol, biletinial'da taraftar kart alımında ₺750 nakit iade kazan!",
    "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "\"taraftar\" koduyla getirfinanslı ol, biletinial'da taraftar kart alımında ₺750 nakit iade kazan!",
+   "baslik": "\"biletinial\" koduyla getirfinanslı ol, ₺750 anında nakit iade kazan!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -13335,22 +13504,7 @@
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "\"hoplagit\" kodu ile getirfinanslı ol, ₺750'ye kadar %50 cashback kazan!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Getirfinans",
-   "baslik": "\"yatırım\" koduyla getirfinanslı ol, ilk döviz veya kıymetli maden işlemine ₺1.100 getirpara kazan!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Getirfinans",
-   "baslik": "\"fashfed1000\" koduyla getirfinanslı ol, FashFed'de ₺1.000 indirim kazan!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Getirfinans",
-   "baslik": "bilet.com'da otobüs biletlerinde geçerli ₺500 indirim kazan!",
+   "baslik": "\"market\" koduyla getirfinanslı ol, anında ₺1.000 getirpara kazan!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -13360,7 +13514,22 @@
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "\"market\" koduyla getirfinanslı ol, anında ₺1.000 getirpara kazan!",
+   "baslik": "\"fashfed1000\" koduyla getirfinanslı ol, FashFed'de ₺1.000 indirim kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "\"hoplagit\" kodu ile getirfinanslı ol, ₺750'ye kadar %50 cashback kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "tamadres.com'da kitap alımında geçerli ₺500 indirim kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "bilet.com'da uçak biletlerinde geçerli ₺850 indirim kazan!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -13370,12 +13539,7 @@
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "bilet.com'da uçak biletlerinde geçerli ₺850 indirim kazan!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Getirfinans",
-   "baslik": "arkadaşını getir ₺500'ye kadar getirpara kazan!",
+   "baslik": "\"yatırım\" koduyla getirfinanslı ol, ilk döviz veya kıymetli maden işlemine ₺1.100 getirpara kazan!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -13385,12 +13549,12 @@
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "tamadres.com'da kitap alımında geçerli ₺500 indirim kazan!",
-   "neden": "servis yok"
+   "baslik": "bilet.com'da otobüs biletlerinde geçerli ₺500 indirim kazan!",
+   "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "okula dönüşe özel kahveden yapay zekaya en sevdiğin markalarda harcadıkça kazan!",
+   "baslik": "arkadaşını getir ₺500'ye kadar getirpara kazan!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -13400,17 +13564,22 @@
   },
   {
    "kurum": "Getirfinans",
+   "baslik": "okula dönüşe özel kahveden yapay zekaya en sevdiğin markalarda harcadıkça kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
    "baslik": "Kaffee Schutz'ta ₺500 hediye çeki kazan",
    "neden": "servis yok"
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "eğitim, kamu ve sağlık harcamalarına ücretsiz 3 taksit",
+   "baslik": "bilet.com'da uçak biletlerinde geçerli ₺600 indirim kazan!",
    "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "bilet.com'da uçak biletlerinde geçerli ₺600 indirim kazan!",
+   "baslik": "eğitim, kamu ve sağlık harcamalarına ücretsiz 3 taksit",
    "neden": "başlık ilgisiz"
   },
   {
@@ -13450,27 +13619,27 @@
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "\"yatırım\" koduyla getirfinanslı ol, ilk altın veya döviz işlemine ₺950 getirpara kazan!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Getirfinans",
-   "baslik": "yaz boyunca Kuzeyden damacanalar ₺10",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Getirfinans",
-   "baslik": "30-31 Ağustos'a özel arkadaşını getir ₺3.750'ye kadar getirpara kazan!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Getirfinans",
    "baslik": "yaz boyunca kuzeyden siparişlerinde ₺1.000 indirim!",
    "neden": "servis yok"
   },
   {
    "kurum": "Getirfinans",
+   "baslik": "\"yatırım\" koduyla getirfinanslı ol, ilk altın veya döviz işlemine ₺950 getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "\"market\" koduyla getirfinanslı ol, anında ₺1.000 getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
    "baslik": "'biletix500' kodu ile müşteri ol, biletix'te geçerli ₺500 hediye çeki kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "30-31 Ağustos'a özel arkadaşını getir ₺3.750'ye kadar getirpara kazan!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -13480,8 +13649,8 @@
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "\"market\" koduyla getirfinanslı ol, anında ₺1.000 getirpara kazan!",
-   "neden": "başlık ilgisiz"
+   "baslik": "yaz boyunca Kuzeyden damacanalar ₺10",
+   "neden": "servis yok"
   },
   {
    "kurum": "Getirfinans",
@@ -13540,16 +13709,6 @@
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "getirmarket'te ₺850 indirim kazan!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Getirfinans",
-   "baslik": "\"yatırım\" koduyla getirfinanslı ol, ilk altın veya döviz işlemine ₺1.500 getirpara kazan!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Getirfinans",
    "baslik": "\"obiletyaz\" koduyla getirfinanslı ol, ₺500 hediye çeki kazan! üstelik ödemeni hesap kartınla yaparsan ek ₺500 nakit iade.",
    "neden": "başlık ilgisiz"
   },
@@ -13560,7 +13719,17 @@
   },
   {
    "kurum": "Getirfinans",
+   "baslik": "getirmarket'te ₺850 indirim kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
    "baslik": "\"biletinial\" koduyla getirfinanslı olanlara özel kredi fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "\"yatırım\" koduyla getirfinanslı ol, ilk altın veya döviz işlemine ₺1.500 getirpara kazan!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -13625,18 +13794,8 @@
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "her anlık fatura ödemene ₺500 toplamda ₺1.500 getirpara kazan!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Getirfinans",
    "baslik": "5 damacana siparişinde %75 indirim kazan!",
    "neden": "servis yok"
-  },
-  {
-   "kurum": "Getirfinans",
-   "baslik": "arkadaşını getir ₺1.750'ye kadar getirpara kazan!",
-   "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Getirfinans",
@@ -13647,6 +13806,16 @@
    "kurum": "Getirfinans",
    "baslik": "getirmarket'te ₺750 indirim kazan!",
    "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺1.750'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "her anlık fatura ödemene ₺500 toplamda ₺1.500 getirpara kazan!",
+   "neden": "servis yok"
   },
   {
    "kurum": "Getirfinans",
@@ -13685,12 +13854,12 @@
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "ilk altın veya döviz işlemine ₺950 getirpara kazan!",
+   "baslik": "arkadaşını getir %0,99 faizli ₺20.000 kredi fırsatı kazan!",
    "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Getirfinans",
-   "baslik": "arkadaşını getir %0,99 faizli ₺20.000 kredi fırsatı kazan!",
+   "baslik": "ilk altın veya döviz işlemine ₺950 getirpara kazan!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -13709,8 +13878,523 @@
    "neden": "başlık ilgisiz"
   },
   {
+   "kurum": "Getirfinans",
+   "baslik": "getirfinans'la yurt dışında da avantaj seninle",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "sabit faizli kredi kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "kaçıranlara son şans! - %2,89'dan başlayan faizlerle kredi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺2.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "18-19 Mayıs'a özel arkadaşını getir ₺3.750'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺2.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "13 - 17 Mayıs'a özel %2,89'dan başlayan faizlerle ₺650.000 kredi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "ilk döviz veya kıymetli maden işlemine ₺950 getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "aylık %1,99'dan başlayan faizlerle ₺100.000'ye varan kredi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺2.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "'getirpara' koduyla getirfinanslı ol, anında ₺750 getirpara kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "kasada kredi",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "ilk döviz veya kıymetli maden işlemine ₺950 getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "düşük faizli kredi haftası başladı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "%0,99 faizli 3 ay vadeli ₺35.000 kredi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "23-24 Nisan'a özel arkadaşını getir ₺3.750'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "aylık %1,89'dan başlayan faizlerle ₺100.000'ye varan kredi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺2.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "ilk altın veya döviz işlemine ₺950 getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "9-12 nisan'a özel %2,89'dan başlayan faiz oranlarıyla ₺650.000 kredi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir %0,99 faizli ₺25.000 kredi fırsatı kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "ilk harcamana ₺1.000 nakit iade kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "ilk harcamana ₺1.000 getirpara kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "aylık %1,89'dan başlayan faizlerle ₺100.000'ye varan kredi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "akaryakıt harcamalarında %25 anında nakit iade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "ilk döviz veya kıymetli maden işlemine 5 gram gümüş bizden!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "mart ayı boyunca getirmarket siparişlerin %35 indirimli!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "getirmarket'te ₺750 indirim kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺2.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "getir harcamalarından %50 getirpara kazan",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "aylık %1,69'dan başlayan faizlerle ₺100.000'ye varan kredi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺2.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir %0,99 faizli ₺25.000 kredi fırsatı kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺2.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "2-4 mart'a özel %2,79'dan başlayan faiz oranlarıyla ₺650.000 kredi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "getiryemek'te ₺750 indirim kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "%2,99'dan başlayan faizlerle ₺650.000'ye varan kredi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺2.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺1.250'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "₺100.000'ye kadar 9 ay vadeli, %2,49 faizli kredi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "sevdiklerini getir ₺3.750'ye kadar getirpara kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir %0,99 faizli kredi fırsatı kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "4-6 Şubat'a özel indirimli oranlarla kaçırılmayacak kredi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺2.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "getirçarşı'da ₺500 indirim kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "ocak ayı boyunca getirmarket siparişlerin ₺200 indirimli!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "getiryemek'te ₺500 indirim kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺2.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "%1,99 aylık faiz oranıyla 3 ay vadeli 50.000 TL kredi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺2.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "%2,89'dan başlayan oranlarla kredide büyük indirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "%0,99 aylık faiz oranıyla 50.000 TL 3 ay vadeli kredi fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "getirmarket'te %20 indirim",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "kiralarsın’da 6 taksit",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "MediaMarkt'ta peşin fiyatına 6 aya varan taksit",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "Koton'da peşin fiyatına 6 taksit",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "FLO'da peşin fiyatına 6 taksit",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "ETS'de yurt içi uçak biletlerinde peşin fiyatına 6 aya varan taksit",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺2.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "11-12 aralık'a özel büyük kredi indirimi!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "getirfinanslı ol, ilk harcamana ₺600 getirpara kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "getirfinanslı ol, ilk harcamana ₺600 getirpara kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "MINI Countryman çekiliş kampanyası",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "getirfinanslı ol, ilk harcamana ₺750 getirpara kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺2.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "çok daha avantajlı fx kurları",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "15.000 TL'ye varan 3 ay vadeli %0,99 faizli kredi!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "aylık %0,99 faizli 50.000 TL'ye varan kredi fırsatı",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "bugüne özel büyük kredi indirimi",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺1.000'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "hesap kartınla giyim ve aksesuar harcamana %5 getirpara",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "27-28 ekim avantajlı kredi günleri",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "yeni müşterilere özel %1,99 faizli kredi",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺1.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "aylık %2,99 faiz oranıyla kredi",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "ilk döviz işlemini ₺500 ve üzerinde yap 100 getirpara kazan!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "eğitim ve kırtasiye harcamalarına %10 getirpara veya peşin fiyatına 3 taksit",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "arkadaşını getir ₺1.500'ye kadar getirpara kazan!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "amazon.com.tr'de peşin fiyatına 6 taksit",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "kartlarınla Starbucks harcamana %10 getirpara",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "Dyson'da peşin fiyatına 9 taksit",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "getiraraç'ta peşin fiyatına 6 taksit",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "aylık %2,49 faiz oranı ile kredi",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "%2,49 faizli 50.000 TL'ye varan kredi",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "yeni müşterilere özel, kartlarınla yaz boyunca 3 damacana su siparişin bedava!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "şehirler arası yolculuğunda %20 getirpara",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "İstanbulkart yüklemelerine %20 getirpara",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "toplu taşımada %20 getirpara",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "konaklarken %3 kazan",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "yurt dışı free shop'larda %3 kazan",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "yurtdışı harcamalarında %3 getirpara",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "yeni müşterilere özel vadeli hesapta %44 faiz oranı",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "yeni müşterilere özel, kartlarınla yaz boyunca 6 damacana su siparişin %50 indirimli!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "yeni müşterilere özel %2,49 faiz oranıyla 6 ay vadeli 75.000₺ kredi",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "₺500 işlemine ₺500 getirpara hediye!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "GetirAraç'ta 1.000 TL indirim",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Getirfinans",
+   "baslik": "bu hafta dondurmalar getirfinans'tan!",
+   "neden": "servis yok"
+  },
+  {
    "kurum": "İstanbulkart",
-   "baslik": "Kart Bedelin İade, Kargon Bizden: İstanbulkart Plus’a Geçmenin Tam Zamanı!",
+   "baslik": "İstanbulkart Plus’ı Ücretsiz Al!❤️",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "İstanbulkart",
+   "baslik": "İstanbulkart Plus’a Özel İlk 2 Geçişin İade!",
    "neden": "servis yok"
   },
   {
@@ -13745,8 +14429,8 @@
   },
   {
    "kurum": "İstanbulkart",
-   "baslik": "Starbucks’ta Kahven Bizden! 🌟",
-   "neden": "başlık ilgisiz"
+   "baslik": "İstanbulkart Plus’tan LC Waikiki Online’da 500 TL İndirim!",
+   "neden": "servis yok"
   },
   {
    "kurum": "İstanbulkart",
@@ -13790,18 +14474,13 @@
   },
   {
    "kurum": "Turkcell",
-   "baslik": "TV+ Aylık Paket",
-   "neden": "ödül yok"
-  },
-  {
-   "kurum": "Turkcell",
-   "baslik": "TV+ Yıllık Paket",
-   "neden": "ödül yok"
-  },
-  {
-   "kurum": "Turkcell",
    "baslik": "lifebox’ı keşfet, 1 GB internet hediyeni kazan!",
    "neden": "ödül yok"
+  },
+  {
+   "kurum": "Turkcell",
+   "baslik": "Google AI Plus Kampanyası",
+   "neden": "servis yalnız anılmış"
   },
   {
    "kurum": "Turkcell",
@@ -14005,12 +14684,12 @@
   },
   {
    "kurum": "Kuveyt Türk",
-   "baslik": "Koçtaş’ta Vade Farksız 6 Aya Varan Taksit Fırsatı!",
+   "baslik": "Vatan’da Vade Farksız 3 Taksit Fırsatı!",
    "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Kuveyt Türk",
-   "baslik": "Vatan’da Vade Farksız 3 Taksit Fırsatı!",
+   "baslik": "Koçtaş’ta Vade Farksız 6 Aya Varan Taksit Fırsatı!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -14435,6 +15114,11 @@
   },
   {
    "kurum": "Albaraka Türk",
+   "baslik": "TROY Kart ile Ayrıcalıklı Alışveriş!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Albaraka Türk",
    "baslik": "Togg Finansmanı",
    "neden": "servis yok"
   },
@@ -14560,17 +15244,17 @@
   },
   {
    "kurum": "Vakıf Katılım",
+   "baslik": "Yemeksepeti’nde 150 TL İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vakıf Katılım",
    "baslik": "TROY’dan D&R’da 1.000 TL’ye Varan İndirim!",
    "neden": "servis yok"
   },
   {
    "kurum": "Vakıf Katılım",
    "baslik": "LC Waikiki’de 500 TL İndirim!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Vakıf Katılım",
-   "baslik": "Yemeksepeti’nde 150 TL İndirim!",
    "neden": "servis yok"
   },
   {
@@ -14595,13 +15279,13 @@
   },
   {
    "kurum": "Vakıf Katılım",
-   "baslik": "TROY’dan Turkcell Pasaj’da 500 TL İndirim!",
-   "neden": "servis yok"
+   "baslik": "Martı Süper Üye Paketi Alımlarında 200 TL İndirim!",
+   "neden": "servis yalnız anılmış"
   },
   {
    "kurum": "Vakıf Katılım",
-   "baslik": "Martı Süper Üye Paketi Alımlarında 200 TL İndirim!",
-   "neden": "servis yalnız anılmış"
+   "baslik": "TROY’dan Turkcell Pasaj’da 500 TL İndirim!",
+   "neden": "servis yok"
   },
   {
    "kurum": "Vakıf Katılım",
@@ -14830,11 +15514,6 @@
   },
   {
    "kurum": "HSBC",
-   "baslik": "Zara, Massimo Dutti, Oysho, Bershka, Pull&Bear, Stradivarius, Lefties ve Zara Home mağazalarında 1,000 TL NakitPuan!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "HSBC",
    "baslik": "JACK&JONES mağazalarında 500 TL değerinde NakitPuan!",
    "neden": "servis yok"
   },
@@ -14867,6 +15546,11 @@
    "kurum": "HSBC",
    "baslik": "HSBC Premier Mastercard Silver Logolu kredi kartınız ile Galataport Otopark 1TL!",
    "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "HSBC",
+   "baslik": "KAMPANYA ARŞİVİ",
+   "neden": "servis yok"
   },
   {
    "kurum": "Odeabank",
@@ -14925,7 +15609,7 @@
   },
   {
    "kurum": "Alternatif Bank",
-   "baslik": "%2,89'dan Başlayan Faiz Oranı ile Yeni Müşterilere Özel Dijital İhtiyaç Kredisi Kampanyası",
+   "baslik": "%2,99'dan Başlayan Faiz Oranı ile 400 Bin TL'ye Kadar Dijital İhtiyaç Kredisi",
    "neden": "servis yok"
   },
   {
@@ -15090,18 +15774,18 @@
   },
   {
    "kurum": "Pazarama",
+   "baslik": "Maximum Kart'ınızla Pazarama'dan yapacağınız alışverişlerinizde anında %3 PazaramaPuan",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Pazarama",
    "baslik": "VDFPAY200 Kupon Koduyla Vodafone Pay Ödemelerinde 200 TL İndirim Seni Bekliyor!",
    "neden": "servis yalnız anılmış"
   },
   {
    "kurum": "Pazarama",
-   "baslik": "Vodafone Pay ile Faturana Yansıt ödeme seçeneği ile yapılacak 500 TL ve üzeri harcamalara özel 150 TL indirim!",
-   "neden": "servis yalnız anılmış"
-  },
-  {
-   "kurum": "Pazarama",
-   "baslik": "Millerin Pazarama'da Alışverişe Dönüşsün",
-   "neden": "servis yalnız anılmış"
+   "baslik": "Pazarama'da 400 TL Jest Lira ve 6 Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Pazarama",
@@ -15110,7 +15794,7 @@
   },
   {
    "kurum": "Pazarama",
-   "baslik": "3.500 TL ve üzeri alışverişe, harcamanın ertesi gününde 500 TL ekstre indirimi!",
+   "baslik": "SELAM200 Kupon Kodu ile İlk Alışverişinde 500 TL ve üzeri alışverişe 200 TL İndirim Seni Bekliyor!",
    "neden": "servis yalnız anılmış"
   },
   {
@@ -15120,8 +15804,13 @@
   },
   {
    "kurum": "Pazarama",
-   "baslik": "SELAM200 Kupon Kodu ile İlk Alışverişinde 500 TL ve üzeri alışverişe 200 TL İndirim Seni Bekliyor!",
-   "neden": "servis yalnız anılmış"
+   "baslik": "Pazarama Plus'lılara Biletix'te %50'ye varan İndirim",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Anadolu Hayat Emeklilik müşterilerine özel, Anadolu Sigorta poliçelerinde %35’e varan indirimler Pazarama Sigorta’da!",
+   "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Pazarama",
@@ -15157,6 +15846,31 @@
    "kurum": "Pazarama",
    "baslik": "Pluslılara Vizavis'te Vize Hazırlık Paketlerinde %40 İndirim",
    "neden": "servis yok"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Pluslılara Özel Nota Çiçek'te %20 İndirim",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Pluslılara Özel Bambu Çiçek'te %20 İndirim",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Pluslılara Özel eSimBooking'te %40 İndirim",
+   "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Pluslılara Özel eSimBooking'te 4 USD Hediye",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Vodafone Pay ile Faturana Yansıt ödeme seçeneği ile yapılacak 500 TL ve üzeri harcamalara özel 150 TL indirim!",
+   "neden": "servis yalnız anılmış"
   },
   {
    "kurum": "Pazarama",
@@ -15293,20 +16007,76 @@
    "denetim": [
     "başlangıç ve bitiş tarihi yok"
    ]
+  },
+  {
+   "id": "vodafone:3-ay-amazon-prime-uyeligi-vodafonedan",
+   "kurum": "Vodafone",
+   "baslik": "3 Ay Amazon Prime Üyeliği Vodafone'dan",
+   "kaynak": "https://www.vodafone.com.tr/kampanyalar/3-ay-amazon-prime-uyeligi-vodafonedan",
+   "denetim": [
+    "başlangıç ve bitiş tarihi yok"
+   ]
   }
  ],
  "hatalar": [],
- "eski_veri": [
-  "Hadi",
-  "Opet",
-  "Papara",
-  "Paraf",
-  "Pazarama",
-  "Pep",
-  "Poca",
-  "Ziraat Katılım",
-  "İstanbulkart",
-  "Şekerbank"
- ],
- "okundular": {}
+ "eski_veri": [],
+ "okundular": {
+  "Papara": "2026-12-26T16:37:02",
+  "Paycell": "2026-12-26T16:37:02",
+  "Tami": "2026-12-26T16:37:02",
+  "Uption": "2026-12-26T16:37:02",
+  "TKPAY": "2026-12-26T16:37:02",
+  "Vodafone Pay": "2026-12-21T12:57:45",
+  "Bonus": "2026-12-26T16:37:02",
+  "Maximum": "2026-12-26T16:37:02",
+  "World": "2026-12-26T16:37:02",
+  "Axess": "2026-12-26T16:37:02",
+  "QNB": "2026-12-26T16:37:02",
+  "VakıfBank": "2026-12-26T16:37:02",
+  "Enpara": "2026-12-26T16:37:02",
+  "Bankkart": "2026-12-26T16:37:02",
+  "Pep": "2026-12-26T16:37:02",
+  "ON Dijital": "2026-12-26T16:37:02",
+  "iyzico": "2026-12-26T16:37:02",
+  "Pokus": "2026-12-26T16:37:02",
+  "Hayat Finans": "2026-12-26T16:37:02",
+  "TEB": "2026-12-26T16:37:02",
+  "N Kolay": "2026-12-26T16:37:02",
+  "Hadi": "2026-12-26T16:37:02",
+  "Getirfinans": "2026-12-26T16:40:43",
+  "İstanbulkart": "2026-12-26T16:40:43",
+  "Paraf": "2026-12-26T16:40:43",
+  "DenizBank": "2026-12-26T16:40:43",
+  "Turkcell": "2026-12-26T16:40:43",
+  "Trendyol Plus": "2026-12-26T16:40:43",
+  "Kuveyt Türk": "2026-12-26T16:40:43",
+  "Türkiye Finans": "2026-12-26T16:40:43",
+  "Albaraka Türk": "2026-12-26T16:40:43",
+  "Vakıf Katılım": "2026-12-26T16:40:43",
+  "Ziraat Katılım": "2026-12-26T16:40:43",
+  "Emlak Katılım": "2026-12-26T16:40:43",
+  "Dünya Katılım": "2026-12-26T16:40:43",
+  "Ziraat Dinamik": "2026-12-26T16:40:43",
+  "HSBC": "2026-12-26T16:40:43",
+  "Odeabank": "2026-12-26T16:40:43",
+  "Şekerbank": "2026-12-26T16:40:43",
+  "Anadolubank": "2026-12-26T16:40:43",
+  "Alternatif Bank": "2026-12-26T16:40:43",
+  "AHL Pay": "2026-12-26T16:40:43",
+  "Poca": "2026-12-26T16:40:43",
+  "Türk Telekom": "2026-12-26T16:40:43",
+  "Vodafone": "2026-12-26T16:40:43",
+  "American Express": "2026-12-26T16:40:43",
+  "Hopi": "2026-12-26T16:40:43",
+  "Money Kart": "2026-12-26T16:40:43",
+  "Zubizu": "2026-12-26T16:40:43",
+  "Opet": "2026-12-26T16:40:43",
+  "Shell": "2026-12-26T16:40:43",
+  "Petrol Ofisi": "2026-12-26T16:40:43",
+  "Hayhay": "2026-12-26T16:40:43",
+  "Pazarama": "2026-12-26T16:40:43",
+  "Chippin": "2026-12-26T16:40:43",
+  "Passo": "2026-12-26T16:40:43",
+  "Rubikpara": "2026-12-26T16:40:43"
+ }
 }
