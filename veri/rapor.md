@@ -1,6 +1,6 @@
-# Abonelik kampanyaları (125 etkin)
+# Abonelik kampanyaları (126 etkin)
 
-Toplama: 2026-12-26T16:40:43 · biten: 24 · elenen (abonelikle ilgisiz): 706 · denetimde elenen: 6
+Toplama: 2026-12-26T20:57:45 · biten: 23 · elenen (abonelikle ilgisiz): 706 · denetimde elenen: 6
 
 ## Denetim: yayına çıkmayanlar
 
@@ -215,6 +215,18 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kart:** Maximum Genç Kart
 - ⚠️ **Kontrol:** ödül değeri, iade zamanı
 - [Kaynak](https://www.maximum.com.tr/kampanyalar/maximumdan-s-sport-plusta-ayricalik-firsati)
+
+### Maximum · Yapacağınız İlk Yapay Zeka Ödemenize MaxiPuan!
+- **Servisler:** Runway, ChatGPT, Gemini, Claude, Perplexity, Midjourney, Canva, Adobe Photoshop, HeyGen, ElevenLabs, GitHub Copilot
+- **Ödül:** PUAN 100 TL (Mil) · toplam en çok 100 TL; en az 500 TL · yenilenme: kampanya
+- **Dönem:** 2026-12-01 → 2027-01-03 · **İade:** harcamadan 10 iş gün sonra
+- **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
+- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
+- **Şartlar:** önce katıl, yalnız ilk ödeme, kişi başına
+- **Ön koşul:** SON 8 GÜN
+- **Kart:** Kampanyaya dahil olmayan kartlar ve işlemler: Ticari Kartlar, Nays Kartlar, Vadematik Kart, Aidatsız Kartlar, Maximum Genç Kartlar ve MaxiPuan kullanılarak yapılan işlemler, ürün iptal ve iade işlemle
+- ⚠️ **Kontrol:** harcama kademeli (500 TL–1.499 TL → 100 TL; 1.500 TL ve üzeri → 250 TL): şimdilik en düşük kademe sayıldı, kanal belirsiz
+- [Kaynak](https://www.maximum.com.tr/kampanyalar/yapay-zeka-odemenize-maxipuan)
 
 ### Maximum · ​İş Bankası kart sahiplerine 12 aya varan Amazon Prime üyeliği!
 - **Servisler:** Amazon Prime

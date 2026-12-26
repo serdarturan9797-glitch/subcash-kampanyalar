@@ -3,8 +3,10 @@
 Çalıştırma: python -m unittest discover -s testler -t ."""
 import datetime
 import unittest
+from unittest import mock
 
 from toplayici import ayirici as a
+from toplayici import kaynaklar
 
 BUGUN = datetime.date(2026, 12, 24)
 
@@ -193,6 +195,23 @@ class IlkKez(unittest.TestCase):
         self.assertTrue(l["musteri_basina_bir_kez"]); self.assertEqual("KAMPANYA", l["yenilenme"])
 
 
+class HarcamaKademesi(unittest.TestCase):
+    """İş Bankası yapay zekâ (Aralık 2026): özet %10 diyor, koşullar iki basamak. Koşullar esas, düşük basamak sayılır (sahibinin kararı)."""
+    OZET = "Seçili platformlardan yapacağınız 400 TL ve üzeri harcamalarınıza %10 azami 250 TL’ye Varan MaxiPuan kazanma fırsatı!"
+    KADEME = "1 Aralık 2026 – 3 Ocak 2027 tarihleri arasında yapacağınız 500 TL – 1.499 TL arası ilk yapay zeka harcamanıza 100 TL, 1.500 TL ve üzeri harcamanıza 250 TL MaxiPuan kazanma fırsatı!"
+    ILK = "Kampanyaya 2026 yılında ilgili işyerlerinin herhangi birinden ilk defa yapılacak işlem dahil edilecektir."
+    TAVAN = "Bir müşteri kampanyadan en fazla 250 TL MaxiPuan kazanabilir."
+
+    def test_kosuldaki_kademe_ozetteki_yuzdeyi_gecer(self):
+        k = oku(self.OZET, self.KADEME, self.ILK, self.TAVAN, baslik="Yapay Zeka Ödemenize MaxiPuan!")
+        self.assertEqual(("SABIT", None, 100), (k["odul"]["deger_tipi"], k["odul"]["oran"], k["odul"]["tutar"]))
+        self.assertEqual((500, 100, True), (k["limitler"]["en_az_harcama"], k["limitler"]["toplam_tavan"], k["limitler"]["ilk_harcama"]))
+
+    def test_kademe_yoksa_yuzde_kalir(self):
+        k = oku(self.OZET, self.TAVAN, baslik="Yapay Zeka Ödemenize MaxiPuan!")
+        self.assertEqual(("YUZDE", 10, 400, 250), (k["odul"]["deger_tipi"], k["odul"]["oran"], k["limitler"]["en_az_harcama"], k["limitler"]["toplam_tavan"]))
+
+
 class AsilMetin(unittest.TestCase):
     CUMLE = "Kampanya kapsamında bir müşteri aylık olarak en fazla 300 TL, kampanya süresince en fazla 3.600 TL puan kazanabilir ({})."
 
@@ -208,6 +227,39 @@ class AsilMetin(unittest.TestCase):
     def test_temiz_metin_degismez(self):
         m = "\n".join(["Başlık", *(self.CUMLE.format(i) for i in range(20))])
         self.assertEqual(m, a.asil_metin("Başlık", m))
+
+
+class GecmisDonem(unittest.TestCase):
+    """Maximum, süren kampanyanın altına aynı başlıkla eski dönemlerini de yazıyor ("Geçmiş Kampanyalarımız")."""
+    URL = "https://www.maximum.com.tr/kampanyalar/yapay-zeka-odemenize-maxipuan"
+    KOSUL = ("<p>{} tarihleri arasında Maximum Kart’ınızla ChatGPT (OpenAI), Claude ve Google Gemini aboneliğinize yapacağınız {}</p>"
+             "<p>Ödül kullanımı: Kampanya müşteri bazındadır. Bir müşteri kampanyadan en fazla 250 TL MaxiPuan kazanabilir.</p>")
+    BASLIK = "Yapacağınız İlk Yapay Zeka Ödemenize {}MaxiPuan!"
+
+    def sayfa(self, gecmis, suren=True, sekme=None):
+        h = "<h2>2026 Yılında " + self.BASLIK.format("250 TL’ye Varan ") + "</h2>"
+        eski = "".join(f"<div>01 {ay} 2026 {h[4:-5]}</div>" + self.KOSUL.format(f"1-{gun} {ay} 2026", "400 TL ve üzeri harcamalarınıza %10 MaxiPuan!")
+                       for ay, gun in (("Kasım", 30), ("Ağustos", 31)))
+        html = ("<title>" + (sekme or self.BASLIK.format("")) + " | Maximum</title><ul><li>BİREYSEL</li></ul>" + h
+                + (self.KOSUL.format("1 Aralık 2026 – 3 Ocak 2027", "1.500 TL ve üzeri harcamanıza 250 TL MaxiPuan!") if suren
+                   else "<p>Kampanya Bulunamadı.</p><p>Güncel kampanyalara buradan ulaşabilirsiniz.</p>")
+                + ("<h3>Geçmiş Kampanyalarımız</h3>" + eski if gecmis else "") + "<div>Maximum Özellikler</div><p>Maximum Mobil</p>")
+        with mock.patch.object(kaynaklar, "getir", return_value=html):
+            return kaynaklar.Maximum().oku(self.URL, None)
+
+    def test_suren_donem_okunur(self):
+        d = self.sayfa(True)
+        self.assertIn("3 Ocak 2027", d["metin"])
+        self.assertNotIn("Ağustos", d["metin"]); self.assertNotIn("Kasım", d["metin"])
+        k = a.ayir(d, BUGUN)
+        self.assertEqual(("2026-12-01", "2027-01-03", False), (k["donem"]["baslangic"], k["donem"]["bitis"], k["bitti"]))
+
+    def test_yalniz_gecmisi_kalan_kampanya_bitmis_sayilir(self):
+        self.assertTrue(a.ayir(self.sayfa(True, suren=False), BUGUN)["bitti"])
+        self.assertTrue(a.ayir(self.sayfa(True, suren=False, sekme="Maximum’dan Yapay Zeka Fırsatı"), BUGUN)["bitti"])  # sekme adı sayfada geçmiyor
+
+    def test_gecmisi_olmayan_sayfa_degismez(self):
+        self.assertEqual(self.sayfa(False)["metin"], self.sayfa(True)["metin"])
 
 
 if __name__ == "__main__":

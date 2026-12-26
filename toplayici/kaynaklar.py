@@ -198,6 +198,7 @@ class Banka(Kaynak):
     liste_tarayiciyla = False         # liste JavaScript ile doluyorsa
     daha_fazla = ""                   # "Daha Fazla Göster" düğmesinin yazısı (düzenli ifade)
     on_suzgec = True
+    gecmis = ""                       # bitmiş dönemlerin başladığı satır; süren dönem varken oradan sonrası okunmaz
     haric = ""                        # desene uyan ama kampanya olmayan (kategori) sayfalar
     baslik_sekmeden = False           # h1 kampanya adı değil de kategori adıysa sekme adından al
     tiklama_bekleme = 1800            # "Daha Fazla" tıklamasından sonra bekleme (ms); yavaş sitelerde uzun
@@ -253,6 +254,9 @@ class Banka(Kaynak):
         if self.liste_basligi and re.fullmatch(self.liste_basligi, b):
             return None  # kampanya kalkmış, site liste sayfasını gösteriyor
         m = metne(h)
+        k = m.find("\n" + self.gecmis) if self.gecmis else -1
+        if k >= 0 and "\nKampanya Bulunamadı" not in m[:k]:  # süren dönem yoksa eskisi okunur, kampanya "bitti" sayılır
+            m = m[:k + 1] + self.son[0]  # aşağıdaki "en son geçiş" eski dönemi seçmesin; asıl metin yine bitiş işaretiyle kapanır
         metin = ""
         if self.bas:
             metin = arasi(m, self.bas, self.son)
@@ -285,6 +289,7 @@ class Bonus(Banka):
 
 class Maximum(Banka):
     son = ['Maximum Özellikler\n']
+    gecmis = "Geçmiş Kampanyalarımız\n"  # altında aynı kampanyanın bitmiş dönemleri, aynı başlıkla
     kurum = "Maximum"
     kok = "https://www.maximum.com.tr"
     liste_adresi = "https://www.maximum.com.tr/kampanyalar"

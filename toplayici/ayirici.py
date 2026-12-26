@@ -434,7 +434,7 @@ def harcama_kademeleri(t: str) -> list[dict]:
     "2.000 TL- 3.499 TL arasındaki harcamaya 200 TL, … 4.500 TL ve üzerindeki harcamaya 500 TL". Uygulamanın şemasında bu tür kademe
     (kosul) yok: en düşük kademe sayılır, hepsi kontrol notuna yazılır. En az bir "… arası" ve iki farklı ödül yoksa boş liste."""
     out = []
-    for m in re.finditer(SAYI + r"\s*(?:tl|₺)\s*(?:ile|-|–)\s*" + SAYI + r"\s*(?:tl|₺)\s*arası[a-zçğıöşü]*\s+(?:[a-zçğıöşü]+\s+){0,3}?" + SAYI + r"\s*(?:tl|₺)", t):
+    for m in re.finditer(SAYI + r"\s*(?:tl|₺)\s*(?:ile|-|–)\s*" + SAYI + r"\s*(?:tl|₺)\s*arası[a-zçğıöşü]*\s+(?:[a-zçğıöşü]+\s+){0,4}?" + SAYI + r"\s*(?:tl|₺)", t):
         out.append({"alt": sayi(m.group(1)), "ust": sayi(m.group(2)), "odul": sayi(m.group(3))})
     if not out:
         return []
@@ -551,8 +551,9 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         kontrol.append("kademe (hangisi geçerli sorulacak; şimdilik az olan sayıldı)")
     # harcama tutarına göre kademe (şemada karşılığı yok): en düşük kademenin ödülü ve alt sınırı sayılır (güvenli taraf)
     hk = [] if kd else harcama_kademeleri(t)
-    if hk and odul["deger_tipi"] != "YUZDE":
-        odul["deger_tipi"], odul["tutar"] = "SABIT", min(x["odul"] for x in hk)
+    if hk:   # koşuldaki basamaklar özetteki yüzdeden önce gelir (İş Bankası yapay zekâ: özet %10, koşul 100 / 250 TL)
+        yuzdeyi_gecti = odul["deger_tipi"] == "YUZDE"
+        odul["deger_tipi"], odul["oran"], odul["tutar"] = "SABIT", None, min(x["odul"] for x in hk)
         kontrol.append("harcama kademeli (" + "; ".join(
             f"{_tl_yazi(x['alt'])}" + (f"–{_tl_yazi(x['ust'])}" if x["ust"] else " ve üzeri") + f" → {_tl_yazi(x['odul'])}" for x in hk)
             + "): şimdilik en düşük kademe sayıldı")
@@ -627,7 +628,11 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         lim["yenilenme"] = "KAMPANYA"
     # yalnız ilk ödeme sayılır ("kampanya döneminde yapılan ilk harcama dikkate alınacaktır", "yalnızca ilk ödemede geçerli")
     lim["ilk_harcama"] = lim["ilk_harcama"] or bool(re.search(
-        r"(?:yalnızca|sadece) ilk (?:harcama|ödeme|işlem)|ilk (?:harcama|ödeme|işlem)[a-zçğıöşü]* (?:için )?geçerli", t))
+        r"(?:yalnızca|sadece) ilk (?:harcama|ödeme|işlem)|ilk (?:harcama|ödeme|işlem)[a-zçğıöşü]* (?:için )?geçerli|ilk defa yapılacak işlem dahil", t))
+    if hk and yuzdeyi_gecti:   # alt sınır da özetten değil basamaktan
+        lim["en_az_harcama"] = hk[0]["alt"]
+        if lim["ilk_harcama"]:   # tek ödeme sayılıyor: kazanılacak en çok tutar da o basamağın ödülüdür
+            lim["toplam_tavan"] = odul["tutar"]
     # "aylık olarak yenilenecektir" / "kampanya boyunca her ay": "bir kez faydalanabilir" her ay için geçerlidir, tek seferlik değil
     if lim["yenilenme"] == "AYLIK" and re.search(r"aylık olarak yenilen|kampanya boyunca her ay|kampanya süresince.{0,100}her ay", t):
         lim["musteri_basina_bir_kez"] = False

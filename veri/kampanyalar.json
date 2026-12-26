@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-26T16:40:43",
+ "uretim": "2026-12-26T20:57:45",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -4565,6 +4565,120 @@
    ],
    "bitti": false,
    "ilgi": "servis"
+  },
+  {
+   "id": "maximum:yapay-zeka-odemenize-maxipuan",
+   "kurum": "Maximum",
+   "baslik": "Yapacağınız İlk Yapay Zeka Ödemenize MaxiPuan!",
+   "kaynak": "https://www.maximum.com.tr/kampanyalar/yapay-zeka-odemenize-maxipuan",
+   "gorsel": "https://www.maximum.com.tr/contentmanagement/PublishingImages/0826_Yapay_Zeka_580x460.jpg",
+   "servisler": [
+    "Runway",
+    "ChatGPT",
+    "Gemini",
+    "Claude",
+    "Perplexity",
+    "Midjourney",
+    "Canva",
+    "Adobe Photoshop",
+    "HeyGen",
+    "ElevenLabs",
+    "GitHub Copilot"
+   ],
+   "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
+   "odul": {
+    "tur": "PUAN",
+    "birim": "Mil",
+    "deger_tipi": "SABIT",
+    "oran": null,
+    "tutar": 100.0,
+    "kademeler": []
+   },
+   "limitler": {
+    "toplam_tavan": 100.0,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": 500.0,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": true,
+    "yenilenme": "KAMPANYA",
+    "limit_kime": "KISI",
+    "ortak_limit": false
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2027-01-03"
+   },
+   "kanal": {
+    "kanallar": [],
+    "yalniz_web": false,
+    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
+    "belirsiz": true
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "odeme_yoluna_yeni": false,
+    "on_kosul": "SON 8 GÜN",
+    "kart_notu": "Kampanyaya dahil olmayan kartlar ve işlemler: Ticari Kartlar, Nays Kartlar, Vadematik Kart, Aidatsız Kartlar, Maximum Genç Kartlar ve MaxiPuan kullanılarak yapılan işlemler, ürün iptal ve iade işlemle",
+    "birlesmez": false
+   },
+   "odeme": {
+    "tip": "HARCAMADAN_SONRA",
+    "gun": 10,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "KAMPANYA TARİHLERİ :",
+    "1.12.2026",
+    "3.1.2027",
+    "SON 8 GÜN",
+    "Maximum Kart veya Bankamatik Kartı’nızla seçili platformlardan yapacağınız 400 TL ve üzeri harcamalarınıza %10 azami 250 TL’ye Varan MaxiPuan kazanma fırsatı!",
+    "1 Aralık 2026 – 3 Ocak 2027 tarihleri arasında Maximum Kart veya Bankamatik Kartı’nızla seçili platformlardan yapacağınız 500 TL – 1.499 TL arası ilk yapay zeka harcamanıza 100 TL, 1.500 TL ve üzeri harcamanıza 250 TL MaxiPuan kazanma fırsatı!",
+    "Katılmak için: Maximum Mobil ve İşCep’te “Kampanyalar” bölümünden ilgili kampanyadaki “KATIL” butonuna tıklamanız yeterlidir. Katılımınızı kampanya dönemi içinde dilediğiniz zaman yapabilirsiniz.",
+    "Kampanyaya dahil olan kartlar ve işlemler: İş Bankası Bireysel Bankamatik Kartı, Maximum, Maximiles Özellikli Kredi Kartları ve MaxiPara Kartlar ile asıl ve ek kartlar kullanılarak, kampanyaya dahil seçili yapay zeka platformlarının kendi işyerlerinden yapılan harcamalar kampanyaya dahildir. Kampanyaya 2026 yılında ilgili işyerlerinin herhangi birinden ilk defa yapılacak işlem dahil edilecektir.",
+    "Firma Listesi:",
+    "ChatGPT (OpenAI)",
+    "Google Gemini",
+    "Claude",
+    "Perplexity",
+    "Midjourney",
+    "Canva Pro (Magic Studio)",
+    "Adobe Firefly/Photoshop AI",
+    "HeyGen/Synthesia",
+    "ElevenLabs",
+    "Runway (Gen-2/Gen-3)",
+    "GitHub Copilot",
+    "Jasper / Copy.ai",
+    "Kampanyaya dahil olmayan kartlar ve işlemler: Ticari Kartlar, Nays Kartlar, Vadematik Kart, Aidatsız Kartlar, Maximum Genç Kartlar ve MaxiPuan kullanılarak yapılan işlemler, ürün iptal ve iade işlemleri, ticari alımlar ve kampanya kapsamında olmayan yapay zeka platform işlemleri kampanyaya dahil değildir. Farklı site, kurum ve uygulamalardan gerçekleştirilen paket alımları, ödeme kuruluşları aracılığıyla yapılan alışverişler ve cüzdan işlemleri kampanyaya dahil değildir. 2026 yılında ilgili işyerlerinden hiç işlem yapılmamış olması ve ilk işlemin 2026 yılında yapılmış olması gerekmektedir. 2026 yılı ilk harcaması sadece tek firma için geçerli olup, listedeki diğer firmalardan yapılacak olan harcamalar ödüllendirilmeyecektir.",
+    "Ödül kullanımı: Kampanya müşteri bazındadır. Bir müşteri kampanyadan en fazla 250 TL MaxiPuan kazanabilir. MaxiPuanlarınız kampanya bitimini izleyen 10 iş gün içinde ödemeyi gerçekleştirdiğiniz asıl kartınıza yüklenecektir. Son kullanım tarihi 28 Şubat 2027’dir. Kampanya kriterlerinin yerine getirilmesi ve kampanya kapsamında en son kullanılan kartın Maximum Kart olması durumunda ödül MaxiPuan olarak yüklenecektir.",
+    "Ek Koşullar: İş Bankası kampanyayı durdurma ve değiştirme hakkına sahiptir. Kampanyaya dahil seçili firmalarla özel bir anlaşma bulunmamakta olup Banka adına düzenlenen kampanyaya dahil edilmişlerdir."
+   ],
+   "sorulacak": [
+    {
+     "kod": "kanal",
+     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
+    },
+    {
+     "kod": "katilim",
+     "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
+    }
+   ],
+   "kontrol": [
+    "harcama kademeli (500 TL–1.499 TL → 100 TL; 1.500 TL ve üzeri → 250 TL): şimdilik en düşük kademe sayıldı",
+    "kanal belirsiz"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
   },
   {
    "id": "maximum:12-aya-varan-amazon-prime-uyeligi",
@@ -12331,7 +12445,6 @@
   }
  ],
  "bitenler": [
-  "maximum:yapay-zeka-odemenize-maxipuan",
   "maximum:is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim",
   "maximum:digiturk-yildiz-dolu-paketinde-yillik-aboneliklere-maxipuan",
   "maximum:macfitlerde-genclere-ozel-yillik-uyeliklerde-indirim-firsati",
@@ -16028,7 +16141,7 @@
   "TKPAY": "2026-12-26T16:37:02",
   "Vodafone Pay": "2026-12-21T12:57:45",
   "Bonus": "2026-12-26T16:37:02",
-  "Maximum": "2026-12-26T16:37:02",
+  "Maximum": "2026-12-26T20:57:45",
   "World": "2026-12-26T16:37:02",
   "Axess": "2026-12-26T16:37:02",
   "QNB": "2026-12-26T16:37:02",
