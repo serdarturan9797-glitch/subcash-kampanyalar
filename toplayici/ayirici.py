@@ -1,5 +1,6 @@
 """2. aşama: ham kampanya metinlerinden (1) abonelikle ilgili olanları seçer, (2) koşulları alanlara ayırır.
 Yalnız kurallarla çalışır (yapay zekâ yok). Emin olunamayan her alan "kontrol" listesine yazılır; hiçbir değer uydurulmaz."""
+import calendar
 import collections
 import datetime
 import json
@@ -19,20 +20,20 @@ HARF = "a-z0-9çğıöşü"
 # katalog kimliği -> metinde geçebilecek adlar (uzundan kısaya denenir). Katalogda olmayanlar adıyla kalır.
 TAKMA = {
     "Netflix": ["netflix"],
-    "Amazon Prime": ["amazon prime video", "amazon prime", "prime video"],
+    "Amazon Prime": ["amazon prime video", "amazon prime", "prime video", "amazonprimetr", "amazonprime"],
     "YouTube Music": ["youtube music"],
-    "YouTube Premium": ["youtube premium", "youtube"],
+    "YouTube Premium": ["youtube premium", "youtubepremium", "youtube"],
     "Spotify": ["spotify"], "Apple Music": ["apple music"], "Deezer": ["deezer"], "Fizy": ["fizy"], "Storytel": ["storytel"],
-    "Disney+": ["disney+", "disney plus", "disney"],
+    "Disney+": ["disney+", "disney plus", "disneyplus", "disney"],
     "Max": ["hbo max", "hbomax", "blutv"],  # yalın "Max" aşağıda: yalnız "Max üyeliği / aboneliği / paketi" gibi ("iPhone Pro Max" değil)
     "TV+": ["tv+", "tv plus", "tvplus"],
-    "tabii": ["tabii"], "TOD": ["tod tv", "tod"], "Exxen": ["exxen"], "MUBI": ["mubi"], "S Sport+": ["s sport"],
+    "tabii": ["tabii"], "TOD": ["tod tv", "todtv", "tod"], "Exxen": ["exxen"], "MUBI": ["mubi"], "S Sport+": ["s sport", "ssport plus", "ssportplus", "ssport"],
     "GAİN": ["gain"], "Shahid": ["shahid"], "Muud": ["muud"],
     "D-Smart": ["d-smart go", "dsmart go", "d smart go", "d-smart", "dsmart", "d smart"],
     "Tivibu": ["tivibu go", "tivibu"],
     "beIN CONNECT": ["bein connect", "beinconnect"], "Digiturk": ["digiturk"], "Theatre Clix": ["theatre clix"],
     "Apple TV+": ["apple tv"],
-    "ChatGPT": ["chatgpt", "openai"],
+    "ChatGPT": ["chatgpt", "chat gpt", "chatgbt", "openai"],
     "Claude": ["claude"], "Gemini": ["gemini"], "Google One": ["google one"], "Perplexity": ["perplexity"],
     "Google Workspace": ["google workspace"], "Google Drive": ["google drive"],
     "Midjourney": ["midjourney"], "Canva": ["canva"], "CapCut": ["capcut"], "Runway": ["runway"], "VEED": ["veed"],
@@ -49,11 +50,17 @@ TAKMA = {
     "Uber One": ["uber one"], "Lifebox": ["lifebox"],
     "Riot Games": ["riot games"], "PUBG Mobile": ["pubg"], "Frink": ["frink"],
     "GeForce NOW": ["geforce now"], "iTunes": ["itunes"],
+    "Poe": ["poe"], "Grok": ["grok"], "DeepL": ["deepl"], "Grammarly": ["grammarly"], "Leonardo AI": ["leonardo ai", "leonardo.ai"], "Kling AI": ["kling ai", "kling"],
+    "HeyGen": ["heygen"], "Lovable": ["lovable"], "Duolingo": ["duolingo"], "Audible": ["audible"], "Crunchyroll": ["crunchyroll"], "Twitch": ["twitch"],
+    "Tidal": ["tidal"], "SoundCloud": ["soundcloud"], "Dropbox": ["dropbox"], "Adobe Creative Cloud": ["adobe creative cloud", "creative cloud"], "Adobe Photoshop": ["adobe photoshop", "photoshop"],
+    "Tinder": ["tinder"], "Bumble": ["bumble"], "NordVPN": ["nordvpn"], "Surfshark": ["surfshark"], "Meditopia": ["meditopia"], "Headspace": ["headspace"], "Strava": ["strava"],
+    "Paramount+": ["paramount+", "paramount plus"], "EA Play": ["ea play"], "Puhu TV": ["puhu tv", "puhutv"], "Busuu": ["busuu"], "Coursera Plus": ["coursera"], "Udemy": ["udemy"],
 }
 # Uygulamanın eş ad sözlüğünün kopyası (SubCash CashbackCatalog.aliases): toplayıcının yazdığı servis adı uygulamada bu kimliğe gider.
 UYGULAMA_ESADLARI = {
     "hbo max": "Max", "max / hbo max": "Max", "blutv": "Max", "google gemini": "Gemini",
-    "digiturk": "TOD", "digiturk / bein connect": "TOD", "bein connect": "TOD", "tod tv": "TOD",
+    # KURALLAR 50 (2026-12-26): Digiturk, beIN CONNECT ve TOD ayrı servisler
+    "digiturk / bein connect": "Digiturk", "tod tv": "TOD",
     "gain": "GAİN", "youtube": "YouTube Premium", "google one": "Gemini",
     "prime video": "Amazon Prime", "amazon prime video": "Amazon Prime", "amazon prime": "Amazon Prime",
     "tivibu go": "Tivibu", "youtube premium": "YouTube Premium", "youtube music premium": "YouTube Music",
@@ -110,8 +117,36 @@ def sayi(s: str) -> float:
     return float(s.replace(".", ""))
 
 
-def _tarih(g: str, a: str, y: str | None, yil: int) -> str:
-    return datetime.date(int(y) if y else yil, AYLAR[a], int(g)).isoformat()
+def _gun(yil: int, ay: int, gun: int) -> datetime.date | None:
+    """Sayfada yazan gün. Ayda olmayan gün ("31 Kasım") ayın son günüdür; ay ya da gün olamayacak bir sayıysa None (çalışma durmaz)."""
+    if not (1 <= ay <= 12 and 1 <= gun <= 31 and 2000 <= yil <= 2100):
+        return None
+    return datetime.date(yil, ay, min(gun, calendar.monthrange(yil, ay)[1]))
+
+
+def _iso(d: datetime.date | None) -> str | None:
+    return d.isoformat() if d else None
+
+
+def _tarih(g: str, a: str, y: str | None, yil: int) -> str | None:
+    return _iso(_gun(int(y) if y else yil, AYLAR[a], int(g)))
+
+
+def _aralik(g1: str, a1: str, y1: str | None, g2: str, a2: str, y2: str | None, bugun: datetime.date) -> tuple[str | None, str | None]:
+    """"1 - 31 Ocak", "15 Aralık - 15 Ocak", "15 Aralık - 15 Ocak 2027": yazılmayan yıl öbür tarihten çıkar; hiç yazmıyorsa bugüne en yakın
+    olan alınır (28 Aralık'ta okunan "1 - 31 Ocak" gelecek aydır, 4 Ocak'ta okunan "1 - 31 Aralık" geçen ay)."""
+    m1, m2, n1, n2 = AYLAR[a1], AYLAR[a2], int(g1), int(g2)
+    sarkar = (m1, n1) > (m2, n2)   # başlangıç yılın sonunda, bitiş ertesi yılda
+    if y1 and y2:
+        return _iso(_gun(int(y1), m1, n1)), _iso(_gun(int(y2), m2, n2))
+    if y1 or y2:
+        son_yil = int(y2) if y2 else int(y1) + sarkar
+        return _iso(_gun(son_yil - sarkar, m1, n1)), _iso(_gun(son_yil, m2, n2))
+    adaylar = [(b, s) for y in (bugun.year - 1, bugun.year, bugun.year + 1) if (b := _gun(y - sarkar, m1, n1)) and (s := _gun(y, m2, n2))]
+    if not adaylar:
+        return None, None
+    b, s = min(adaylar, key=lambda x: 0 if x[0] <= bugun <= x[1] else min(abs((x[0] - bugun).days), abs((x[1] - bugun).days)))
+    return _iso(b), _iso(s)
 
 
 def _sinir(alias: str) -> re.Pattern:
@@ -126,6 +161,7 @@ def _latin(t: str) -> str:
 _TAKMA_DESEN = sorted(((a, sid, _sinir(a)) for sid, al in TAKMA.items() for a in al), key=lambda x: -len(x[0]))
 _TAKMA_DESEN.append(("max", "Max", re.compile(
     rf"(?<![{HARF}])max(?=\s+(?:üyeli|aboneli|plan|paket|standart|premium|temel|reklamsiz))")))
+_TAKMA_DESEN.append(("x'te", "X Premium", re.compile(rf"(?<![{HARF}])x(?='(?:te|e|ten)(?![{HARF}]))")))
 
 
 def servisler(t: str) -> list[str]:
@@ -141,6 +177,9 @@ def servisler(t: str) -> list[str]:
             if sid not in bulunan:
                 bulunan.append(sid)
             maske = d.sub(" ", maske)  # "youtube premium" bulununca "youtube" ikinci kez sayılmasın
+    # listedeki yalın "Max": yanında en az iki servis daha varsa ("TV+, Storytel, Max, Exxen"); "iPhone 18 Pro Max" değil
+    if "Max" not in bulunan and len(bulunan) >= 2 and re.search(r"(?:,|\bve)\s*max\s*(?=,|\bve\b|'(?:da|de|ta|te|dan|den|tan|ten)\b)", maske):
+        bulunan.append("Max")
     # telefon faturası (operatör aboneliği): "Turkcell faturanı öde", "Vodafone fatura ödemesi"; operatör adı yalnız
     # geçerse sayılmaz (Paycell / Vodafone Pay sayfalarının hepsinde "Turkcell / Vodafone faturana yansıt" yazar)
     for sid, ad in (("Turkcell", "turkcell"), ("Vodafone", "vodafone"), ("Türk Telekom", "türk telekom")):
@@ -155,6 +194,33 @@ def servisler(t: str) -> list[str]:
 def magazalar(t: str) -> list[str]:
     t = t.replace("google play müzik", " ")  # eski müzik servisinin adı, mağaza değil
     return [k for k, al in MAGAZALAR.items() if any(_sinir(a).search(_latin(t)) for a in al)]
+
+
+# tarifenin adında geçen servis ("Prime Netflix Tarifeleri") kampanyanın servisi değil
+_TARIFE = re.compile(r"(?:prime )?netflix(?: prime)?(?= tarife)")
+# servisi kapsam olarak değil şart olarak anan cümle: "DIGITURK uydu aboneliğine … kayıtlı olmamalıdır"
+_SART = re.compile(r"kayıtlı olma|aboneliği bulunma|aboneliği olma")
+_SOSYAL = {"Instagram", "YouTube Premium", "Spotify", "X Premium", "LinkedIn Premium", "Telegram Premium"}
+
+
+def kampanya_servisleri(baslik: str, cumle: list[str]) -> list[str]:
+    """KURALLAR 50: kampanyanın geçtiği servisler. Başlıktakiler ve kapsamı anlatan cümlelerdekiler sayılır; "… geçerli değildir", "… kayıtlı
+    olmamalıdır" cümlesindeki ya da menüde tek başına duran ad ("Sınırsız ChatGPT") sayılmaz. Alt alta yazılmış servis listesi sayılır."""
+    bul = servisler(_TARIFE.sub(" ", kucuk(baslik)))
+    kisa: list[tuple[int, list[str]]] = []
+    for i, c in enumerate(cumle):
+        c = _TARIFE.sub(" ", c)
+        if len(c.split()) <= 4 and not re.search(r"\d|kazan|öde|geçerli|iade|indirim|hediye|üyeli|aboneli", c):
+            # tek başına satırda sosyal medya adı servisler()'de atlanır; listede mi menüde mi olduğuna aşağıda bakılır
+            kisa.append((i, servisler(c) or servisler("geçerli: " + c)))
+        elif not _SART.search(c) and (not _OLUMSUZ.search(c) or re.search(r"geçerlidir|kampanyaya dahildir", c)):
+            bul += servisler(c)
+    dolu = [(i, s) for i, s in kisa if s]
+    for i, s in dolu:
+        komsu = {x for j, y in dolu if j != i and abs(j - i) <= 3 for x in y} - set(s)
+        if komsu and (set(s) | komsu) - _SOSYAL:
+            bul += s
+    return list(dict.fromkeys(bul))
 
 
 def ilgili(baslik: str, t: str) -> tuple[bool, str]:
@@ -242,7 +308,7 @@ def magaza_okuma(cumle: list[str]) -> tuple[list[str], list[str], bool, str | No
         m = magazalar(c)
         if not m:
             continue
-        if re.search(r"bakiyesi|indir\b|tanımı yapabilir", c):
+        if re.search(r"bakiyesi|indir\b|tanımı yapabilir|indirim kodu|kodu gir", c):
             continue   # "Google Play bakiyesiyle ödenen", "App Store'da indir", "Faturana Yansıt tanımı yapabilirsiniz": ödeme yeri değil
         if "istisna" in c:
             istisna = c
@@ -267,7 +333,7 @@ def iade_zamani(cumle: list[str], baslangic: str | None, yil: int) -> dict:
     mt = re.search(r"(\d{1,2})\s+" + AY + r"\s+(\d{4}) tarihi(?:nde\b|ne kadar)", ty)
     mt2 = re.search(r"(\d{2})\.(\d{2})\.(\d{4}) tarihi(?:nde\b|ne kadar)", ty)
     tarih = _tarih(mt.group(1), mt.group(2), mt.group(3), yil) if mt else \
-        datetime.date(int(mt2.group(3)), int(mt2.group(2)), int(mt2.group(1))).isoformat() if mt2 else None
+        _iso(_gun(int(mt2.group(3)), int(mt2.group(2)), int(mt2.group(1)))) if mt2 else None
     mn = re.search(r"(?:takip eden|takiben|bir sonraki|sonraki|ertesi) (?:her )?(?:takvim )?ayın (?:en geç )?(?:ilk )?(\d+)\.?\s*(iş )?gün", ty) \
         or re.search(r"ayın kapanışını takip eden (?:ilk )?(\d+)\.?\s*(iş )?gün", ty)
     mg = re.search(r"(\d+)\s*(iş )?gün(?:ü)? (?:içerisinde|içinde|sonra)|(\d+)\s*(iş )?gününde", ty)
@@ -405,14 +471,14 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     # --- servisler ve mağaza
     # oyun içi alım servisleri (PUBG…) kampanyayı tek başına ilgili yapmaz; ama ilgili bir kampanyanın listesinde geçiyorsa yazılır
     # ("Steam, Epic Games, PlayStation Store, XBOX ve PUBG gibi")
-    s = servisler(t)
+    s = kampanya_servisleri(baslik, cumle)
     m, m_yok, kendisi, istisna = magaza_okuma(cumle)
     if not any(x in OYUN_PLATFORMLARI for x in s):
         s = [x for x in s if x not in ABONELIK_DEGIL]
     k["servisler"] = s
     # operatörün kendi servis paketi ("TV+ Aylık Paket"): metinde içerik olarak geçen servisler (HBO Max, S Sport…) kampanyanın
     # servisi değil; başlıkta servis varsa yalnız o
-    sb = [x for x in servisler(kucuk(baslik)) if x not in ABONELIK_DEGIL]
+    sb = [x for x in servisler(_TARIFE.sub(" ", kucuk(baslik))) if x not in ABONELIK_DEGIL]
     if ham["kurum"] in TEK_SERVIS_KURUMLARI and sb:
         k["servisler"] = s = sb
     # mağazanın kendisine verilen kampanya ("App Store'da 250 TL"): mağaza başlıkta geçiyorsa ya da hiç servis yoksa
@@ -420,6 +486,11 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     k["magaza_kampanyasi"] = mb or (m if not s else [])
     if k["magaza_kampanyasi"]:
         k["servisler"] = [x for x in s if x not in ("Google Play", "Apple TV+", "iTunes")] if mb else s
+
+    # başlık "dijital platformlarda", "yapay zekâ harcamalarına" diyor ama sayfa hangi servisler olduğunu yazmıyor: uygulama iade saymaz (KURALLAR 50)
+    k["servis_belirsiz"] = not k["servisler"] and not k["magaza_kampanyasi"] and any(x in kucuk(baslik) for x in GUCLU)
+    if k["servis_belirsiz"]:
+        kontrol.append("servis")
 
     # --- ödül
     odul: dict = {"tur": None, "birim": "TL", "deger_tipi": None, "oran": None, "tutar": None}
@@ -572,12 +643,10 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     m2 = re.search(r"(\d{1,2})\s*" + AY + r"?\s*(\d{4})?\s*[-–]\s*(\d{1,2})\s+" + AY + r"\s*(\d{4})?", t) \
         or re.search(r"(\d{1,2})\s+" + AY + r"\s+(\d{4})\s+(?:ile|ve)\s+(\d{1,2})\s+" + AY + r"\s+(\d{4}) tarihleri arasında", t)
     if m1:
-        bas = datetime.date(int(m1.group(3)), int(m1.group(2)), int(m1.group(1))).isoformat()
-        son = datetime.date(int(m1.group(6)), int(m1.group(5)), int(m1.group(4))).isoformat()
+        bas = _iso(_gun(int(m1.group(3)), int(m1.group(2)), int(m1.group(1))))
+        son = _iso(_gun(int(m1.group(6)), int(m1.group(5)), int(m1.group(4))))
     elif m2:
-        y2 = m2.group(6) or m2.group(3)
-        son = _tarih(m2.group(4), m2.group(5), y2, yil)
-        bas = _tarih(m2.group(1), m2.group(2) or m2.group(5), m2.group(3) or y2, yil)
+        bas, son = _aralik(m2.group(1), m2.group(2) or m2.group(5), m2.group(3), m2.group(4), m2.group(5), m2.group(6), bugun)
     m3 = re.search(r"son (?:geçerlilik|katılım) tarihi:?\s*(\d{1,2})\s+" + AY + r"\s+(\d{4})", t) \
         or re.search(r"son gün:?\s*(\d{2})\.(\d{2})\.(\d{4})", t) \
         or re.search(r"son gün:?\s*(\d{1,2})\s+" + AY + r"\s+(\d{4})", t) \
@@ -585,7 +654,7 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         or re.search(r"(\d{1,2})\s+" + AY + r"\s+(\d{4})(?:'?[a-zçğıöşü]*)?\s+(?:tarihine\s+)?kadar", t)
     if not son and m3:
         if m3.group(2).isdigit():
-            son = datetime.date(int(m3.group(3)), int(m3.group(2)), int(m3.group(1))).isoformat()
+            son = _iso(_gun(int(m3.group(3)), int(m3.group(2)), int(m3.group(1))))
         else:
             son = _tarih(m3.group(1), m3.group(2), m3.group(3), yil)
     if not son:
@@ -595,10 +664,13 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
         m5 = re.search(r"(\d{1,2})\s+" + AY + r"\s+(\d{4}) (?:saat \d{1,2}[:.]\d{2}\S*|tarihinde) sona er", t)
         m6 = re.search(r"kampanya (\d{1,2})\s+" + AY + r"\s+(\d{4}) saat \d{1,2}[:.]\d{2}\s*[-–]\s*\d{1,2}[:.]\d{2} arasında geçerli", t)
         if m4:
-            son = datetime.date(int(m4.group(3)), int(m4.group(2)), int(m4.group(1))).isoformat()
+            son = _iso(_gun(int(m4.group(3)), int(m4.group(2)), int(m4.group(1))))
         elif m5 or m6:
             son = _tarih(*(m5 or m6).groups()[:3], yil)
             bas = bas or (son if m6 else None)
+        elif m7 := re.search(r"(?<![\d.])(\d{1,2})\s+" + AY + r"(?:'?[a-zçğıöşü]*)?\s+(?:tarihine\s+)?kadar", t):
+            # yılı yazmayan son gün: "31 Ocak'a kadar"
+            son = _aralik(m7.group(1), m7.group(2), None, m7.group(1), m7.group(2), None, bugun)[1]
     k["donem"] = {"baslangic": bas, "bitis": son}
     if not son:
         kontrol.append("bitiş tarihi")
@@ -637,7 +709,9 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     k["kanal"] = kanal
 
     # --- kimler yararlanabilir
-    uy = {"yeni_musteri": bool(re.search(r"ilk kez [a-zçğıöşü ]*(?:kart|müşteri)|yeni müşterilere|yeni üyelere|son 30 gün içerisinde üye", t)),
+    # sayfada duran başka ürünün cümlesi ("YENİ MÜŞTERİLERE ÖZEL %37 FAİZ … VADELİ HESAP") bu kampanyanın şartı değil
+    tk = "\n".join(c for c in cumle if not re.search(r"faiz|vadeli", c))
+    uy = {"yeni_musteri": bool(re.search(r"ilk kez [a-zçğıöşü ]*(?:kart|müşteri)|yeni müşterilere|yeni üyelere|son 30 gün içerisinde üye", tk)),
           # servise ilk kez abone olanlar ("daha önce … abonesi olmamış", "ilk … üyeliği ödemesinde")
           "servise_yeni": bool(re.search(r"abonesi olmayan|abonesi olmamış|daha önce [a-zçğıöşü ]*abone|ilk [a-zçğıöşü+ ]*üyeliği ödeme|ilk kez abone", t)),
           # Faturana Yansıt hangi cüzdanın: Paycell → Turkcell hattı, Vodafone Pay → kart adı "Vodafone Pay"
@@ -653,6 +727,9 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
                                or bool(re.search(r"(?:ilk kez|ilk defa) (?:faturana yansıt|paycell|vodafone pay|[a-zçğıöşü]+ kart)[a-zçğıöşü]* ile (?:ilk )?(?:harcama|ödeme)", t)
                                        and not any(x["kosul"] == "ODEME_YOLUNU_KULLANMIS" for x in kd)),
           "on_kosul": None, "kart_notu": None, "birlesmez": "birleştirilemez" in t}
+    # "ilk Instagram Plus üyeliği ödemesinde": bir tek ödemeye, sonraki aylara değil
+    if re.search(r"ilk [a-zçğıöşü+ ]*üyeliği ödeme", t):
+        lim["musteri_basina_bir_kez"], lim["yenilenme"] = True, "KAMPANYA"
     on = [c for c in cumleler(metin) if re.search(r"son \d+ gün|en az [\d.]+ tl harcama yapman|yararlanabilmek için [a-zçğıöşü ]+ olması", kucuk(c))]
     if on:
         uy["on_kosul"] = on[0]
@@ -741,6 +818,7 @@ def kopyalari_birlestir(kampanyalar: list[dict]) -> list[dict]:
 def denetle(kampanyalar: list[dict]) -> tuple[list[dict], list[dict], list[dict]]:
     """Yazmadan önceki son denetim (Antigravity 4. tur, D4-003): uygulamayı yanlış hesaba götürecek kayıt yayına çıkmaz.
     Elenir:  - ödülü yüzde ama oranı 0 / okunamamış (uygulama %0 hesaplar)
+             - bitişi başlangıcından önce (tarih yanlış okunmuş)
              - ne servisi ne mağazası var (uygulama hiçbir aboneliğe eşleyemez; spor salonu, gazete gibi katalog dışı üyelikler)
     Yayında kalır, raporda uyarılır:
              - başlangıç da bitiş de yok (çoğu operatörün süresiz teklifi; bitmiş olabilir, elle bakılmalı)
@@ -750,7 +828,10 @@ def denetle(kampanyalar: list[dict]) -> tuple[list[dict], list[dict], list[dict]
         neden = []
         if k["odul"]["deger_tipi"] == "YUZDE" and not (k["odul"]["oran"] or 0) > 0:
             neden.append("yüzde ödülün oranı 0 ya da okunamadı")
-        if not k["servisler"] and not k.get("magaza_kampanyasi"):
+        d1, d2 = k["donem"]["baslangic"], k["donem"]["bitis"]
+        if d1 and d2 and d1 > d2:
+            neden.append("bitiş tarihi başlangıçtan önce")
+        if not k["servisler"] and not k.get("magaza_kampanyasi") and not k.get("servis_belirsiz"):
             neden.append("servis yok (katalogdaki hiçbir aboneliğe eşlenemez)")
         if neden:
             elenen.append({"id": k["id"], "kurum": k["kurum"], "baslik": k["baslik"], "kaynak": k["kaynak"], "denetim": neden})
@@ -766,18 +847,22 @@ def denetle(kampanyalar: list[dict]) -> tuple[list[dict], list[dict], list[dict]
 def calistir(bugun: datetime.date | None = None) -> dict:
     bugun = bugun or datetime.date.today()
     ham = json.loads((KOK / "veri" / "ham.json").read_text(encoding="utf-8"))
-    secilen, elenen = [], []
+    secilen, elenen, hatalar = [], [], []
     for kurum, kayit in ham["kaynaklar"].items():
         # aynı kurumun birden çok kampanyasında görünen resim kampanyanın değil sitenin resmidir (logo, genel afiş)
         sayi_ = collections.Counter(h.get("gorsel") for h in kayit["kampanyalar"] if h.get("gorsel"))
         for h in kayit["kampanyalar"]:
             if h.get("gorsel") and sayi_[h["gorsel"]] > 1:
                 h = {**h, "gorsel": None}
-            ok, neden = ilgili(h["baslik"], kucuk(h["metin"]))
+            try:
+                ok, neden = ilgili(h["baslik"], kucuk(h["metin"]))
+                k = ayir(h, bugun) if ok else None
+            except Exception as hata:   # okunamayan tek sayfa bütün listeyi durdurmaz; raporda görünür
+                hatalar.append({"kurum": kurum, "baslik": h["baslik"], "kaynak": h["url"], "hata": f"{type(hata).__name__}: {hata}"[:200]})
+                continue
             if not ok:
                 elenen.append({"kurum": kurum, "baslik": h["baslik"], "neden": neden})
                 continue
-            k = ayir(h, bugun)
             k["ilgi"] = neden
             # ödülü olmayan tanıtım sayfası ("Tüm aboneliklerin tek ekranda"); yalnız metinde abonelik geçen ve ödül değeri
             # olmayan sayfa da tanıtımdır ("İstanbulkart Plus ile dijital platform üyeliklerini yönet")
@@ -791,4 +876,4 @@ def calistir(bugun: datetime.date | None = None) -> dict:
     yayin, denetim_elenen, denetim_uyari = denetle([k for k in secilen if not k["bitti"]])
     return {"surum": 1, "uretim": ham["tarih"], "kampanyalar": yayin,
             "bitenler": [k["id"] for k in secilen if k["bitti"]], "elenenler": elenen,
-            "denetim_elenenler": denetim_elenen, "denetim_uyarilar": denetim_uyari}
+            "denetim_elenenler": denetim_elenen, "denetim_uyarilar": denetim_uyari, "hatalar": hatalar}

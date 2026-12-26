@@ -144,7 +144,13 @@
      "fiyat": 7999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "premium-lite.month"
+     "kimlik": "premium-lite.month",
+     "yerler": {
+      "app_store": {
+       "fiyat": 9999,
+       "tarih": "2026-12"
+      }
+     }
     },
     {
      "ad": "Premium Öğrenci",
@@ -160,7 +166,13 @@
      "fiyat": 11999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "premium-bireysel.month"
+     "kimlik": "premium-bireysel.month",
+     "yerler": {
+      "app_store": {
+       "fiyat": 15999,
+       "tarih": "2026-12"
+      }
+     }
     },
     {
      "ad": "Premium Aile",
@@ -168,7 +180,13 @@
      "fiyat": 23999,
      "tarih": "2026-12",
      "not": "",
-     "kimlik": "premium-aile.month"
+     "kimlik": "premium-aile.month",
+     "yerler": {
+      "app_store": {
+       "fiyat": 31999,
+       "tarih": "2026-12"
+      }
+     }
     },
     {
      "ad": "Premium Bireysel Yıllık",
@@ -1538,30 +1556,6 @@
      "tarih": "2026-11",
      "not": "",
      "kimlik": "super-lig.month"
-    },
-    {
-     "ad": "4K/HDR",
-     "donem": "month",
-     "fiyat": 149999,
-     "tarih": "2026-12",
-     "not": "",
-     "kimlik": "4k-hdr-app-store-tr.month",
-     "yer": "app_store",
-     "eski_adlar": [
-      "4K/HDR (App Store TR)"
-     ]
-    },
-    {
-     "ad": "Mobile",
-     "donem": "month",
-     "fiyat": 49999,
-     "tarih": "2026-12",
-     "not": "",
-     "kimlik": "mobile-app-store-tr.month",
-     "yer": "app_store",
-     "eski_adlar": [
-      "Mobile (App Store TR)"
-     ]
     }
    ]
   },
@@ -1966,10 +1960,16 @@
     {
      "ad": "Pro",
      "donem": "month",
-     "fiyat": 9999,
+     "fiyat": 23999,
      "tarih": "2026-12",
-     "not": "dogrula",
-     "kimlik": "pro.month"
+     "not": "",
+     "kimlik": "pro.month",
+     "gecmis": [
+      {
+       "fiyat": 9999,
+       "degisti": "2026-12"
+      }
+     ]
     },
     {
      "ad": "Teams",
@@ -7831,8 +7831,8 @@
     {
      "ad": "Telegram Premium (aylık)",
      "donem": "month",
-     "fiyat": null,
-     "tarih": "",
+     "fiyat": 18999,
+     "tarih": "2026-12",
      "not": "",
      "kimlik": "telegram-premium-aylik-ios.month",
      "yer": "app_store",

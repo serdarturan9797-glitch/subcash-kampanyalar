@@ -105,5 +105,54 @@ class Karsilastirma(unittest.TestCase):
         self.assertEqual([], f.web_oku("Standart plan: Ayda 389,99 TL Standart plan: Ayda 1,99 TL", p)[0])
 
 
+class Yayinci(unittest.TestCase):
+    """Adı benzeyen başka uygulamanın fiyatı okunmaz (2026-12-26: Higgsfield'i "Felix Lindner" yayınlıyordu)."""
+    APP = '<script>{"author":{"@type":"Organization","name":"%s","url":"https://apps.apple.com/tr/developer/x/id1"}}</script>'
+    PLAY = '<a href="/store/apps/dev?id=57"><span>%s</span></a>'
+
+    def test_yayinci_okunur(self):
+        self.assertEqual("Higgsfield, Inc.", m.yayinci(self.APP % "Higgsfield, Inc."))
+        self.assertEqual("Box", m.yayinci(self.PLAY % "Box"))
+        self.assertIsNone(m.yayinci("<html></html>"))
+
+    def test_yanlis_yayinci_hata(self):
+        k = {"yayinci": {"app_store": "Higgsfield, Inc."}}
+        with self.assertRaises(ValueError):
+            f.dogru_uygulama(self.APP % "Felix Lindner", k, "app_store")
+        for ad in ("Higgsfield, Inc.", "HIGGSFIELD INC"):
+            f.dogru_uygulama(self.APP % ad, k, "app_store")
+        f.dogru_uygulama("<html></html>", k, "app_store")   # okunamadı: engellemez
+        f.dogru_uygulama(self.APP % "Felix Lindner", {}, "app_store")
+
+    def test_her_kaynagin_yayincisi_yazili(self):
+        import json
+        with open(f.KAYNAKLAR, encoding="utf-8") as d:
+            kay = json.load(d)
+        self.assertEqual([], [(s, y) for s, k in kay.items() for y in ("app_store", "google_play") if k.get(y) and not (k.get("yayinci") or {}).get(y)])
+
+
+class ResmiKaynak(unittest.TestCase):
+    """Sahibinin kuralı (2026-12-26): fiyat yalnız servisin kendi sitesinden ya da mağazadan, Türkiye fiyatı; haber ve karşılaştırma sitesi olmaz."""
+    # sitesi başka adreste duran servislerin yine kendi firmasına ait adresleri
+    AYNI_FIRMA = {"Amazon Prime": "amazon.com.tr", "Max": "hbomax.com", "iCloud+": "apple.com", "OneDrive": "microsoft.com"}
+
+    @staticmethod
+    def alan(adres):
+        from urllib.parse import urlparse
+        p = urlparse(adres if "//" in adres else "https://" + adres).netloc.lower().removeprefix("www.").split(".")
+        return ".".join(p[-3:]) if len(p) > 2 and len(p[-1]) == 2 and p[-2] in ("com", "net", "org", "gov") else ".".join(p[-2:])
+
+    def test_web_kaynagi_servisin_kendi_sitesi(self):
+        import json
+        import os
+        with open(f.KAYNAKLAR, encoding="utf-8") as d:
+            kay = json.load(d)
+        with open(os.path.join(f.KOK, "servisler.json"), encoding="utf-8") as d:
+            site = {s["id"]: s.get("site") or "" for s in json.load(d)["servisler"]}
+        yabanci = [(s, w["url"]) for s, k in kay.items() for w in k.get("web") or []
+                   if self.alan(w["url"]) not in (self.alan(site.get(s, "")), self.AYNI_FIRMA.get(s))]
+        self.assertEqual([], yabanci)
+
+
 if __name__ == "__main__":
     unittest.main()

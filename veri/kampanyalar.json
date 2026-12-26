@@ -13,6 +13,7 @@
     "app_store",
     "google_play"
    ],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -101,6 +102,7 @@
     "PUBG Mobile"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -185,6 +187,7 @@
     "TOD"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -263,6 +266,7 @@
     "Claude"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -339,6 +343,7 @@
     "Ubisoft+"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "PUAN",
     "birim": "Puan",
@@ -435,6 +440,7 @@
     "Frink"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -533,6 +539,7 @@
     "Instagram"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -549,9 +556,9 @@
     "en_az_harcama": null,
     "tek_islemde": false,
     "aylik_islem_siniri": 1,
-    "musteri_basina_bir_kez": false,
+    "musteri_basina_bir_kez": true,
     "ilk_harcama": false,
-    "yenilenme": "AYLIK",
+    "yenilenme": "KAMPANYA",
     "limit_kime": "KISI",
     "ortak_limit": false
    },
@@ -636,6 +643,7 @@
     "Spotify"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -734,6 +742,7 @@
     "app_store",
     "google_play"
    ],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -833,6 +842,7 @@
     "Amazon Prime"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -929,6 +939,7 @@
     "YouTube Premium"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -1023,9 +1034,11 @@
    "kaynak": "https://paycell.com.tr/kampanyalar/instagram-ve-x-te-aninda-yuzde-20-nakit-iade",
    "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2026/06/600x600-1.jpg",
    "servisler": [
-    "Instagram"
+    "Instagram",
+    "X Premium"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -1129,6 +1142,7 @@
     "VEED"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -1221,6 +1235,7 @@
     "PlayStation"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -1316,6 +1331,7 @@
     "Spotify"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -1413,6 +1429,7 @@
     "Xbox Game Pass"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -1502,10 +1519,11 @@
    "gorsel": "https://f4wbrznqapjb.merlincdn.net/wp-content/uploads/2025/09/600x600-6.jpg",
    "servisler": [
     "YouTube Premium",
-    "YouTube Music",
-    "Exxen"
+    "Exxen",
+    "YouTube Music"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -1616,6 +1634,7 @@
     "YouTube Music"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -1721,6 +1740,7 @@
     "Steam"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -1817,6 +1837,7 @@
     "Epic Games"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -1918,9 +1939,11 @@
     "MUBI",
     "GAİN",
     "TV+",
-    "TOD"
+    "TOD",
+    "Max"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -2016,6 +2039,7 @@
     "Netflix"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -2114,6 +2138,7 @@
     "app_store",
     "google_play"
    ],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -2218,6 +2243,7 @@
     "PlayStation"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -2302,6 +2328,7 @@
     "Steam"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -2387,6 +2414,7 @@
     "Netflix"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -2478,6 +2506,7 @@
     "Spotify"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -2569,6 +2598,7 @@
     "YouTube Premium"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -2661,6 +2691,7 @@
     "Netflix"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -2746,6 +2777,7 @@
     "Spotify"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -2831,6 +2863,7 @@
     "YouTube Premium"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -2917,6 +2950,7 @@
     "ChatGPT"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -3001,6 +3035,7 @@
     "GAİN"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -3083,6 +3118,7 @@
     "ChatGPT"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -3161,6 +3197,7 @@
     "Disney+"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -3245,6 +3282,7 @@
     "Max"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -3327,6 +3365,7 @@
     "Shahid"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -3410,6 +3449,7 @@
     "Hepsiburada"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -3493,6 +3533,7 @@
     "Spotify"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -3576,6 +3617,7 @@
     "YouTube Premium"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -3659,6 +3701,7 @@
     "Netflix"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -3743,6 +3786,7 @@
     "Gemini"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -3828,6 +3872,7 @@
     "Xbox Game Pass"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -3916,6 +3961,7 @@
     "Spotify"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -3999,6 +4045,7 @@
     "Spotify"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -4128,6 +4175,7 @@
     "Türk Telekom"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -4225,11 +4273,12 @@
    "kaynak": "https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanyalari",
    "gorsel": "https://www.bonus.com.tr/assets/images/imported/steam_300926.jpg",
    "servisler": [
+    "Steam",
     "GeForce NOW",
-    "iTunes",
-    "Steam"
+    "iTunes"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "PUAN",
     "birim": "Bonus",
@@ -4331,6 +4380,7 @@
     "Theatre Clix"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -4427,6 +4477,7 @@
     "S Sport+"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "PUAN",
     "birim": "Mil",
@@ -4525,6 +4576,7 @@
     "Amazon Prime"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "PUAN",
     "birim": "Mil",
@@ -4636,6 +4688,7 @@
     "Gemini"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "PUAN",
     "birim": "Mil",
@@ -4750,6 +4803,7 @@
     "GAİN"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "PUAN",
     "birim": "ParaPuan",
@@ -4853,6 +4907,7 @@
     "GAİN"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "PUAN",
     "birim": "Worldpuan",
@@ -4944,6 +4999,7 @@
     "Gemini"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -5039,6 +5095,7 @@
     "Spotify"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -5133,6 +5190,7 @@
     "Xbox Game Pass"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -5222,6 +5280,7 @@
     "Trendyol Plus"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -5319,6 +5378,7 @@
     "Spotify"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -5410,6 +5470,7 @@
    "magaza_kampanyasi": [
     "google_play"
    ],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -5420,7 +5481,7 @@
    },
    "limitler": {
     "toplam_tavan": null,
-    "aylik_tavan": 256.0,
+    "aylik_tavan": 257.0,
     "islem_tavani": null,
     "harcama_tabani": null,
     "en_az_harcama": 258.0,
@@ -5476,7 +5537,7 @@
    ],
    "sorulacak": [],
    "kontrol": [
-    "üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 23.12.2026 alış kuru)",
+    "üst sınır dövizle: 5 USD ≈ 257 TL (TCMB 25.12.2026 alış kuru)",
     "iade zamanı"
    ],
    "bitti": false,
@@ -5498,6 +5559,7 @@
     "GAİN"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "PUAN",
     "birim": "Jest Lira",
@@ -5592,6 +5654,7 @@
     "Exxen"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -5685,6 +5748,7 @@
     "Max"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -5778,6 +5842,7 @@
     "Disney+"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -5871,6 +5936,7 @@
     "Steam"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -5964,6 +6030,7 @@
     "PlayStation"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -6057,6 +6124,7 @@
     "ChatGPT"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -6150,6 +6218,7 @@
     "Netflix"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -6244,6 +6313,7 @@
     "app_store",
     "google_play"
    ],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -6341,6 +6411,7 @@
     "YouTube Premium"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -6434,6 +6505,7 @@
     "Spotify"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -6527,6 +6599,7 @@
     "ChatGPT"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -6616,15 +6689,16 @@
    "kaynak": "https://hayatfinans.com.tr/kampanyalar/biz-kart-dijital-uyelikler-kampanyasi",
    "gorsel": "https://hayatfinans.com.tr/getmedia/649fadfe-f26a-4a2a-905b-8b49fa3647de/Dijital-Uyelikler-888x567",
    "servisler": [
-    "YouTube Premium",
-    "Netflix",
-    "Spotify",
-    "Max",
-    "ChatGPT",
     "tabii",
+    "Spotify",
+    "Netflix",
+    "ChatGPT",
+    "Max",
+    "YouTube Premium",
     "TOD"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -6744,6 +6818,7 @@
     "Xbox Game Pass"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "PUAN",
     "birim": "Bonus",
@@ -6781,7 +6856,7 @@
     "belirsiz": false
    },
    "uygunluk": {
-    "yeni_musteri": true,
+    "yeni_musteri": false,
     "servise_yeni": false,
     "odeme_yolu": null,
     "operator": null,
@@ -6813,12 +6888,7 @@
     "Kazanılan puan, işleminizin gerçekleştiği gün kartınıza yansıtılacaktır. Kullanılmayan puanlar yükleme tarihinden 15 gün sonra geri alınacaktır.",
     "TEB kampanya koşullarını değiştirme ve kampanyayı durdurma hakkını saklı tutar."
    ],
-   "sorulacak": [
-    {
-     "kod": "yeni_musteri",
-     "soru": "Bu kurumun yeni müşterisi misin?"
-    }
-   ],
+   "sorulacak": [],
    "kontrol": [
     "bitiş tarihi",
     "tarih yok (bitmiş olabilir)"
@@ -6837,6 +6907,7 @@
     "Digiturk"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -6934,6 +7005,7 @@
     "beIN CONNECT"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -7036,6 +7108,7 @@
     "PUBG Mobile"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -7137,6 +7210,7 @@
     "Theatre Clix"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -7246,6 +7320,7 @@
     "tabii"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -7348,6 +7423,7 @@
     "S Sport+"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -7447,10 +7523,13 @@
    "gorsel": "https://cdn.nkolay.com/Photos/2035-slider-kasim.webp",
    "servisler": [
     "Midjourney",
+    "ChatGPT",
     "Claude",
-    "Gemini"
+    "Gemini",
+    "Poe"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -7539,12 +7618,16 @@
    "gorsel": "https://cdn.nkolay.com/Photos/1992-ptdijitalslider.webp",
    "servisler": [
     "YouTube Premium",
+    "Amazon Prime",
+    "Disney+",
     "Netflix",
     "tabii",
+    "TOD",
     "Exxen",
     "MUBI"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -7639,6 +7722,7 @@
     "S Sport+"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -7736,12 +7820,17 @@
    "kaynak": "https://www.nkolay.com/kampanyalar/dijital-platform-odemesi-iade-kampanyasi",
    "gorsel": "https://cdn.nkolay.com/Photos/1750-dijitalplatformslider.webp",
    "servisler": [
+    "Amazon Prime",
+    "Disney+",
+    "S Sport+",
     "Netflix",
     "tabii",
+    "TOD",
     "Exxen",
     "MUBI"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -7830,6 +7919,7 @@
    "magaza_kampanyasi": [
     "google_play"
    ],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -7840,7 +7930,7 @@
    },
    "limitler": {
     "toplam_tavan": null,
-    "aylik_tavan": 256.0,
+    "aylik_tavan": 257.0,
     "islem_tavani": null,
     "harcama_tabani": null,
     "en_az_harcama": 258.0,
@@ -7900,7 +7990,7 @@
    ],
    "sorulacak": [],
    "kontrol": [
-    "üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 23.12.2026 alış kuru)"
+    "üst sınır dövizle: 5 USD ≈ 257 TL (TCMB 25.12.2026 alış kuru)"
    ],
    "bitti": false,
    "ilgi": "mağaza"
@@ -7926,6 +8016,7 @@
     "TOD"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -8021,6 +8112,7 @@
     "Amazon Prime"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -8099,6 +8191,7 @@
     "Spotify"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -8177,6 +8270,7 @@
     "S Sport+"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -8270,6 +8364,7 @@
     "Claude"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -8345,10 +8440,11 @@
    "kaynak": "https://www.getirfinans.com/kampanyalar/tod/",
    "gorsel": null,
    "servisler": [
-    "Digiturk",
-    "TOD"
+    "TOD",
+    "Digiturk"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -8447,6 +8543,7 @@
     "Exxen"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -8541,6 +8638,7 @@
    "magaza_kampanyasi": [
     "app_store"
    ],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -8629,6 +8727,7 @@
     "tabii"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -8719,10 +8818,11 @@
    "kaynak": "https://www.paraf.com.tr/tr/kampanyalar/diger-firsatlar/digiturkte-1000tl-parafpara.html",
    "gorsel": "https://www.paraf.com.tr/content/dam/parafcard/images/campaigns/diger-firsatlar/2026/kasim/digiturk-600x960.jpg",
    "servisler": [
-    "beIN CONNECT",
-    "Digiturk"
+    "Digiturk",
+    "beIN CONNECT"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -8829,6 +8929,7 @@
     "Amazon Prime"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -8922,6 +9023,7 @@
     "tabii"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -9016,6 +9118,7 @@
     "TOD"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -9129,6 +9232,7 @@
     "TV+"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -9248,6 +9352,7 @@
     "TV+"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -9367,6 +9472,7 @@
     "TV+"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -9489,6 +9595,7 @@
     "Lifebox"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "INDIRIM",
     "birim": "TL",
@@ -9602,6 +9709,7 @@
     "Lifebox"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "INDIRIM",
     "birim": "TL",
@@ -9704,6 +9812,7 @@
     "Lifebox"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -9813,6 +9922,7 @@
     "Fizy"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "INDIRIM",
     "birim": "TL",
@@ -9931,6 +10041,7 @@
     "YouTube Premium"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -10050,6 +10161,7 @@
     "Spotify"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -10134,6 +10246,7 @@
    "magaza_kampanyasi": [
     "google_play"
    ],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -10144,7 +10257,7 @@
    },
    "limitler": {
     "toplam_tavan": null,
-    "aylik_tavan": 256.0,
+    "aylik_tavan": 257.0,
     "islem_tavani": null,
     "harcama_tabani": null,
     "en_az_harcama": 258.0,
@@ -10216,7 +10329,7 @@
     }
    ],
    "kontrol": [
-    "üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 23.12.2026 alış kuru)"
+    "üst sınır dövizle: 5 USD ≈ 257 TL (TCMB 25.12.2026 alış kuru)"
    ],
    "bitti": false,
    "ilgi": "mağaza"
@@ -10228,11 +10341,10 @@
    "kaynak": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Taraftari-oldugunuz-takimin-mac-coskusunu-TOD-Taraftar-Paketiyle-yakalayin-",
    "gorsel": "https://www.ziraatdinamik.com.tr/SiteAssets/compaigns/Taraftari-oldugunuz-takimin-mac-coskusunu-TOD-Taraftar-Paketiyle-yakalayin-_Detail.jpg",
    "servisler": [
-    "beIN CONNECT",
-    "Digiturk",
     "TOD"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -10332,6 +10444,7 @@
     "Lifebox"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "INDIRIM",
     "birim": "TL",
@@ -10424,6 +10537,7 @@
     "S Sport+"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "INDIRIM",
     "birim": "TL",
@@ -10513,6 +10627,7 @@
     "Fizy"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "INDIRIM",
     "birim": "TL",
@@ -10609,11 +10724,10 @@
    "kaynak": "https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Sadakatinizin-coskusunu-TOD-Taraftar-Paketi---Eglence-Paketi-ile-kutlayin--",
    "gorsel": "https://www.ziraatdinamik.com.tr/SiteAssets/compaigns/Sadakatinizin-coskusunu-TOD-Taraftar-Paketi---Eglence-Paketi-ile-kutlayin--_Detail.jpg",
    "servisler": [
-    "beIN CONNECT",
-    "Digiturk",
     "TOD"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -10704,6 +10818,7 @@
    "magaza_kampanyasi": [
     "google_play"
    ],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -10714,7 +10829,7 @@
    },
    "limitler": {
     "toplam_tavan": null,
-    "aylik_tavan": 256.0,
+    "aylik_tavan": 257.0,
     "islem_tavani": null,
     "harcama_tabani": null,
     "en_az_harcama": 258.0,
@@ -10799,121 +10914,10 @@
    ],
    "sorulacak": [],
    "kontrol": [
-    "üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 23.12.2026 alış kuru)"
+    "üst sınır dövizle: 5 USD ≈ 257 TL (TCMB 25.12.2026 alış kuru)"
    ],
    "bitti": false,
    "ilgi": "mağaza"
-  },
-  {
-   "id": "anadolubank:harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
-   "kurum": "Anadolubank",
-   "baslik": "Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı!",
-   "kaynak": "https://www.anadolubank.com.tr/kampanya/harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
-   "gorsel": null,
-   "servisler": [],
-   "magaza_kampanyasi": [
-    "google_play"
-   ],
-   "odul": {
-    "tur": "INDIRIM",
-    "birim": "TL",
-    "deger_tipi": "YUZDE",
-    "oran": 20.0,
-    "tutar": null,
-    "kademeler": []
-   },
-   "limitler": {
-    "toplam_tavan": null,
-    "aylik_tavan": null,
-    "islem_tavani": null,
-    "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": false,
-    "ilk_harcama": false,
-    "yenilenme": null,
-    "limit_kime": null,
-    "ortak_limit": false
-   },
-   "donem": {
-    "baslangic": null,
-    "bitis": "2026-12-31"
-   },
-   "kanal": {
-    "kanallar": [
-     "google_play"
-    ],
-    "yalniz_web": false,
-    "not": null,
-    "belirsiz": false
-   },
-   "uygunluk": {
-    "yeni_musteri": false,
-    "servise_yeni": false,
-    "odeme_yolu": null,
-    "operator": null,
-    "katilim_gerekli": false,
-    "kimlik_dogrulama": false,
-    "odeme_yoluna_yeni": false,
-    "on_kosul": null,
-    "kart_notu": null,
-    "birlesmez": true
-   },
-   "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
-    "tarih": null
-   },
-   "kosullar": [
-    "● Kampanyadan",
-    "faydalanmak için ‘Kod Al’ butonunu tıklayarak katılım şifrenizi almanız",
-    "gerekmektedir. Şifrenizi aldıktan sonra https://hbrturkiye.com// üzerinden",
-    "yapacağınız alışverişlerde ve Google Play uygulamasında İndirim Kodu bölümüne,",
-    "aldığınız kodu girerek indirimden faydalanabilirsiniz.",
-    "● Her",
-    "kupon kodu tek kullanımlıktır.",
-    "● Kampanya",
-    "diğer kampanyalar ile birleştirilemez.",
-    "● Anadolubank",
-    "ve Harward Business Review kampanyayı durdurma ve değişiklik yapma hakkına",
-    "sahiptir.",
-    "Kampanya başlangıç tarihi: 26.09.2024",
-    "Kampanya bitiş tarihi: 31.12.2026",
-    "Anadolubanklı Ol",
-    "İndirmek için QR kodu okutun",
-    "Faydalı Sayfalar",
-    "Güvenlik",
-    "Sözleşmeler ve Bilgi Formları",
-    "Duyurular",
-    "Zaman Aşımı",
-    "Engelsiz Bankacılık",
-    "Dijital Hesap Kurye Takibi",
-    "Terimler Sözlüğü",
-    "Yuvam Hesap",
-    "Kredi Kartı Ekstre Görüntüle",
-    "Anadolubanklı Ol",
-    "Renkli Hesap Başvuru",
-    "Kredi Başvurusu",
-    "Firma Maaş Hesabı",
-    "Değerli Sitelerimiz",
-    "Webborsam",
-    "Anadolu Yatırım",
-    "Anadolu Leasing",
-    "Anadolu Factoring",
-    "İK Portal",
-    "Hakkımızda",
-    "Anadolubank'ı Tanıyın",
-    "Yatırımcı İlişkileri"
-   ],
-   "sorulacak": [],
-   "kontrol": [
-    "üst sınır",
-    "iade zamanı"
-   ],
-   "bitti": false,
-   "ilgi": "genel"
   },
   {
    "id": "türk telekom:muud-ve-tivibu-goda-mobil-odeme-ile-harca-kullanim-bedeli-odeme",
@@ -10926,6 +10930,7 @@
     "Muud"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "PUAN",
     "birim": "Puan",
@@ -11045,6 +11050,7 @@
     "YouTube Premium"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -11169,10 +11175,10 @@
    "kaynak": "https://bireysel.turktelekom.com.tr/mobil/kampanyalar/prime-netflix-tarifeleri-tivibu-go-kampanyasi",
    "gorsel": "https://bireysel.turktelekom.com.tr/tt-mobil/kampanyalar/PublishingImages/kampanya/prime-netflix-tivibugo.webp",
    "servisler": [
-    "Tivibu",
-    "Netflix"
+    "Tivibu"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -11292,6 +11298,7 @@
     "YouTube Premium"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "PUAN",
     "birim": "Puan",
@@ -11419,6 +11426,7 @@
     "Storytel"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -11528,6 +11536,7 @@
     "ChatGPT"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -11641,6 +11650,7 @@
     "Storytel"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "NAKIT",
     "birim": "TL",
@@ -11751,245 +11761,6 @@
    "ilgi": "servis"
   },
   {
-   "id": "vodafone:amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan",
-   "kurum": "Vodafone",
-   "baslik": "3 Ay Amazon Prime Üyeliği Vodafone'dan",
-   "kaynak": "https://www.vodafone.com.tr/kampanyalar/amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan",
-   "gorsel": "https://cms.vodafone.com.tr/static/img/content/26-01/16/web-sitesi-kampanya-karti_640x427_.jpg",
-   "servisler": [
-    "Amazon Prime"
-   ],
-   "magaza_kampanyasi": [],
-   "odul": {
-    "tur": "INDIRIM",
-    "birim": "TL",
-    "deger_tipi": "SABIT",
-    "oran": null,
-    "tutar": 300.0,
-    "kademeler": []
-   },
-   "limitler": {
-    "toplam_tavan": null,
-    "aylik_tavan": null,
-    "islem_tavani": null,
-    "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": true,
-    "ilk_harcama": false,
-    "yenilenme": null,
-    "limit_kime": null,
-    "ortak_limit": false
-   },
-   "donem": {
-    "baslangic": "2026-11-05",
-    "bitis": "2026-12-25"
-   },
-   "kanal": {
-    "kanallar": [],
-    "yalniz_web": false,
-    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
-    "belirsiz": true
-   },
-   "uygunluk": {
-    "yeni_musteri": false,
-    "servise_yeni": false,
-    "odeme_yolu": "Faturana Yansıt",
-    "operator": null,
-    "katilim_gerekli": true,
-    "kimlik_dogrulama": false,
-    "odeme_yoluna_yeni": false,
-    "on_kosul": "Kampanyadan, 13 Şubat 2026 itibariyle Vodafone'a son 30 gün içerisinde hattını taşıyarak veya yeni hat alarak gelen, faturasız hattan faturalı hatta geçen ya da aktif Vodafone Bireysel Faturalı abonesi olan herkes faydalanabilir.",
-    "kart_notu": null,
-    "birlesmez": false
-   },
-   "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
-    "tarih": null
-   },
-   "kosullar": [
-    "5 Kasım - 25 Aralık tarihleri arasında Amazon Prime üyeliğini aktifleştir, 300 TL hediye çekin 2 gün içinde kullanıma açılsın!",
-    "Fırsatı kaçırma, hediyeni 31 Aralık 2026'ya kadar kullan!",
-    "Prime Video",
-    "Prime Video ile ödüllü diziler ve filmler",
-    "Bedava ve Hızlı Teslimat",
-    "Prime’a özel ücretsiz aynı gün ve ertesi gün teslimat ayrıcalığı",
-    "Fırsatlar",
-    "Prime'a özel indirimler ve fırsatlara erken erişim",
-    "Prime Gaming",
-    "Prime Gaming ile ücretsiz oyunlar ve Twitch kanal aboneliği",
-    "1 Vodafone Yanımda uygulamasına giriş yapın",
-    "SMS ile iletilen linke tıklayın veya Yanımda’dan Avantajlar menüsü’nde bulunan Eğlence kategorisi içinde yer alan Dijital Üyelikler bölümünden «İlk 3 Ay Vodafone’dan Amazon Prime» paketine tıklayın.",
-    "2 Faturana Yansıt servisini açın",
-    "İlk 3 ay Vodafone’dan Amazon Prime üyeliği kampanyasından faydalanmak için Faturana Yansıt servisini açmanız gerekmektedir. Servisi açtıktan sonra bilgilendirmeleri okuyup onaylayarak «Devam et» butonuna tıklayın.",
-    "3 SMS doğrulama adımını tamamlayın",
-    "Telefonunuza gelen tek seferlik şifreyi girerek mobil ödeme onayını tamamlayın ve üyelik işlemleri için «Devam et» butonuna basın.",
-    "1 Vodafone Yanımda uygulamasına giriş yapın",
-    "SMS ile iletilen linke tıklayın veya Yanımda’dan Avantajlar menüsü’nde bulunan Eğlence kategorisi içinde yer alan Dijital Üyelikler bölümünden «İlk 3 Ay Vodafone’dan Amazon Prime» paketine tıklayın.",
-    "2 Faturana Yansıt servisini açın",
-    "İlk 3 ay Vodafone’dan Amazon Prime üyeliği kampanyasından faydalanmak için Faturana Yansıt servisini açmanız gerekmektedir. Servisi açtıktan sonra bilgilendirmeleri okuyup onaylayarak «Devam et» butonuna tıklayın.",
-    "3 SMS doğrulama adımını tamamlayın",
-    "Telefonunuza gelen tek seferlik şifreyi girerek mobil ödeme onayını tamamlayın ve üyelik işlemleri için «Devam et» butonuna basın.",
-    "4 İkinci doğrulama adımını tamamlayın",
-    "Telefon numaranızı ve SMS ile gelen tek seferlik şifreyi girerek aktivasyona devam edin.",
-    "5 Amazon Prime teklifini seçerek ilerleyin",
-    "Teklif sayfasında «Amazon’da aktive et» butonuna tıklayın.",
-    "6 Mevcut Amazon hesabınız ile giriş yapın veya yeni bir hesap yaratın",
-    "Aktivasyonunuzu tamamlamak için aktif Amazon Prime üyeliği olmayan bir hesabınıza ait e-mail ve şifre ile giriş yaparak veya yeni hesap oluşturarak Amazon Prime üyeliğinizi kullanmaya başlayın, alışveriş ve eğlencenin keyfini çıkarın!",
-    "4 İkinci doğrulama adımını tamamlayın",
-    "Telefon numaranızı ve SMS ile gelen tek seferlik şifreyi girerek aktivasyona devam edin.",
-    "5 Amazon Prime teklifini seçerek ilerleyin",
-    "Teklif sayfasında «Amazon’da aktive et» butonuna tıklayın.",
-    "6 Mevcut Amazon hesabınız ile giriş yapın veya yeni bir hesap yaratın",
-    "Aktivasyonunuzu tamamlamak için aktif Amazon Prime üyeliği olmayan bir hesabınıza ait e-mail ve şifre ile giriş yaparak veya yeni hesap oluşturarak Amazon Prime üyeliğinizi kullanmaya başlayın, alışveriş ve eğlencenin keyfini çıkarın!",
-    "Esaslar ve Diğer Merak Ettikleriniz",
-    "Esaslar",
-    "3 Ay Amazon Prime Üyeliği Kampanyası Esaslar",
-    "Kampanya kapsamında Amazon Prime Üyelik Paketi ile sunulan Amazon Prime üyeliği, ilk 3 ay boyunca Vodafone tarafından karşılanır. Bu 3 aylık süre boyunca Amazon Prime üyeliği için tüketiciden herhangi bir üyelik bedeli tahsil edilmez. Kampanyadan yararlanmak için gerekli aktivasyon adımlarının tamamlanması gerekmektedir.",
-    "3 ay geçerli Amazon Prime Promosyon Kampanyasından yararalanmak için Vodafone Bireysel Faturalı müşterisi olunmalıdır."
-   ],
-   "sorulacak": [
-    {
-     "kod": "kanal",
-     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
-    },
-    {
-     "kod": "katilim",
-     "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
-    }
-   ],
-   "kontrol": [
-    "kanal belirsiz",
-    "iade zamanı"
-   ],
-   "bitti": false,
-   "ilgi": "servis"
-  },
-  {
-   "id": "vodafone:findmykids-kampanyasi",
-   "kurum": "Vodafone",
-   "baslik": "FindMyKids'de 12 ay hediye abonelik",
-   "kaynak": "https://www.vodafone.com.tr/kampanyalar/findmykids-kampanyasi",
-   "gorsel": "https://cms.vodafone.com.tr/static/img/content/25-10/22/_640x427_.jpg",
-   "servisler": [
-    "ChatGPT"
-   ],
-   "magaza_kampanyasi": [],
-   "odul": {
-    "tur": "NAKIT",
-    "birim": "TL",
-    "deger_tipi": null,
-    "oran": null,
-    "tutar": null,
-    "kademeler": []
-   },
-   "limitler": {
-    "toplam_tavan": null,
-    "aylik_tavan": null,
-    "islem_tavani": null,
-    "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": false,
-    "ilk_harcama": false,
-    "yenilenme": "KAMPANYA",
-    "limit_kime": null,
-    "ortak_limit": false
-   },
-   "donem": {
-    "baslangic": null,
-    "bitis": null
-   },
-   "kanal": {
-    "kanallar": [],
-    "yalniz_web": false,
-    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
-    "belirsiz": true
-   },
-   "uygunluk": {
-    "yeni_musteri": false,
-    "servise_yeni": false,
-    "odeme_yolu": null,
-    "operator": "Vodafone",
-    "katilim_gerekli": false,
-    "kimlik_dogrulama": false,
-    "odeme_yoluna_yeni": false,
-    "on_kosul": null,
-    "kart_notu": "FindMyKids Uygulaması 1 yıllık abonelik hediye fırsatını kaçırmayın. 16 yaş altı gençlere ve ebeveynlere özel; ebeveyn güvenlik uygulaması 12 ay hediye! 1 yıllık abonelik hediye fırsatından faydalanma",
-    "birlesmez": false
-   },
-   "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
-    "tarih": null
-   },
-   "kosullar": [
-    "FindMyKids Uygulaması 1 yıllık abonelik hediye fırsatını kaçırmayın. 16 yaş altı gençlere ve ebeveynlere özel; ebeveyn güvenlik uygulaması 12 ay hediye! 1 yıllık abonelik hediye fırsatından faydalanmak için VodafoneYanımda içerisindeki Happy’den indirim kodunuzu alabilirsiniz.",
-    "Esaslar ve Diğer Merak Ettikleriniz",
-    "Esaslar",
-    "Kampanyadan faydalanmak Uygulama kullanımı için FindMyKids uygulaması ebeveynin telefonuna, Pingo uygulaması ise çocuğun telefonuna indirilmelidir.",
-    "Kodların son kullanım tarihi 31.12.2026’dır.",
-    "İndirim kodu ile beraber 12 ay geçerli ebeveyn kontrol uygulaması kullanıma aktif olacaktır.",
-    "12 ay geçerli abone kodu yalnızca 1 GSM tarafından 1 kere kullanılabilir olacaktır.",
-    "Klasik bağlılık grubuna üye olan müşteriler ilgili indirimden kampanya süresince 1 kez yararlanabilir.",
-    "Premium bağlılık grubuna üye olan Red müşterileri ilgili indirimden kampanya süresince 1 kez yararlanabilir.",
-    "Elite bağlılık grubuna üye olan Red müşterileri ilgili indirimden kampanya süresince 1 kez yararlanabilir.",
-    "Uygulama özellikleri IOS ve Android işletim sistemine göre değişebilmektedir.",
-    "Kampanya stoklarla sınırlıdır.",
-    "Kampanya kapsamında kazanılan indirimler, haklar ve/veya verilen kodlar promosyon amaçlıdır ve kişisel kullanım içindir. 3. kişilere satılamaz, devredilemez veya paraya çevrilemez.",
-    "Vodafone tarafından verilen indirimler, haklar ve/veya kodların suiistimal edildiği ya da para karşılığında satıldığı ve ya devredildiği tespit edilir ise kullanımlar engellenebilir.",
-    "Vodafone marka iş birlikteliklerini, marka itibarini korumak amacı ile gerekli gördüğü tedbirleri alabilir ve her türlü kanuni haklarını saklı tutar.",
-    "Ticari amaçlı oluşturulacak toplu siparişler kabul edilmeyecektir.",
-    "FindMyKids ve Vodafone kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
-    "6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamındaki Gizlilik ve Güvenlik Politikaları adresinden ulaşabilirsiniz.",
-    "Sıkça Sorulan Sorular",
-    "Find My Kids ücretsiz abonelik kampanyası, Vodafone Happy üzerinden alınan kod ile Find My Kids ebeveyn güvenlik uygulamasında 12 ay ücretsiz abonelik sağlayan bir kampanyadır.",
-    "Find My Kids; ebeveynlerin çocuklarının ekran süresini, kullandıkları uygulamaları ve içerikleri takip edebildiği, konum bilgisiyle güvenliği destekleyen kapsamlı bir uygulamadır. Bu sayede çocuğunuzun hem çevrim içi hem de gündelik hayatta güvende olmasını daha rahat takip edersiniz. Uygulama; anlık konum takibi, güvenli bölge bildirimleri ve ekran süresi sınırlama gibi özellikleriyle günlük kullanımda ebeveynlere pratik bir kontrol imkânı sunar.",
-    "Kampanya, 16 yaş altı çocuğu olan ebeveynler için geçerlidir. Yararlanmak için ebeveynin telefonuna Find My Kids, çocuğun telefonuna ise ona eşlik eden Pingo uygulamasının indirilmesi gerekir.",
-    "Find My Kids kampanyasına, Vodafone Yanımda uygulamasındaki Happy bölümünden aldığınız kodu, ilgili uygulamalar yüklendikten sonra Find My Kids’te ilgili alana girerek dahil olursunuz.",
-    "Adımlar şöyledir:",
-    "Vodafone Yanımda uygulamasını açın ve Happy bölümüne girin.",
-    "Find My Kids kampanyasını seçerek indirim kodunuzu alın.",
-    "Ebeveyn telefonuna Find My Kids, çocuğun telefonuna Pingo uygulamasını yükleyin.",
-    "Kampanya kodunu ilgili alana girerek 12 aylık ücretsiz aboneliği aktif edin.",
-    "Abonelik aktif edildikten sonra uygulamanın tüm ebeveyn kontrol özelliklerini 12 ay boyunca ücretsiz kullanabilirsiniz.",
-    "Find My Kids kampanyasından aşağıdaki Vodafone müşteri grupları yararlanabilir:",
-    "Klasik bağlılık grubundaki Vodafone müşterileri",
-    "Premium bağlılık grubundaki Red müşterileri",
-    "Elite bağlılık grubundaki Red müşterileri",
-    "Kampanyadan yararlanmak için ilgili müşteri grubunda yer almanız ve kodu Vodafone Yanımda uygulamasındaki Happy bölümünden almanız yeterlidir.",
-    "Find My Kids fırsatından tüm uygun müşteri grupları kampanya süresince 1 kez yararlanır.",
-    "Klasik grubundaki Vodafone müşterileri ile Premium ve Elite grubundaki Red müşterileri için kullanım hakkı kampanya süresince 1 defadır. Ayrıca her 12 aylık abonelik kodu yalnızca 1 GSM numarası tarafından 1 kez kullanılabilir. Kampanya stoklarla sınırlıdır; kodun kullanılmasıyla birlikte 12 ay geçerli ücretsiz abonelik başlar.",
-    "Instagram",
-    "Youtube",
-    "Facebook"
-   ],
-   "sorulacak": [
-    {
-     "kod": "kanal",
-     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
-    },
-    {
-     "kod": "odul",
-     "soru": "Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)"
-    }
-   ],
-   "kontrol": [
-    "ödül değeri",
-    "bitiş tarihi",
-    "kanal belirsiz",
-    "iade zamanı",
-    "tarih yok (bitmiş olabilir)"
-   ],
-   "bitti": false,
-   "ilgi": "genel"
-  },
-  {
    "id": "shell:shell-clubsmart-trendyol-plus-is-birligi.html",
    "kurum": "Shell",
    "baslik": "Shell ClubSmart ile Trendyol Plus’lılara Özel 75 TL Değerinde Smart Puan Hediye!",
@@ -11999,6 +11770,7 @@
     "Trendyol Plus"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "PUAN",
     "birim": "Puan",
@@ -12122,6 +11894,7 @@
     "TOD"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "BEDAVA_DONEM",
     "birim": "TL",
@@ -12234,10 +12007,11 @@
    "kaynak": "https://www.chippin.com/kampanyalar#O2LC1BE8UCJBFBUFOVVUA5YJNR49Z90Y",
    "gorsel": "https://asset.chippin.com/campaign/banner/Digiturkten_Chippine_ozel_Yildiz_Dolu_Full_Paket_199_TLAy_22102026_254_banner.png",
    "servisler": [
-    "beIN CONNECT",
-    "Digiturk"
+    "Digiturk",
+    "beIN CONNECT"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "INDIRIM",
     "birim": "TL",
@@ -12332,10 +12106,11 @@
    "kaynak": "https://www.chippin.com/kampanyalar#5KAZNT31YB10XB6ZJTI2PHXHVPUWVLUK",
    "gorsel": "https://asset.chippin.com/campaign/banner/Digiturkten_Chippine_ozel_Internet_Paketi_719_TLAy_22102026_341_banner.png",
    "servisler": [
-    "beIN CONNECT",
-    "Digiturk"
+    "Digiturk",
+    "beIN CONNECT"
    ],
    "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
    "odul": {
     "tur": "INDIRIM",
     "birim": "TL",
@@ -12439,6 +12214,7 @@
   "getirfinans:nakit-iade-21-haziran",
   "vakıf katılım:vakif-katilimli-olanlara-tabiiden-premium-uyelik",
   "şekerbank:sekerbank-troy-kart-troy-kartlilara-ozel-tv-premium-yillik-paket-kampanyasi",
+  "vodafone:amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan",
   "pazarama:yeni-pluslilara-tvplus-premiumx-hbo-max-hediye"
  ],
  "elenenler": [
@@ -15418,6 +15194,15 @@
    ]
   },
   {
+   "id": "anadolubank:harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
+   "kurum": "Anadolubank",
+   "baslik": "Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı!",
+   "kaynak": "https://www.anadolubank.com.tr/kampanya/harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
+   "denetim": [
+    "servis yok (katalogdaki hiçbir aboneliğe eşlenemez)"
+   ]
+  },
+  {
    "id": "anadolubank:gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati",
    "kurum": "Anadolubank",
    "baslik": "Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı!",
@@ -15431,6 +15216,15 @@
    "kurum": "Anadolubank",
    "baslik": "Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı!",
    "kaynak": "https://www.anadolubank.com.tr/kampanya/studio-plus-039-dan-3-aylik-ucretsiz-abonelik-firsati",
+   "denetim": [
+    "servis yok (katalogdaki hiçbir aboneliğe eşlenemez)"
+   ]
+  },
+  {
+   "id": "vodafone:findmykids-kampanyasi",
+   "kurum": "Vodafone",
+   "baslik": "FindMyKids'de 12 ay hediye abonelik",
+   "kaynak": "https://www.vodafone.com.tr/kampanyalar/findmykids-kampanyasi",
    "denetim": [
     "servis yok (katalogdaki hiçbir aboneliğe eşlenemez)"
    ]
@@ -15499,17 +15293,9 @@
    "denetim": [
     "başlangıç ve bitiş tarihi yok"
    ]
-  },
-  {
-   "id": "vodafone:findmykids-kampanyasi",
-   "kurum": "Vodafone",
-   "baslik": "FindMyKids'de 12 ay hediye abonelik",
-   "kaynak": "https://www.vodafone.com.tr/kampanyalar/findmykids-kampanyasi",
-   "denetim": [
-    "başlangıç ve bitiş tarihi yok"
-   ]
   }
  ],
+ "hatalar": [],
  "eski_veri": [
   "Hadi",
   "Opet",
@@ -15521,5 +15307,6 @@
   "Ziraat Katılım",
   "İstanbulkart",
   "Şekerbank"
- ]
+ ],
+ "okundular": {}
 }

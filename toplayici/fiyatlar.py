@@ -110,6 +110,15 @@ def web_oku(metin: str, paketler: list[dict]) -> tuple[list[dict], list[str]]:
     return bulunan, yok
 
 
+def dogru_uygulama(sayfa: str, kaynak: dict, yer: str) -> str:
+    """Mağaza sayfası beklenen yayıncının mı? Değilse hata: adı benzeyen başka bir uygulamanın fiyatı okunmaz (Higgsfield ve TOD böyle
+    yanlış okunuyordu, 2026-12-26). Yayıncısı okunamayan sayfa olduğu gibi kullanılır."""
+    bek, var = (kaynak.get("yayinci") or {}).get(yer), magaza.yayinci(sayfa)
+    if bek and var and not magaza.ayni_yayinci(bek, var):
+        raise ValueError(f"yayıncı farklı: beklenen {bek}, sayfada {var}")
+    return sayfa
+
+
 def oku(servis: dict, kaynak: dict, tarayici: Tarayici) -> dict:
     """Bir servisin üç kaynağı. Her kaynağın kendi hatası olur; biri okunamazsa ötekiler kalır."""
     r = {"okundu": datetime.date.today().isoformat(), "hata": {}}
@@ -118,14 +127,15 @@ def oku(servis: dict, kaynak: dict, tarayici: Tarayici) -> dict:
             for n in range(3):   # Apple ara sıra sayfayı fiyat listesi olmadan gönderiyor
                 if n:
                     time.sleep(8 * n)
-                r["app_store"] = magaza.app_store(getir(f"https://apps.apple.com/tr/app/id{kaynak['app_store']}", 2))
+                r["app_store"] = magaza.app_store(dogru_uygulama(getir(f"https://apps.apple.com/tr/app/id{kaynak['app_store']}", 2), kaynak, "app_store"))
                 if r["app_store"]:
                     break
         except Exception as e:
             r["hata"]["app_store"] = str(e)[:120]
     if kaynak.get("google_play"):
         try:
-            r["google_play"] = magaza.google_play(getir(f"https://play.google.com/store/apps/details?id={kaynak['google_play']}&hl=tr&gl=TR", 2), kaynak["google_play"])
+            r["google_play"] = magaza.google_play(dogru_uygulama(getir(f"https://play.google.com/store/apps/details?id={kaynak['google_play']}&hl=tr&gl=TR", 2), kaynak, "google_play"),
+                                                    kaynak["google_play"])
         except Exception as e:
             r["hata"]["google_play"] = str(e)[:120]
     for w in kaynak.get("web") or []:

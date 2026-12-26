@@ -22,19 +22,5 @@ $xml = @"
 </Task>
 "@
 Register-ScheduledTask -TaskName "SubCash fiyat okuma" -Xml $xml -Force | Out-Null
-$masa = Join-Path ([Environment]::GetFolderPath("Desktop")) "SubCash Fiyatlar"
-New-Item -ItemType Directory -Force $masa | Out-Null
-$k = (New-Object -ComObject WScript.Shell).CreateShortcut("$env:TEMP\subcash-simdi-oku.lnk")
-$k.TargetPath = "$env:SystemRoot\System32\schtasks.exe"; $k.Arguments = '/Run /TN "SubCash fiyat okuma"'; $k.WindowStyle = 7; $k.Save()
-Move-Item "$env:TEMP\subcash-simdi-oku.lnk" (Join-Path $masa "Şimdi oku.lnk") -Force   # COM Türkçe harfli yolu yazamayabiliyor
-@"
-SubCash Fiyatlar
-
-Her ayın 1'inde saat $Saat'te servis fiyatları kendiliğinden okunur. Bilgisayar o an kapalıysa açılınca başlar.
-
-Şimdi oku          okumayı hemen başlatır (arka planda çalışır, bitince bildirim çıkar)
-son-rapor          okunan fiyatların tam listesi
-onay-bekleyen      senin kararını bekleyen fiyatlar
-son-calisma        son çalışmanın günlüğü
-"@ | Out-File (Join-Path $masa "OKU.txt") -Encoding utf8
+# masaüstü klasörünü ve kısayolları otomatik_kur.ps1 kurar ("SubCash Otomatik GitHub")
 Write-Host "Kuruldu."

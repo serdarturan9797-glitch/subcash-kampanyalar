@@ -58,6 +58,23 @@ def google_play(sayfa: str, paket: str) -> tuple[int, int] | None:
     return (min(f), max(f)) if f else None
 
 
+def yayinci(sayfa: str) -> str | None:
+    """Mağaza sayfasındaki uygulamanın yayıncısı (App Store ve Google Play). Okunamazsa None."""
+    m = re.search(r'"author":\s*\{[^{}]*?"name":\s*"((?:[^"\\]|\\.)*)"', sayfa)
+    if m:
+        return json.loads('"' + m.group(1) + '"').strip()
+    m = re.search(r'href="/store/apps/dev(?:eloper)?\?id=[^"]*"[^>]*>(?:<span>)?(.*?)<', sayfa, re.S)
+    return _html.unescape(m.group(1)).strip() if m else None
+
+
+def ayni_yayinci(beklenen: str, okunan: str) -> bool:
+    """Büyük-küçük harf, noktalama ve "Inc." gibi ekler sayılmaz."""
+    def sade(s):
+        s = re.sub(r"[^\w ]", " ", s.replace("İ", "i").replace("I", "i").lower().replace("ı", "i"))
+        return [w for w in s.split() if w not in {"inc", "llc", "ltd", "limited", "gmbh", "corp", "corporation", "co", "incorporated"}]
+    return sade(beklenen) == sade(okunan)
+
+
 _YIL = re.compile(r"year|annual|yıllık|yillik|12[\s-]*(?:month|ay\b)|(?:1|one)[\s-]*(?:yr\b|yıl)|\byıl\b", re.I)
 _HAFTA = re.compile(r"week|hafta|\b7[\s-]*(?:day|gün)", re.I)
 _DIGER = re.compile(r"\b(?:2|3|6|24|36|two|three|six)[\s-]*(?:month|ay\b|year|yıl)|quarter|lifetime|ömür|one[\s-]*time|semi", re.I)

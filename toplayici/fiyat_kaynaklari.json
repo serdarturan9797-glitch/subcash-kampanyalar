@@ -24,7 +24,11 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Netflix, Inc.",
+   "google_play": "Netflix, Inc."
+  }
  },
  "TV+": {
   "app_store": 835880015,
@@ -46,7 +50,11 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "LIFECELL TV YAYIN VE ICERIK HIZMETLERI ANONIM SIRKETI",
+   "google_play": "LIFECELL TV YAYIN VE ICERIK HIZMETLERI A.S."
+  }
  },
  "Spotify": {
   "app_store": 324684580,
@@ -78,7 +86,11 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Spotify",
+   "google_play": "Spotify AB"
+  }
  },
  "YouTube Premium": {
   "app_store": 544007664,
@@ -110,7 +122,11 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Google",
+   "google_play": "Google LLC"
+  }
  },
  "Apple TV+": {},
  "Gemini": {
@@ -153,7 +169,11 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Google",
+   "google_play": "Google LLC"
+  }
  },
  "TorBox": {},
  "Amazon Prime": {
@@ -171,7 +191,11 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "AMZN Mobile LLC",
+   "google_play": "Amazon Mobile LLC"
+  }
  },
  "Apple Music": {
   "web": [
@@ -200,22 +224,38 @@
  "ESET": {
   "app_store": 6748311693,
   "uygulama": "ESET Mobile Security",
-  "google_play": "com.eset.ems2.gp"
+  "google_play": "com.eset.ems2.gp",
+  "yayinci": {
+   "app_store": "ESET, spol. s r.o.",
+   "google_play": "ESET"
+  }
  },
  "Perplexity": {
   "app_store": 1668000334,
   "uygulama": "Perplexity: AI Agent & Search",
-  "google_play": "ai.perplexity.app.android"
+  "google_play": "ai.perplexity.app.android",
+  "yayinci": {
+   "app_store": "Perplexity AI, Inc.",
+   "google_play": "PerplexityAI"
+  }
  },
  "Avast": {
   "app_store": 1276551855,
   "uygulama": "Avast Mobile Security, Privacy",
-  "google_play": "com.avast.android.mobilesecurity"
+  "google_play": "com.avast.android.mobilesecurity",
+  "yayinci": {
+   "app_store": "AVAST Software s.r.o",
+   "google_play": "Avast Software"
+  }
  },
  "AVG": {
   "app_store": 1473934066,
   "uygulama": "AVG Mobile Security",
-  "google_play": "com.antivirus"
+  "google_play": "com.antivirus",
+  "yayinci": {
+   "app_store": "AVG eCommerce CY Limited",
+   "google_play": "AVG Mobile"
+  }
  },
  "Microsoft 365": {
   "app_store": 586447913,
@@ -257,12 +297,20 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Microsoft Corporation",
+   "google_play": "Microsoft Corporation"
+  }
  },
  "Moviebase": {
   "app_store": 6795568303,
   "uygulama": "Moviebase: TV & Movie Tracker",
-  "google_play": "com.moviebase"
+  "google_play": "com.moviebase",
+  "yayinci": {
+   "app_store": "Christian Krueger",
+   "google_play": "Christian Krueger"
+  }
  },
  "Norton": {
   "app_store": 1278474169,
@@ -294,17 +342,29 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Gen Digital Inc.",
+   "google_play": "NortonMobile"
+  }
  },
  "Norton Cleaner": {
   "app_store": 6743531865,
   "uygulama": "Norton Cleaner: Phone Cleanup",
-  "google_play": "com.symantec.cleansweep"
+  "google_play": "com.symantec.cleansweep",
+  "yayinci": {
+   "app_store": "Gen Digital Inc.",
+   "google_play": "NortonMobile"
+  }
  },
  "CapCut": {
   "app_store": 1500855883,
   "uygulama": "CapCut: Video & Photo Editor",
-  "google_play": "com.lemon.lvoverseas"
+  "google_play": "com.lemon.lvoverseas",
+  "yayinci": {
+   "app_store": "Bytedance Pte. Ltd",
+   "google_play": "Bytedance Pte. Ltd."
+  }
  },
  "Disney+": {
   "app_store": 1446075923,
@@ -336,12 +396,20 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Disney",
+   "google_play": "Disney"
+  }
  },
  "Picsart": {
   "app_store": 587366035,
   "uygulama": "Picsart AI Photo Editor, Video",
-  "google_play": "com.picsart.studio"
+  "google_play": "com.picsart.studio",
+  "yayinci": {
+   "app_store": "PicsArt, Inc.",
+   "google_play": "PicsArt, Inc."
+  }
  },
  "Magnific": {
   "app_store": 1664092086,
@@ -369,10 +437,32 @@
     ],
     "pencere": true
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Freepik Company S.L.U.",
+   "google_play": "Magnific AI"
+  }
  },
  "Hepsiburada": {},
- "Pazarama": {},
+ "Pazarama": {
+  "web": [
+   {
+    "url": "https://www.pazarama.com/pazarama-plus",
+    "paketler": [
+     {
+      "ad": "Pazarama Plus",
+      "donem": "month",
+      "desen": "Daha sonra ([\\d.,]*\\d) ?TL"
+     },
+     {
+      "ad": "Pazarama Plus (yıllık)",
+      "donem": "year",
+      "desen": "Yıllık Toplam ([\\d.,]*\\d) ?TL"
+     }
+    ]
+   }
+  ]
+ },
  "Google One": {
   "app_store": 1451784328,
   "uygulama": "Google One",
@@ -433,17 +523,27 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Google",
+   "google_play": "Google LLC"
+  }
  },
  "ChatGPT": {
   "app_store": 6448311069,
   "uygulama": "ChatGPT",
-  "google_play": "com.openai.chatgpt"
+  "google_play": "com.openai.chatgpt",
+  "yayinci": {
+   "app_store": "OpenAI OpCo, LLC",
+   "google_play": "OpenAI"
+  }
  },
  "Higgsfield": {
-  "app_store": 6827161500,
-  "uygulama": "Higgsfield: AI Video Maker",
-  "google_play": "com.higgs.fieldwbf15"
+  "app_store": 6817411411,
+  "uygulama": "Higgsfield: AI Video and Image",
+  "yayinci": {
+   "app_store": "Higgsfield, Inc."
+  }
  },
  "Max": {
   "app_store": 1666653815,
@@ -471,32 +571,68 @@
     ],
     "pencere": true
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "WarnerMedia Global Digital Services, LLC",
+   "google_play": "WarnerMedia Global Digital Services, LLC"
+  }
  },
  "Exxen": {
   "app_store": 1543402064,
   "uygulama": "Exxen",
-  "google_play": "com.exxen.android"
+  "google_play": "com.exxen.android",
+  "yayinci": {
+   "app_store": "Exxen",
+   "google_play": "Exxen"
+  }
  },
  "GAİN": {
   "app_store": 1516180910,
   "uygulama": "GAİN",
-  "google_play": "com.trgain.mikrogain"
+  "google_play": "com.trgain.mikrogain",
+  "yayinci": {
+   "app_store": "Gain",
+   "google_play": "GAİN Medya Anonim Şirketi"
+  }
  },
  "TOD": {
-  "app_store": 1585841527,
-  "uygulama": "TOD by beIN",
-  "google_play": "com.digiturk.tod.mobil"
+  "app_store": 1615398541,
+  "uygulama": "TOD: Spor, Dizi & Film İzle",
+  "google_play": "com.digiturk.tod.mobil",
+  "yayinci": {
+   "app_store": "DIGITURK",
+   "google_play": "Digiturk"
+  }
  },
  "MUBI": {
   "app_store": 626148774,
   "uygulama": "MUBI: Stream Great Cinema",
-  "google_play": "com.mubi"
+  "google_play": "com.mubi",
+  "yayinci": {
+   "app_store": "MUBI, Inc.",
+   "google_play": "MUBI"
+  },
+  "web": [
+   {
+    "url": "https://mubi.com/tr/tr/memberships",
+    "paketler": [
+     {
+      "ad": "Aylık",
+      "donem": "month",
+      "desen": "Aylık ücret ₺([\\d.,]*\\d)"
+     }
+    ]
+   }
+  ]
  },
  "beIN CONNECT": {
   "app_store": 603336861,
   "uygulama": "beIN CONNECT",
-  "google_play": "com.digiturk.iq.mobil"
+  "google_play": "com.digiturk.iq.mobil",
+  "yayinci": {
+   "app_store": "DIGITURK",
+   "google_play": "Digiturk"
+  }
  },
  "Deezer": {
   "app_store": 292738169,
@@ -523,7 +659,11 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "DEEZER SA",
+   "google_play": "Deezer Music"
+  }
  },
  "Fizy": {
   "app_store": 404239912,
@@ -560,7 +700,11 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Lifecell Music",
+   "google_play": "Lifecell Music"
+  }
  },
  "Storytel": {
   "app_store": 348177651,
@@ -592,33 +736,72 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Storytel Sweden AB",
+   "google_play": "Storytel Sweden AB"
+  }
  },
  "S Sport+": {
   "app_store": 1363881973,
   "uygulama": "S Sport Plus",
-  "google_play": "com.ssportplus.dice"
+  "google_play": "com.ssportplus.dice",
+  "yayinci": {
+   "app_store": "Bravo Televizyon A.S",
+   "google_play": "Saran İnternet Yayıncılık A.S."
+  }
  },
  "Claude": {
   "app_store": 6473753684,
   "uygulama": "Claude by Anthropic",
-  "google_play": "com.anthropic.claude"
+  "google_play": "com.anthropic.claude",
+  "yayinci": {
+   "app_store": "Anthropic PBC",
+   "google_play": "Anthropic PBC"
+  }
  },
  "Midjourney": {},
  "Canva": {
   "app_store": 897446215,
   "uygulama": "Canva: AI Video & Photo Editor",
-  "google_play": "com.canva.editor"
+  "google_play": "com.canva.editor",
+  "yayinci": {
+   "app_store": "Canva",
+   "google_play": "Canva"
+  },
+  "web": [
+   {
+    "url": "https://www.canva.com/tr_tr/pricing/",
+    "paketler": [
+     {
+      "ad": "Pro",
+      "donem": "month",
+      "desen": "Kullanım Pro .{0,200}?([\\d.,]*\\d)₺ Bir kişi için aylık"
+     },
+     {
+      "ad": "Business",
+      "donem": "month",
+      "desen": "([\\d.,]*\\d)₺ Kişi başı aylık fiyat"
+     }
+    ]
+   }
+  ]
  },
  "Runway": {
   "app_store": 1665024375,
   "uygulama": "Runway: AI Image & Video",
-  "google_play": "com.runwayml.prod"
+  "google_play": "com.runwayml.prod",
+  "yayinci": {
+   "app_store": "runwayml",
+   "google_play": "Runway AI Inc"
+  }
  },
  "VEED": {
   "app_store": 6776691383,
   "uygulama": "VEED - AI Video Creation",
-  "google_play": "com.apps.natautm.mnf"
+  "yayinci": {
+   "app_store": "VEED Ltd"
+  }
  },
  "Google Workspace": {
   "web": [
@@ -709,12 +892,20 @@
     ],
     "pencere": true
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Adobe Inc.",
+   "google_play": "Adobe"
+  }
  },
  "Prequel": {
   "app_store": 1325756279,
   "uygulama": "Prequel: Photo & Video Filters",
-  "google_play": "com.prequel.app"
+  "google_play": "com.prequel.app",
+  "yayinci": {
+   "app_store": "Prequel Inc.",
+   "google_play": "Prequel Inc."
+  }
  },
  "Paramount+": {},
  "tabii": {
@@ -732,17 +923,29 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Turkiye Radyo ve Televizyon Kurumu",
+   "google_play": "Türkiye Radyo ve Televizyon Kurumu"
+  }
  },
  "Puhu TV": {
   "app_store": 1139761721,
   "uygulama": "puhutv",
-  "google_play": "com.dogusdigital.puhutv"
+  "google_play": "com.dogusdigital.puhutv",
+  "yayinci": {
+   "app_store": "DOGUS YAYIN GRUBU A.S.",
+   "google_play": "Doğuş Yayın Grubu"
+  }
  },
  "Crunchyroll": {
   "app_store": 329913454,
   "uygulama": "Crunchyroll",
-  "google_play": "com.crunchyroll.crunchyroid"
+  "google_play": "com.crunchyroll.crunchyroid",
+  "yayinci": {
+   "app_store": "Crunchyroll, LLC",
+   "google_play": "Crunchyroll, LLC"
+  }
  },
  "Tivibu": {
   "app_store": 434604895,
@@ -774,23 +977,39 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "TTNET A.S.",
+   "google_play": "TTNET A.S."
+  }
  },
  "D-Smart": {
   "app_store": 1108058778,
   "uygulama": "D-Smart GO",
-  "google_play": "com.dsmart.go.android"
+  "google_play": "com.dsmart.go.android",
+  "yayinci": {
+   "app_store": "Demiroren TV Digital Platform Isletmeciligi A.S.",
+   "google_play": "D-Smart"
+  }
  },
  "Digiturk": {},
  "F1 TV": {
   "app_store": 1315007279,
   "uygulama": "F1 TV",
-  "google_play": "com.formulaone.production"
+  "google_play": "com.formulaone.production",
+  "yayinci": {
+   "app_store": "Formula One Digital Media Limited",
+   "google_play": "Formula One Digital Media Limited"
+  }
  },
  "Strava": {
   "app_store": 426826309,
   "uygulama": "Strava: Run, Bike, Walk",
-  "google_play": "com.strava"
+  "google_play": "com.strava",
+  "yayinci": {
+   "app_store": "Strava, Inc.",
+   "google_play": "Strava Inc."
+  }
  },
  "YouTube Music": {
   "app_store": 1017492454,
@@ -817,13 +1036,21 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Google",
+   "google_play": "Google LLC"
+  }
  },
  "Tidal": {},
  "SoundCloud": {
   "app_store": 336353151,
   "uygulama": "SoundCloud: The Music You Love",
-  "google_play": "com.soundcloud.android"
+  "google_play": "com.soundcloud.android",
+  "yayinci": {
+   "app_store": "SoundCloud Global Limited & Co KG",
+   "google_play": "SoundCloud"
+  }
  },
  "Microsoft Copilot": {
   "app_store": 541164041,
@@ -844,23 +1071,38 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Microsoft Corporation"
+  }
  },
  "GitHub Copilot": {
   "app_store": 1477376905,
   "uygulama": "GitHub",
-  "google_play": "com.github.android"
+  "google_play": "com.github.android",
+  "yayinci": {
+   "google_play": "GitHub",
+   "app_store": "GitHub"
+  }
  },
  "Cursor": {},
  "Grok": {
   "app_store": 6670324846,
   "uygulama": "Grok - AI Assistant",
-  "google_play": "ai.x.grok"
+  "google_play": "ai.x.grok",
+  "yayinci": {
+   "app_store": "X Corp.",
+   "google_play": "SpaceX Super Intelligence"
+  }
  },
  "Poe": {
   "app_store": 1640745955,
   "uygulama": "Poe – Fast AI Chat",
-  "google_play": "com.poe.android"
+  "google_play": "com.poe.android",
+  "yayinci": {
+   "app_store": "Quora, Inc.",
+   "google_play": "Quora, Inc."
+  }
  },
  "Suno": {
   "app_store": 6480136315,
@@ -892,47 +1134,81 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Suno, Inc.",
+   "google_play": "Suno, Inc"
+  }
  },
  "ElevenLabs": {
   "app_store": 6743162587,
   "uygulama": "ElevenLabs: AI Voice Generator",
-  "google_play": "io.elevenlabs.coreapp"
+  "google_play": "io.elevenlabs.coreapp",
+  "yayinci": {
+   "app_store": "ElevenLabs, Inc.",
+   "google_play": "Eleven Labs Inc"
+  }
  },
  "Leonardo AI": {
   "app_store": 1662773014,
   "uygulama": "Leonardo.Ai - Image Generator",
-  "google_play": "ai.leonardo.leonardo"
+  "google_play": "ai.leonardo.leonardo",
+  "yayinci": {
+   "app_store": "Leonardo Interactive Pty Ltd",
+   "google_play": "Leonardo.Ai"
+  }
  },
  "DeepL": {
   "app_store": 1552407475,
   "uygulama": "DeepL Translate",
-  "google_play": "com.deepl.mobiletranslator"
+  "google_play": "com.deepl.mobiletranslator",
+  "yayinci": {
+   "app_store": "DeepL SE",
+   "google_play": "DeepL SE"
+  }
  },
  "Grammarly": {
   "app_store": 1158877342,
   "uygulama": "Grammarly: AI Keyboard & Voice",
-  "google_play": "com.grammarly.android.keyboard"
+  "google_play": "com.grammarly.android.keyboard",
+  "yayinci": {
+   "app_store": "Superhuman Platform Inc",
+   "google_play": "Superhuman Platform Inc."
+  }
  },
  "Character.AI": {
   "app_store": 1671705818,
   "uygulama": "Character AI: Chat, Talk, Text",
-  "google_play": "ai.character.app"
+  "google_play": "ai.character.app",
+  "yayinci": {
+   "app_store": "Character.AI",
+   "google_play": "Character.AI"
+  }
  },
  "Lovable": {
   "app_store": 6757471107,
   "uygulama": "Lovable: Build Apps With AI",
-  "google_play": "dev.lovable.build"
+  "google_play": "dev.lovable.build",
+  "yayinci": {
+   "app_store": "Lovable Labs Incorporated",
+   "google_play": "Lovable"
+  }
  },
  "Kling AI": {
   "app_store": 6738049229,
   "uygulama": "Kling AI: AI Image&Video Maker",
-  "google_play": "kling.ai.video.chat"
+  "google_play": "kling.ai.video.chat",
+  "yayinci": {
+   "app_store": "KLING AI PTE. LTD.",
+   "google_play": "KLING AI"
+  }
  },
  "Pika": {
   "app_store": 6680155400,
   "uygulama": "Pika - AI Video",
-  "google_play": "com.higgs.ai.image.generator"
+  "yayinci": {
+   "app_store": "Mellis, Inc."
+  }
  },
  "iCloud+": {
   "web": [
@@ -971,22 +1247,38 @@
  "Dropbox": {
   "app_store": 327630330,
   "uygulama": "Dropbox: Cloud File Storage",
-  "google_play": "com.dropbox.android"
+  "google_play": "com.dropbox.android",
+  "yayinci": {
+   "app_store": "Dropbox, Inc.",
+   "google_play": "Dropbox, Inc."
+  }
  },
  "MEGA": {
   "app_store": 706857885,
   "uygulama": "MEGA: Encrypted Cloud Storage",
-  "google_play": "mega.privacy.android.app"
+  "google_play": "mega.privacy.android.app",
+  "yayinci": {
+   "app_store": "Mega Networks LLC",
+   "google_play": "Mega Networks LLC"
+  }
  },
  "pCloud": {
   "app_store": 692002098,
   "uygulama": "pCloud - Cloud Storage",
-  "google_play": "com.pcloud.pcloud"
+  "google_play": "com.pcloud.pcloud",
+  "yayinci": {
+   "app_store": "PCLOUD LTD",
+   "google_play": "pCloud LTD"
+  }
  },
  "Proton Drive": {
   "app_store": 1509667851,
   "uygulama": "Proton Drive: Cloud Storage",
-  "google_play": "me.proton.android.drive"
+  "google_play": "me.proton.android.drive",
+  "yayinci": {
+   "app_store": "Proton AG",
+   "google_play": "Proton AG"
+  }
  },
  "OneDrive": {
   "app_store": 477537958,
@@ -1038,106 +1330,188 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Microsoft Corporation",
+   "google_play": "Microsoft Corporation"
+  }
  },
  "Box": {
   "app_store": 290853822,
   "uygulama": "Box: The power of Content + AI",
-  "google_play": "com.boxaeye.app"
+  "google_play": "com.box.android",
+  "yayinci": {
+   "app_store": "Box, Inc.",
+   "google_play": "Box"
+  }
  },
  "Kaspersky": {
   "app_store": 1089969624,
-  "uygulama": "VPN & Security by Kaspersky"
+  "uygulama": "VPN & Security by Kaspersky",
+  "yayinci": {
+   "app_store": "Kaspersky Lab Switzerland GmbH"
+  }
  },
  "Bitdefender": {
   "app_store": 1255893012,
   "uygulama": "Bitdefender Mobile Security",
-  "google_play": "com.bitdefender.security"
+  "google_play": "com.bitdefender.security",
+  "yayinci": {
+   "app_store": "Bitdefender SRL",
+   "google_play": "Bitdefender"
+  }
  },
  "McAfee": {
   "app_store": 724596345,
   "uygulama": "McAfee: Stay Secure & Private",
-  "google_play": "com.wsandroid.suite"
+  "google_play": "com.wsandroid.suite",
+  "yayinci": {
+   "app_store": "McAfee, LLC.",
+   "google_play": "McAfee LLC"
+  }
  },
  "Malwarebytes": {},
  "Trend Micro": {
   "app_store": 630442428,
-  "uygulama": "Trend Micro Mobile Security"
+  "uygulama": "Trend Micro Mobile Security",
+  "yayinci": {
+   "app_store": "Trend Micro, Incorporated"
+  }
  },
  "F-Secure": {
   "app_store": 572847748,
   "uygulama": "F-Secure: Total Security & VPN",
-  "google_play": "com.fsecure.ms.safe"
+  "google_play": "com.fsecure.ms.safe",
+  "yayinci": {
+   "app_store": "F-Secure Corporation",
+   "google_play": "F-Secure Corporation"
+  }
  },
  "1Password": {
   "app_store": 1511601750,
   "uygulama": "1Password: Password Manager",
-  "google_play": "com.onepassword.android"
+  "google_play": "com.onepassword.android",
+  "yayinci": {
+   "app_store": "AgileBits Inc.",
+   "google_play": "AgileBits"
+  }
  },
  "Bitwarden": {
   "app_store": 1137397744,
   "uygulama": "Bitwarden Password Manager",
-  "google_play": "com.x8bit.bitwarden"
+  "google_play": "com.x8bit.bitwarden",
+  "yayinci": {
+   "app_store": "Bitwarden Inc",
+   "google_play": "Bitwarden Inc."
+  }
  },
  "LastPass": {
   "app_store": 324613447,
   "uygulama": "LastPass Password Manager",
-  "google_play": "com.lastpass.lpandroid"
+  "google_play": "com.lastpass.lpandroid",
+  "yayinci": {
+   "app_store": "LastPass US LP",
+   "google_play": "LastPass US LP"
+  }
  },
  "Proton Pass": {
   "app_store": 6443490629,
   "uygulama": "Proton Pass - Password Manager",
-  "google_play": "proton.android.pass"
+  "google_play": "proton.android.pass",
+  "yayinci": {
+   "app_store": "Proton AG",
+   "google_play": "Proton AG"
+  }
  },
  "NordVPN": {
   "app_store": 905953485,
   "uygulama": "NordVPN: VPN Fast & Secure",
-  "google_play": "com.nordvpn.android"
+  "google_play": "com.nordvpn.android",
+  "yayinci": {
+   "app_store": "Nordvpn S.A.",
+   "google_play": "Nord Security"
+  }
  },
  "ExpressVPN": {
   "app_store": 886492891,
   "uygulama": "ExpressVPN: Ultra Secure VPN",
-  "google_play": "com.expressvpn.vpn"
+  "google_play": "com.expressvpn.vpn",
+  "yayinci": {
+   "app_store": "Express VPN",
+   "google_play": "ExpressVPN"
+  }
  },
  "Surfshark": {
   "app_store": 1391782046,
   "uygulama": "Surfshark: VPN Unlimited",
-  "google_play": "com.surfshark.vpnclient.android"
+  "google_play": "com.surfshark.vpnclient.android",
+  "yayinci": {
+   "app_store": "SURFSHARK LTD",
+   "google_play": "Surfshark B.V."
+  }
  },
  "Proton VPN": {
   "app_store": 1437005085,
   "uygulama": "Proton VPN: Fast & Secure",
-  "google_play": "ch.protonvpn.android"
+  "google_play": "ch.protonvpn.android",
+  "yayinci": {
+   "app_store": "Proton AG",
+   "google_play": "Proton AG"
+  }
  },
  "CyberGhost": {
   "app_store": 583009522,
   "uygulama": "CyberGhost: Safe & Private VPN",
-  "google_play": "de.mobileconcepts.cyberghost"
+  "google_play": "de.mobileconcepts.cyberghost",
+  "yayinci": {
+   "app_store": "CyberGhost SRL",
+   "google_play": "CyberGhost SRL"
+  }
  },
  "Mullvad": {
   "app_store": 1488466513,
   "uygulama": "Mullvad VPN",
-  "google_play": "net.mullvad.mullvadvpn"
+  "google_play": "net.mullvad.mullvadvpn",
+  "yayinci": {
+   "app_store": "Mullvad VPN AB",
+   "google_play": "Mullvad VPN AB"
+  }
  },
  "IPVanish": {
   "app_store": 763638165,
   "uygulama": "IPVanish VPN: Fast & Secure",
-  "google_play": "com.ixolit.ipvanish"
+  "google_play": "com.ixolit.ipvanish",
+  "yayinci": {
+   "app_store": "IPVanish, Inc.",
+   "google_play": "IPVanish VPN"
+  }
  },
  "Windscribe": {
   "app_store": 1129435228,
   "uygulama": "VPN & Ad Blocker – Windscribe",
-  "google_play": "com.windscribe.vpn"
+  "google_play": "com.windscribe.vpn",
+  "yayinci": {
+   "app_store": "Windscribe Limited",
+   "google_play": "Windscribe"
+  }
  },
  "TunnelBear": {
   "app_store": 564842283,
   "uygulama": "TunnelBear: Safe and Fast VPN",
-  "google_play": "com.tunnelbear.android"
+  "google_play": "com.tunnelbear.android",
+  "yayinci": {
+   "app_store": "TunnelBear, LLC",
+   "google_play": "TunnelBear, LLC"
+  }
  },
  "Notion": {
   "app_store": 1232780281,
   "uygulama": "Notion: notes, tasks, AI",
-  "google_play": "notion.id"
+  "google_play": "notion.id",
+  "yayinci": {
+   "app_store": "Notion Labs, Incorporated",
+   "google_play": "Notion Labs, Inc."
+  }
  },
  "Evernote": {
   "app_store": 281796108,
@@ -1159,17 +1533,29 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Evernote Corporation",
+   "google_play": "Evernote by Bending Spoons"
+  }
  },
  "Todoist": {
   "app_store": 572688855,
   "uygulama": "Todoist: To Do List & Calendar",
-  "google_play": "com.todoist"
+  "google_play": "com.todoist",
+  "yayinci": {
+   "app_store": "Todoist Inc.",
+   "google_play": "Todoist Inc."
+  }
  },
  "Zoom": {
   "app_store": 546505307,
   "uygulama": "Zoom Workplace",
-  "google_play": "us.zoom.videomeetings"
+  "google_play": "us.zoom.videomeetings",
+  "yayinci": {
+   "app_store": "Zoom Communications, Inc.",
+   "google_play": "zoom.com"
+  }
  },
  "Adobe Creative Cloud": {
   "web": [
@@ -1217,7 +1603,11 @@
     ],
     "pencere": true
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Adobe Inc.",
+   "google_play": "Adobe"
+  }
  },
  "Adobe Photoshop": {
   "app_store": 1457771281,
@@ -1234,7 +1624,10 @@
     ],
     "pencere": true
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Adobe Inc."
+  }
  },
  "Adobe Premiere Pro": {
   "app_store": 6742757464,
@@ -1252,69 +1645,121 @@
     ],
     "pencere": true
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Adobe Inc.",
+   "google_play": "Adobe"
+  }
  },
  "Adobe Express": {
   "app_store": 1051937863,
   "uygulama": "Adobe Express: Create Anything",
-  "google_play": "com.adobe.spark.post"
+  "google_play": "com.adobe.spark.post",
+  "yayinci": {
+   "app_store": "Adobe Inc.",
+   "google_play": "Adobe"
+  }
  },
  "Figma": {
   "app_store": 1152747299,
   "uygulama": "Figma",
-  "google_play": "com.figma.mirror"
+  "google_play": "com.figma.mirror",
+  "yayinci": {
+   "app_store": "Figma Inc.",
+   "google_play": "Figma Inc."
+  }
  },
  "Trello": {
   "app_store": 461504587,
   "uygulama": "Trello: Daily Task Tracker",
-  "google_play": "com.trello"
+  "google_play": "com.trello",
+  "yayinci": {
+   "app_store": "Trello, Inc.",
+   "google_play": "Atlassian"
+  }
  },
  "Miro": {
   "app_store": 1180074773,
   "uygulama": "Miro: your visual workspace",
-  "google_play": "com.realtimeboard"
+  "google_play": "com.realtimeboard",
+  "yayinci": {
+   "app_store": "RealtimeBoard Inc.",
+   "google_play": "RealtimeBoard"
+  }
  },
  "Zapier": {},
  "Zoho": {},
  "LinkedIn Premium": {
   "app_store": 288429040,
   "uygulama": "LinkedIn: Job Search & Career",
-  "google_play": "com.linkedin.android"
+  "google_play": "com.linkedin.android",
+  "yayinci": {
+   "app_store": "LinkedIn Corporation",
+   "google_play": "LinkedIn"
+  }
  },
  "Videoleap": {
   "app_store": 1255135442,
   "uygulama": "Videoleap - AI Video Editor",
-  "google_play": "com.lightricks.videoleap"
+  "google_play": "com.lightricks.videoleap",
+  "yayinci": {
+   "app_store": "Lightricks Ltd.",
+   "google_play": "Lightricks Ltd."
+  }
  },
  "Remini": {
   "app_store": 1470373330,
   "uygulama": "Remini - AI Photo Enhancer",
-  "google_play": "com.bigwinepot.nwdn.international"
+  "google_play": "com.bigwinepot.nwdn.international",
+  "yayinci": {
+   "app_store": "BENDING SPOONS OPERATIONS SPA",
+   "google_play": "Bending Spoons"
+  }
  },
  "FaceApp": {
   "app_store": 1180884341,
   "uygulama": "FaceApp: Perfect Face Editor",
-  "google_play": "io.faceapp"
+  "google_play": "io.faceapp",
+  "yayinci": {
+   "app_store": "FaceApp Technology Limited",
+   "google_play": "FaceApp Technology Ltd"
+  }
  },
  "Facetune": {
   "app_store": 1149994032,
   "uygulama": "Facetune: Video & Photo Editor",
-  "google_play": "com.lightricks.facetune.free"
+  "google_play": "com.lightricks.facetune.free",
+  "yayinci": {
+   "app_store": "Lightricks Ltd.",
+   "google_play": "Lightricks Ltd."
+  }
  },
  "VSCO": {
   "app_store": 588013838,
   "uygulama": "VSCO: Photo Editor",
-  "google_play": "com.vsco.cam"
+  "google_play": "com.vsco.cam",
+  "yayinci": {
+   "app_store": "Visual Supply Company",
+   "google_play": "VSCO"
+  }
  },
  "Photoroom": {
   "app_store": 1455009060,
   "uygulama": "Photoroom: AI Photo & Video",
-  "google_play": "com.photoroom.app"
+  "google_play": "com.photoroom.app",
+  "yayinci": {
+   "app_store": "Photoroom",
+   "google_play": "Photoroom AI Photo Editor"
+  }
  },
  "Epidemic Sound": {
   "app_store": 1551131470,
   "uygulama": "Epidemic Sound Music for Video",
-  "google_play": "com.epidemicsound.player"
+  "google_play": "com.epidemicsound.player",
+  "yayinci": {
+   "app_store": "Epidemic Sound",
+   "google_play": "Epidemic Sound AB"
+  }
  },
  "Artlist": {},
  "Envato Elements": {},
@@ -1323,12 +1768,37 @@
  "Getir": {
   "app_store": 995280265,
   "uygulama": "getir: groceries, food&beyond",
-  "google_play": "com.getir"
+  "google_play": "com.getir",
+  "yayinci": {
+   "app_store": "Getir",
+   "google_play": "getir"
+  }
  },
  "Uber One": {
   "app_store": 368677368,
   "uygulama": "Uber: Rides, eats, and more",
-  "google_play": "com.ubercab"
+  "google_play": "com.ubercab",
+  "yayinci": {
+   "app_store": "Uber Technologies, Inc.",
+   "google_play": "Uber Technologies, Inc."
+  },
+  "web": [
+   {
+    "url": "https://www.uber.com/tr/tr/u/uber-one/",
+    "paketler": [
+     {
+      "ad": "Aylık",
+      "donem": "month",
+      "desen": "Aylık TRY ([\\d.,]*\\d) veya"
+     },
+     {
+      "ad": "Yıllık",
+      "donem": "year",
+      "desen": "veya yıllık TRY ([\\d.,]*\\d)"
+     }
+    ]
+   }
+  ]
  },
  "Xbox Game Pass": {
   "web": [
@@ -1369,50 +1839,86 @@
  "Twitch": {
   "app_store": 460177396,
   "uygulama": "Twitch: Live Streaming",
-  "google_play": "tv.twitch.android.app"
+  "google_play": "tv.twitch.android.app",
+  "yayinci": {
+   "app_store": "Twitch Interactive, Inc.",
+   "google_play": "Twitch Interactive, Inc."
+  }
  },
  "Apple One": {},
  "Duolingo": {
   "app_store": 570060128,
   "uygulama": "Duolingo: Language & Chess",
-  "google_play": "com.duolingo"
+  "google_play": "com.duolingo",
+  "yayinci": {
+   "app_store": "Duolingo",
+   "google_play": "Duolingo"
+  }
  },
  "Coursera Plus": {
   "app_store": 736535961,
   "uygulama": "Coursera: Grow your career",
-  "google_play": "org.coursera.android"
+  "google_play": "org.coursera.android",
+  "yayinci": {
+   "app_store": "Coursera",
+   "google_play": "Coursera, Inc."
+  }
  },
  "Udemy": {
   "app_store": 562413829,
   "uygulama": "Udemy Online Video Courses",
-  "google_play": "com.udemy.android"
+  "google_play": "com.udemy.android",
+  "yayinci": {
+   "app_store": "Udemy",
+   "google_play": "Udemy"
+  }
  },
  "MasterClass": {},
  "Busuu": {
   "app_store": 379968583,
   "uygulama": "Busuu: Language Learning",
-  "google_play": "com.busuu.android.enc"
+  "google_play": "com.busuu.android.enc",
+  "yayinci": {
+   "app_store": "Busuu Limited",
+   "google_play": "Busuu"
+  }
  },
  "Memrise": {
   "app_store": 635966718,
   "uygulama": "Memrise: Language Learning App",
-  "google_play": "com.memrise.android.memrisecompanion"
+  "google_play": "com.memrise.android.memrisecompanion",
+  "yayinci": {
+   "app_store": "Memrise Limited",
+   "google_play": "Memrise"
+  }
  },
  "Quizlet": {
   "app_store": 546473125,
   "uygulama": "Quizlet: AI-powered flashcards",
-  "google_play": "com.quizlet.quizletandroid"
+  "google_play": "com.quizlet.quizletandroid",
+  "yayinci": {
+   "app_store": "Quizlet Inc",
+   "google_play": "Quizlet Inc."
+  }
  },
  "Codecademy": {},
  "Fitbit Premium": {
   "app_store": 462638897,
   "uygulama": "Google Health (Fitbit)",
-  "google_play": "com.fitbit.FitbitMobile"
+  "google_play": "com.fitbit.FitbitMobile",
+  "yayinci": {
+   "app_store": "Google",
+   "google_play": "Google LLC"
+  }
  },
  "Calm": {
   "app_store": 571800810,
   "uygulama": "Calm: Sleep & Meditation",
-  "google_play": "com.calm.android"
+  "google_play": "com.calm.android",
+  "yayinci": {
+   "app_store": "Calm.com",
+   "google_play": "Calm.com, Inc."
+  }
  },
  "MyFitnessPal": {
   "app_store": 341232718,
@@ -1434,54 +1940,94 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "MyFitnessPal, Inc.",
+   "google_play": "MyFitnessPal, Inc."
+  }
  },
  "GitHub": {
   "app_store": 1477376905,
   "uygulama": "GitHub",
-  "google_play": "com.github.android"
+  "google_play": "com.github.android",
+  "yayinci": {
+   "app_store": "GitHub",
+   "google_play": "GitHub"
+  }
  },
  "JetBrains": {},
  "Cloudflare": {
   "app_store": 1423538627,
   "uygulama": "1.1.1.1: Faster Internet",
-  "google_play": "com.cloudflare.onedotonedotonedotone"
+  "google_play": "com.cloudflare.onedotonedotonedotone",
+  "yayinci": {
+   "app_store": "Cloudflare",
+   "google_play": "Cloudflare, Inc."
+  }
  },
  "Hostinger": {},
  "Telegram Premium": {
   "app_store": 686449807,
   "uygulama": "Telegram Messenger",
-  "google_play": "org.telegram.messenger"
+  "google_play": "org.telegram.messenger",
+  "yayinci": {
+   "app_store": "Telegram FZ-LLC",
+   "google_play": "Telegram FZ-LLC"
+  }
  },
  "X Premium": {
   "app_store": 333903271,
   "uygulama": "X",
-  "google_play": "com.twitter.android"
+  "google_play": "com.twitter.android",
+  "yayinci": {
+   "app_store": "X Corp.",
+   "google_play": "X Corp."
+  }
  },
  "Snapchat+": {
   "app_store": 447188370,
   "uygulama": "Snapchat: Chat with friends",
-  "google_play": "com.snapchat.android"
+  "google_play": "com.snapchat.android",
+  "yayinci": {
+   "app_store": "Snap, Inc.",
+   "google_play": "Snap Inc"
+  }
  },
  "Tinder": {
   "app_store": 547702041,
   "uygulama": "Tinder Dating App: Meet & Date",
-  "google_play": "com.tinder"
+  "google_play": "com.tinder",
+  "yayinci": {
+   "app_store": "Tinder LLC",
+   "google_play": "Tinder LLC"
+  }
  },
  "Bumble": {
   "app_store": 930441707,
   "uygulama": "Bumble Dating app: Chat & Date",
-  "google_play": "com.bumble.app"
+  "google_play": "com.bumble.app",
+  "yayinci": {
+   "app_store": "Bumble Holding Limited",
+   "google_play": "Bumble Holding Limited"
+  }
  },
  "Hinge": {
   "app_store": 595287172,
   "uygulama": "Hinge Dating App: Meet & Date",
-  "google_play": "co.hinge.app"
+  "google_play": "co.hinge.app",
+  "yayinci": {
+   "app_store": "Hinge, Inc.",
+   "google_play": "Hinge, Inc."
+  }
  },
  "Reddit Premium": {
   "app_store": 1064216828,
   "uygulama": "Reddit",
-  "google_play": "com.reddit.frontpage"
+  "google_play": "com.reddit.frontpage",
+  "yayinci": {
+   "app_store": "REDDIT, INC.",
+   "google_play": "reddit Inc."
+  }
  },
  "Truecaller": {},
  "Turkcell": {},
@@ -1493,28 +2039,48 @@
  "Instagram": {
   "app_store": 389801252,
   "uygulama": "Instagram",
-  "google_play": "com.instagram.android"
+  "google_play": "com.instagram.android",
+  "yayinci": {
+   "app_store": "Instagram, Inc.",
+   "google_play": "Instagram"
+  }
  },
  "Facebook": {
   "app_store": 284882215,
   "uygulama": "Facebook",
-  "google_play": "com.facebook.katana"
+  "google_play": "com.facebook.katana",
+  "yayinci": {
+   "app_store": "Meta Platforms, Inc.",
+   "google_play": "Meta Platforms, Inc."
+  }
  },
  "WhatsApp": {
   "app_store": 310633997,
   "uygulama": "WhatsApp",
-  "google_play": "com.whatsapp"
+  "google_play": "com.whatsapp",
+  "yayinci": {
+   "app_store": "WhatsApp Inc.",
+   "google_play": "WhatsApp LLC"
+  }
  },
  "Meta One": {},
  "TopView": {
   "app_store": 6755100356,
   "uygulama": "Topview: AI Video Studio",
-  "google_play": "com.topview.aigc"
+  "google_play": "com.topview.aigc",
+  "yayinci": {
+   "app_store": "TOPVIEW PTE.LTD.",
+   "google_play": "TopView.ai"
+  }
  },
  "Audible": {
   "app_store": 379693831,
   "uygulama": "Audible: Audiobooks & Podcasts",
-  "google_play": "com.audible.application"
+  "google_play": "com.audible.application",
+  "yayinci": {
+   "app_store": "Audible, Inc.",
+   "google_play": "Audible, Inc."
+  }
  },
  "Muud": {
   "app_store": 416551514,
@@ -1551,147 +2117,261 @@
      }
     ]
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "TTNET A.S.",
+   "google_play": "TTNET A.S."
+  }
  },
  "Lifebox": {
   "app_store": 665036334,
   "uygulama": "lifebox: Storage & Backup",
-  "google_play": "tr.com.turkcell.akillidepo"
+  "google_play": "tr.com.turkcell.akillidepo",
+  "yayinci": {
+   "app_store": "Lifecell Cloud",
+   "google_play": "Lifecell Dijital Servisler"
+  }
  },
  "Getcontact": {
   "app_store": 1010631459,
   "uygulama": "Getcontact: Spam Caller ID",
-  "google_play": "app.source.getcontact"
+  "google_play": "app.source.getcontact",
+  "yayinci": {
+   "app_store": "GETVERIFY LDA",
+   "google_play": "Getverify LDA"
+  }
  },
  "Babbel": {
   "app_store": 829587759,
   "uygulama": "Babbel - Language Learning",
-  "google_play": "com.babbel.mobile.android.en"
+  "google_play": "com.babbel.mobile.android.en",
+  "yayinci": {
+   "app_store": "Babbel GmbH",
+   "google_play": "Babbel"
+  }
  },
  "Headspace": {
   "app_store": 493145008,
   "uygulama": "Headspace: Sleep & Meditation",
-  "google_play": "com.getsomeheadspace.android"
+  "google_play": "com.getsomeheadspace.android",
+  "yayinci": {
+   "app_store": "Headspace Inc.",
+   "google_play": "Headspace for Meditation, Mindfulness and Sleep"
+  }
  },
  "Meditopia": {
   "app_store": 1190294015,
   "uygulama": "Meditopia: Sleep, Meditation",
-  "google_play": "app.meditasyon"
+  "google_play": "app.meditasyon",
+  "yayinci": {
+   "app_store": "YEDI70 YAZILIM VE BILGI TEKNOLOJILERI ANONIM SIRKETI",
+   "google_play": "Meditopia"
+  }
  },
  "CamScanner": {
   "app_store": 388627783,
   "uygulama": "CamScanner - PDF Scanner App",
-  "google_play": "com.intsig.camscanner"
+  "google_play": "com.intsig.camscanner",
+  "yayinci": {
+   "app_store": "INTSIG Information Co., Ltd",
+   "google_play": "INTSIG PTE"
+  }
  },
  "HeyGen": {
   "app_store": 6711356409,
   "uygulama": "AI Video Generator - HeyGen",
-  "google_play": "ai.video.generator"
+  "google_play": "com.heygen.app",
+  "yayinci": {
+   "app_store": "HeyGen Technology Inc",
+   "google_play": "HeyGen Technology Inc."
+  }
  },
  "Manus": {
   "app_store": 6740909540,
   "uygulama": "Manus - AI Agent & Automation",
-  "google_play": "tech.butterfly.app"
+  "google_play": "tech.butterfly.app",
+  "yayinci": {
+   "app_store": "BUTTERFLY EFFECT PTE. LTD.",
+   "google_play": "BUTTERFLY EFFECT PTE. LTD."
+  }
  },
  "ChatOn": {
   "app_store": 1661308505,
   "uygulama": "ChatOn AI - Chat Bot Assistant",
-  "google_play": "ai.chat.gpt.bot"
+  "google_play": "ai.chat.gpt.bot",
+  "yayinci": {
+   "app_store": "AIBY",
+   "google_play": "AIBY Inc."
+  }
  },
  "Captions": {
   "app_store": 1541407007,
   "uygulama": "Captions: AI Edits Your Video",
-  "google_play": "com.nocap.captions"
+  "google_play": "com.nocap.captions",
+  "yayinci": {
+   "app_store": "Captions, LLC (US)",
+   "google_play": "Captions"
+  }
  },
  "InShot": {
   "app_store": 997362197,
   "uygulama": "InShot - AI Video Editor",
-  "google_play": "com.camerasideas.instashot"
+  "google_play": "com.camerasideas.instashot",
+  "yayinci": {
+   "app_store": "SHANTANU PTE. LTD.",
+   "google_play": "InShot Video Editor"
+  }
  },
  "Meitu": {
   "app_store": 416048305,
   "uygulama": "Meitu: AI Photo & Video Editor",
-  "google_play": "com.mt.mtxx.mtxx"
+  "google_play": "com.mt.mtxx.mtxx",
+  "yayinci": {
+   "app_store": "Meitu Technology Co., Ltd.",
+   "google_play": "Meitu (China) Limited"
+  }
  },
  "BeautyPlus": {
   "app_store": 622434129,
   "uygulama": "BeautyPlus-Selfie Photo Editor",
-  "google_play": "com.commsource.beautyplus"
+  "google_play": "com.commsource.beautyplus",
+  "yayinci": {
+   "app_store": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
+   "google_play": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD."
+  }
  },
  "WeTransfer": {
   "app_store": 1569379048,
   "uygulama": "WeTransfer: Transfer Files",
-  "google_play": "com.wetransfer.transfer"
+  "google_play": "com.wetransfer.transfer",
+  "yayinci": {
+   "app_store": "Wetransfer B.V.",
+   "google_play": "WeTransfer BV"
+  }
  },
  "WPS Office": {
   "app_store": 1491101673,
   "uygulama": "WPS Office-AI Doc, PDF, Sheet",
-  "google_play": "cn.wps.moffice_eng"
+  "google_play": "cn.wps.moffice_eng",
+  "yayinci": {
+   "app_store": "KINGSOFT OFFICE SOFTWARE CORPORATION LIMITED",
+   "google_play": "WPS SOFTWARE PTE. LTD."
+  }
  },
  "VeePN": {
   "app_store": 1246703610,
   "uygulama": "VPN Proxy Master Turbo | VeePN",
-  "google_play": "free.vpn.unblock.proxy.vpn.master.pro"
+  "yayinci": {
+   "app_store": "Veepn Corp"
+  }
  },
  "Blinkist": {
   "app_store": 568839295,
   "uygulama": "Blinkist: Book Summaries Daily",
-  "google_play": "com.blinkslabs.blinkist.android"
+  "google_play": "com.blinkslabs.blinkist.android",
+  "yayinci": {
+   "app_store": "Blinks Labs",
+   "google_play": "Blinks Labs GmbH"
+  }
  },
  "Smule": {
   "app_store": 509993510,
   "uygulama": "Smule: Sing Karaoke & Music",
-  "google_play": "com.smule.singandroid"
+  "google_play": "com.smule.singandroid",
+  "yayinci": {
+   "app_store": "Smule",
+   "google_play": "Smule"
+  }
  },
  "Praktika": {
   "app_store": 1624701477,
   "uygulama": "Praktika – AI Language Tutor",
-  "google_play": "ai.praktika.android"
+  "google_play": "ai.praktika.android",
+  "yayinci": {
+   "app_store": "Praktika.ai Company",
+   "google_play": "Praktika.ai Company"
+  }
  },
  "Speak": {
   "app_store": 1286609883,
   "uygulama": "Speak: Language Learning",
-  "google_play": "com.selabs.speak"
+  "google_play": "com.selabs.speak",
+  "yayinci": {
+   "app_store": "Speakeasy Labs",
+   "google_play": "Speakeasy Labs"
+  }
  },
  "HelloTalk": {
   "app_store": 557130558,
   "uygulama": "HelloTalk - Language Learning",
-  "google_play": "com.hellotalk"
+  "google_play": "com.hellotalk",
+  "yayinci": {
+   "app_store": "HELLOTALK FOREIGN LANGUAGE EXCHANGE LEARNING TALK CHAT APP",
+   "google_play": "HelloTalk Learn Languages App"
+  }
  },
  "YAZIO": {
   "app_store": 946099227,
   "uygulama": "AI Calorie Counter by Yazio",
-  "google_play": "com.yazio.android"
+  "google_play": "com.yazio.android",
+  "yayinci": {
+   "app_store": "YAZIO",
+   "google_play": "Yazio"
+  }
  },
  "Badoo": {
   "app_store": 351331194,
   "uygulama": "Badoo: Dating app & Friends",
-  "google_play": "com.badoo.mobile"
+  "google_play": "com.badoo.mobile",
+  "yayinci": {
+   "app_store": "Badoo Software Ltd",
+   "google_play": "Badoo"
+  }
  },
  "Transkriptor": {
   "app_store": 1610386353,
   "uygulama": "Transkriptor - Speech to Text",
-  "google_play": "com.transkriptor.app"
+  "google_play": "com.transkriptor.app",
+  "yayinci": {
+   "app_store": "Torapp",
+   "google_play": "Tor.App"
+  }
  },
  "Gamma": {
   "app_store": 6768404578,
   "uygulama": "Gamma: AI Slides & Design",
-  "google_play": "app.gamma.mobile"
+  "google_play": "app.gamma.mobile",
+  "yayinci": {
+   "app_store": "Gamma Tech, Inc.",
+   "google_play": "Gamma App"
+  }
  },
  "Speechify": {
   "app_store": 1209815023,
   "uygulama": "Speechify – Text to Speech",
-  "google_play": "com.cliffweitzman.speechify2"
+  "google_play": "com.cliffweitzman.speechify2",
+  "yayinci": {
+   "app_store": "Speechify Inc.",
+   "google_play": "Speechify - Voice AI Assistant"
+  }
  },
  "Lingokids": {
   "app_store": 1002043426,
   "uygulama": "Lingokids: Games & Shows",
-  "google_play": "es.monkimun.lingokids"
+  "google_play": "es.monkimun.lingokids",
+  "yayinci": {
+   "app_store": "Monkimun Inc",
+   "google_play": "Lingokids - Games, Shows & Songs for Kids"
+  }
  },
  "Bundle": {
   "app_store": 830521905,
   "uygulama": "Bundle News: Breaking & Local",
-  "google_play": "com.dwarfplanet.bundle"
+  "google_play": "com.dwarfplanet.bundle",
+  "yayinci": {
+   "app_store": "Bundle A.S.",
+   "google_play": "Bundle News"
+  }
  },
  "idefix": {
   "web": [
@@ -1744,52 +2424,91 @@
     ],
     "pencere": true
    }
-  ]
+  ],
+  "yayinci": {
+   "app_store": "Adobe Inc."
+  }
  },
  "Photoshop Express": {
   "app_store": 331975235,
   "uygulama": "Photoshop Express Photo Editor",
-  "google_play": "com.adobe.psmobile"
+  "google_play": "com.adobe.psmobile",
+  "yayinci": {
+   "app_store": "Adobe Inc.",
+   "google_play": "Adobe"
+  }
  },
  "Adobe Scan": {
   "app_store": 1199564834,
   "uygulama": "Adobe Scan: PDF & OCR Scanner",
-  "google_play": "com.adobe.scan.android"
+  "google_play": "com.adobe.scan.android",
+  "yayinci": {
+   "app_store": "Adobe Inc.",
+   "google_play": "Adobe"
+  }
  },
  "Windy": {
   "app_store": 1161387262,
   "uygulama": "Windy.com: Weather & Radar",
-  "google_play": "com.windyty.android"
+  "google_play": "com.windyty.android",
+  "yayinci": {
+   "app_store": "Windyty, SE",
+   "google_play": "Windyty SE"
+  }
  },
  "The Weather Channel": {
   "app_store": 295646461,
   "uygulama": "Weather - The Weather Channel",
-  "google_play": "com.weather.Weather"
+  "google_play": "com.weather.Weather",
+  "yayinci": {
+   "app_store": "The Weather Channel Interactive",
+   "google_play": "The Weather Channel"
+  }
  },
  "Windy.app": {
   "app_store": 997079492,
   "uygulama": "Windy.app — Wind, Tides, Radar",
-  "google_play": "co.windyapp.android"
+  "google_play": "co.windyapp.android",
+  "yayinci": {
+   "app_store": "Windy Weather World Inc",
+   "google_play": "Windy Weather World Inc"
+  }
  },
  "AccuWeather": {
   "app_store": 300048137,
   "uygulama": "AccuWeather Weather Forecast",
-  "google_play": "com.accuweather.android"
+  "google_play": "com.accuweather.android",
+  "yayinci": {
+   "app_store": "AccuWeather International, Inc.",
+   "google_play": "AccuWeather"
+  }
  },
  "Hava Durumu Radar": {
   "app_store": 545993260,
   "uygulama": "Weather & Radar",
-  "google_play": "de.wetteronline.wetterapp"
+  "google_play": "de.wetteronline.wetterapp",
+  "yayinci": {
+   "app_store": "WetterOnline - Meteorologische Dienstleistungen GmbH",
+   "google_play": "WetterOnline"
+  }
  },
  "Shahid": {
   "app_store": 879915134,
   "uygulama": "MBC Shahid",
-  "google_play": "net.mbc.shahid"
+  "google_play": "net.mbc.shahid",
+  "yayinci": {
+   "app_store": "MBC Group",
+   "google_play": "MBC Group"
+  }
  },
  "Theatre Clix": {},
  "Frink": {
   "app_store": 1538561803,
   "uygulama": "Frink - Kahve Üyeliği",
-  "google_play": "com.tiac.frink"
+  "google_play": "com.tiac.frink",
+  "yayinci": {
+   "app_store": "This is a Company Teknoloji Gelisim ve Yatirim Anonim Sirketi",
+   "google_play": "This is a company"
+  }
  }
 }

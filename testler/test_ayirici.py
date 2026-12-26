@@ -101,6 +101,91 @@ class Tarih(unittest.TestCase):
         self.assertFalse(tarih("Deneme süresi sona erdikten sonra ücret alınır.")[2])
 
 
+class YilSonu(unittest.TestCase):
+    """Yıl yazmayan tarih bugüne en yakın yıldadır; "15 Aralık - 15 Ocak" iki yıla yayılır (2026-12-26'da bulundu)."""
+
+    def gun(self, bugun, c):
+        b = "Netflix üyeliğinde %50 nakit iade"
+        k = a.ayir({"kurum": "Deneme", "url": "https://x.y/k", "baslik": b, "metin": b + "\n" + c}, datetime.date.fromisoformat(bugun))
+        return k["donem"]["baslangic"], k["donem"]["bitis"], k["bitti"]
+
+    def test_yil_yazmayan_aralik(self):
+        for bugun, c, bek in (
+                ("2026-12-28", "1 - 31 Ocak", ("2027-01-01", "2027-01-31", False)),
+                ("2026-12-28", "15 Aralık - 15 Ocak", ("2026-12-15", "2027-01-15", False)),
+                ("2027-01-04", "15 Aralık - 15 Ocak", ("2026-12-15", "2027-01-15", False)),
+                ("2026-12-28", "15 Aralık - 15 Ocak 2027", ("2026-12-15", "2027-01-15", False)),
+                ("2026-12-28", "15 Aralık 2026 - 15 Ocak", ("2026-12-15", "2027-01-15", False)),
+                ("2026-12-28", "1 Aralık - 31 Aralık", ("2026-12-01", "2026-12-31", False)),
+                ("2027-01-04", "1 Aralık - 31 Aralık", ("2026-12-01", "2026-12-31", True)),
+                ("2027-01-04", "1 Ocak - 31 Mart", ("2027-01-01", "2027-03-31", False)),
+                ("2026-07-10", "1 - 31 Temmuz", ("2026-07-01", "2026-07-31", False)),
+                ("2026-12-28", "31 Ocak'a kadar geçerlidir.", (None, "2027-01-31", False))):
+            self.assertEqual(bek, self.gun(bugun, c), (bugun, c))
+
+    def test_olmayan_gun_calismayi_durdurmaz(self):
+        self.assertEqual(("2026-11-01", "2026-11-30", False), self.gun("2026-11-10", "1 - 31 Kasım"))
+        self.assertEqual("2026-11-30", self.gun("2026-11-10", "Kampanya 01.11.2026 - 31.11.2026 tarihleri arasında geçerlidir.")[1])
+        self.assertIsNone(self.gun("2026-11-10", "Kampanya bitiş tarihi: 31.13.2026")[1])
+
+    def test_ters_tarih_yayina_cikmaz(self):
+        k = a.ayir({"kurum": "Deneme", "url": "https://x.y/k", "baslik": "Netflix'te %50 nakit iade", "metin": "Kampanya 15.12.2027 - 15.01.2027 tarihleri arasında geçerlidir."}, BUGUN)
+        self.assertEqual(([], 1), (a.denetle([k])[0], len(a.denetle([k])[1])))
+
+
+class Servisler(unittest.TestCase):
+    """KURALLAR 50: kampanya yalnız bankanın "geçerli" dediği servise bağlanır. Cümleler gerçek sayfalardan."""
+
+    def srv(self, c, baslik="Dijital platform harcamalarına %50 iade!"):
+        return set(oku(c, baslik=baslik)["servisler"])
+
+    def test_bitisik_yazilan_adlar(self):
+        self.assertEqual({"Netflix", "Amazon Prime", "Disney+", "Exxen", "tabii", "MUBI", "TOD", "S Sport+"}, self.srv(
+            "Ödül kazanımları, kampanya dijital yayın platformuna sahip (örneğin; Netflix, Iyzico/AmazonPrimeTR, DisneyPlus, Exxen, Tabii, Mubi, TodTV, Ssportplus vb ) işyerlerinde geçerlidir."))
+        self.assertEqual({"ChatGPT", "Claude", "Midjourney", "Poe", "Gemini"}, self.srv(
+            "Kampanya yapay zeka platformuna sahip (örneğin; Chatgbt, Claude, Ideogram, Midjourney, Nova, Poe, Gemini vb) işyerlerinde geçerlidir.", "Yapay Zekâ Harcamana %50 İade!"))
+
+    def test_listedeki_max(self):
+        self.assertEqual({"Fizy", "TV+", "Storytel", "Max", "Exxen", "GAİN", "TOD", "S Sport+", "MUBI", "Deezer"}, self.srv(
+            "Paycell Kart ile Fizy, TV+, Storytel, Max, Exxen, GAIN, TOD, S Sport+, Mubi ve Deezer’da üyelik bedelinin ödenmesi durumunda kazanılacaktır."))
+        self.assertNotIn("Max", self.srv("Netflix ve Spotify ödemelerinde geçerlidir. Çekilişle iPhone 18 Pro Max, saat ve tablet kazan."))
+
+    def test_x(self):
+        self.assertEqual({"Instagram", "X Premium"}, self.srv("Instagram ve X’te yapılacak doğrulanmış hesap ödemelerinde geçerlidir.", "Instagram ve X’te anında %20 nakit iade!"))
+
+    def test_sartta_gecen_servis_sayilmaz(self):
+        self.assertEqual({"TOD"}, self.srv(
+            "Kupon Kodu girişinde cep telefonu numarasının halihazırda herhangi bir DIGITURK uydu aboneliğine veya (güncel adıyla) beIN CONNECT platformu aboneliğine kayıtlı olmaması gerekmektedir.",
+            "TOD Taraftar Paketiyle %50 iade"))
+        self.assertEqual({"Tivibu"}, set(a.ayir({"kurum": "Türk Telekom", "url": "https://x.y/k", "baslik": "Prime Netflix Tarifeleri Tivibu GO Kampanyası", "metin": "Netflix Prime Tarifelerine gelenler Tivibu GO kazanıyor."}, BUGUN)["servisler"]))
+
+    def test_menudeki_ad_sayilmaz(self):
+        k = oku("Ebeveyn güvenlik uygulaması 12 ay hediye!", "• Sınırsız ChatGPT", baslik="FindMyKids'de 12 ay hediye abonelik")
+        self.assertEqual([], k["servisler"]); self.assertEqual([], a.denetle([k])[0])
+
+    def test_alt_alta_liste_sayilir(self):
+        self.assertEqual({"Netflix", "Spotify", "Exxen"}, set(oku("Geçerli platformlar:", "• Netflix", "• Spotify", "• Exxen", baslik="Dijital platformlarda %50 iade")["servisler"]))
+
+    def test_kod_girilen_magaza_magaza_kampanyasi_degil(self):
+        k = oku("https://hbrturkiye.com üzerinden yapacağınız alışverişlerde ve Google Play uygulamasında İndirim Kodu bölümüne, aldığınız kodu girerek indirimden faydalanabilirsiniz.", baslik="Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı!")
+        self.assertEqual([], k["magaza_kampanyasi"])
+
+    def test_servisi_belirsiz(self):
+        k = oku("Seçili platformlarda yapacağınız harcamalara iade verilir.", baslik="Dijital platformlarda %50 nakit iade")
+        self.assertTrue(k["servis_belirsiz"]); self.assertEqual(1, len(a.denetle([k])[0]))
+        self.assertFalse(oku()["servis_belirsiz"])
+
+
+class IlkKez(unittest.TestCase):
+    def test_baska_urunun_yeni_musterisi_sayilmaz(self):
+        self.assertFalse(oku("YENİ MÜŞTERİLERE ÖZEL %37,00 FAİZ CEPTETEB VADELİ HESAP’TA")["uygunluk"]["yeni_musteri"])
+        self.assertTrue(oku("Kampanya yalnızca Aralık ayında ilk kez Tami kart alan yeni müşterilere özeldir.")["uygunluk"]["yeni_musteri"])
+
+    def test_ilk_uyelik_odemesi_bir_kezdir(self):
+        l = oku("Hediye para, ilk Instagram Plus üyeliği ödemesinde otomatik olarak kullanılacaktır.", "Kampanya her ay yenilenir.", baslik="Instagram Plus'ın %50'si bizden!")["limitler"]
+        self.assertTrue(l["musteri_basina_bir_kez"]); self.assertEqual("KAMPANYA", l["yenilenme"])
+
+
 class AsilMetin(unittest.TestCase):
     CUMLE = "Kampanya kapsamında bir müşteri aylık olarak en fazla 300 TL, kampanya süresince en fazla 3.600 TL puan kazanabilir ({})."
 

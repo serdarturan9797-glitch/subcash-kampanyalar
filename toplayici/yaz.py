@@ -63,6 +63,8 @@ if __name__ == "__main__":
     ham = json.loads((KOK / "veri" / "ham.json").read_text(encoding="utf-8"))
     # bu çalışmada okunamayıp önceki verisi korunan kurumlar (uygulama "güncel olmayabilir" diyebilsin)
     sonuc["eski_veri"] = sorted(k for k, v in ham["kaynaklar"].items() if v.get("eski_veri"))
+    # her kurumun gerçekten en son okunduğu an: uygulama "art arda iki okumada yok" derken buna bakar (KURALLAR 57)
+    sonuc["okundular"] = {k: v["okundu"] for k, v in ham["kaynaklar"].items() if v.get("okundu")}
     # uygulamadan "Eksik bildir"le gelen kampanyalar (Google Form yanıtları) ve bildirimlerin durumları
     bildirimler.yaz(bildirimler.isle(sonuc, bildirimler.indir_csv()))
     (KOK / "veri" / "kampanyalar.json").write_text(json.dumps(sonuc, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -88,6 +90,9 @@ if __name__ == "__main__":
         rapor.append(satir(k))
     rapor.append("\n## Elenenler\n")
     rapor += [f"- {e['kurum']} · {e['baslik']} ({e['neden']})" for e in sonuc["elenenler"]]
+    if sonuc.get("hatalar"):   # okunamayan sayfa listeyi durdurmaz ama gizli de kalmaz
+        rapor += ["", f"## Okunurken hata veren sayfalar ({len(sonuc['hatalar'])})", ""] + [f"- {h['kurum']}: [{h['baslik']}]({h['kaynak']}): {h['hata']}" for h in sonuc["hatalar"]]
+        print(f"UYARI: {len(sonuc['hatalar'])} sayfa okunurken hata verdi")
     (KOK / "veri" / "rapor.md").write_text("\n".join(rapor), encoding="utf-8")
     print(f"{len(ks)} etkin kampanya, {len(sonuc['bitenler'])} biten, {len(sonuc['elenenler'])} elenen, "
           f"{len(sonuc['denetim_elenenler'])} denetimde elenen, {len(sonuc['denetim_uyarilar'])} tarihsiz uyarı; "

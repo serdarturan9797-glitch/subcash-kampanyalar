@@ -1,14 +1,14 @@
 ﻿# Aylık servis fiyatı okuması, sahibinin bilgisayarından (Türkiye bağlantısı). Görev Zamanlayıcı her ayın 1'i 15:00'te çalıştırır;
-# bilgisayar kapalıysa açılınca başlar. Elle: masaüstü "SubCash Fiyatlar" → "Şimdi oku".
+# bilgisayar kapalıysa açılınca başlar. Elle: masaüstü "SubCash Otomatik GitHub" → "Fiyatları tara".
 # YALNIZ bu iş için ayrılmış kopyada çalışır (fiyat_gorevi_kur.ps1 hazırlar): başlarken GitHub'daki son hâle döner.
 # Okuma, sınama ya da denetim başarısızsa hiçbir şey gönderilmez; yayındaki fiyatlar kalır.
 $ErrorActionPreference = "Continue"
 $env:PYTHONUTF8 = "1"; $env:TARAYICI_PENCERE = "1"; $env:GIT_TERMINAL_PROMPT = "0"; $env:GCM_INTERACTIVE = "never"
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 Set-Location $PSScriptRoot
-$masa = Join-Path ([Environment]::GetFolderPath("Desktop")) "SubCash Fiyatlar"
+$masa = Join-Path ([Environment]::GetFolderPath("Desktop")) "SubCash Otomatik GitHub"
 New-Item -ItemType Directory -Force $masa | Out-Null
-$gunluk = Join-Path $masa "son-calisma.txt"
+$gunluk = Join-Path $masa "Fiyat son çalışma.txt"
 "Başladı: $(Get-Date -Format 'dd.MM.yyyy HH:mm')" | Out-File $gunluk -Encoding utf8
 
 function Write-Gunluk([string]$s) { $s | Out-File $gunluk -Append -Encoding utf8 }
@@ -45,8 +45,8 @@ if ((Invoke-Adim "Sınamalar" { & $py -m unittest discover -s testler -t . }) -n
 if ((Invoke-Adim "Okuma" { & $py -m toplayici.fiyatlar }) -ne 0) { Stop-Is "Okuma yarıda kaldı" }
 if ((Invoke-Adim "Denetim" { & $py -m toplayici.fiyat_yayin --yaz }) -ne 0) { Stop-Is "Okunan fiyatlar denetimden geçmedi" }
 
-Copy-Item veri/fiyat/rapor.md (Join-Path $masa "son-rapor.txt") -Force
-Copy-Item veri/fiyat/bekleyen.md (Join-Path $masa "onay-bekleyen.txt") -Force
+Copy-Item veri/fiyat/rapor.md (Join-Path $masa "Fiyat raporu.txt") -Force
+Copy-Item veri/fiyat/bekleyen.md (Join-Path $masa "Onay bekleyen fiyatlar.txt") -Force
 git add veri/
 git diff --cached --quiet
 if ($LASTEXITCODE -ne 0) {
@@ -54,5 +54,5 @@ if ($LASTEXITCODE -ne 0) {
 }
 $soru = @(Select-String -Path veri/fiyat/bekleyen.md -Pattern '^\| (?!Servis|No |-)' -Encoding utf8).Count
 Write-Gunluk "Bitti: $(Get-Date -Format 'dd.MM.yyyy HH:mm'). Sorulacak fiyat: $soru"
-if ($soru -gt 0) { Show-Bildirim "SubCash: $soru fiyat onayını bekliyor" "Masaüstü → SubCash Fiyatlar → onay-bekleyen" }
+if ($soru -gt 0) { Show-Bildirim "SubCash: $soru fiyat onayını bekliyor" "Masaüstü → SubCash Otomatik GitHub → Onay bekleyen fiyatlar" }
 else { Show-Bildirim "SubCash fiyatları güncellendi" "Sorulacak bir şey yok." }

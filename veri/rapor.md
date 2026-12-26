@@ -1,6 +1,6 @@
-# Abonelik kampanyaları (127 etkin)
+# Abonelik kampanyaları (124 etkin)
 
-Toplama: 2026-12-21T12:57:45 · ⚠️ okunamadı, önceki veri: Hadi, Opet, Papara, Paraf, Pazarama, Pep, Poca, Ziraat Katılım, İstanbulkart, Şekerbank · biten: 18 · elenen (abonelikle ilgisiz): 591 · denetimde elenen: 4
+Toplama: 2026-12-21T12:57:45 · ⚠️ okunamadı, önceki veri: Hadi, Opet, Papara, Paraf, Pazarama, Pep, Poca, Ziraat Katılım, İstanbulkart, Şekerbank · biten: 19 · elenen (abonelikle ilgisiz): 591 · denetimde elenen: 6
 
 ## Denetim: yayına çıkmayanlar
 
@@ -8,8 +8,10 @@ Kurallar: yüzde ödülün oranı 0 / okunamadıysa ya da kampanyada hiç servis
 
 - ⛔ Maximum · MACFit'lerde Maximum Kart'ınıza Yeni ve Yıllık Üyeliklerde İlk Aya Özel İndirim Ayrıcalığı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.maximum.com.tr/kampanyalar/macfitlerde-maximum-kartiniza-yeni-ve-yillik-uyeliklerde-ilk-aya-ozel-indirim))
 - ⛔ Anadolubank · O'Wellness'dan Avantajlı Spor Üyelikleri! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/o-wellness-dan-avantajli-spor-uyelikleri))
+- ⛔ Anadolubank · Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/harvard-business-review-dijital-aboneliklerde-20-indirim-firsati))
 - ⛔ Anadolubank · Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati))
 - ⛔ Anadolubank · Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/studio-plus-039-dan-3-aylik-ucretsiz-abonelik-firsati))
+- ⛔ Vodafone · FindMyKids'de 12 ay hediye abonelik — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.vodafone.com.tr/kampanyalar/findmykids-kampanyasi))
 
 ## Denetim: tarihi olmayan, yayında kalanlar (elle bakılmalı)
 
@@ -22,7 +24,6 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - ⚠️ N Kolay · Dijital yayın platformu harcamalarının %50'si N Kolay Extra'dan! ([kaynak](https://www.nkolay.com/kampanyalar/dijital-platform-odemesi-iade-kampanyasi))
 - ⚠️ Vodafone · Storytel üyeliğinizin 2. ayı Vodafone’dan hediye! ([kaynak](https://www.vodafone.com.tr/kampanyalar/storytel-firsati))
 - ⚠️ Vodafone · Sınırsız ChatGPT Paketi ([kaynak](https://www.vodafone.com.tr/kampanyalar/chatgpt-kampanyasi))
-- ⚠️ Vodafone · FindMyKids'de 12 ay hediye abonelik ([kaynak](https://www.vodafone.com.tr/kampanyalar/findmykids-kampanyasi))
 
 ## Uygulamada karşılığı olmayan servis adları
 
@@ -32,20 +33,12 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 
 ### Anadolubank · Anadolubank Mastercard'ınız ile Google Play harcamalarınızda %50 indirim kazanın!
 - **Servisler:** — · mağaza: Google Play
-- **Ödül:** NAKIT %50 · ayda en çok 256 TL; tek işlemde en az 258 TL; ayda 1 işlem · yenilenme: aylik
+- **Ödül:** NAKIT %50 · ayda en çok 257 TL; tek işlemde en az 258 TL; ayda 1 işlem · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** harcamadan 30 gün sonra
 - **Kanal:** Google Play
 - **Şartlar:** kart başına
-- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 23.12.2026 alış kuru)
+- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 257 TL (TCMB 25.12.2026 alış kuru)
 - [Kaynak](https://www.anadolubank.com.tr/kampanya/anadolubank-mastercard-039-iniz-ile-google-play-harcamalarinizda-50-indirim-kazanin)
-
-### Anadolubank · Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı!
-- **Servisler:** — · mağaza: Google Play
-- **Ödül:** INDIRIM %20 · sınır yok/okunamadı
-- **Dönem:** ? → 2026-12-31 · **İade:** ?
-- **Kanal:** Google Play
-- ⚠️ **Kontrol:** üst sınır, iade zamanı
-- [Kaynak](https://www.anadolubank.com.tr/kampanya/harvard-business-review-dijital-aboneliklerde-20-indirim-firsati)
 
 ### Bankkart · Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira
 - **Servisler:** YouTube Premium, Amazon Prime, Disney+, Netflix, Spotify, Exxen, GAİN
@@ -61,12 +54,12 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 
 ### Bankkart · Mastercard Logolu Bankkart'ınızla Google Play'de %50 İndirim
 - **Servisler:** — · mağaza: Google Play
-- **Ödül:** NAKIT %50 · ayda en çok 256 TL; tek işlemde en az 258 TL; ayda 1 işlem · yenilenme: aylik
+- **Ödül:** NAKIT %50 · ayda en çok 257 TL; tek işlemde en az 258 TL; ayda 1 işlem · yenilenme: aylik
 - **Dönem:** 2026-10-13 → 2026-12-31 · **İade:** ?
 - **Kanal:** Google Play
 - **Şartlar:** kart başına
 - **Ön koşul:** Son 10 Gün
-- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 23.12.2026 alış kuru), iade zamanı
+- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 257 TL (TCMB 25.12.2026 alış kuru), iade zamanı
 - [Kaynak](https://www.bankkart.com.tr/kampanyalar/e-ticaret/mastercard-logolu-bankkartinizla-google-playde-50-indirim)
 
 ### Bonus · 18 yaşından küçük çocuğunu ilk kez Ailem alanına ekleyenlere özel, Theatre Clıx platformunda 1 aylık abonelik hediye!
@@ -80,7 +73,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - [Kaynak](https://www.bonus.com.tr/kampanyalar/bonus-theatre-clix-kampanyasi)
 
 ### Bonus · Bonus Genç'le, oyun harcamalarından toplam 500 TL bonus kazan!
-- **Servisler:** GeForce NOW, iTunes, Steam
+- **Servisler:** Steam, GeForce NOW, iTunes
 - **Ödül:** PUAN 100 TL (Bonus) · toplam en çok 500 TL; en az 300 TL · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
@@ -91,7 +84,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - [Kaynak](https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanyalari)
 
 ### Chippin · Digiturk'ten Chippin'e özel İnternet Paketi 719 TL/Ay
-- **Servisler:** beIN CONNECT, Digiturk
+- **Servisler:** Digiturk, beIN CONNECT
 - **Ödül:** INDIRIM ? · sınır yok/okunamadı
 - **Dönem:** 2026-09-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
@@ -100,7 +93,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - [Kaynak](https://www.chippin.com/kampanyalar#5KAZNT31YB10XB6ZJTI2PHXHVPUWVLUK)
 
 ### Chippin · Digiturk'ten, Chippin'e özel Yıldız Dolu Full Paket 259 TL /Ay başlayan fiyatlarla
-- **Servisler:** beIN CONNECT, Digiturk
+- **Servisler:** Digiturk, beIN CONNECT
 - **Ödül:** INDIRIM ? · sınır yok/okunamadı
 - **Dönem:** 2026-06-05 → 2026-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
@@ -149,7 +142,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - [Kaynak](https://www.enpara.com/kampanyalar/ogrenci-kampanyasi)
 
 ### Getirfinans · 'tod' kodu ile müşteri olanlara 3 aylık TOD Trendyol Süper Lig Paketi bedava!
-- **Servisler:** Digiturk, TOD
+- **Servisler:** TOD, Digiturk
 - **Ödül:** NAKIT ? · sınır yok/okunamadı
 - **Dönem:** 2026-08-04 → 2026-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
@@ -203,7 +196,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - [Kaynak](https://tombankhadi.com/kampanyalar/dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade)
 
 ### Hayat Finans · Biz Kart ile Dijital Üyeliklerde %75 Nakit İade Fırsatı!
-- **Servisler:** YouTube Premium, Netflix, Spotify, Max, ChatGPT, tabii, TOD
+- **Servisler:** tabii, Spotify, Netflix, ChatGPT, Max, YouTube Premium, TOD
 - **Ödül:** NAKIT %75 · toplam en çok 300 TL · yenilenme: kampanya
 - **Dönem:** 2026-06-16 → 2026-12-31 · **İade:** ertesi ayın 1. iş günü
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz (istisnası var)
@@ -246,7 +239,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - [Kaynak](https://www.nkolay.com/kampanyalar/dijital-oyun-harcamalarina-500-tl-iade)
 
 ### N Kolay · Dijital yayın platformu harcamalarının %50'si N Kolay Extra'dan!
-- **Servisler:** Netflix, tabii, Exxen, MUBI
+- **Servisler:** Amazon Prime, Disney+, S Sport+, Netflix, tabii, TOD, Exxen, MUBI
 - **Ödül:** NAKIT %50 · toplam en çok 100 TL
 - **Dönem:** ? → ? · **İade:** ?
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
@@ -256,15 +249,15 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 
 ### N Kolay · Mastercard® logolu N Kolay banka kartınla tek seferde yapacağın 5$ ve üzeri Google Play harcamalarında %50 indirim!
 - **Servisler:** — · mağaza: Google Play
-- **Ödül:** NAKIT %50 · ayda en çok 256 TL; tek işlemde en az 258 TL; ayda 1 işlem · yenilenme: aylik
+- **Ödül:** NAKIT %50 · ayda en çok 257 TL; tek işlemde en az 258 TL; ayda 1 işlem · yenilenme: aylik
 - **Dönem:** ? → 2026-12-31 · **İade:** harcamadan 30 gün sonra
 - **Kanal:** Google Play
 - **Şartlar:** kart başına
-- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 23.12.2026 alış kuru)
+- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 257 TL (TCMB 25.12.2026 alış kuru)
 - [Kaynak](https://www.nkolay.com/kampanyalar/google-play-kampanyasi)
 
 ### N Kolay · N Kolay Extra’dan, Yapay Zekâ Harcamana İade!
-- **Servisler:** Midjourney, Claude, Gemini
+- **Servisler:** Midjourney, ChatGPT, Claude, Gemini, Poe
 - **Ödül:** NAKIT 150 TL · toplam en çok 150 TL
 - **Dönem:** ? → ? · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
@@ -323,7 +316,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - [Kaynak](https://www.nkolay.com/kampanyalar/taraftar-digiturk-bein-connect-kampanyasi)
 
 ### N Kolay · Passo Taraftar banka kartınla dijital yayın platformu harcamalarına %20 iade!
-- **Servisler:** YouTube Premium, Netflix, tabii, Exxen, MUBI
+- **Servisler:** YouTube Premium, Amazon Prime, Disney+, Netflix, tabii, TOD, Exxen, MUBI
 - **Ödül:** NAKIT %20 · toplam en çok 100 TL · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
@@ -384,7 +377,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - [Kaynak](https://www.papara.com/cashback/yapay-zeka-cashback)
 
 ### Paraf · DIGITURK'te 1.000 TL ParafPara!
-- **Servisler:** beIN CONNECT, Digiturk
+- **Servisler:** Digiturk, beIN CONNECT
 - **Ödül:** NAKIT ? · toplam en çok 1.000 TL; kişi başı bir kez
 - **Dönem:** 2026-11-07 → 2026-12-31 · **İade:** harcamadan 1 gün sonra
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
@@ -490,7 +483,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - [Kaynak](https://paycell.com.tr/kampanyalar/app-store-da-250-tl-hediye-para)
 
 ### Paycell · Dijital Platformlarda Anında %50 Nakit İade!
-- **Servisler:** Storytel, S Sport+, Deezer, Exxen, Fizy, MUBI, GAİN, TV+, TOD
+- **Servisler:** Storytel, S Sport+, Deezer, Exxen, Fizy, MUBI, GAİN, TV+, TOD, Max
 - **Ödül:** NAKIT %50 · toplam en çok 50 TL; kişi başı bir kez · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2027-01-03 · **İade:** hemen
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
@@ -524,7 +517,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 
 ### Paycell · Instagram Plus’ın bizden!
 - **Servisler:** Instagram
-- **Ödül:** NAKIT 56 TL · ayda 1 işlem · yenilenme: aylik
+- **Ödül:** NAKIT 56 TL · ayda 1 işlem; kişi başı bir kez · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2027-01-03 · **İade:** ?
 - **Kanal:** App Store, Google Play — Kampanyanın App Store ve Google Play için ayrı sayfaları var; burada birleştirildi
 - **Sorulacak:** Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Bu servise ilk kez mi abone oluyorsun?
@@ -533,7 +526,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - [Kaynak](https://paycell.com.tr/kampanyalar/instagram-plus-bizden-app)
 
 ### Paycell · Instagram ve X’te anında %20 nakit iade!
-- **Servisler:** Instagram
+- **Servisler:** Instagram, X Premium
 - **Ödül:** NAKIT %20 · toplam en çok 150 TL; kişi başı bir kez · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2027-01-03 · **İade:** hemen
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
@@ -555,7 +548,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - [Kaynak](https://paycell.com.tr/kampanyalar/netflix-aboneliginin-yarisi-bizden)
 
 ### Paycell · Paycell’liler Şimdi YouTube Premium’da!
-- **Servisler:** YouTube Premium, YouTube Music, Exxen
+- **Servisler:** YouTube Premium, Exxen, YouTube Music
 - **Ödül:** BEDAVA_DONEM ? · sınır yok/okunamadı
 - **Dönem:** 2025-01-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** web/uygulama, Google Play — Servisin kendi sitesinden de Google Play üzerinden de geçerli
@@ -791,8 +784,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Ödül:** PUAN %50 (Bonus) · ayda en çok 300 TL; toplam en çok 3.600 TL · yenilenme: aylik
 - **Dönem:** ? → ? · **İade:** hemen
 - **Kanal:** web/uygulama, App Store, Google Play — Servisin kendi sitesinden de App Store / Google Play üzerinden de geçerli
-- **Sorulacak:** Bu kurumun yeni müşterisi misin?
-- **Şartlar:** yeni müşteri, kişi başına
+- **Şartlar:** kişi başına
 - **Kart:** TEB SANAL KART
 - ⚠️ **Kontrol:** bitiş tarihi, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/dijital-uyelik)
@@ -993,7 +985,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - [Kaynak](https://bireysel.turktelekom.com.tr/mobil/kampanyalar/muud-ve-tivibu-goda-mobil-odeme-ile-harca-kullanim-bedeli-odeme)
 
 ### Türk Telekom · Prime Netflix Tarifeleri Tivibu GO Kampanyası
-- **Servisler:** Tivibu, Netflix
+- **Servisler:** Tivibu
 - **Ödül:** BEDAVA_DONEM ? · sınır yok/okunamadı
 - **Dönem:** ? → 2027-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
@@ -1123,12 +1115,12 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 
 ### Vakıf Katılım · Google Play Harcamalarında %50 İade!
 - **Servisler:** — · mağaza: Google Play
-- **Ödül:** NAKIT %50 · ayda en çok 256 TL; en az 258 TL; ayda 1 işlem · yenilenme: aylik
+- **Ödül:** NAKIT %50 · ayda en çok 257 TL; en az 258 TL; ayda 1 işlem · yenilenme: aylik
 - **Dönem:** 2026-10-20 → 2026-12-31 · **İade:** hemen
 - **Kanal:** Google Play
 - **Sorulacak:** Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, kart başına
-- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 256 TL (TCMB 23.12.2026 alış kuru)
+- ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 257 TL (TCMB 25.12.2026 alış kuru)
 - [Kaynak](https://www.vakifkatilim.com.tr/tr/kendim-icin/kampanyalar/detay/google-play-harcamalarinda-50-iade)
 
 ### VakıfBank · Dijital platformlarda 200 TL Worldpuan!
@@ -1141,28 +1133,6 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kart:** Kampanyaya Like Card, Kampüs kredi kartları ve bağlı sanal kart işlemleri, Ticari Kartlar, Bankomat Kartlar, iade ve puan kullanımı işlemleri dahil değildir.
 - ⚠️ **Kontrol:** kanal belirsiz
 - [Kaynak](https://www.vakifkart.com.tr/kampanyalar/dijital-platformlarda-200-tl-worldpuan-41292)
-
-### Vodafone · 3 Ay Amazon Prime Üyeliği Vodafone'dan
-- **Servisler:** Amazon Prime
-- **Ödül:** INDIRIM 300 TL · kişi başı bir kez
-- **Dönem:** 2026-11-05 → 2026-12-25 · **İade:** ?
-- **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
-- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
-- **Şartlar:** önce katıl, ödeme: Faturana Yansıt
-- **Ön koşul:** Kampanyadan, 13 Şubat 2026 itibariyle Vodafone'a son 30 gün içerisinde hattını taşıyarak veya yeni hat alarak gelen, faturasız hattan faturalı hatta geçen ya da aktif Vodafone Bireysel Faturalı abonesi olan herkes faydalanabilir.
-- ⚠️ **Kontrol:** kanal belirsiz, iade zamanı
-- [Kaynak](https://www.vodafone.com.tr/kampanyalar/amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan)
-
-### Vodafone · FindMyKids'de 12 ay hediye abonelik
-- **Servisler:** ChatGPT
-- **Ödül:** NAKIT ? · sınır yok/okunamadı · yenilenme: kampanya
-- **Dönem:** ? → ? · **İade:** ?
-- **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
-- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
-- **Şartlar:** Vodafone müşterisi
-- **Kart:** FindMyKids Uygulaması 1 yıllık abonelik hediye fırsatını kaçırmayın. 16 yaş altı gençlere ve ebeveynlere özel; ebeveyn güvenlik uygulaması 12 ay hediye! 1 yıllık abonelik hediye fırsatından faydalanma
-- ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
-- [Kaynak](https://www.vodafone.com.tr/kampanyalar/findmykids-kampanyasi)
 
 ### Vodafone · Storytel üyeliğinizin 2. ayı Vodafone’dan hediye!
 - **Servisler:** Storytel
@@ -1240,7 +1210,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - [Kaynak](https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Lifebox-ile-Anilarini-Guvenceye-Al--Hayatina-Yer-Ac-)
 
 ### Ziraat Dinamik · Sadakatinizin coşkusunu TOD Taraftar Paketi + Eğlence Paketi ile kutlayın !
-- **Servisler:** beIN CONNECT, Digiturk, TOD
+- **Servisler:** TOD
 - **Ödül:** BEDAVA_DONEM ? · sınır yok/okunamadı
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
@@ -1250,7 +1220,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - [Kaynak](https://www.ziraatdinamik.com.tr/tr/kendim-icin/kampanyalar/Sadakatinizin-coskusunu-TOD-Taraftar-Paketi---Eglence-Paketi-ile-kutlayin--)
 
 ### Ziraat Dinamik · Taraftarı olduğunuz takımın maç coşkusunu TOD Taraftar Paketiyle yakalayın.
-- **Servisler:** beIN CONNECT, Digiturk, TOD
+- **Servisler:** TOD
 - **Ödül:** BEDAVA_DONEM ? · sınır yok/okunamadı
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
