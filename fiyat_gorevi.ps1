@@ -12,22 +12,20 @@ $gunluk = Join-Path $masa "Fiyat son çalışma.txt"
 "Başladı: $(Get-Date -Format 'dd.MM.yyyy HH:mm')" | Out-File $gunluk -Encoding utf8
 
 function Write-Gunluk([string]$s) { $s | Out-File $gunluk -Append -Encoding utf8 }
-function Show-Bildirim([string]$baslik, [string]$yazi) {
-    try {
-        [void][Windows.UI.Notifications.ToastNotificationManager, Windows.UI.Notifications, ContentType = WindowsRuntime]
-        $x = [Windows.UI.Notifications.ToastNotificationManager]::GetTemplateContent([Windows.UI.Notifications.ToastTemplateType]::ToastText02)
-        $t = $x.GetElementsByTagName("text")
-        [void]$t.Item(0).AppendChild($x.CreateTextNode($baslik)); [void]$t.Item(1).AppendChild($x.CreateTextNode($yazi))
-        $id = "{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\WindowsPowerShell\v1.0\powershell.exe"
-        [Windows.UI.Notifications.ToastNotificationManager]::CreateToastNotifier($id).Show([Windows.UI.Notifications.ToastNotification]::new($x))
-    } catch { Write-Gunluk "Bildirim gösterilemedi: $_" }
-}
+. "$PSScriptRoot\bildirim.ps1"
 function Stop-Is([string]$neden) {
+    if (Test-Durduruldu) {
+        Remove-Item $durBayragi -ErrorAction SilentlyContinue
+        Write-Gunluk "DURDURULDU: sen durdurdun. GitHub'a bir şey gönderilmedi, fiyatlar değişmedi."
+        Show-Bildirim "SubCash: fiyat okuması durduruldu" "GitHub'a bir şey gönderilmedi, yayındaki fiyatlar değişmedi."
+        exit 0
+    }
     Write-Gunluk "DURDU: $neden. GitHub'a bir şey gönderilmedi, fiyatlar değişmedi."
     Show-Bildirim "SubCash fiyatları okunamadı" "$neden. Yayındaki fiyatlar değişmedi."
     exit 1
 }
 function Invoke-Adim([string]$ad, [scriptblock]$is) {
+    if (Test-Durduruldu) { return 1 }
     Write-Gunluk "--- $ad"
     & $is 2>&1 | ForEach-Object { "$_" } | Out-File $gunluk -Append -Encoding utf8
     return $LASTEXITCODE
@@ -35,6 +33,9 @@ function Invoke-Adim([string]$ad, [scriptblock]$is) {
 
 $kilit = New-Object System.Threading.Mutex($false, "SubCashFiyatGorevi")
 if (-not $kilit.WaitOne(0)) { exit 0 }   # zaten çalışıyor
+$toplam = @((Get-Content veri/servisler.json -Raw -Encoding UTF8 | ConvertFrom-Json).servisler).Count
+Show-Bildirim "SubCash: fiyatlar okunuyor" "$toplam servis, yaklaşık 20 dakika. Saatin yanındaki simgeden izleyebilirsin."
+Start-Simge "fiyatlar" "servis" $toplam $gunluk
 $ana = "$env:LOCALAPPDATA\Programs\Python\Python312\python.exe"
 if (-not (Test-Path $ana)) { $ana = "python" }
 $py = Join-Path $PSScriptRoot ".venv\Scripts\python.exe"   # görevin kendi kütüphaneleri; bilgisayardaki başka kurulumlara bağlı değil

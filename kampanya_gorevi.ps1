@@ -2,7 +2,7 @@
 # Elle: masaüstü "SubCash Otomatik GitHub" → "Kampanyaları tara" (GitHub'ın okuyamadığı kurumlar) ya da "Bütün kampanyaları tara".
 # YALNIZ bu iş için ayrılmış kopyada çalışır (otomatik_kur.ps1 hazırlar): başlarken GitHub'daki son hâle döner.
 # Okuma, sınama ya da denetim başarısızsa hiçbir şey gönderilmez; yayındaki liste kalır.
-param([switch]$Hepsi, [switch]$Otomatik)
+param([switch]$Hepsi, [switch]$Otomatik, [switch]$Dene)   # -Dene: üç küçük kurumu okur, hiçbir şey göndermez, masaüstündeki raporlara dokunmaz
 $ErrorActionPreference = "Continue"
 $env:PYTHONUTF8 = "1"; $env:GIT_TERMINAL_PROMPT = "0"; $env:GCM_INTERACTIVE = "never"
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
@@ -10,6 +10,7 @@ $is = "C:\SubCashWork"; $depo = "$is\kampanya-gorevi"; $yerel = "$is\kampanya-to
 $masa = Join-Path ([Environment]::GetFolderPath("Desktop")) "SubCash Otomatik GitHub"
 New-Item -ItemType Directory -Force $masa | Out-Null
 $gunluk = Join-Path $masa "Kampanya son çalışma.txt"; $rapor = Join-Path $masa "Kampanya raporu.txt"
+if ($Dene) { $gunluk = "$is\otomatik\deneme-gunlugu.txt"; $rapor = "$is\otomatik\deneme-raporu.txt" }
 $bugun = Get-Date -Format "yyyy-MM-dd"
 if ($Otomatik -and (Test-Path $damga) -and (Get-Content $damga -Raw).Trim() -eq $bugun) { exit 0 }   # bugün zaten okundu
 
@@ -18,22 +19,20 @@ if (-not $kilit.WaitOne(0)) { exit 0 }   # zaten çalışıyor
 "Başladı: $(Get-Date -Format 'dd.MM.yyyy HH:mm') ($(if ($Hepsi) { 'bütün kurumlar' } else { 'GitHub''ın okuyamadığı kurumlar' }))" | Out-File $gunluk -Encoding utf8
 
 function Write-Gunluk([string]$s) { $s | Out-File $gunluk -Append -Encoding utf8 }
-function Show-Bildirim([string]$baslik, [string]$yazi) {
-    try {
-        [void][Windows.UI.Notifications.ToastNotificationManager, Windows.UI.Notifications, ContentType = WindowsRuntime]
-        $x = [Windows.UI.Notifications.ToastNotificationManager]::GetTemplateContent([Windows.UI.Notifications.ToastTemplateType]::ToastText02)
-        $t = $x.GetElementsByTagName("text")
-        [void]$t.Item(0).AppendChild($x.CreateTextNode($baslik)); [void]$t.Item(1).AppendChild($x.CreateTextNode($yazi))
-        $id = "{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\WindowsPowerShell\v1.0\powershell.exe"
-        [Windows.UI.Notifications.ToastNotificationManager]::CreateToastNotifier($id).Show([Windows.UI.Notifications.ToastNotification]::new($x))
-    } catch { Write-Gunluk "Bildirim gösterilemedi: $_" }
-}
+. (@("$PSScriptRoot\bildirim.ps1", "$depo\bildirim.ps1") | Where-Object { Test-Path $_ } | Select-Object -First 1)
 function Stop-Is([string]$neden) {
+    if (Test-Durduruldu) {
+        Remove-Item $durBayragi -ErrorAction SilentlyContinue
+        Write-Gunluk "DURDURULDU: sen durdurdun. GitHub'a bir şey gönderilmedi, liste değişmedi."
+        Show-Bildirim "SubCash: kampanya okuması durduruldu" "GitHub'a bir şey gönderilmedi, yayındaki liste değişmedi."
+        exit 0
+    }
     Write-Gunluk "DURDU: $neden. GitHub'a bir şey gönderilmedi, liste değişmedi."
     Show-Bildirim "SubCash kampanyaları okunamadı" "$neden. Yayındaki liste değişmedi."
     exit 1
 }
 function Invoke-Adim([string]$ad, [scriptblock]$ne) {
+    if (Test-Durduruldu) { return 1 }
     Write-Gunluk "--- $ad"
     & $ne 2>&1 | ForEach-Object { if ($_ -is [Management.Automation.ErrorRecord]) { $_.Exception.Message } else { "$_" } } | Where-Object { $_ -ne "System.Management.Automation.RemoteException" } | Out-File $gunluk -Append -Encoding utf8
     return $LASTEXITCODE
@@ -44,7 +43,6 @@ Set-Location $depo
 $py = "$is\fiyat-gorevi\.venv\Scripts\python.exe"   # fiyat okumasının hazır kütüphaneleri
 if (-not (Test-Path $py)) { $py = "$env:LOCALAPPDATA\Programs\Python\Python312\python.exe" }
 if (-not (Test-Path $py)) { $py = "python" }
-if (-not $Otomatik) { Show-Bildirim "SubCash: tarama başladı" "Arka planda çalışıyor, bitince haber vereceğim." }
 
 if ((Invoke-Adim "GitHub'daki son hâl" { git fetch --quiet origin main; if ($LASTEXITCODE -eq 0) { git checkout --quiet -B main origin/main; git reset --quiet --hard origin/main; git clean -fdq toplayici testler veri } }) -ne 0) { Stop-Is "GitHub'a bağlanılamadı" }
 $gonderme = @()
@@ -54,17 +52,23 @@ if ($LASTEXITCODE -ne 0) {
     Copy-Item "$yerel\toplayici\*" "$depo\toplayici" -Recurse -Force; Copy-Item "$yerel\testler\*" "$depo\testler" -Recurse -Force; Copy-Item "$yerel\veri\servisler.json" "$depo\veri" -Force
     $gonderme = @("--gonderme")
 }
-elseif (Test-Path "$depo\kampanya_gorevi.ps1") { Copy-Item "$depo\kampanya_gorevi.ps1" "$is\otomatik" -Force }   # betiğin kendisi de güncellenir
+elseif (Test-Path "$depo\kampanya_gorevi.ps1") { Copy-Item "$depo\kampanya_gorevi.ps1", "$depo\bildirim.ps1", "$depo\simge.ps1" "$is\otomatik" -Force }   # betiğin kendisi de güncellenir
+if ($Dene) { $gonderme = @("--gonderme") }
+[string[]]$kurumlar = @(); if ($Dene) { $kurumlar += "opet", "poca", "şekerbank" } elseif (-not $Hepsi) { $kurumlar += "bilgisayardan" }   # tek öğeli liste yazıya dönüşüp harf harf gidiyordu
+$say = if ($Hepsi) { "from toplayici.topla import KAYNAKLAR as k; print(len({x.kurum for x in k}))" } else { "from toplayici.gonderim import BILGISAYARDAN as b; print(len(b))" }
+$toplam = if ($Dene) { 3 } else { [int]("0" + (& $py -c $say 2>$null)) }
+$sure = if ($Dene) { "1 dakika" } elseif ($Hepsi) { "2 saat" } else { "20 dakika" }
+Show-Bildirim "SubCash: kampanyalar okunuyor" "$toplam kurum, yaklaşık $sure. Saatin yanındaki simgeden izleyebilirsin."
+Start-Simge "kampanyalar" "kurum" $toplam $gunluk
 if ((Invoke-Adim "Sınamalar" { & $py -W ignore -m unittest discover -s testler -t . }) -ne 0) { Stop-Is "Program sınamadan geçmedi" }
-[string[]]$kurumlar = @(); if (-not $Hepsi) { $kurumlar += "bilgisayardan" }   # tek öğeli liste yazıya dönüşüp harf harf gidiyordu
 if ((Invoke-Adim "Okuma" { & $py -m toplayici.calistir @kurumlar }) -ne 0) { Stop-Is "Okuma yarıda kaldı" }
 $sonuc = Invoke-Adim "Denetim ve gönderme" { & $py -m toplayici.gonderim --mesaj "Kampanyalar güncellendi, bilgisayardan" --ozet $rapor @gonderme }
 if ($sonuc -eq 2) { Stop-Is "Liste bir anda çok kısaldı, okuma bozulmuş olabilir" }
 if ($sonuc -eq 3) { Stop-Is "Hiçbir kurum okunamadı" }
 if ($sonuc -ne 0) { Stop-Is "GitHub'a gönderilemedi" }
-$bugun | Out-File $damga -Encoding ascii
+if (-not $Dene) { $bugun | Out-File $damga -Encoding ascii }
 Write-Gunluk "Bitti: $(Get-Date -Format 'dd.MM.yyyy HH:mm')"
 $sayi = @{}; foreach ($m in (Select-String -Path $rapor -Pattern '^(YENİ GELENLER|LİSTEDEN ÇIKANLAR|DEĞİŞENLER) \((\d+)\)' -Encoding utf8)) { $sayi[$m.Matches[0].Groups[1].Value] = [int]$m.Matches[0].Groups[2].Value }
 $yazi = "$($sayi['YENİ GELENLER']) yeni, $($sayi['LİSTEDEN ÇIKANLAR']) çıkan, $($sayi['DEĞİŞENLER']) değişen kampanya."
-if ($gonderme) { $yazi += " Yalnız okundu, GitHub'a gönderilmedi." }
-if (-not $Otomatik) { Show-Bildirim "SubCash kampanyaları okundu" "$yazi Ayrıntı: masaüstü, SubCash Otomatik GitHub." }
+$yazi += if ($gonderme) { " Yalnız okundu, GitHub'a gönderilmedi." } elseif (Select-String -Path $gunluk -Pattern "^Gönderildi" -Encoding utf8 -Quiet) { " GitHub'a gönderildi." } else { " Liste aynı, göndermeye gerek olmadı." }
+Show-Bildirim "SubCash: kampanyalar okundu" $yazi

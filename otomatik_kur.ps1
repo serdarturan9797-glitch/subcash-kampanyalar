@@ -7,7 +7,7 @@ $masaustu = [Environment]::GetFolderPath("Desktop"); $masa = Join-Path $masaustu
 New-Item -ItemType Directory -Force $masa, $oto | Out-Null
 if (-not (Test-Path "$depo\.git")) { git clone --quiet "https://github.com/serdarturan9797-glitch/subcash-kampanyalar.git" $depo; if ($LASTEXITCODE -ne 0) { throw "Kopya alınamadı" } }
 git -C $depo config user.name "SubCash kampanya okuma"; git -C $depo config user.email "serdarturan9797-glitch@users.noreply.github.com"
-Copy-Item (Join-Path $PSScriptRoot "kampanya_gorevi.ps1") $oto -Force
+foreach ($d in "kampanya_gorevi.ps1", "bildirim.ps1", "simge.ps1") { Copy-Item (Join-Path $PSScriptRoot $d) $oto -Force }
 $betik = "$oto\kampanya_gorevi.ps1"; $ortak = "--headless powershell.exe -NoProfile -ExecutionPolicy Bypass -File `"$betik`""
 
 $xml = @"
@@ -50,7 +50,11 @@ Kampanyalar   her pazartesi 06:00 ve her ayın 1'i 20:00, GitHub'dan: bütün ku
 Fiyatlar      her ayın 1'i 15:00, bu bilgisayardan
 Bilgisayar o saatte kapalıysa açılınca başlar. O gün hiç açılmasa da sorun olmaz, son sağlam liste durur.
 
-ELLE TARAMA (çift tıkla, arka planda çalışır, bitince bildirim çıkar)
+OKUMA SÜRERKEN
+Başlarken ve bitince bildirim çıkar. Okuma boyunca saatin yanında mavi bir S durur: üstüne gelince nerede olduğunu yazar,
+sağ tıklayınca Günlüğü aç ve Durdur çıkar. Durdurursan hiçbir şey gönderilmez.
+
+ELLE TARAMA (çift tıkla, arka planda çalışır)
 Kampanyaları tara          GitHub'ın okuyamadığı kurumlar
 Bütün kampanyaları tara    hepsi, uzun sürer
 Fiyatları tara             bütün servis fiyatları
