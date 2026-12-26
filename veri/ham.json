@@ -1,5 +1,5 @@
 {
- "tarih": "2026-12-26T20:57:45",
+ "tarih": "2026-12-26T21:01:18",
  "kaynaklar": {
   "Papara": {
    "adresler": 15,
@@ -1496,8 +1496,7 @@
    ],
    "hatalar": [],
    "listede": 655,
-   "okundu": "2026-12-26T20:57:45",
-   "bu_calisma": true
+   "okundu": "2026-12-26T20:57:45"
   },
   "World": {
    "adresler": 1,
@@ -2012,7 +2011,8 @@
    ],
    "hatalar": [],
    "listede": 188,
-   "okundu": "2026-12-26T16:37:02"
+   "okundu": "2026-12-26T21:01:18",
+   "bu_calisma": true
   },
   "Hadi": {
    "adresler": 55,

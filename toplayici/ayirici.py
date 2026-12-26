@@ -618,7 +618,7 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     if m_dvmin and not lim["en_az_harcama"] and (kr := kur(_doviz(m_dvmin.group(1))[1])):
         lim["en_az_harcama"] = float(math.ceil(_doviz(m_dvmin.group(1))[0] * kr[1]))
         lim["tek_islemde"] = bool(re.search(r"(?:tek seferde|tek işlemde)[^.\n]{0,30}" + re.escape(m_dvmin.group(0)), t))
-    lim["musteri_basina_bir_kez"] = bool(re.search(r"(yalnızca|sadece|tek) (?:bir|1) ke[zr]e?|1 kez faydalan", t)) \
+    lim["musteri_basina_bir_kez"] = bool(re.search(r"(yalnızca|sadece|tek) (?:bir|1) ke[zr]e?|1 kez faydalan|her müşteri kampanyadan yalnızca bir defa faydalan", t)) \
         and not re.search(r"ay içerisinde (?:yalnızca|sadece) (?:bir|1) ke", t) \
         and not lim["aylik_islem_siniri"]  # "aynı ay içerisinde yalnızca 1 kez", "ayda sadece bir kez": aylık
     lim["ilk_harcama"] = bool(re.search(r"ilk harcama dikkate", t))
@@ -629,9 +629,9 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     # yalnız ilk ödeme sayılır ("kampanya döneminde yapılan ilk harcama dikkate alınacaktır", "yalnızca ilk ödemede geçerli")
     lim["ilk_harcama"] = lim["ilk_harcama"] or bool(re.search(
         r"(?:yalnızca|sadece) ilk (?:harcama|ödeme|işlem)|ilk (?:harcama|ödeme|işlem)[a-zçğıöşü]* (?:için )?geçerli|ilk defa yapılacak işlem dahil", t))
-    if hk and yuzdeyi_gecti:   # alt sınır da özetten değil basamaktan
-        lim["en_az_harcama"] = hk[0]["alt"]
-        if lim["ilk_harcama"]:   # tek ödeme sayılıyor: kazanılacak en çok tutar da o basamağın ödülüdür
+    if hk:   # alt sınır da ödülü sayılan (düşük) basamaktan
+        lim["en_az_harcama"] = min(hk, key=lambda x: x["odul"])["alt"]
+        if yuzdeyi_gecti and lim["ilk_harcama"]:   # tek ödeme sayılıyor: kazanılacak en çok tutar da o basamağın ödülüdür
             lim["toplam_tavan"] = odul["tutar"]
     # "aylık olarak yenilenecektir" / "kampanya boyunca her ay": "bir kez faydalanabilir" her ay için geçerlidir, tek seferlik değil
     if lim["yenilenme"] == "AYLIK" and re.search(r"aylık olarak yenilen|kampanya boyunca her ay|kampanya süresince.{0,100}her ay", t):

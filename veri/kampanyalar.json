@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-26T20:57:45",
+ "uretim": "2026-12-26T21:01:18",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -7236,10 +7236,10 @@
     "aylik_tavan": null,
     "islem_tavani": null,
     "harcama_tabani": null,
-    "en_az_harcama": 4500.0,
+    "en_az_harcama": 2000.0,
     "tek_islemde": false,
     "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": false,
+    "musteri_basina_bir_kez": true,
     "ilk_harcama": false,
     "yenilenme": "KAMPANYA",
     "limit_kime": "KISI",
@@ -16154,7 +16154,7 @@
   "Pokus": "2026-12-26T16:37:02",
   "Hayat Finans": "2026-12-26T16:37:02",
   "TEB": "2026-12-26T16:37:02",
-  "N Kolay": "2026-12-26T16:37:02",
+  "N Kolay": "2026-12-26T21:01:18",
   "Hadi": "2026-12-26T16:37:02",
   "Getirfinans": "2026-12-26T16:40:43",
   "İstanbulkart": "2026-12-26T16:40:43",

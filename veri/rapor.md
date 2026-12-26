@@ -1,6 +1,6 @@
 # Abonelik kampanyaları (126 etkin)
 
-Toplama: 2026-12-26T20:57:45 · biten: 23 · elenen (abonelikle ilgisiz): 706 · denetimde elenen: 6
+Toplama: 2026-12-26T21:01:18 · biten: 23 · elenen (abonelikle ilgisiz): 706 · denetimde elenen: 6
 
 ## Denetim: yayına çıkmayanlar
 
@@ -242,7 +242,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 
 ### N Kolay · Dijital oyun harcamana 500 TL’ye varan iade!
 - **Servisler:** PlayStation, Epic Games, Steam, Xbox Game Pass, PUBG Mobile
-- **Ödül:** NAKIT 200 TL · toplam en çok 500 TL; en az 4.500 TL · yenilenme: kampanya
+- **Ödül:** NAKIT 200 TL · toplam en çok 500 TL; en az 2.000 TL; kişi başı bir kez · yenilenme: kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)

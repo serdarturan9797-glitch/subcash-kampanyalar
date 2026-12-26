@@ -207,6 +207,13 @@ class HarcamaKademesi(unittest.TestCase):
         self.assertEqual(("SABIT", None, 100), (k["odul"]["deger_tipi"], k["odul"]["oran"], k["odul"]["tutar"]))
         self.assertEqual((500, 100, True), (k["limitler"]["en_az_harcama"], k["limitler"]["toplam_tavan"], k["limitler"]["ilk_harcama"]))
 
+    def test_alt_sinir_dusuk_basamaktan_gelir(self):
+        # N Kolay dijital oyun: ödül 200 TL (düşük basamak) iken alt sınır 4.500 TL (yüksek basamak) yazılıyordu
+        k = oku("Toplam 2.000 TL- 3.499 TL arasındaki harcamaya 200 TL, 3.500 TL- 4.499 TL arasındaki harcamaya 400 TL, 4.500 TL ve üzerindeki harcamaya 500 TL iade kazanırsın.",
+                "Her müşteri kampanyadan yalnızca bir defa faydalanabilir ve en fazla 500 TL iade kazanabilir.", baslik="Dijital oyun harcamana 500 TL’ye varan iade!")
+        self.assertEqual((200, 2000), (k["odul"]["tutar"], k["limitler"]["en_az_harcama"]))
+        self.assertTrue(k["limitler"]["musteri_basina_bir_kez"])   # iki ödemeye 200 + 200 TL yazılmasın
+
     def test_kademe_yoksa_yuzde_kalir(self):
         k = oku(self.OZET, self.TAVAN, baslik="Yapay Zeka Ödemenize MaxiPuan!")
         self.assertEqual(("YUZDE", 10, 400, 250), (k["odul"]["deger_tipi"], k["odul"]["oran"], k["limitler"]["en_az_harcama"], k["limitler"]["toplam_tavan"]))
