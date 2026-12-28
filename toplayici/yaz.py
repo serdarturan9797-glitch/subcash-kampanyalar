@@ -81,6 +81,10 @@ if __name__ == "__main__":
     rapor.append("Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya bitmiş olabilir.\n")
     rapor += [f"- ⚠️ {e['kurum']} · {e['baslik']} ([kaynak]({e['kaynak']}))" for e in sonuc["denetim_uyarilar"]] or ["- yok"]
     rapor.append("")
+    rapor.append(f"## Bakılacak şartlar ({len(sonuc['bakilacak_sartlar'])})\n")
+    rapor.append("Şart olabilecek ama tanınmayan cümleler. Bakılınca izi toplayici/sart_bakilanlar.json'a yazılır, bir daha çıkmaz.\n")
+    rapor += [f"- ❔ {b['kurum']} · {b['baslik']}: “{b['cumle']}” `{b['iz']}` ([kaynak]({b['kaynak']}))" for b in sonuc["bakilacak_sartlar"]] or ["- yok"]
+    rapor.append("")
     # madde 7: uygulamada karşılığı olmayan servis adları (uygulamaya servis ya da eş ad eklenmeli)
     olmayan = uygulamada_olmayanlar(ks)
     rapor.append("## Uygulamada karşılığı olmayan servis adları\n")

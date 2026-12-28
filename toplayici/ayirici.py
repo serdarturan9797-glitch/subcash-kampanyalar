@@ -9,6 +9,8 @@ import re
 import urllib.request
 from pathlib import Path
 
+from toplayici.sartlar import bakilacaklar, bakilanlar, sartlar as on_sartlar, supheliler
+
 KOK = Path(__file__).resolve().parent.parent
 
 AYLAR = {"ocak": 1, "şubat": 2, "mart": 3, "nisan": 4, "mayıs": 5, "haziran": 6, "temmuz": 7, "ağustos": 8,
@@ -20,7 +22,7 @@ HARF = "a-z0-9çğıöşü"
 # katalog kimliği -> metinde geçebilecek adlar (uzundan kısaya denenir). Katalogda olmayanlar adıyla kalır.
 TAKMA = {
     "Netflix": ["netflix"],
-    "Amazon Prime": ["amazon prime video", "amazon prime", "prime video", "amazonprimetr", "amazonprime"],
+    "Amazon Prime": ["amazon prime video", "amazon prime", "prime video", "amazonprimetr", "amazonprimevideo", "amazonprime", "primevideo"],
     "YouTube Music": ["youtube music"],
     "YouTube Premium": ["youtube premium", "youtubepremium", "youtube"],
     "Spotify": ["spotify"], "Apple Music": ["apple music"], "Deezer": ["deezer"], "Fizy": ["fizy"], "Storytel": ["storytel"],
@@ -742,9 +744,11 @@ def ayir(ham: dict, bugun: datetime.date) -> dict:
     # "ilk Instagram Plus üyeliği ödemesinde": bir tek ödemeye, sonraki aylara değil
     if re.search(r"ilk [a-zçğıöşü+ ]*üyeliği ödeme", t):
         lim["musteri_basina_bir_kez"], lim["yenilenme"] = True, "KAMPANYA"
-    on = [c for c in cumleler(metin) if re.search(r"son \d+ gün|en az [\d.]+ tl harcama yapman|yararlanabilmek için [a-zçğıöşü ]+ olması", kucuk(c))]
-    if on:
-        uy["on_kosul"] = on[0]
+    # uygulama bunları abonelik eklerken bir kez sorar; on_kosul yalnız cümleyi okuyan eski sürüm içindir
+    uy["sartlar"] = on_sartlar(k["kurum"], k["id"], cumleler(asil))
+    k["bakilacak"] = supheliler(cumleler(asil)[1:], uy["sartlar"])   # calistir listenin başında toplar, kampanyada kalmaz
+    if uy["sartlar"]:
+        uy["on_kosul"] = uy["sartlar"][0]["cumle"]
     kart = [c for c in cumleler(metin) if re.search(r"sticker|okulyo|troy|genç|metal kart|sanal ya da fiziksel|fiziki|sanal kart", kucuk(c))]
     if kart:
         uy["kart_notu"] = kart[0][:200]
@@ -886,6 +890,9 @@ def calistir(bugun: datetime.date | None = None) -> dict:
             secilen.append(k)
     secilen = kopyalari_birlestir(secilen)
     yayin, denetim_elenen, denetim_uyari = denetle([k for k in secilen if not k["bitti"]])
-    return {"surum": 1, "uretim": ham["tarih"], "kampanyalar": yayin,
+    bakilacak = bakilacaklar(yayin, bakilanlar())
+    for k in secilen:
+        k.pop("bakilacak", None)
+    return {"surum": 1, "uretim": ham["tarih"], "kampanyalar": yayin, "bakilacak_sartlar": bakilacak,
             "bitenler": [k["id"] for k in secilen if k["bitti"]], "elenenler": elenen,
             "denetim_elenenler": denetim_elenen, "denetim_uyarilar": denetim_uyari, "hatalar": hatalar}

@@ -29,6 +29,16 @@ def tarih(c, baslik="Netflix üyeliğinde %50 nakit iade"):
     return k["donem"]["baslangic"], k["donem"]["bitis"], k["bitti"]
 
 
+class AmazonPrime(unittest.TestCase):
+    def test_butun_yazilislari_tek_servistir(self):
+        for s in ("Amazon Prime", "Prime Video", "Amazon Prime Video", "AMAZON PRIME", "AmazonPrime", "PrimeVideo", "AmazonPrimeVideo", "Iyzico/AmazonPrimeTR", "primevideo.com"):
+            self.assertEqual(["Amazon Prime"], a.servisler(a.kucuk(s + " üyelik ödemesi")), s)
+
+    def test_baska_prime_degildir(self):
+        for s in ("Amazon alışverişi", "Türk Telekom Prime tarifesi"):
+            self.assertEqual([], a.servisler(a.kucuk(s)), s)
+
+
 class OdemeYeri(unittest.TestCase):
     def test_gecersiz_sayilan_magaza_gecerli_yazilmaz(self):
         for c in ("Diğer platformlar (ör: iTunes, Google Play, Apple TV vb.) aracılığıyla yapılan harcamalar kampanyaya dahil değildir.",

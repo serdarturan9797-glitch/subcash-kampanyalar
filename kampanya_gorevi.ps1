@@ -68,7 +68,8 @@ if ($sonuc -eq 3) { Stop-Is "Hiçbir kurum okunamadı" }
 if ($sonuc -ne 0) { Stop-Is "GitHub'a gönderilemedi" }
 if (-not $Dene) { $bugun | Out-File $damga -Encoding ascii }
 Write-Gunluk "Bitti: $(Get-Date -Format 'dd.MM.yyyy HH:mm')"
-$sayi = @{}; foreach ($m in (Select-String -Path $rapor -Pattern '^(YENİ GELENLER|LİSTEDEN ÇIKANLAR|DEĞİŞENLER) \((\d+)\)' -Encoding utf8)) { $sayi[$m.Matches[0].Groups[1].Value] = [int]$m.Matches[0].Groups[2].Value }
+$sayi = @{}; foreach ($m in (Select-String -Path $rapor -Pattern '^(YENİ GELENLER|LİSTEDEN ÇIKANLAR|DEĞİŞENLER|BAKILACAK ŞARTLAR) \((\d+)\)' -Encoding utf8)) { $sayi[$m.Matches[0].Groups[1].Value] = [int]$m.Matches[0].Groups[2].Value }
 $yazi = "$($sayi['YENİ GELENLER']) yeni, $($sayi['LİSTEDEN ÇIKANLAR']) çıkan, $($sayi['DEĞİŞENLER']) değişen kampanya."
 $yazi += if ($gonderme) { " Yalnız okundu, GitHub'a gönderilmedi." } elseif (Select-String -Path $gunluk -Pattern "^Gönderildi" -Encoding utf8 -Quiet) { " GitHub'a gönderildi." } else { " Liste aynı, göndermeye gerek olmadı." }
+if ($sayi["BAKILACAK ŞARTLAR"]) { $yazi += " $($sayi['BAKILACAK ŞARTLAR']) yeni şarta bakılmalı." }
 Show-Bildirim "SubCash: kampanyalar okundu" $yazi

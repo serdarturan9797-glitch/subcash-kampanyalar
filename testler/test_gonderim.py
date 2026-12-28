@@ -54,6 +54,11 @@ class Ozet(unittest.TestCase):
                    {"kaynaklar": {"Papara": kay("x", "1"), "Hadi": kay("y", "1", korundu=True)}}, ["Papara", "Hadi"], BUGUN)
         for x in ("YENİ GELENLER (1)", "Papara: gelen (son gün 31.01.2027)", "- Papara: giden", "son gün 31.12.2026 → 31.03.2027", "oran %50 → 25", "Okunamayan kurum: Hadi"):
             self.assertIn(x, s)
+        self.assertIn("BAKILACAK ŞARTLAR (0)\n- yok", s)
+
+    def test_bakilacak_sart_yazilir(self):
+        s = g.ozet({"kampanyalar": []}, {"kampanyalar": [], "bakilacak_sartlar": [{"kurum": "Papara", "baslik": "Platform", "cumle": "Yalnızca Altın üyeler."}]}, {"kaynaklar": {}}, [], BUGUN)
+        self.assertIn("BAKILACAK ŞARTLAR (1)\n- Papara: Platform\n  Bankanın cümlesi: Yalnızca Altın üyeler.", s)
 
 
 class Eskime(unittest.TestCase):

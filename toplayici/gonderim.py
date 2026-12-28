@@ -76,6 +76,8 @@ def ozet(yayinda: dict, yeni: dict, ham: dict, kurumlar: list[str], bugun: str) 
     s.append("Okunamayan kurum: " + (", ".join(olmayan) + " (son sağlam bilgi duruyor)" if olmayan else "yok"))
     for baslik, l in (("YENİ GELENLER", gelen), ("LİSTEDEN ÇIKANLAR", giden), ("DEĞİŞENLER", degisen)):
         s += ["", f"{baslik} ({len(l)})"] + ([f"- {x}" for x in sorted(l)] or ["- yok"])
+    bak = yeni.get("bakilacak_sartlar") or []
+    s += ["", f"BAKILACAK ŞARTLAR ({len(bak)})"] + ([f"- {b['kurum']}: {b['baslik']}\n  Bankanın cümlesi: {b['cumle']}" for b in bak] or ["- yok"])
     return "\n".join(s) + "\n"
 
 
