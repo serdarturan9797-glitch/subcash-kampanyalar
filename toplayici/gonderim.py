@@ -1,4 +1,4 @@
-"""Okunan listeyi güvenle gönderir. Aynı listeye iki okuyucu yazar: GitHub (pazartesi ve ayın 1'i) ve sahibinin bilgisayarı (ayın 1, 2, 3'ü ve pazartesi,
+"""Okunan listeyi güvenle gönderir. Aynı listeye iki okuyucu yazar: GitHub ve sahibinin bilgisayarı (ikisi de ayın 1, 2 ve 15'inde,
 GitHub'ın okuyamadığı kurumlar). Biri okurken öbürü göndermiş olabilir; o zaman iki okuma kurum kurum birleştirilir, kimse ötekini ezmez.
 
   python -m toplayici.gonderim --mesaj "Kampanyalar güncellendi" [--gonderme] [--ozet dosya.txt]

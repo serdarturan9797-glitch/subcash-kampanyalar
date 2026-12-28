@@ -1,4 +1,4 @@
-﻿# Masaüstünde "SubCash Otomatik GitHub" klasörünü ve kampanya okumasını (ayın 1, 2, 3'ü ve her pazartesi) kurar. Yeniden çalıştırmak zararsızdır.
+﻿# Masaüstünde "SubCash Otomatik GitHub" klasörünü ve kampanya okumasını (ayın 1, 2 ve 15'i) kurar. Yeniden çalıştırmak zararsızdır.
 # Kaldırmak: Unregister-ScheduledTask -TaskName "SubCash kampanya okuma"   (fiyat görevini fiyat_gorevi_kur.ps1 kurar)
 param([string]$Saat = "13:00")
 $ErrorActionPreference = "Stop"
@@ -13,10 +13,9 @@ $betik = "$oto\kampanya_gorevi.ps1"; $ortak = "--headless powershell.exe -NoProf
 $xml = @"
 <?xml version="1.0" encoding="UTF-16"?>
 <Task version="1.2" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
-  <RegistrationInfo><Description>Ayın 1, 2, 3'ü ve her pazartesi, GitHub'ın okuyamadığı kurumların kampanyalarını bu bilgisayardan okur ve SubCash kampanya listesine gönderir.</Description></RegistrationInfo>
+  <RegistrationInfo><Description>Ayın 1, 2 ve 15'inde, GitHub'ın okuyamadığı kurumların kampanyalarını bu bilgisayardan okur ve SubCash kampanya listesine gönderir.</Description></RegistrationInfo>
   <Triggers>
-    <CalendarTrigger><StartBoundary>$(Get-Date -Format yyyy-MM-dd)T${Saat}:00</StartBoundary><Enabled>true</Enabled><ScheduleByMonth><DaysOfMonth><Day>1</Day><Day>2</Day><Day>3</Day></DaysOfMonth><Months><January/><February/><March/><April/><May/><June/><July/><August/><September/><October/><November/><December/></Months></ScheduleByMonth></CalendarTrigger>
-    <CalendarTrigger><StartBoundary>$(Get-Date -Format yyyy-MM-dd)T${Saat}:00</StartBoundary><Enabled>true</Enabled><ScheduleByWeek><WeeksInterval>1</WeeksInterval><DaysOfWeek><Monday/></DaysOfWeek></ScheduleByWeek></CalendarTrigger>
+    <CalendarTrigger><StartBoundary>$(Get-Date -Format yyyy-MM-dd)T${Saat}:00</StartBoundary><Enabled>true</Enabled><ScheduleByMonth><DaysOfMonth><Day>1</Day><Day>2</Day><Day>15</Day></DaysOfMonth><Months><January/><February/><March/><April/><May/><June/><July/><August/><September/><October/><November/><December/></Months></ScheduleByMonth></CalendarTrigger>
   </Triggers>
   <Principals><Principal id="Author"><UserId>$env:USERDOMAIN\$env:USERNAME</UserId><LogonType>InteractiveToken</LogonType><RunLevel>LeastPrivilege</RunLevel></Principal></Principals>
   <Settings><MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy><DisallowStartIfOnBatteries>false</DisallowStartIfOnBatteries><StopIfGoingOnBatteries>false</StopIfGoingOnBatteries>
@@ -45,8 +44,8 @@ $oku = @"
 SubCash Otomatik GitHub
 
 KENDİLİĞİNDEN ÇALIŞANLAR
-Kampanyalar   ayın 1, 2, 3'ü ve her pazartesi $Saat, bu bilgisayardan: GitHub'ın okuyamadığı kurumlar (Papara, Paraf, Pep, Hadi...)
-Kampanyalar   her pazartesi 06:00 ve her ayın 1'i 20:00, GitHub'dan: bütün kurumlar (bilgisayar kapalı olabilir, birkaç saat geç başlayabilir)
+Kampanyalar   ayın 1, 2 ve 15'i $Saat, bu bilgisayardan: GitHub'ın okuyamadığı kurumlar (Papara, Paraf, Pep, Hadi...)
+Kampanyalar   ayın 1, 2 ve 15'i 20:00, GitHub'dan: bütün kurumlar (bilgisayar kapalı olabilir, birkaç saat geç başlayabilir)
 Fiyatlar      her ayın 1'i 15:00, bu bilgisayardan
 Bilgisayar o saatte kapalıysa açılınca başlar. O gün hiç açılmasa da sorun olmaz, son sağlam liste durur.
 

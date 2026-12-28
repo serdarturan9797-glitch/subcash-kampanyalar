@@ -1,4 +1,4 @@
-﻿# Kampanya okuması, sahibinin bilgisayarından (Türkiye bağlantısı). Ayın 1, 2, 3'ü ve her pazartesi 13:00; bilgisayar kapalıysa açılınca başlar.
+﻿# Kampanya okuması, sahibinin bilgisayarından (Türkiye bağlantısı). Ayın 1, 2 ve 15'inde 13:00; bilgisayar kapalıysa açılınca başlar.
 # Elle: masaüstü "SubCash Otomatik GitHub" → "Kampanyaları tara" (GitHub'ın okuyamadığı kurumlar) ya da "Bütün kampanyaları tara".
 # YALNIZ bu iş için ayrılmış kopyada çalışır (otomatik_kur.ps1 hazırlar): başlarken GitHub'daki son hâle döner.
 # Okuma, sınama ya da denetim başarısızsa hiçbir şey gönderilmez; yayındaki liste kalır.
@@ -9,7 +9,8 @@ $env:PYTHONUTF8 = "1"; $env:GIT_TERMINAL_PROMPT = "0"; $env:GCM_INTERACTIVE = "n
 $is = "C:\SubCashWork"; $depo = "$is\kampanya-gorevi"; $yerel = "$is\kampanya-toplayici"; $damga = "$is\otomatik\son-okuma.txt"
 $masa = Join-Path ([Environment]::GetFolderPath("Desktop")) "SubCash Otomatik GitHub"
 New-Item -ItemType Directory -Force $masa | Out-Null
-$gunluk = Join-Path $masa "Kampanya son çalışma.txt"; $rapor = Join-Path $masa "Kampanya raporu.txt"
+# Yazılar önce burada tutulur, bitince masaüstüne kopyalanır: bilgisayar yeni açılmışken masaüstü klasörü bir an yazılamıyor, okuma bu yüzden duruyordu.
+$gunluk = "$is\otomatik\Kampanya son çalışma.txt"; $rapor = "$is\otomatik\Kampanya raporu.txt"
 if ($Dene) { $gunluk = "$is\otomatik\deneme-gunlugu.txt"; $rapor = "$is\otomatik\deneme-raporu.txt" }
 $bugun = Get-Date -Format "yyyy-MM-dd"
 if ($Otomatik -and (Test-Path $damga) -and (Get-Content $damga -Raw).Trim() -eq $bugun) { exit 0 }   # bugün zaten okundu
@@ -18,16 +19,20 @@ $kilit = New-Object System.Threading.Mutex($false, "SubCashKampanyaGorevi")
 if (-not $kilit.WaitOne(0)) { exit 0 }   # zaten çalışıyor
 "Başladı: $(Get-Date -Format 'dd.MM.yyyy HH:mm') ($(if ($Hepsi) { 'bütün kurumlar' } else { 'GitHub''ın okuyamadığı kurumlar' }))" | Out-File $gunluk -Encoding utf8
 
+function Copy-Masa {
+    if ($Dene) { return }
+    foreach ($d in $gunluk, $rapor) { for ($n = 1; (Test-Path $d) -and $n -le 5; $n++) { try { Copy-Item $d $masa -Force -ErrorAction Stop; break } catch { Start-Sleep 3 } } }
+}
 function Write-Gunluk([string]$s) { $s | Out-File $gunluk -Append -Encoding utf8 }
 . (@("$PSScriptRoot\bildirim.ps1", "$depo\bildirim.ps1") | Where-Object { Test-Path $_ } | Select-Object -First 1)
 function Stop-Is([string]$neden) {
     if (Test-Durduruldu) {
         Remove-Item $durBayragi -ErrorAction SilentlyContinue
-        Write-Gunluk "DURDURULDU: sen durdurdun. GitHub'a bir şey gönderilmedi, liste değişmedi."
+        Write-Gunluk "DURDURULDU: sen durdurdun. GitHub'a bir şey gönderilmedi, liste değişmedi."; Copy-Masa
         Show-Bildirim "SubCash: kampanya okuması durduruldu" "GitHub'a bir şey gönderilmedi, yayındaki liste değişmedi."
         exit 0
     }
-    Write-Gunluk "DURDU: $neden. GitHub'a bir şey gönderilmedi, liste değişmedi."
+    Write-Gunluk "DURDU: $neden. GitHub'a bir şey gönderilmedi, liste değişmedi."; Copy-Masa
     Show-Bildirim "SubCash kampanyaları okunamadı" "$neden. Yayındaki liste değişmedi."
     exit 1
 }
@@ -67,7 +72,7 @@ if ($sonuc -eq 2) { Stop-Is "Liste bir anda çok kısaldı, okuma bozulmuş olab
 if ($sonuc -eq 3) { Stop-Is "Hiçbir kurum okunamadı" }
 if ($sonuc -ne 0) { Stop-Is "GitHub'a gönderilemedi" }
 if (-not $Dene) { $bugun | Out-File $damga -Encoding ascii }
-Write-Gunluk "Bitti: $(Get-Date -Format 'dd.MM.yyyy HH:mm')"
+Write-Gunluk "Bitti: $(Get-Date -Format 'dd.MM.yyyy HH:mm')"; Copy-Masa
 $sayi = @{}; foreach ($m in (Select-String -Path $rapor -Pattern '^(YENİ GELENLER|LİSTEDEN ÇIKANLAR|DEĞİŞENLER|BAKILACAK ŞARTLAR) \((\d+)\)' -Encoding utf8)) { $sayi[$m.Matches[0].Groups[1].Value] = [int]$m.Matches[0].Groups[2].Value }
 $yazi = "$($sayi['YENİ GELENLER']) yeni, $($sayi['LİSTEDEN ÇIKANLAR']) çıkan, $($sayi['DEĞİŞENLER']) değişen kampanya."
 $yazi += if ($gonderme) { " Yalnız okundu, GitHub'a gönderilmedi." } elseif (Select-String -Path $gunluk -Pattern "^Gönderildi" -Encoding utf8 -Quiet) { " GitHub'a gönderildi." } else { " Liste aynı, göndermeye gerek olmadı." }

@@ -114,7 +114,7 @@ Liste sayfası tıklamayla açılıyorsa `adresler()`, ayrıntı JavaScript ile 
 
 ## GitHub'da çalışma
 
-- `.github/workflows/topla.yml` her **pazartesi 06:00**'da ve **her ayın 1'i 20:00**'de (Türkiye; kampanyalar genelde ayın 1'inde yenilenir) çalışır; **Actions → Kampanyaları topla → Run workflow** ile elle de başlatılır
+- `.github/workflows/topla.yml` **ayın 1, 2 ve 15'inde 20:00**'de (Türkiye; kampanyalar genelde ayın 1'inde yenilenir) çalışır; **Actions → Kampanyaları topla → Run workflow** ile elle de başlatılır
   (isteğe bağlı: yalnız bazı kurumlar, örn. `tami tkpay`). Sonuç değiştiyse `veri/` klasörünü kendisi kaydeder.
 - Uygulamanın indireceği adres: `https://raw.githubusercontent.com/serdarturan9797-glitch/subcash-kampanyalar/main/veri/kampanyalar.json`
 - Bir kurum okunamazsa (site değişti ya da erişimi engelledi) o kurumun **son başarılı verisi korunur** ve `kampanyalar.json` → `eski_veri` listesinde adı yazar.
