@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "uretim": "2026-12-26T21:01:18",
+ "uretim": "2026-12-28T13:42:41",
  "kampanyalar": [
   {
    "id": "papara:app-store",
@@ -59,7 +59,15 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "HARCAMA",
+      "kimlik": "harcama:2ay:750",
+      "soru": "Papara Card ile iki ayda toplam en az 750 TL harcıyor musun?",
+      "cumle": "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+     }
+    ]
    },
    "odeme": {
     "tip": "HEMEN",
@@ -147,7 +155,15 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "HARCAMA",
+      "kimlik": "harcama:2ay:750",
+      "soru": "Papara Card ile iki ayda toplam en az 750 TL harcıyor musun?",
+      "cumle": "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+     }
+    ]
    },
    "odeme": {
     "tip": "HEMEN",
@@ -232,7 +248,15 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "HARCAMA",
+      "kimlik": "harcama:2ay:750",
+      "soru": "Papara Card ile iki ayda toplam en az 750 TL harcıyor musun?",
+      "cumle": "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+     }
+    ]
    },
    "odeme": {
     "tip": "HEMEN",
@@ -311,7 +335,15 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "HARCAMA",
+      "kimlik": "harcama:2ay:750",
+      "soru": "Papara Card ile iki ayda toplam en az 750 TL harcıyor musun?",
+      "cumle": "Kazanmak için Kasım ve Aralık aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+     }
+    ]
    },
    "odeme": {
     "tip": "HEMEN",
@@ -386,7 +418,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -483,7 +516,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanya ödülü sanal ya da fiziksel Paycell Kart’lar ile Frink aylık üyeliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -585,7 +619,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -686,7 +721,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanya ödülü sanal ya da fiziksel Paycell Kart’lar ile Spotify Premium aylık aboneliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -786,9 +822,17 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyen kullanıcılar katılabilir.",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "GORUNUR",
+      "kimlik": "görünür:paycell:app-store-da-250-tl-hediye-para",
+      "soru": "Bu kampanyayı Paycell uygulamasında görüyor musun?",
+      "cumle": "Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyen kullanıcılar katılabilir."
+     }
+    ]
    },
    "odeme": {
     "tip": null,
@@ -885,7 +929,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Amazon Prime üyeliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır. Kampanya 69,90 TL ve üzeri har",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -982,7 +1027,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanya ödülü sanal ya da fiziksel Paycell Kart’lar ile Youtube Premium aylık aboneliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -1081,7 +1127,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Instagram ve X’te yapılacak doğrulanmış hesap ya da reklam ödemelerinde geçerlidir.",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -1187,7 +1234,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile CapCut, Canva, ChatGPT, Claude, Google Gemini, Midjourney, Perplexity, Runway ML ve Veed’de üyelik yapılması ya da mevcut üyelik bedelinin Paycell Ka",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -1278,7 +1326,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile PlayStation Network’te harcama yapılması durumunda geçerlidir. Kampanyaya PlayStation Store ve PlayStation Plus harcamaları dahildir.",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -1372,9 +1421,17 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyenler katılabilir. Ekim ayında Turkcell faturasına yansıtarak Spotify işlemi yapmamış olan kullanıcılar Paycell uygulamasında görüntüleyebilir.",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "GORUNUR",
+      "kimlik": "görünür:paycell:spotifyin-3-ay-boyunca-bizden",
+      "soru": "Bu kampanyayı Paycell uygulamasında görüyor musun?",
+      "cumle": "Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyenler katılabilir. Ekim ayında Turkcell faturasına yansıtarak Spotify işlemi yapmamış olan kullanıcılar Paycell uygulamasında görüntüleyebilir."
+     }
+    ]
    },
    "odeme": {
     "tip": null,
@@ -1472,7 +1529,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -1569,7 +1627,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -1677,7 +1736,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -1783,7 +1843,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Steam’de tek seferde 500 TL ve üzeri yapılacak harcamalarda geçerlidir.",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -1880,7 +1941,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Epic Games Store’da tek seferde 500 TL ve üzeri yapılacak harcamalarda geçerlidir.",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -1986,7 +2048,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Fizy, TV+, Storytel, Max, Exxen, GAIN, TOD, S Sport+, Mubi ve Deezer’da üyelik yapılması ya da mevcut üyelik bedelinin Paycell Kart ile ödenmesi duru",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -2082,7 +2145,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanya sanal ya da fiziksel Paycell Kart’lar ile Netflix aylık aboneliği yapılması ya da mevcut aylık üyelik bedelinin Paycell Kart ile ödenmesi durumunda kazanılacaktır.",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -2184,7 +2248,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -2286,9 +2351,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": true,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": [
+     {
+      "tur": "DOGRULAMA",
+      "kimlik": "doğrulama:kimlik",
+      "soru": "Tami’de kimlik doğrulamanı tamamladın mı?",
+      "cumle": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir."
+     }
+    ]
    },
    "odeme": {
     "tip": "SABIT_TARIH",
@@ -2373,7 +2446,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "SABIT_TARIH",
@@ -2457,9 +2531,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": true,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": [
+     {
+      "tur": "DOGRULAMA",
+      "kimlik": "doğrulama:kimlik",
+      "soru": "Tami’de kimlik doğrulamanı tamamladın mı?",
+      "cumle": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir."
+     }
+    ]
    },
    "odeme": {
     "tip": "SABIT_TARIH",
@@ -2549,9 +2631,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": true,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": [
+     {
+      "tur": "DOGRULAMA",
+      "kimlik": "doğrulama:kimlik",
+      "soru": "Tami’de kimlik doğrulamanı tamamladın mı?",
+      "cumle": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir."
+     }
+    ]
    },
    "odeme": {
     "tip": "SABIT_TARIH",
@@ -2641,9 +2731,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": true,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": [
+     {
+      "tur": "DOGRULAMA",
+      "kimlik": "doğrulama:kimlik",
+      "soru": "Tami’de kimlik doğrulamanı tamamladın mı?",
+      "cumle": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir."
+     }
+    ]
    },
    "odeme": {
     "tip": "SABIT_TARIH",
@@ -2734,9 +2832,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": true,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": [
+     {
+      "tur": "DOGRULAMA",
+      "kimlik": "doğrulama:kimlik",
+      "soru": "Tami’de kimlik doğrulamanı tamamladın mı?",
+      "cumle": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir."
+     }
+    ]
    },
    "odeme": {
     "tip": "SABIT_TARIH",
@@ -2820,9 +2926,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": true,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": [
+     {
+      "tur": "DOGRULAMA",
+      "kimlik": "doğrulama:kimlik",
+      "soru": "Tami’de kimlik doğrulamanı tamamladın mı?",
+      "cumle": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir."
+     }
+    ]
    },
    "odeme": {
     "tip": "SABIT_TARIH",
@@ -2906,9 +3020,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": true,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": [
+     {
+      "tur": "DOGRULAMA",
+      "kimlik": "doğrulama:kimlik",
+      "soru": "Tami’de kimlik doğrulamanı tamamladın mı?",
+      "cumle": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir."
+     }
+    ]
    },
    "odeme": {
     "tip": "SABIT_TARIH",
@@ -2993,9 +3115,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": true,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.",
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": [
+     {
+      "tur": "DOGRULAMA",
+      "kimlik": "doğrulama:kimlik",
+      "soru": "Tami’de kimlik doğrulamanı tamamladın mı?",
+      "cumle": "Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir."
+     }
+    ]
    },
    "odeme": {
     "tip": "SABIT_TARIH",
@@ -3078,7 +3208,15 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
     "kart_notu": "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "TRANSFER",
+      "kimlik": "transfer:90gün:30000",
+      "soru": "Son 90 günde yurt dışı para transferi yaptın mı ya da toplam en az 30.000 TL EFT/FAST gönderdin mi?",
+      "cumle": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır."
+     }
+    ]
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -3163,7 +3301,15 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
     "kart_notu": "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "TRANSFER",
+      "kimlik": "transfer:90gün:30000",
+      "soru": "Son 90 günde yurt dışı para transferi yaptın mı ya da toplam en az 30.000 TL EFT/FAST gönderdin mi?",
+      "cumle": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır."
+     }
+    ]
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -3240,7 +3386,15 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
     "kart_notu": "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "TRANSFER",
+      "kimlik": "transfer:90gün:30000",
+      "soru": "Son 90 günde yurt dışı para transferi yaptın mı ya da toplam en az 30.000 TL EFT/FAST gönderdin mi?",
+      "cumle": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır."
+     }
+    ]
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -3325,7 +3479,15 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
     "kart_notu": "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "TRANSFER",
+      "kimlik": "transfer:90gün:30000",
+      "soru": "Son 90 günde yurt dışı para transferi yaptın mı ya da toplam en az 30.000 TL EFT/FAST gönderdin mi?",
+      "cumle": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır."
+     }
+    ]
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -3408,7 +3570,15 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
     "kart_notu": "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "TRANSFER",
+      "kimlik": "transfer:90gün:30000",
+      "soru": "Son 90 günde yurt dışı para transferi yaptın mı ya da toplam en az 30.000 TL EFT/FAST gönderdin mi?",
+      "cumle": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır."
+     }
+    ]
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -3492,7 +3662,15 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
     "kart_notu": "Kampanyaya fiziki UPTION Kart veya sanal kart ile katılım sağlanabilir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "TRANSFER",
+      "kimlik": "transfer:90gün:30000",
+      "soru": "Son 90 günde yurt dışı para transferi yaptın mı ya da toplam en az 30.000 TL EFT/FAST gönderdin mi?",
+      "cumle": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır."
+     }
+    ]
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -3576,7 +3754,15 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
     "kart_notu": "Kampanyaya fiziki UPTION Kart ve/veya sanal kart ile katılım sağlanabilir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "TRANSFER",
+      "kimlik": "transfer:90gün:30000",
+      "soru": "Son 90 günde yurt dışı para transferi yaptın mı ya da toplam en az 30.000 TL EFT/FAST gönderdin mi?",
+      "cumle": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır."
+     }
+    ]
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -3660,7 +3846,15 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
     "kart_notu": "Kampanyaya fiziki UPTION Kart ve/veya sanal kart ile katılım sağlanabilir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "TRANSFER",
+      "kimlik": "transfer:90gün:30000",
+      "soru": "Son 90 günde yurt dışı para transferi yaptın mı ya da toplam en az 30.000 TL EFT/FAST gönderdin mi?",
+      "cumle": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır."
+     }
+    ]
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -3744,7 +3938,15 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır.",
     "kart_notu": "Kampanyaya fiziki UPTION Kart ve/veya sanal kart ile katılım sağlanabilir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "TRANSFER",
+      "kimlik": "transfer:90gün:30000",
+      "soru": "Son 90 günde yurt dışı para transferi yaptın mı ya da toplam en az 30.000 TL EFT/FAST gönderdin mi?",
+      "cumle": "Kampanyadan yalnızca son 90 gün içinde en az bir yurt dışı para gönder-al veya toplam 30.000 ₺ ve üzeri giden EFT-FAST işlemi yapanlar yararlanabilir. Kart işleminden önceki son 90 güne bakılır ve şartlara uygun işlemi/işlemleri olan müşterilere nakit iade yapılır."
+     }
+    ]
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -3831,7 +4033,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -3917,7 +4120,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -4006,7 +4210,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -4033,6 +4238,117 @@
    "kontrol": [],
    "bitti": false,
    "ilgi": "genel"
+  },
+  {
+   "id": "vodafone pay:her-faturada-nakit-iade-kazan",
+   "kurum": "Vodafone Pay",
+   "baslik": "Her Faturada Nakit İade Kazan!",
+   "kaynak": "https://www.vodafonepay.com.tr/kampanyalar/her-faturada-nakit-iade-kazan",
+   "gorsel": "https://cms.vodafone.com.tr/static/vpay/img/content/26-12/01/1080x1080.jpg",
+   "servisler": [
+    "Turkcell",
+    "Vodafone",
+    "Türk Telekom"
+   ],
+   "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 10.0,
+    "tutar": null,
+    "kademeler": []
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 500.0,
+    "islem_tavani": 100.0,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK",
+    "limit_kime": "HAT",
+    "ortak_limit": false
+   },
+   "donem": {
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-31"
+   },
+   "kanal": {
+    "kanallar": [],
+    "yalniz_web": false,
+    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
+    "belirsiz": true
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "odeme_yoluna_yeni": false,
+    "on_kosul": "Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması üzerinden kampanya döneminde harcama yapan ve Hesap Doğrulama işlemini başarılı bir şekilde tamamlamış kullanıcılar yararlanabilir.",
+    "kart_notu": "Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması üzerinden kampanya döneminde harcama yapan ve Hesap Doğrulama işlemini başarılı bir şekilde tamamlamış kullanıcılar y",
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "DOGRULAMA",
+      "kimlik": "doğrulama:hesap",
+      "soru": "Vodafone Pay’de hesap doğrulamanı tamamladın mı?",
+      "cumle": "Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması üzerinden kampanya döneminde harcama yapan ve Hesap Doğrulama işlemini başarılı bir şekilde tamamlamış kullanıcılar yararlanabilir."
+     }
+    ]
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Telefon faturası, ev interneti faturası, kurum faturası, kolay paket yükleme ve İstanbulkart bakiye yükleme işlemlerinin her birinde %10, toplamda 500 TL nakit iade kazan!",
+    "Kampanya Tarihi: 01.12.2026 - 31.12.2026",
+    "Kampanya Koşulları",
+    "Kampanya 31.12.2026 tarihine kadar geçerlidir. Kampanya bitiş tarihinden sonra yapılan harcamalar için nakit iade yüklemesi yapılmayacaktır.",
+    "Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması üzerinden kampanya döneminde harcama yapan ve Hesap Doğrulama işlemini başarılı bir şekilde tamamlamış kullanıcılar yararlanabilir.",
+    "Kampanya kapsamında bir kullanıcı her fatura ödeme veya bakiye yüklemede işlem başına en fazla 100 TL olmak üzere yapılan fatura ödeme veya bakiye yüklemenin %10’u kadar nakit iade kazanabilecektir ve.bir takvim ayı içerisinde en fazla 500 TL nakit iade yüklemesi yapılacaktır.",
+    "Vodafone Pay uygulaması üzerinden yapılan fatura ödemelerinde; kampanya kapsamında en fazla 5 fatura ödemesi için nakit iade kazanılabilecektir.",
+    "Kampanyadan yararlanabilmek için harcama yapmadan önce Vodafone Pay Uygulaması içerisindeki Kampanyalar alanında bulunan “Her Fatura Ödemende Kazan Kampanyası”nda yer alan “Kampanyaya Katıl” butonuna tıklanarak kampanyaya katılım talebinin iletilmiş olması gerekmektedir. Buton tıklandığında talebiniz otomatik olarak alınacaktır. Talep iletilmeden önce yapılan harcamalar için kampanya kapsamında nakit iade yüklemesi yapılmayacaktır.",
+    "Kullanıcılar kampanya kapsamında hak kazandıkları nakit iade tutarını herhangi üye işyeri/işyeri/mağaza ve/veya ATM aracılığı ile nakde (banknot ve/veya madeni paraya) dönüştüremez.",
+    "6211, 5542, 5094, 5944, 4816, 8999, 5993, 8398, 8641, 5972, 6051, 7273, 7277, 9223, 4829 MCC kodlarına denk gelen, kolayca nakite dönüştürülebilir harcamalar (Borsa İşlemleri, Kıymetli Saatler, Kuyumculuk, Sigara Dükkanları, Pul ve Madeni Para dükkanları, danışmanlık hizmetleri) kampanya kapsamına dahil değildir ve nakit iadesi yapılmayacaktır.",
+    "Kullanıcıların işlemleri takip edilecek olup, kampanyayı suiistimal ettiği ve/veya yasadışı işlemler gerçekleştirmek amacıyla kullandığı, gerçek olmayan ancak gerçek alışveriş izlenimi yaratan işlemler, aynı işyerinden şüpheli sürede veya sıra dışı adette yapılan işlemler, bölünerek gerçekleştirilen işlemler vb.tespit edilen kullanıcılara nakit iade yüklemesi yapılmayacak, nakit iade yüklemesi yapılan kullanıcılardan bu tutarlar geri alınacaktır.",
+    "Nakit iade tutarı, kampanya koşullarına uygun harcama gerçekleştiren kullanıcıların Vodafone Pay Hesap’larına yatacaktır. Nakit iade yüklendiğinde kullanıcıların cep telefonu numaralarına SMS ile bilgilendirme sağlanacaktır. Ayrıca nakit iade tutarı Vodafone Pay Uygulaması’nda Bakiye Detayları üzerinden görüntülenebilecektir.",
+    "Kampanya dönemi içerisinde gerçekleştirilen ödemelerin veya bakiye yüklemelerin iptal veya iade edilmesi halinde kampanya hakkı geçersiz sayılacaktır ve kampanyadan kazanılan nakit iade geri alınacaktır. Kampanya kapsamında kazanılan ödülün kullanılmış olması durumunda, ilgili tutar hesabınızdan tahsil edilecektir.",
+    "Kazanılan nakit iade, Vodafone Pay Fiziksel Kart, Sanal Kart ve/veya Vodafone Pay uygulaması üzerinden TR Karekod (QR) ile işlem yapılabilen her yerde kullanılabilir.",
+    "Nakit iadenin yükleneceği anda, kullanıcının hesabında en az 1 adet Vodafone Pay Kart'ının aktif olması gerekir. Hesabında aktif Vodafone Pay Kart bulunmayan kullanıcılara nakit iade yüklemesi yapılamayacaktır.",
+    "Vodafone Pay Kart sahibi olmak için;",
+    "Uygulama mağazalarından Vodafone Pay uygulamasını indirerek anında ücretsiz sanal kart oluşturabilir,",
+    "Vodafone Mağazaları’ndan Vodafone Pay Fiziksel Kart satın alabilirsiniz.",
+    "Kampanyalar hakkında detaylı bilgi almak için 0212 942 21 21 telefon numarası üzerinden Vodafone Pay Müşteri Hizmetleri’ne ulaşarak destek alabilirsiniz.",
+    "Vodafone Elektronik Para ve Ödeme Hizmetleri A.Ş herhangi bir zamanda kampanya değiştirme ve kampanyayı gerekçe belirtmeksizin iptal etme, durdurma, uzatma ya da sona erdirme hak ve yetkisine sahiptir.",
+    "Kampanyanın süresi içerisinde herhangi bir değişiklik yapılması halinde, bu durum katılımcılara açık ve net bir şekilde duyurulacaktır."
+   ],
+   "sorulacak": [
+    {
+     "kod": "kanal",
+     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
+    },
+    {
+     "kod": "katilim",
+     "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
+    }
+   ],
+   "kontrol": [
+    "kanal belirsiz",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "giriş"
   },
   {
    "id": "vodafone pay:yilbasi-alisverislerinize-ozel-500-tlye-varan-indirim",
@@ -4105,7 +4421,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -4159,109 +4476,6 @@
    ],
    "kontrol": [
     "kademe (hangisi geçerli sorulacak; şimdilik az olan sayıldı)"
-   ],
-   "bitti": false,
-   "ilgi": "giriş"
-  },
-  {
-   "id": "vodafone pay:her-faturada-nakit-iade-kazan",
-   "kurum": "Vodafone Pay",
-   "baslik": "Her Faturada Nakit İade Kazan!",
-   "kaynak": "https://www.vodafonepay.com.tr/kampanyalar/her-faturada-nakit-iade-kazan",
-   "gorsel": "https://cms.vodafone.com.tr/static/vpay/img/content/26-12/01/1080x1080.jpg",
-   "servisler": [
-    "Turkcell",
-    "Vodafone",
-    "Türk Telekom"
-   ],
-   "magaza_kampanyasi": [],
-   "servis_belirsiz": false,
-   "odul": {
-    "tur": "NAKIT",
-    "birim": "TL",
-    "deger_tipi": "YUZDE",
-    "oran": 10.0,
-    "tutar": null,
-    "kademeler": []
-   },
-   "limitler": {
-    "toplam_tavan": null,
-    "aylik_tavan": 500.0,
-    "islem_tavani": 100.0,
-    "harcama_tabani": null,
-    "en_az_harcama": null,
-    "tek_islemde": false,
-    "aylik_islem_siniri": null,
-    "musteri_basina_bir_kez": false,
-    "ilk_harcama": false,
-    "yenilenme": "AYLIK",
-    "limit_kime": "HAT",
-    "ortak_limit": false
-   },
-   "donem": {
-    "baslangic": "2026-12-01",
-    "bitis": "2026-12-31"
-   },
-   "kanal": {
-    "kanallar": [],
-    "yalniz_web": false,
-    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
-    "belirsiz": true
-   },
-   "uygunluk": {
-    "yeni_musteri": false,
-    "servise_yeni": false,
-    "odeme_yolu": null,
-    "operator": null,
-    "katilim_gerekli": true,
-    "kimlik_dogrulama": false,
-    "odeme_yoluna_yeni": false,
-    "on_kosul": null,
-    "kart_notu": "Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması üzerinden kampanya döneminde harcama yapan ve Hesap Doğrulama işlemini başarılı bir şekilde tamamlamış kullanıcılar y",
-    "birlesmez": false
-   },
-   "odeme": {
-    "tip": null,
-    "gun": null,
-    "is_gunu": false,
-    "tarih": null
-   },
-   "kosullar": [
-    "Telefon faturası, ev interneti faturası, kurum faturası, kolay paket yükleme ve İstanbulkart bakiye yükleme işlemlerinin her birinde %10, toplamda 500 TL nakit iade kazan!",
-    "Kampanya Tarihi: 01.12.2026 - 31.12.2026",
-    "Kampanya Koşulları",
-    "Kampanya 31.12.2026 tarihine kadar geçerlidir. Kampanya bitiş tarihinden sonra yapılan harcamalar için nakit iade yüklemesi yapılmayacaktır.",
-    "Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması üzerinden kampanya döneminde harcama yapan ve Hesap Doğrulama işlemini başarılı bir şekilde tamamlamış kullanıcılar yararlanabilir.",
-    "Kampanya kapsamında bir kullanıcı her fatura ödeme veya bakiye yüklemede işlem başına en fazla 100 TL olmak üzere yapılan fatura ödeme veya bakiye yüklemenin %10’u kadar nakit iade kazanabilecektir ve.bir takvim ayı içerisinde en fazla 500 TL nakit iade yüklemesi yapılacaktır.",
-    "Vodafone Pay uygulaması üzerinden yapılan fatura ödemelerinde; kampanya kapsamında en fazla 5 fatura ödemesi için nakit iade kazanılabilecektir.",
-    "Kampanyadan yararlanabilmek için harcama yapmadan önce Vodafone Pay Uygulaması içerisindeki Kampanyalar alanında bulunan “Her Fatura Ödemende Kazan Kampanyası”nda yer alan “Kampanyaya Katıl” butonuna tıklanarak kampanyaya katılım talebinin iletilmiş olması gerekmektedir. Buton tıklandığında talebiniz otomatik olarak alınacaktır. Talep iletilmeden önce yapılan harcamalar için kampanya kapsamında nakit iade yüklemesi yapılmayacaktır.",
-    "Kullanıcılar kampanya kapsamında hak kazandıkları nakit iade tutarını herhangi üye işyeri/işyeri/mağaza ve/veya ATM aracılığı ile nakde (banknot ve/veya madeni paraya) dönüştüremez.",
-    "6211, 5542, 5094, 5944, 4816, 8999, 5993, 8398, 8641, 5972, 6051, 7273, 7277, 9223, 4829 MCC kodlarına denk gelen, kolayca nakite dönüştürülebilir harcamalar (Borsa İşlemleri, Kıymetli Saatler, Kuyumculuk, Sigara Dükkanları, Pul ve Madeni Para dükkanları, danışmanlık hizmetleri) kampanya kapsamına dahil değildir ve nakit iadesi yapılmayacaktır.",
-    "Kullanıcıların işlemleri takip edilecek olup, kampanyayı suiistimal ettiği ve/veya yasadışı işlemler gerçekleştirmek amacıyla kullandığı, gerçek olmayan ancak gerçek alışveriş izlenimi yaratan işlemler, aynı işyerinden şüpheli sürede veya sıra dışı adette yapılan işlemler, bölünerek gerçekleştirilen işlemler vb.tespit edilen kullanıcılara nakit iade yüklemesi yapılmayacak, nakit iade yüklemesi yapılan kullanıcılardan bu tutarlar geri alınacaktır.",
-    "Nakit iade tutarı, kampanya koşullarına uygun harcama gerçekleştiren kullanıcıların Vodafone Pay Hesap’larına yatacaktır. Nakit iade yüklendiğinde kullanıcıların cep telefonu numaralarına SMS ile bilgilendirme sağlanacaktır. Ayrıca nakit iade tutarı Vodafone Pay Uygulaması’nda Bakiye Detayları üzerinden görüntülenebilecektir.",
-    "Kampanya dönemi içerisinde gerçekleştirilen ödemelerin veya bakiye yüklemelerin iptal veya iade edilmesi halinde kampanya hakkı geçersiz sayılacaktır ve kampanyadan kazanılan nakit iade geri alınacaktır. Kampanya kapsamında kazanılan ödülün kullanılmış olması durumunda, ilgili tutar hesabınızdan tahsil edilecektir.",
-    "Kazanılan nakit iade, Vodafone Pay Fiziksel Kart, Sanal Kart ve/veya Vodafone Pay uygulaması üzerinden TR Karekod (QR) ile işlem yapılabilen her yerde kullanılabilir.",
-    "Nakit iadenin yükleneceği anda, kullanıcının hesabında en az 1 adet Vodafone Pay Kart'ının aktif olması gerekir. Hesabında aktif Vodafone Pay Kart bulunmayan kullanıcılara nakit iade yüklemesi yapılamayacaktır.",
-    "Vodafone Pay Kart sahibi olmak için;",
-    "Uygulama mağazalarından Vodafone Pay uygulamasını indirerek anında ücretsiz sanal kart oluşturabilir,",
-    "Vodafone Mağazaları’ndan Vodafone Pay Fiziksel Kart satın alabilirsiniz.",
-    "Kampanyalar hakkında detaylı bilgi almak için 0212 942 21 21 telefon numarası üzerinden Vodafone Pay Müşteri Hizmetleri’ne ulaşarak destek alabilirsiniz.",
-    "Vodafone Elektronik Para ve Ödeme Hizmetleri A.Ş herhangi bir zamanda kampanya değiştirme ve kampanyayı gerekçe belirtmeksizin iptal etme, durdurma, uzatma ya da sona erdirme hak ve yetkisine sahiptir.",
-    "Kampanyanın süresi içerisinde herhangi bir değişiklik yapılması halinde, bu durum katılımcılara açık ve net bir şekilde duyurulacaktır."
-   ],
-   "sorulacak": [
-    {
-     "kod": "kanal",
-     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
-    },
-    {
-     "kod": "katilim",
-     "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
-    }
-   ],
-   "kontrol": [
-    "kanal belirsiz",
-    "iade zamanı"
    ],
    "bitti": false,
    "ilgi": "giriş"
@@ -4321,7 +4535,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Bonus Genç'le, oyun harcamalarından toplam 500 TL bonus kazan!",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -4425,7 +4640,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -4520,9 +4736,10 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": "SON 5 GÜN",
+    "on_kosul": null,
     "kart_notu": "Maximum Genç Kart",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -4627,9 +4844,10 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": "SON 8 GÜN",
+    "on_kosul": null,
     "kart_notu": "Kampanyaya dahil olmayan kartlar ve işlemler: Ticari Kartlar, Nays Kartlar, Vadematik Kart, Aidatsız Kartlar, Maximum Genç Kartlar ve MaxiPuan kullanılarak yapılan işlemler, ürün iptal ve iade işlemle",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -4641,7 +4859,7 @@
     "KAMPANYA TARİHLERİ :",
     "1.12.2026",
     "3.1.2027",
-    "SON 8 GÜN",
+    "SON 6 GÜN",
     "Maximum Kart veya Bankamatik Kartı’nızla seçili platformlardan yapacağınız 400 TL ve üzeri harcamalarınıza %10 azami 250 TL’ye Varan MaxiPuan kazanma fırsatı!",
     "1 Aralık 2026 – 3 Ocak 2027 tarihleri arasında Maximum Kart veya Bankamatik Kartı’nızla seçili platformlardan yapacağınız 500 TL – 1.499 TL arası ilk yapay zeka harcamanıza 100 TL, 1.500 TL ve üzeri harcamanıza 250 TL MaxiPuan kazanma fırsatı!",
     "Katılmak için: Maximum Mobil ve İşCep’te “Kampanyalar” bölümünden ilgili kampanyadaki “KATIL” butonuna tıklamanız yeterlidir. Katılımınızı kampanya dönemi içinde dilediğiniz zaman yapabilirsiniz.",
@@ -4731,9 +4949,17 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": "SON 125 GÜN",
+    "on_kosul": "5) Bankamatik Kartı ya da kredi kartı ile kampanyaya katılım tarihinden önceki son 3 aylık dönemde en az bir adet alışveriş işlemi bulunan müşterilerimize link gönderilecektir.",
     "kart_notu": "Maximum Genç Kart",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": [
+     {
+      "tur": "ALISVERIS",
+      "kimlik": "alışveriş:3ay",
+      "soru": "Son 3 ayda bu bankanın kartıyla en az bir alışveriş yaptın mı?",
+      "cumle": "5) Bankamatik Kartı ya da kredi kartı ile kampanyaya katılım tarihinden önceki son 3 aylık dönemde en az bir adet alışveriş işlemi bulunan müşterilerimize link gönderilecektir."
+     }
+    ]
    },
    "odeme": {
     "tip": null,
@@ -4845,7 +5071,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -4960,7 +5187,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -5064,7 +5292,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanyaya Like Card, Kampüs kredi kartları ve bağlı sanal kart işlemleri, Ticari Kartlar, Bankomat Kartlar, iade ve puan kullanımı işlemleri dahil değildir.",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "SABIT_TARIH",
@@ -5158,9 +5387,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "DUZEY",
+      "kimlik": "düzey:ayın enparalısı",
+      "soru": "“Ayın Enparalısı” mısın?",
+      "cumle": "Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!"
+     }
+    ]
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -5252,9 +5489,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yararlanmak için harcama yaptığınız ay Ayın Enparalısı olmanız yeterli!",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "DUZEY",
+      "kimlik": "düzey:ayın enparalısı",
+      "soru": "“Ayın Enparalısı” mısın?",
+      "cumle": "Kampanyadan yararlanmak için harcama yaptığınız ay Ayın Enparalısı olmanız yeterli!"
+     }
+    ]
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -5347,9 +5592,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "DUZEY",
+      "kimlik": "düzey:ayın enparalısı",
+      "soru": "“Ayın Enparalısı” mısın?",
+      "cumle": "Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!"
+     }
+    ]
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -5435,9 +5688,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "DUZEY",
+      "kimlik": "düzey:ayın enparalısı",
+      "soru": "“Ayın Enparalısı” mısın?",
+      "cumle": "Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!"
+     }
+    ]
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -5535,9 +5796,23 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "2003 yılı veya sonrasında doğmuş olmanız ve sistemlerimizdeki çalışma durumunuzun “Öğrenci” olarak gözükmesi,",
     "kart_notu": "Kampanya sadece sistemlerimizdeki çalışma durumu “Öğrenci” olan ve 01.01.2003 ve sonrasında doğan müşterilerimiz için geçerlidir. Encard Genç ile yapılan harcamalar kampanya kapsamında değildir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "OGRENCI",
+      "kimlik": "öğrenci",
+      "soru": "Enpara’da öğrenci olarak mı kayıtlısın?",
+      "cumle": "2003 yılı veya sonrasında doğmuş olmanız ve sistemlerimizdeki çalışma durumunuzun “Öğrenci” olarak gözükmesi,"
+     },
+     {
+      "tur": "HARCAMA",
+      "kimlik": "harcama:1ay:7500",
+      "soru": "Enpara kartınla ayda toplam en az 7.500 TL harcıyor musun?",
+      "cumle": "Ay boyunca Enpara Kredi Kartı veya Encard’ınız ile yapacağınız toplam harcamaların en az 7.500 TL olması,"
+     }
+    ]
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -5627,9 +5902,10 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": "Son 5 Gün",
+    "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -5640,7 +5916,7 @@
    "kosullar": [
     "Kampanya Dönemi",
     "13 Ekim - 31 Aralık 2026",
-    "Son 5 Gün",
+    "Son 3 Gün",
     "Diğer",
     "Mastercard logolu bireysel Bankkart'a özel Google Play’de yapılan 5$ ve üzeri harcamalarda geçerli %50 indirim.",
     "Kampanya Koşulları:",
@@ -5714,9 +5990,10 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": "Son 5 Gün",
+    "on_kosul": null,
     "kart_notu": "Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "SABIT_TARIH",
@@ -5811,7 +6088,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -5905,7 +6183,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -5999,7 +6278,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -6093,7 +6373,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -6187,7 +6468,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -6281,7 +6563,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -6375,7 +6658,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -6473,7 +6757,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -6568,7 +6853,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -6662,7 +6948,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -6758,7 +7045,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "ON Kredi Kartı ChatGPT Kampanyası ON Kredi Kartı Sağlık Sonradan Taksitlendirme Kampanyası Sürpriz Trendyol İndirim Kupon Kampanyası ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası ON Extra Bellona Ka",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -6783,8 +7071,8 @@
     "İadenin yüklenebilmesi için Kredi Kartının açık statüde olması gerekmektedir.",
     "ON Dijital kampanya koşullarında değişiklik yapma ve kampanyayı durdurma hakkını saklı tutar.",
     "Benzer İçerikler",
-    "Modalife Kampanyası",
-    "ON'lulara özel avantajlı alışveriş kredisi Modalife mağazalarında! Modalife mağazalarından yapacağın alışverişe özel %0 faizli, ilk taksiti 3 ay ertelemeli Alışveriş Kredisi ON'da!"
+    "n11 Kampanyası",
+    "ON’lulara özel n11.com’da 150 TL Hediye Çeki Fırsatı!"
    ],
    "sorulacak": [
     {
@@ -6855,9 +7143,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yararlanabilmek için Hayat Finans banka kartına sahip olmanız ve yakınınıza en az 1 adet Biz Kart tanımlamış olmanız gerekmektedir.",
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": [
+     {
+      "tur": "DIGER",
+      "kimlik": "diğer:76d543ca9c",
+      "soru": "Bu şartı sağlıyor musun?",
+      "cumle": "Kampanyadan yararlanabilmek için Hayat Finans banka kartına sahip olmanız ve yakınınıza en az 1 adet Biz Kart tanımlamış olmanız gerekmektedir."
+     }
+    ]
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -6911,7 +7207,7 @@
    "kurum": "TEB",
    "baslik": "Dijital Platformlarda %50 Puan Fırsatı!",
    "kaynak": "https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/dijital-uyelik",
-   "gorsel": "https://www.cepteteb.com.tr/Content/img/Marifetli.Hesap_40.50.DETAY.png",
+   "gorsel": "https://www.cepteteb.com.tr/Content/img/227_CEPTETEB.Marifetli.Hesap_43e.varan.DETAY.png",
    "servisler": [
     "YouTube Premium",
     "Amazon Prime",
@@ -6977,9 +7273,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "1 Ocak 2026 tarihinden itibaren Kampanyamızdan yararlanmak için ilgili CEPTETEB Dijital Kredi Kartı’na ait kesilmiş son ekstrenin en az 25.000 TL olması gerekmektedir.",
     "kart_notu": "TEB SANAL KART",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "EKSTRE",
+      "kimlik": "ekstre:25000",
+      "soru": "Kartının son ekstresi en az 25.000 TL mi?",
+      "cumle": "1 Ocak 2026 tarihinden itibaren Kampanyamızdan yararlanmak için ilgili CEPTETEB Dijital Kredi Kartı’na ait kesilmiş son ekstrenin en az 25.000 TL olması gerekmektedir."
+     }
+    ]
    },
    "odeme": {
     "tip": "HEMEN",
@@ -7064,7 +7368,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "N Kolay banka veya dijital banka kartıyla, beIN CONNECT kampanya sayfası üzerinden 12 Aylık Taraftar Paketi 5.988 TL yerine 5.100 TL’ye, 12 Aylık Full Paket ise 7.188 TL yerine 6.300 TL’ye satın alına",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -7162,7 +7467,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanya ödülünü N Kolay sanal kart ile kazandıysan, N Kolay Mobil Kartlar Son Kart Hareketlerim adımlarını takip ederek görüntüleyebilirsin.",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -7265,7 +7571,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "N Kolay banka veya dijital banka kartı ile (Steam, Epic Games, PlayStation Store, XBOX ve PUBG gibi) dijital oyun platformlarından yapılacak; 2.000 TL- 3.499 TL arasındaki harcamaya 200 TL, 3.500 TL- ",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -7367,7 +7674,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "N Kolay sanal kart ile yapılan harcamalar kampanya kapsamında değildir.",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -7475,9 +7783,17 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanya Nisan 2026 ve sonrasında, N Kolay Extra’lı olan müşteriler için geçerlidir.",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "DUZEY",
+      "kimlik": "düzey:extra",
+      "soru": "N Kolay Extra’lı mısın?",
+      "cumle": "Kampanya Nisan 2026 ve sonrasında, N Kolay Extra’lı olan müşteriler için geçerlidir."
+     }
+    ]
    },
    "odeme": {
     "tip": null,
@@ -7582,7 +7898,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -7684,9 +8001,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanya Ocak 2026 ve sonrasında, N Kolay Extra’lı olan müşteriler için geçerlidir.",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "DUZEY",
+      "kimlik": "düzey:extra",
+      "soru": "N Kolay Extra’lı mısın?",
+      "cumle": "Kampanya Ocak 2026 ve sonrasında, N Kolay Extra’lı olan müşteriler için geçerlidir."
+     }
+    ]
    },
    "odeme": {
     "tip": null,
@@ -7786,7 +8111,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -7881,7 +8207,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "N Kolay banka kartı, dijital banka kartı veya sanal kartla S Sport Plus üzerinden NKOLAYSSPLUS promosyon kodunu kullanarak yapılacak yıllık üyelik ücreti harcamasında 400 TL indirimden yararlanılabili",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -7987,9 +8314,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanya Haziran 2025 ve sonrasında, N Kolay Extra’lı olan müşteriler için geçerlidir.",
     "kart_notu": "Kampanya tarihleri arasında yalnızca N Kolay kartınla yapılacak dijital yayın platform ödemelerine %50 indirim sağlanacaktır. Yalnızca N Kolay banka kartı, N Kolay dijital banka kartı veya N Kolay san",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "DUZEY",
+      "kimlik": "düzey:extra",
+      "soru": "N Kolay Extra’lı mısın?",
+      "cumle": "Kampanya Haziran 2025 ve sonrasında, N Kolay Extra’lı olan müşteriler için geçerlidir."
+     }
+    ]
    },
    "odeme": {
     "tip": null,
@@ -8078,7 +8413,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -8171,9 +8507,17 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yararlanmak için kesilmiş olan son Hadi Black Kredi Kartı ekstresinin en az 10.000 TL tutarında olması gerekmektedir.",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "EKSTRE",
+      "kimlik": "ekstre:10000",
+      "soru": "Kartının son ekstresi en az 10.000 TL mi?",
+      "cumle": "Kampanyadan yararlanmak için kesilmiş olan son Hadi Black Kredi Kartı ekstresinin en az 10.000 TL tutarında olması gerekmektedir."
+     }
+    ]
    },
    "odeme": {
     "tip": "ERTESI_AY_GUNU",
@@ -8271,7 +8615,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -8350,7 +8695,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -8429,7 +8775,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -8523,7 +8870,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -8601,7 +8949,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -8698,9 +9047,17 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan faydalanabilmek için, kampanyaya katılmadan önce açık rıza tercihlerinin açık olması ve en az bir ticari elektronik ileti izninin verilmiş olması gereklidir.",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "DIGER",
+      "kimlik": "diğer:a1e349a46c",
+      "soru": "Bu şartı sağlıyor musun?",
+      "cumle": "Kampanyadan faydalanabilmek için, kampanyaya katılmadan önce açık rıza tercihlerinin açık olması ve en az bir ticari elektronik ileti izninin verilmiş olması gereklidir."
+     }
+    ]
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -8797,7 +9154,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Paraf Gençİz,Paraf, Parafly, sanal kartlar ve ek kartlar kampanyaya dahildir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "SABIT_TARIH",
@@ -8884,7 +9242,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanyadan sadece Paraf Platinum, Parafly Platinum, Paraf Premium ve bu kartlardan üretilen sanal kartlar ile ek kartlar faydalanabilecektir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -8979,7 +9338,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanyaya yalnızca Paraf, Parafly, Paraf Kadın, Paraf Değerlimiz ve Paraf Doğal bireysel kartları dahildir. Debit, Paraf Genç ve ticari kartlar dahil değildir.",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -9086,7 +9446,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanyadan sadece Paraf Platinum, Parafly Platinum, Paraf Genç, Paraf Premium ve bu kartlardan üretilen sanal kartlar ile ek kartlar faydalanabilecektir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -9180,7 +9541,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanyadan sadece Paraf Platinum, Parafly Platinum, Paraf Premium ve bu kartlardan üretilen sanal kartlar ile ek kartlar faydalanabilecektir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -9275,7 +9637,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kampanya, ilk 10.000 Paraf Körfez kredi kartı sahibi için geçerlidir. Kampanyaya ek kartlar ve sanal kartlar dahil değildir.",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -9389,7 +9752,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -9513,7 +9877,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -9637,7 +10002,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -9756,7 +10122,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -9879,7 +10246,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -9993,7 +10361,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -10094,9 +10463,17 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Paket sadece Turkcell Ailem üyelerine özeldir.",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "DIGER",
+      "kimlik": "diğer:9db0cb0f28",
+      "soru": "Bu şartı sağlıyor musun?",
+      "cumle": "Paket sadece Turkcell Ailem üyelerine özeldir."
+     }
+    ]
    },
    "odeme": {
     "tip": null,
@@ -10204,9 +10581,17 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan Turkcell Çocuk tarifelerindeki kullanıcılarımız yararlanabilir. Turkcell Çocuk tarifeleri: Turkcell Mutlu Çocuk 2 GB, Turkcell Mutlu Çocuk 5 GB, Turkcell Mutlu Çocuk 10 GB, Turkcell Mutlu Çocuk 3 GB, Turkcell Mutlu Çocuk 8 GB, Turkcell Mutlu Çocuk 15 GB, Turkcell Mutlu Çocuk 20 GB, İlk Turkcellim 5 GB, İlk Turkcellim 8 GB, İlk Turkcellim 15 GB, İlk Turkcellim 25 GB, İlk Turkcellim Favorim 5 GB, İlk Turkcellim Favorim 8 GB, İlk Turkcellim Favorim 15 GB, İlk Turkcellim Favorim 25 GB, İlk Turkcellim Favorim 6 GB, İlk Turkcellim Favorim 12 GB, İlk Turkcellim Favorim 18 GB, İlk Turkcellim Favorim 24 GB, İlk Turkcellim Favorim 48 GB, Akıllı Çocuk Saati Tarifesi 1 GB, Akıllı Çocuk Saati Tarifesi 2 GB, Akıllı Çocuk Saati Tarifesi 5 GB.",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "DIGER",
+      "kimlik": "diğer:73f6459294",
+      "soru": "Bu şartı sağlıyor musun?",
+      "cumle": "Kampanyadan Turkcell Çocuk tarifelerindeki kullanıcılarımız yararlanabilir. Turkcell Çocuk tarifeleri: Turkcell Mutlu Çocuk 2 GB, Turkcell Mutlu Çocuk 5 GB, Turkcell Mutlu Çocuk 10 GB, Turkcell Mutlu Çocuk 3 GB, Turkcell Mutlu Çocuk 8 GB, Turkcell Mutlu Çocuk 15 GB, Turkcell Mutlu Çocuk 20 GB, İlk Turkcellim 5 GB, İlk Turkcellim 8 GB, İlk Turkcellim 15 GB, İlk Turkcellim 25 GB, İlk Turkcellim Favorim 5 GB, İlk Turkcellim Favorim 8 GB, İlk Turkcellim Favorim 15 GB, İlk Turkcellim Favorim 25 GB, İlk Turkcellim Favorim 6 GB, İlk Turkcellim Favorim 12 GB, İlk Turkcellim Favorim 18 GB, İlk Turkcellim Favorim 24 GB, İlk Turkcellim Favorim 48 GB, Akıllı Çocuk Saati Tarifesi 1 GB, Akıllı Çocuk Saati Tarifesi 2 GB, Akıllı Çocuk Saati Tarifesi 5 GB."
+     }
+    ]
    },
    "odeme": {
     "tip": null,
@@ -10326,7 +10711,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -10413,7 +10799,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HEMEN",
@@ -10509,7 +10896,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Gençlere BES",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -10609,7 +10997,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Gençlere BES",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -10704,7 +11093,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Gençlere BES",
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -10792,7 +11182,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Gençlere BES",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -10892,7 +11283,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Gençlere BES",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -10985,7 +11377,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": "HARCAMADAN_SONRA",
@@ -11095,7 +11488,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -11215,7 +11609,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -11341,9 +11736,17 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan Prime Netflix tarifelerindeki müşteriler faydalanabilir.",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "DIGER",
+      "kimlik": "diğer:43a0b6a227",
+      "soru": "Bu şartı sağlıyor musun?",
+      "cumle": "Kampanyadan Prime Netflix tarifelerindeki müşteriler faydalanabilir."
+     }
+    ]
    },
    "odeme": {
     "tip": null,
@@ -11463,7 +11866,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -11591,7 +11995,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -11701,7 +12106,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -11813,9 +12219,17 @@
     "katilim_gerekli": false,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Marka faydası aktif Storytel aboneliği olmayan ve son 6 ayda benzer bir Storytel kampanyasından yararlanmamış kullanıcılar için geçerlidir.",
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "DIGER",
+      "kimlik": "diğer:f22b1377ee",
+      "soru": "Bu şartı sağlıyor musun?",
+      "cumle": "Marka faydası aktif Storytel aboneliği olmayan ve son 6 ayda benzer bir Storytel kampanyasından yararlanmamış kullanıcılar için geçerlidir."
+     }
+    ]
    },
    "odeme": {
     "tip": null,
@@ -11935,7 +12349,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -12059,9 +12474,17 @@
     "katilim_gerekli": true,
     "kimlik_dogrulama": false,
     "odeme_yoluna_yeni": false,
-    "on_kosul": null,
+    "on_kosul": "Kampanyadan yalnızca Trendyol Plus ve Shell ClubSmart üyeleri yararlanabilir.",
     "kart_notu": null,
-    "birlesmez": true
+    "birlesmez": true,
+    "sartlar": [
+     {
+      "tur": "DIGER",
+      "kimlik": "diğer:7211e00241",
+      "soru": "Bu şartı sağlıyor musun?",
+      "cumle": "Kampanyadan yalnızca Trendyol Plus ve Shell ClubSmart üyeleri yararlanabilir."
+     }
+    ]
    },
    "odeme": {
     "tip": null,
@@ -12185,7 +12608,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -12302,7 +12726,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": "Kutusuz Genç Paketi (Cep & Tablet): Kredi kartıyla 259 TL/ay",
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -12327,7 +12752,7 @@
     "Kampanya kapsamında aktivasyon ücretsizdir.",
     "Aboneliğin taahhüt süresi sona ermeden iptal edilmesi veya kampanya koşullarına aykırı davranılması durumunda, iptal tarihine kadar sunulan ücretsiz veya indirimli hizmetlere ilişkin bedeller BTK düzenlemelerine uygun şekilde Digiturk tarafından faturalandırılır.",
     "Chippin ve Digiturk, kampanya koşullarını değiştirme veya kampanyayı sonlandırma hakkını saklı tutar.",
-    "Son katılım tarihi: 2026-12-31"
+    "Son katılım tarihi: 2027-05-31"
    ],
    "sorulacak": [
     {
@@ -12382,8 +12807,8 @@
     "ortak_limit": false
    },
    "donem": {
-    "baslangic": "2026-09-01",
-    "bitis": "2026-12-31"
+    "baslangic": null,
+    "bitis": "2027-05-31"
    },
    "kanal": {
     "kanallar": [],
@@ -12401,7 +12826,8 @@
     "odeme_yoluna_yeni": false,
     "on_kosul": null,
     "kart_notu": null,
-    "birlesmez": false
+    "birlesmez": false,
+    "sartlar": []
    },
    "odeme": {
     "tip": null,
@@ -12410,7 +12836,7 @@
     "tarih": null
    },
    "kosullar": [
-    "Kampanya 01 Eylül - 31 Aralık 2026 tarihleri arasında geçerlidir.",
+    "Kampanya 31 Mayıs 2027 tarihine kadar geçerlidir.",
     "Chippin'lilere özel İnternet + Kutusuz TV paketleri 719 TL/ay'dan, İnternet + Kutulu TV paketleri ise 889 TL/ay'dan başlayan fiyatlarla sunulmaktadır.",
     "Paketlerde 35 Mbps'ten 1000 Mbps'e kadar farklı hız seçenekleri bulunmaktadır. Paket fiyatları tercih edilen internet hızına göre değişiklik göstermektedir.",
     "Kampanya kapsamında 12 ay Taraftar Paketi hediye olarak sunulmaktadır.",
@@ -12423,7 +12849,7 @@
     "Aboneliğin taahhüt süresi dolmadan iptal edilmesi veya kampanya şartlarına aykırı davranılması durumunda, iptale kadar geçen süre boyunca sunulan ücretsiz veya indirimli hizmetler BTK'ya uygun şekilde Digiturk tarafından faturalandırılır.",
     "Digiturk, kanal veya paket içeriğini değiştirme hakkını saklı tutar.",
     "Chippin ve Digiturk, kampanya koşullarını değiştirme ve kampanyayı sonlandırma hakkını saklı tutar.",
-    "Son katılım tarihi: 2026-12-31"
+    "Son katılım tarihi: 2027-05-31"
    ],
    "sorulacak": [
     {
@@ -12444,6 +12870,7 @@
    "ilgi": "servis"
   }
  ],
+ "bakilacak_sartlar": [],
  "bitenler": [
   "maximum:is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim",
   "maximum:digiturk-yildiz-dolu-paketinde-yillik-aboneliklere-maxipuan",
@@ -13082,7 +13509,7 @@
   },
   {
    "kurum": "Vodafone Pay",
-   "baslik": "Vodafone Pay’de Telefonu Çevir Puanları Topla",
+   "baslik": "FreeZone'lulara Özel Online Alışverişte 200TL Nakit İade!",
    "neden": "servis yok"
   },
   {
@@ -13097,6 +13524,31 @@
   },
   {
    "kurum": "Vodafone Pay",
+   "baslik": "Red'lilere Özel Akaryakıt Harcamana 200TL Nakit İade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "Red'lilere Özel Kozmetik Harcamana 100TL Nakit İade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "Red'lilere Özel Seçili Online Alışverişe 200TL Nakit İade!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "Pazarama’da 150 TL İndirim!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "Vodafone Pay’de Telefonu Çevir Puanları Topla",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Vodafone Pay",
    "baslik": "%20 İndirim!",
    "neden": "servis yok"
   },
@@ -13107,31 +13559,6 @@
   },
   {
    "kurum": "Vodafone Pay",
-   "baslik": "Red'lilere Özel Akaryakıt Harcamana 200TL Nakit İade!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Vodafone Pay",
-   "baslik": "FreeZone'lulara Özel Online Alışverişte 200TL Nakit İade!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Vodafone Pay",
-   "baslik": "Red'lilere Özel Kozmetik Harcamana 100TL Nakit İade!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Vodafone Pay",
-   "baslik": "Pazarama’da 150 TL İndirim!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Vodafone Pay",
-   "baslik": "Red'lilere Özel Seçili Online Alışverişe 200TL Nakit İade!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Vodafone Pay",
    "baslik": "Vodafone Pay ile yapacağın Kolay Paket yüklemelerine %20 nakit iade!",
    "neden": "servis yok"
   },
@@ -13139,6 +13566,11 @@
    "kurum": "Vodafone Pay",
    "baslik": "Vodafone Pay ile yapacağın Elektrik, Su ve Doğalgaz fatura ödemelerine %10 nakit iade!",
    "neden": "servis yalnız anılmış"
+  },
+  {
+   "kurum": "Vodafone Pay",
+   "baslik": "%20 İndirim!",
+   "neden": "servis yok"
   },
   {
    "kurum": "Bonus",
@@ -13238,12 +13670,12 @@
   {
    "kurum": "ON Dijital",
    "baslik": "ON Dijital’de Yeni Müşterilere Özel Hoş Geldin Faizi!",
-   "neden": "servis yok"
+   "neden": "servis yalnız anılmış"
   },
   {
    "kurum": "ON Dijital",
    "baslik": "ON Dijital’de Yeni Müşterilere Özel USD Hoş Geldin Faizi!",
-   "neden": "servis yalnız anılmış"
+   "neden": "servis yok"
   },
   {
    "kurum": "N Kolay",
@@ -14727,13 +15159,13 @@
   },
   {
    "kurum": "Kuveyt Türk",
-   "baslik": "Kuveyt Türk'lülere Windy Car'da %30 İndirim Fırsatı!",
-   "neden": "servis yok"
+   "baslik": "Gree Klima’da Vade Farksız 12 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Kuveyt Türk",
-   "baslik": "Gree Klima’da Vade Farksız 12 Aya Varan Taksit Fırsatı!",
-   "neden": "başlık ilgisiz"
+   "baslik": "Kuveyt Türk'lülere Windy Car'da %30 İndirim Fırsatı!",
+   "neden": "servis yok"
   },
   {
    "kurum": "Kuveyt Türk",
@@ -14777,7 +15209,7 @@
   },
   {
    "kurum": "Kuveyt Türk",
-   "baslik": "Kiğılı’da Vade Farksız 4 Aya Varan Taksit Fırsatı!",
+   "baslik": "Vaillant’ta 12 Aya Varan Taksit Fırsatı!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -14787,22 +15219,22 @@
   },
   {
    "kurum": "Kuveyt Türk",
-   "baslik": "Brandy’s Mağazalarında Vade Farksız 3 Aya Varan Taksit Fırsatı",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Kuveyt Türk",
-   "baslik": "Vaillant’ta 12 Aya Varan Taksit Fırsatı!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Kuveyt Türk",
-   "baslik": "Vatan’da Vade Farksız 3 Taksit Fırsatı!",
+   "baslik": "Kiğılı’da Vade Farksız 4 Aya Varan Taksit Fırsatı!",
    "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Kuveyt Türk",
    "baslik": "Koçtaş’ta Vade Farksız 6 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Brandy’s Mağazalarında Vade Farksız 3 Aya Varan Taksit Fırsatı",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Vatan’da Vade Farksız 3 Taksit Fırsatı!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -14862,13 +15294,13 @@
   },
   {
    "kurum": "Kuveyt Türk",
-   "baslik": "Yolcu360'ta Araç Kiralamada İndirim Fırsatı!",
-   "neden": "servis yok"
+   "baslik": "Konfor’da Vade Farksız 9 Aya Varan Taksit Fırsatı!",
+   "neden": "başlık ilgisiz"
   },
   {
    "kurum": "Kuveyt Türk",
-   "baslik": "Konfor’da Vade Farksız 9 Aya Varan Taksit Fırsatı!",
-   "neden": "başlık ilgisiz"
+   "baslik": "Yolcu360'ta Araç Kiralamada İndirim Fırsatı!",
+   "neden": "servis yok"
   },
   {
    "kurum": "Kuveyt Türk",
@@ -14893,6 +15325,11 @@
   {
    "kurum": "Kuveyt Türk",
    "baslik": "Yenilio'ya Özel Vade Farksız 12'ye Varan Taksit İmkanı!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Kuveyt Türk",
+   "baslik": "Konyalı Saat ile 7 Aya Varan Taksit İmkanı!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -16012,15 +16449,6 @@
    ]
   },
   {
-   "id": "anadolubank:o-wellness-dan-avantajli-spor-uyelikleri",
-   "kurum": "Anadolubank",
-   "baslik": "O'Wellness'dan Avantajlı Spor Üyelikleri!",
-   "kaynak": "https://www.anadolubank.com.tr/kampanya/o-wellness-dan-avantajli-spor-uyelikleri",
-   "denetim": [
-    "servis yok (katalogdaki hiçbir aboneliğe eşlenemez)"
-   ]
-  },
-  {
    "id": "anadolubank:harvard-business-review-dijital-aboneliklerde-20-indirim-firsati",
    "kurum": "Anadolubank",
    "baslik": "Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı!",
@@ -16135,61 +16563,61 @@
  "eski_veri": [],
  "okundular": {
   "Papara": "2026-12-26T16:37:02",
-  "Paycell": "2026-12-26T16:37:02",
-  "Tami": "2026-12-26T16:37:02",
-  "Uption": "2026-12-26T16:37:02",
-  "TKPAY": "2026-12-26T16:37:02",
-  "Vodafone Pay": "2026-12-21T12:57:45",
-  "Bonus": "2026-12-26T16:37:02",
-  "Maximum": "2026-12-26T20:57:45",
-  "World": "2026-12-26T16:37:02",
+  "Paycell": "2026-12-28T13:42:41",
+  "Tami": "2026-12-28T13:42:41",
+  "Uption": "2026-12-28T13:42:41",
+  "TKPAY": "2026-12-28T13:42:41",
+  "Vodafone Pay": "2026-12-28T13:42:41",
+  "Bonus": "2026-12-28T13:42:41",
+  "Maximum": "2026-12-28T13:42:41",
+  "World": "2026-12-28T13:42:41",
   "Axess": "2026-12-26T16:37:02",
-  "QNB": "2026-12-26T16:37:02",
-  "VakıfBank": "2026-12-26T16:37:02",
-  "Enpara": "2026-12-26T16:37:02",
-  "Bankkart": "2026-12-26T16:37:02",
-  "Pep": "2026-12-26T16:37:02",
-  "ON Dijital": "2026-12-26T16:37:02",
-  "iyzico": "2026-12-26T16:37:02",
-  "Pokus": "2026-12-26T16:37:02",
-  "Hayat Finans": "2026-12-26T16:37:02",
-  "TEB": "2026-12-26T16:37:02",
-  "N Kolay": "2026-12-26T21:01:18",
+  "QNB": "2026-12-28T13:42:41",
+  "VakıfBank": "2026-12-28T13:42:41",
+  "Enpara": "2026-12-28T13:42:41",
+  "Bankkart": "2026-12-28T13:42:41",
+  "Pep": "2026-12-28T13:42:41",
+  "ON Dijital": "2026-12-28T13:42:41",
+  "iyzico": "2026-12-28T13:42:41",
+  "Pokus": "2026-12-28T13:42:41",
+  "Hayat Finans": "2026-12-28T13:42:41",
+  "TEB": "2026-12-28T13:42:41",
+  "N Kolay": "2026-12-28T13:42:41",
   "Hadi": "2026-12-26T16:37:02",
-  "Getirfinans": "2026-12-26T16:40:43",
+  "Getirfinans": "2026-12-28T13:42:41",
   "İstanbulkart": "2026-12-26T16:40:43",
   "Paraf": "2026-12-26T16:40:43",
-  "DenizBank": "2026-12-26T16:40:43",
-  "Turkcell": "2026-12-26T16:40:43",
-  "Trendyol Plus": "2026-12-26T16:40:43",
-  "Kuveyt Türk": "2026-12-26T16:40:43",
-  "Türkiye Finans": "2026-12-26T16:40:43",
-  "Albaraka Türk": "2026-12-26T16:40:43",
-  "Vakıf Katılım": "2026-12-26T16:40:43",
+  "DenizBank": "2026-12-28T13:42:41",
+  "Turkcell": "2026-12-28T13:42:41",
+  "Trendyol Plus": "2026-12-28T13:42:41",
+  "Kuveyt Türk": "2026-12-28T13:42:41",
+  "Türkiye Finans": "2026-12-28T13:42:41",
+  "Albaraka Türk": "2026-12-28T13:42:41",
+  "Vakıf Katılım": "2026-12-28T13:42:41",
   "Ziraat Katılım": "2026-12-26T16:40:43",
-  "Emlak Katılım": "2026-12-26T16:40:43",
-  "Dünya Katılım": "2026-12-26T16:40:43",
-  "Ziraat Dinamik": "2026-12-26T16:40:43",
-  "HSBC": "2026-12-26T16:40:43",
-  "Odeabank": "2026-12-26T16:40:43",
+  "Emlak Katılım": "2026-12-28T13:42:41",
+  "Dünya Katılım": "2026-12-28T13:42:41",
+  "Ziraat Dinamik": "2026-12-28T13:42:41",
+  "HSBC": "2026-12-28T13:42:41",
+  "Odeabank": "2026-12-28T13:42:41",
   "Şekerbank": "2026-12-26T16:40:43",
-  "Anadolubank": "2026-12-26T16:40:43",
-  "Alternatif Bank": "2026-12-26T16:40:43",
-  "AHL Pay": "2026-12-26T16:40:43",
-  "Poca": "2026-12-26T16:40:43",
-  "Türk Telekom": "2026-12-26T16:40:43",
+  "Anadolubank": "2026-12-28T13:42:41",
+  "Alternatif Bank": "2026-12-28T13:42:41",
+  "AHL Pay": "2026-12-28T13:42:41",
+  "Poca": "2026-12-28T13:42:41",
+  "Türk Telekom": "2026-12-28T13:42:41",
   "Vodafone": "2026-12-26T16:40:43",
-  "American Express": "2026-12-26T16:40:43",
-  "Hopi": "2026-12-26T16:40:43",
-  "Money Kart": "2026-12-26T16:40:43",
-  "Zubizu": "2026-12-26T16:40:43",
+  "American Express": "2026-12-28T13:42:41",
+  "Hopi": "2026-12-28T13:42:41",
+  "Money Kart": "2026-12-28T13:42:41",
+  "Zubizu": "2026-12-28T13:42:41",
   "Opet": "2026-12-26T16:40:43",
-  "Shell": "2026-12-26T16:40:43",
-  "Petrol Ofisi": "2026-12-26T16:40:43",
-  "Hayhay": "2026-12-26T16:40:43",
+  "Shell": "2026-12-28T13:42:41",
+  "Petrol Ofisi": "2026-12-28T13:42:41",
+  "Hayhay": "2026-12-28T13:42:41",
   "Pazarama": "2026-12-26T16:40:43",
-  "Chippin": "2026-12-26T16:40:43",
-  "Passo": "2026-12-26T16:40:43",
-  "Rubikpara": "2026-12-26T16:40:43"
+  "Chippin": "2026-12-28T13:42:41",
+  "Passo": "2026-12-28T13:42:41",
+  "Rubikpara": "2026-12-28T13:42:41"
  }
 }

@@ -1,13 +1,12 @@
 # Abonelik kampanyaları (126 etkin)
 
-Toplama: 2026-12-26T21:01:18 · biten: 23 · elenen (abonelikle ilgisiz): 706 · denetimde elenen: 6
+Toplama: 2026-12-28T13:42:41 · biten: 23 · elenen (abonelikle ilgisiz): 708 · denetimde elenen: 5
 
 ## Denetim: yayına çıkmayanlar
 
 Kurallar: yüzde ödülün oranı 0 / okunamadıysa ya da kampanyada hiç servis ve mağaza yoksa kampanya yayına çıkmaz.
 
 - ⛔ Maximum · MACFit'lerde Maximum Kart'ınıza Yeni ve Yıllık Üyeliklerde İlk Aya Özel İndirim Ayrıcalığı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.maximum.com.tr/kampanyalar/macfitlerde-maximum-kartiniza-yeni-ve-yillik-uyeliklerde-ilk-aya-ozel-indirim))
-- ⛔ Anadolubank · O'Wellness'dan Avantajlı Spor Üyelikleri! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/o-wellness-dan-avantajli-spor-uyelikleri))
 - ⛔ Anadolubank · Harvard Business Review Dijital aboneliklerde %20 indirim fırsatı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/harvard-business-review-dijital-aboneliklerde-20-indirim-firsati))
 - ⛔ Anadolubank · Gazete Oksijen’den 1 yıllık dijital aboneliklerde %15 indirim fırsatı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/gazete-oksijen-den-1-yillik-dijital-aboneliklerde-15-indirim-firsati))
 - ⛔ Anadolubank · Studio Plus'dan 3 aylık ücretsiz abonelik fırsatı! — servis yok (katalogdaki hiçbir aboneliğe eşlenemez) ([kaynak](https://www.anadolubank.com.tr/kampanya/studio-plus-039-dan-3-aylik-ucretsiz-abonelik-firsati))
@@ -25,6 +24,12 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - ⚠️ Vodafone · Storytel üyeliğinizin 2. ayı Vodafone’dan hediye! ([kaynak](https://www.vodafone.com.tr/kampanyalar/storytel-firsati))
 - ⚠️ Vodafone · Sınırsız ChatGPT Paketi ([kaynak](https://www.vodafone.com.tr/kampanyalar/chatgpt-kampanyasi))
 - ⚠️ Vodafone · 3 Ay Amazon Prime Üyeliği Vodafone'dan ([kaynak](https://www.vodafone.com.tr/kampanyalar/3-ay-amazon-prime-uyeligi-vodafonedan))
+
+## Bakılacak şartlar (0)
+
+Şart olabilecek ama tanınmayan cümleler. Bakılınca izi toplayici/sart_bakilanlar.json'a yazılır, bir daha çıkmaz.
+
+- yok
 
 ## Uygulamada karşılığı olmayan servis adları
 
@@ -48,7 +53,6 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, kişi başına
-- **Ön koşul:** Son 5 Gün
 - **Kart:** Bankkart Gençlilere Dijital Platform Ödemelerinde %50 Jest Lira
 - ⚠️ **Kontrol:** kanal belirsiz
 - [Kaynak](https://www.bankkart.com.tr/kampanyalar/hobi-ve-oyuncak/bankkart-genclilere-dijital-platform-odemelerinde-50-jest-lira)
@@ -59,7 +63,6 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Dönem:** 2026-10-13 → 2026-12-31 · **İade:** ?
 - **Kanal:** Google Play
 - **Şartlar:** kart başına
-- **Ön koşul:** Son 5 Gün
 - ⚠️ **Kontrol:** üst sınır dövizle: 5 USD ≈ 257 TL (TCMB 25.12.2026 alış kuru), iade zamanı
 - [Kaynak](https://www.bankkart.com.tr/kampanyalar/e-ticaret/mastercard-logolu-bankkartinizla-google-playde-50-indirim)
 
@@ -87,7 +90,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 ### Chippin · Digiturk'ten Chippin'e özel İnternet Paketi 719 TL/Ay
 - **Servisler:** Digiturk, beIN CONNECT
 - **Ödül:** INDIRIM ? · sınır yok/okunamadı
-- **Dönem:** 2026-09-01 → 2026-12-31 · **İade:** ?
+- **Dönem:** ? → 2027-05-31 · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - ⚠️ **Kontrol:** ödül değeri, kanal belirsiz, iade zamanı
@@ -108,6 +111,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Ödül:** NAKIT %50 · ayda en çok 250 TL; toplam en çok 3.000 TL; 500 TL harcamaya kadar · yenilenme: aylik
 - **Dönem:** 2026-02-01 → 2027-01-31 · **İade:** ertesi ayın 7. günü
 - **Kanal:** web/uygulama, App Store, Google Play — Servisin kendi sitesinden de App Store / Google Play üzerinden de geçerli
+- **Ön koşul:** Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!
 - [Kaynak](https://www.enpara.com/kampanyalar/chatgpt-gemini-kampanyasi)
 
 ### Enpara · Dizi, film, müzik keyfinizin 150 TL’si bizden!
@@ -115,6 +119,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Ödül:** NAKIT %50 · ayda en çok 150 TL; toplam en çok 1.800 TL; 300 TL harcamaya kadar · yenilenme: aylik
 - **Dönem:** 2026-02-01 → 2027-01-31 · **İade:** ertesi ayın 7. günü
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
+- **Ön koşul:** Kampanyadan yararlanmak için harcama yaptığınız ay Ayın Enparalısı olmanız yeterli!
 - [Kaynak](https://www.enpara.com/kampanyalar/netflix-spotify-youtube-kampanyasi)
 
 ### Enpara · Oyun keyfinizin 150 TL’si bizden!
@@ -123,6 +128,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Dönem:** 2026-02-01 → 2027-01-31 · **İade:** ertesi ayın 7. günü
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
 - **Şartlar:** yalnız ilk ödeme
+- **Ön koşul:** Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!
 - [Kaynak](https://www.enpara.com/kampanyalar/oyun-kampanyasi)
 
 ### Enpara · Trendyol Plus üyelik ücretiniz bizden :)
@@ -131,6 +137,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Dönem:** 2026-10-01 → 2027-01-31 · **İade:** ertesi ayın 7. günü
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
+- **Ön koşul:** Kampanyadan yararlanmak için Ayın Enparalısı olmanız yeterli!
 - ⚠️ **Kontrol:** ödül değeri, kanal belirsiz
 - [Kaynak](https://www.enpara.com/kampanyalar/trendyol-plus-uyelik-ucretiniz-bizden)
 
@@ -139,6 +146,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Ödül:** NAKIT 500 TL · ayda en çok 7.500 TL; toplam en çok 500 TL · yenilenme: aylik
 - **Dönem:** 2026-02-01 → 2027-01-31 · **İade:** ertesi ayın 7. günü
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
+- **Ön koşul:** 2003 yılı veya sonrasında doğmuş olmanız ve sistemlerimizdeki çalışma durumunuzun “Öğrenci” olarak gözükmesi,
 - **Kart:** Kampanya sadece sistemlerimizdeki çalışma durumu “Öğrenci” olan ve 01.01.2003 ve sonrasında doğan müşterilerimiz için geçerlidir. Encard Genç ile yapılan harcamalar kampanya kapsamında değildir.
 - [Kaynak](https://www.enpara.com/kampanyalar/ogrenci-kampanyasi)
 
@@ -193,6 +201,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl
+- **Ön koşul:** Kampanyadan yararlanmak için kesilmiş olan son Hadi Black Kredi Kartı ekstresinin en az 10.000 TL tutarında olması gerekmektedir.
 - ⚠️ **Kontrol:** kanal belirsiz
 - [Kaynak](https://tombankhadi.com/kampanyalar/dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade)
 
@@ -201,6 +210,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Ödül:** NAKIT %75 · toplam en çok 300 TL · yenilenme: kampanya
 - **Dönem:** 2026-06-16 → 2026-12-31 · **İade:** ertesi ayın 1. iş günü
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz (istisnası var)
+- **Ön koşul:** Kampanyadan yararlanabilmek için Hayat Finans banka kartına sahip olmanız ve yakınınıza en az 1 adet Biz Kart tanımlamış olmanız gerekmektedir.
 - ⚠️ **Kontrol:** ödeme yerinde istisna: tabii ödemeleri istisna kapsamında olup, tabii abonelik ödemelerinde yalnızca google play store üzerinden gerçekleştirilen ödemeler kampanya kapsamındadır.
 - [Kaynak](https://hayatfinans.com.tr/kampanyalar/biz-kart-dijital-uyelikler-kampanyasi)
 
@@ -211,7 +221,6 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
 - **Sorulacak:** Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** önce katıl, kişi başına
-- **Ön koşul:** SON 5 GÜN
 - **Kart:** Maximum Genç Kart
 - ⚠️ **Kontrol:** ödül değeri, iade zamanı
 - [Kaynak](https://www.maximum.com.tr/kampanyalar/maximumdan-s-sport-plusta-ayricalik-firsati)
@@ -223,7 +232,6 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, yalnız ilk ödeme, kişi başına
-- **Ön koşul:** SON 8 GÜN
 - **Kart:** Kampanyaya dahil olmayan kartlar ve işlemler: Ticari Kartlar, Nays Kartlar, Vadematik Kart, Aidatsız Kartlar, Maximum Genç Kartlar ve MaxiPuan kullanılarak yapılan işlemler, ürün iptal ve iade işlemle
 - ⚠️ **Kontrol:** harcama kademeli (500 TL–1.499 TL → 100 TL; 1.500 TL ve üzeri → 250 TL): şimdilik en düşük kademe sayıldı, kanal belirsiz
 - [Kaynak](https://www.maximum.com.tr/kampanyalar/yapay-zeka-odemenize-maxipuan)
@@ -235,7 +243,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** önce katıl, kişi başına, kartlar için ortak limit
-- **Ön koşul:** SON 125 GÜN
+- **Ön koşul:** 5) Bankamatik Kartı ya da kredi kartı ile kampanyaya katılım tarihinden önceki son 3 aylık dönemde en az bir adet alışveriş işlemi bulunan müşterilerimize link gönderilecektir.
 - **Kart:** Maximum Genç Kart
 - ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.maximum.com.tr/kampanyalar/12-aya-varan-amazon-prime-uyeligi)
@@ -256,6 +264,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Ödül:** NAKIT %50 · toplam en çok 100 TL
 - **Dönem:** ? → ? · **İade:** ?
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
+- **Ön koşul:** Kampanya Haziran 2025 ve sonrasında, N Kolay Extra’lı olan müşteriler için geçerlidir.
 - **Kart:** Kampanya tarihleri arasında yalnızca N Kolay kartınla yapılacak dijital yayın platform ödemelerine %50 indirim sağlanacaktır. Yalnızca N Kolay banka kartı, N Kolay dijital banka kartı veya N Kolay san
 - ⚠️ **Kontrol:** bitiş tarihi, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.nkolay.com/kampanyalar/dijital-platform-odemesi-iade-kampanyasi)
@@ -275,6 +284,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Dönem:** ? → ? · **İade:** ?
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)
+- **Ön koşul:** Kampanya Ocak 2026 ve sonrasında, N Kolay Extra’lı olan müşteriler için geçerlidir.
 - ⚠️ **Kontrol:** bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.nkolay.com/kampanyalar/n-kolay-extra-yapay-zeka-odeme-iadesi-kampanyasi)
 
@@ -344,6 +354,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** önce katıl, kişi başına
+- **Ön koşul:** Kampanya Nisan 2026 ve sonrasında, N Kolay Extra’lı olan müşteriler için geçerlidir.
 - ⚠️ **Kontrol:** ödül değeri, bitiş tarihi, kanal belirsiz, iade zamanı, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.nkolay.com/kampanyalar/n-kolay-extra-tabii-kampanyasi)
 
@@ -492,6 +503,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** App Store, Google Play — Kampanyanın App Store ve Google Play için ayrı sayfaları var; burada birleştirildi
 - **Sorulacak:** Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, ödeme: Faturana Yansıt (Turkcell hattı), Turkcell müşterisi
+- **Ön koşul:** Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyen kullanıcılar katılabilir.
 - ⚠️ **Kontrol:** iade zamanı
 - [Kaynak](https://paycell.com.tr/kampanyalar/app-store-da-250-tl-hediye-para)
 
@@ -610,6 +622,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, ödeme: Faturana Yansıt (Turkcell hattı), Turkcell müşterisi, kişi başına
+- **Ön koşul:** Kampanya kişiye özeldir. Yalnızca Paycell uygulamasında görüntüleyenler katılabilir. Ekim ayında Turkcell faturasına yansıtarak Spotify işlemi yapmamış olan kullanıcılar Paycell uygulamasında görüntüleyebilir.
 - ⚠️ **Kontrol:** kanal belirsiz, iade zamanı
 - [Kaynak](https://paycell.com.tr/kampanyalar/spotifyin-3-ay-boyunca-bizden)
 
@@ -789,6 +802,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** önce katıl
+- **Ön koşul:** Kampanyadan yalnızca Trendyol Plus ve Shell ClubSmart üyeleri yararlanabilir.
 - ⚠️ **Kontrol:** ödül değeri, kanal belirsiz, iade zamanı
 - [Kaynak](https://www.shell.com.tr/suruculer/shellden-avantajli-kampanyalar/shell-clubsmart-trendyol-plus-is-birligi.html)
 
@@ -798,6 +812,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Dönem:** ? → ? · **İade:** hemen
 - **Kanal:** web/uygulama, App Store, Google Play — Servisin kendi sitesinden de App Store / Google Play üzerinden de geçerli
 - **Şartlar:** kişi başına
+- **Ön koşul:** 1 Ocak 2026 tarihinden itibaren Kampanyamızdan yararlanmak için ilgili CEPTETEB Dijital Kredi Kartı’na ait kesilmiş son ekstrenin en az 25.000 TL olması gerekmektedir.
 - **Kart:** TEB SANAL KART
 - ⚠️ **Kontrol:** bitiş tarihi, tarih yok (bitmiş olabilir)
 - [Kaynak](https://www.cepteteb.com.tr/kampanyalar/cepteteb-kampanyalari/dijital-uyelik)
@@ -829,6 +844,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** 2027-01-06 tarihinde
 - **Kanal:** web/uygulama — Yalnız servisin web sitesinden ödemeler sayılır
 - **Şartlar:** kimlik doğrulama, kişi başına
+- **Ön koşul:** Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.
 - [Kaynak](https://www.tami.com.tr/kampanya/chatgptde-50-tl-nakit-iade-kazan-aralik-26)
 
 ### Tami · Netflix Üyeliğinde %10 Oranında Nakit İade!
@@ -837,6 +853,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** 2027-01-06 tarihinde
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
 - **Şartlar:** kimlik doğrulama, kişi başına
+- **Ön koşul:** Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.
 - [Kaynak](https://www.tami.com.tr/kampanya/netflix-uyeligini-tami-kartinla-tamamla-40-tlye-varan-iade-kazan-aralik-26)
 
 ### Tami · Netflix Üyeliğinde %50 Oranında Nakit İade!
@@ -846,6 +863,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
 - **Sorulacak:** Bu kurumun yeni müşterisi misin?
 - **Şartlar:** yeni müşteri, kimlik doğrulama, kişi başına
+- **Ön koşul:** Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.
 - [Kaynak](https://www.tami.com.tr/kampanya/netflix-uyeliginde-50-oraninda-nakit-iade-aralik-26)
 
 ### Tami · Playstation'da Toplam 100 TL Nakit İadeyi Kaçırma!
@@ -854,6 +872,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** 2027-01-06 tarihinde
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
 - **Şartlar:** kimlik doğrulama, kişi başına
+- **Ön koşul:** Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.
 - [Kaynak](https://www.tami.com.tr/kampanya/playstationda-10-oraninda-100-tlye-varan-nakit-iade-kazan-aralik-26)
 
 ### Tami · Spotify Üyeliğinde %50 Oranında Nakit İade!
@@ -863,6 +882,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
 - **Sorulacak:** Bu kurumun yeni müşterisi misin?
 - **Şartlar:** yeni müşteri, kimlik doğrulama, kişi başına
+- **Ön koşul:** Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.
 - [Kaynak](https://www.tami.com.tr/kampanya/spotify-uyeliginde-50-oraninda-nakit-iade-aralik-26)
 
 ### Tami · Spotify Üyeliğinde Toplam 30 TL Nakit İade!
@@ -871,6 +891,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** 2027-01-06 tarihinde
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
 - **Şartlar:** kimlik doğrulama, kişi başına
+- **Ön koşul:** Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.
 - [Kaynak](https://www.tami.com.tr/kampanya/spotify-uyeliginde-toplam-30-tl-nakit-iade-aralik-26)
 
 ### Tami · Steam'de Toplam 75 TL Nakit İadeyi Kaçırma!
@@ -888,6 +909,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
 - **Sorulacak:** Bu kurumun yeni müşterisi misin?
 - **Şartlar:** yeni müşteri, kimlik doğrulama, kişi başına
+- **Ön koşul:** Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.
 - [Kaynak](https://www.tami.com.tr/kampanya/youtube-premium-uyeliginde-50-oraninda-nakit-iade-aralik-26)
 
 ### Tami · YouTube'ta %10 Oranında Nakit İade Kazan!
@@ -896,6 +918,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Dönem:** 2026-12-01 → 2026-12-31 · **İade:** 2027-01-06 tarihinde
 - **Kanal:** web/uygulama — Mağaza (Google Play / App Store) üzerinden ödemeler sayılmaz
 - **Şartlar:** kimlik doğrulama, kişi başına
+- **Ön koşul:** Kampanyadan yararlanılabilmesi için müşterinin kimlik doğrulama sürecini tamamlamış olması gerekmektedir.
 - [Kaynak](https://www.tami.com.tr/kampanya/youtubeta-10-oraninda-nakit-iade-kazan-aralik-26)
 
 ### Trendyol Plus · Trendyol Plus üyelerine Spotify Premium ilk dört ay ücretsiz
@@ -954,6 +977,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** önce katıl, kişi başına
+- **Ön koşul:** Kampanyadan Turkcell Çocuk tarifelerindeki kullanıcılarımız yararlanabilir. Turkcell Çocuk tarifeleri: Turkcell Mutlu Çocuk 2 GB, Turkcell Mutlu Çocuk 5 GB, Turkcell Mutlu Çocuk 10 GB, Turkcell Mutlu Çocuk 3 GB, Turkcell Mutlu Çocuk 8 GB, Turkcell Mutlu Çocuk 15 GB, Turkcell Mutlu Çocuk 20 GB, İlk Turkcellim 5 GB, İlk Turkcellim 8 GB, İlk Turkcellim 15 GB, İlk Turkcellim 25 GB, İlk Turkcellim Favorim 5 GB, İlk Turkcellim Favorim 8 GB, İlk Turkcellim Favorim 15 GB, İlk Turkcellim Favorim 25 GB, İlk Turkcellim Favorim 6 GB, İlk Turkcellim Favorim 12 GB, İlk Turkcellim Favorim 18 GB, İlk Turkcellim Favorim 24 GB, İlk Turkcellim Favorim 48 GB, Akıllı Çocuk Saati Tarifesi 1 GB, Akıllı Çocuk Saati Tarifesi 2 GB, Akıllı Çocuk Saati Tarifesi 5 GB.
 - ⚠️ **Kontrol:** ödül değeri, kanal belirsiz, iade zamanı
 - [Kaynak](https://www.turkcell.com.tr/kampanyalar/marka-kampanyalari/marka-kampanyalari/turkcell-cocuk-youtube-premium-kampanyasi)
 
@@ -974,6 +998,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** önce katıl, kişi başına
+- **Ön koşul:** Paket sadece Turkcell Ailem üyelerine özeldir.
 - ⚠️ **Kontrol:** ödül değeri, kanal belirsiz, iade zamanı
 - [Kaynak](https://www.turkcell.com.tr/kampanyalar/dijital-servis-kampanyalari/lifebox/ilk-3-ay-ucretsiz-250-gb-premium-lifebox-paketi)
 
@@ -1004,6 +1029,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** önce katıl
+- **Ön koşul:** Kampanyadan Prime Netflix tarifelerindeki müşteriler faydalanabilir.
 - ⚠️ **Kontrol:** ödül değeri, kanal belirsiz, iade zamanı
 - [Kaynak](https://bireysel.turktelekom.com.tr/mobil/kampanyalar/prime-netflix-tarifeleri-tivibu-go-kampanyasi)
 
@@ -1174,6 +1200,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
 - **Şartlar:** kişi başına
+- **Ön koşul:** Marka faydası aktif Storytel aboneliği olmayan ve son 6 ayda benzer bir Storytel kampanyasından yararlanmamış kullanıcılar için geçerlidir.
 - ⚠️ **Kontrol:** ödül değeri, kanal belirsiz, iade zamanı
 - [Kaynak](https://www.vodafone.com.tr/kampanyalar/storytel-indirim-firsati)
 
@@ -1194,6 +1221,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl, telefon numarası başına
+- **Ön koşul:** Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması üzerinden kampanya döneminde harcama yapan ve Hesap Doğrulama işlemini başarılı bir şekilde tamamlamış kullanıcılar yararlanabilir.
 - **Kart:** Kampanyadan Vodafone Pay Fiziksel Kart veya Sanal Kart ile Vodafone Pay uygulaması üzerinden kampanya döneminde harcama yapan ve Hesap Doğrulama işlemini başarılı bir şekilde tamamlamış kullanıcılar y
 - ⚠️ **Kontrol:** kanal belirsiz, iade zamanı
 - [Kaynak](https://www.vodafonepay.com.tr/kampanyalar/her-faturada-nakit-iade-kazan)
@@ -1270,6 +1298,7 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
 - **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
 - **Şartlar:** önce katıl
+- **Ön koşul:** Kampanyadan faydalanabilmek için, kampanyaya katılmadan önce açık rıza tercihlerinin açık olması ve en az bir ticari elektronik ileti izninin verilmiş olması gereklidir.
 - ⚠️ **Kontrol:** kanal belirsiz
 - [Kaynak](https://www.istanbulkart.istanbul/kampanyalar/detay?id=2760)
 
@@ -1398,18 +1427,19 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - TKPAY · Emaar Akvaryum'da %10 Nakit İade! (servis yok)
 - TKPAY · AVVA'da 500 TL Nakit İade! (servis yok)
 - TKPAY · Birebir İngilizce'de %30 Nakit İade! (servis yok)
-- Vodafone Pay · Vodafone Pay’de Telefonu Çevir Puanları Topla (servis yok)
+- Vodafone Pay · FreeZone'lulara Özel Online Alışverişte 200TL Nakit İade! (servis yok)
 - Vodafone Pay · FreeZone'lulara Özel Coffy'de 200TL Nakit İade! (servis yok)
 - Vodafone Pay · FreeZone'lulara Özel Yemeksepeti'nde 200TL Nakit İade! (servis yok)
+- Vodafone Pay · Red'lilere Özel Akaryakıt Harcamana 200TL Nakit İade! (başlık ilgisiz)
+- Vodafone Pay · Red'lilere Özel Kozmetik Harcamana 100TL Nakit İade! (başlık ilgisiz)
+- Vodafone Pay · Red'lilere Özel Seçili Online Alışverişe 200TL Nakit İade! (servis yok)
+- Vodafone Pay · Pazarama’da 150 TL İndirim! (servis yok)
+- Vodafone Pay · Vodafone Pay’de Telefonu Çevir Puanları Topla (servis yok)
 - Vodafone Pay · %20 İndirim! (servis yok)
 - Vodafone Pay · 5 GB Hediye! (başlık ilgisiz)
-- Vodafone Pay · Red'lilere Özel Akaryakıt Harcamana 200TL Nakit İade! (başlık ilgisiz)
-- Vodafone Pay · FreeZone'lulara Özel Online Alışverişte 200TL Nakit İade! (servis yok)
-- Vodafone Pay · Red'lilere Özel Kozmetik Harcamana 100TL Nakit İade! (başlık ilgisiz)
-- Vodafone Pay · Pazarama’da 150 TL İndirim! (servis yok)
-- Vodafone Pay · Red'lilere Özel Seçili Online Alışverişe 200TL Nakit İade! (servis yok)
 - Vodafone Pay · Vodafone Pay ile yapacağın Kolay Paket yüklemelerine %20 nakit iade! (servis yok)
 - Vodafone Pay · Vodafone Pay ile yapacağın Elektrik, Su ve Doğalgaz fatura ödemelerine %10 nakit iade! (servis yalnız anılmış)
+- Vodafone Pay · %20 İndirim! (servis yok)
 - Bonus · TROY logolu Garanti BBVA bireysel kartlarda 2.000 TL - 1.000.000 TL arası dıjıtal.gıb.gov.tr'den yapılan Gelir Vergisi ödemelerinize 4 taksit! (başlık ilgisiz)
 - Bonus · 2.000 TL - 1.000.000 TL arası dıjıtal.gıb.gov.tr'den yapılan Gelir Vergisi ödemelerinize 3 taksit! (başlık ilgisiz)
 - Bonus · Bonus Parkorman'da %10 bonus! (servis yok)
@@ -1429,8 +1459,8 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - QNB · Fenerium’da 500 TL ParaPuan ve 6 taksit! (başlık ilgisiz)
 - VakıfBank · Dijital Ekstre ile doğayı birlikte koruyalım! (servis yok)
 - Bankkart · EBSCOhost'ta Ücretsiz Dijital Kütüphane (servis yok)
-- ON Dijital · ON Dijital’de Yeni Müşterilere Özel Hoş Geldin Faizi! (servis yok)
-- ON Dijital · ON Dijital’de Yeni Müşterilere Özel USD Hoş Geldin Faizi! (servis yalnız anılmış)
+- ON Dijital · ON Dijital’de Yeni Müşterilere Özel Hoş Geldin Faizi! (servis yalnız anılmış)
+- ON Dijital · ON Dijital’de Yeni Müşterilere Özel USD Hoş Geldin Faizi! (servis yok)
 - N Kolay · N Kolay’la ayın 20’sinde harca, 250 TL iade kazan! (servis yok)
 - N Kolay · N Kolay Extra’dan, Passo Taraftar dijital banka kart başvurularına iade! (servis yok)
 - N Kolay · İKSV film festival biletinin 200 TL’si N Kolay kartından hediye! (başlık ilgisiz)
@@ -1727,8 +1757,8 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Kuveyt Türk · Kuba Motor’da 12 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
 - Kuveyt Türk · Altınyıldız Classics'te Vade Farksız 2 Taksit Fırsatı (başlık ilgisiz)
 - Kuveyt Türk · Avansas’da Vade Farksız 5 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
-- Kuveyt Türk · Kuveyt Türk'lülere Windy Car'da %30 İndirim Fırsatı! (servis yok)
 - Kuveyt Türk · Gree Klima’da Vade Farksız 12 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Kuveyt Türk'lülere Windy Car'da %30 İndirim Fırsatı! (servis yok)
 - Kuveyt Türk · Civil’de Vade Farksız 4 Aya Varan Taksit Fırsatı (başlık ilgisiz)
 - Kuveyt Türk · DemirDöküm’de 12 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
 - Kuveyt Türk · Kayra’da Vade Farksız 3 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
@@ -1737,12 +1767,12 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Kuveyt Türk · Adore Mobilya’da Vade Farksız 9 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
 - Kuveyt Türk · Yuki Motor’da Vade Farksız 12 Aya Varan Taksit Fırsatı (başlık ilgisiz)
 - Kuveyt Türk · Lajivert ve Ritmik Mobilya’da Vade Farksız 9 Aya Varan Taksit Fırsatı (başlık ilgisiz)
-- Kuveyt Türk · Kiğılı’da Vade Farksız 4 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
-- Kuveyt Türk · Weltew’de 9 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
-- Kuveyt Türk · Brandy’s Mağazalarında Vade Farksız 3 Aya Varan Taksit Fırsatı (başlık ilgisiz)
 - Kuveyt Türk · Vaillant’ta 12 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
-- Kuveyt Türk · Vatan’da Vade Farksız 3 Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Weltew’de 9 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Kiğılı’da Vade Farksız 4 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
 - Kuveyt Türk · Koçtaş’ta Vade Farksız 6 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Brandy’s Mağazalarında Vade Farksız 3 Aya Varan Taksit Fırsatı (başlık ilgisiz)
+- Kuveyt Türk · Vatan’da Vade Farksız 3 Taksit Fırsatı! (başlık ilgisiz)
 - Kuveyt Türk · Gürgençler'de 9 Aya Varan Taksit İmkanı! (başlık ilgisiz)
 - Kuveyt Türk · Doğtaş Grubu'nda 5 Aya Varan Taksit İmkanı! (başlık ilgisiz)
 - Kuveyt Türk · Ramsey’de Vade Farksız 4 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
@@ -1754,13 +1784,14 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Kuveyt Türk · Tergan’da Vade Farksız 3 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
 - Kuveyt Türk · Columbia’da Vade Farksız 6 Aya Varan Taksit Fırsatı (başlık ilgisiz)
 - Kuveyt Türk · Desa Grup’ta Vade Farksız 2 Taksit Fırsatı (başlık ilgisiz)
-- Kuveyt Türk · Yolcu360'ta Araç Kiralamada İndirim Fırsatı! (servis yok)
 - Kuveyt Türk · Konfor’da Vade Farksız 9 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
+- Kuveyt Türk · Yolcu360'ta Araç Kiralamada İndirim Fırsatı! (servis yok)
 - Kuveyt Türk · Monster Notebook’ta 12 Aya Varan Taksit İmkanı (başlık ilgisiz)
 - Kuveyt Türk · Penelope ve Othello’da Vade Farksız 4 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
 - Kuveyt Türk · Wome Deluxe Hotel’de 9 Aya Varan Taksit Fırsatı! (başlık ilgisiz)
 - Kuveyt Türk · İşbir Yatak ile 6’ya Varan Taksit İmkanı! (başlık ilgisiz)
 - Kuveyt Türk · Yenilio'ya Özel Vade Farksız 12'ye Varan Taksit İmkanı! (başlık ilgisiz)
+- Kuveyt Türk · Konyalı Saat ile 7 Aya Varan Taksit İmkanı! (başlık ilgisiz)
 - Kuveyt Türk · Korayspor ile Vade Farksız 4'e Varan Taksit İmkanı! (başlık ilgisiz)
 - Kuveyt Türk · Saat&Saat Alışverişlerinizde 5'e Varan Taksit İmkanı! (başlık ilgisiz)
 - Kuveyt Türk · Eğitim ve Sağlık Harcamalarınızda 5 Taksit Fırsatı! (başlık ilgisiz)
