@@ -203,7 +203,7 @@
    "ad": "Apple TV+",
    "kategori": "Film / Dizi",
    "site": "tv.apple.com",
-   "populer": 12,
+   "populer": 29,
    "renk": "#242424",
    "paketler": [
     {
@@ -253,7 +253,7 @@
    "ad": "Gemini",
    "kategori": "Yapay zekâ",
    "site": "gemini.google.com",
-   "populer": 10,
+   "populer": 11,
    "renk": "#3C84FC",
    "paketler": [
     {
@@ -344,7 +344,7 @@
    "ad": "Prime Video",
    "kategori": "Film / Dizi",
    "site": "primevideo.com",
-   "populer": 4,
+   "populer": 5,
    "renk": "#0C84FC",
    "paketler": [
     {
@@ -382,7 +382,7 @@
    "ad": "Apple Music",
    "kategori": "Müzik",
    "site": "music.apple.com",
-   "populer": 11,
+   "populer": 27,
    "renk": "#242424",
    "paketler": [
     {
@@ -640,7 +640,7 @@
    "ad": "Microsoft 365",
    "kategori": "İş",
    "site": "microsoft.com",
-   "populer": 15,
+   "populer": 21,
    "renk": "#54CCFC",
    "paketler": [
     {
@@ -909,7 +909,7 @@
    "ad": "Disney+",
    "kategori": "Film / Dizi",
    "site": "disneyplus.com",
-   "populer": 5,
+   "populer": 6,
    "renk": "#0C3C54",
    "paketler": [
     {
@@ -1123,7 +1123,7 @@
    "ad": "Hepsiburada",
    "kategori": "Alışveriş",
    "site": "hepsiburada.com",
-   "populer": 26,
+   "populer": 12,
    "renk": "#FC540C",
    "paketler": [
     {
@@ -1175,7 +1175,7 @@
    "ad": "Google One",
    "kategori": "Depolama",
    "site": "one.google.com",
-   "populer": 14,
+   "populer": 9,
    "renk": "#FCB40C",
    "paketler": [
     {
@@ -1296,7 +1296,7 @@
    "ad": "ChatGPT",
    "kategori": "Yapay zekâ",
    "site": "chatgpt.com",
-   "populer": 6,
+   "populer": 7,
    "renk": "#B4B4B4",
    "paketler": [
     {
@@ -1382,10 +1382,10 @@
   },
   {
    "id": "Max",
-   "ad": "Max",
+   "ad": "HBO Max",
    "kategori": "Film / Dizi",
    "site": "max.com",
-   "populer": 7,
+   "populer": 4,
    "renk": "#0C0C24",
    "paketler": [
     {
@@ -1501,7 +1501,7 @@
    "ad": "GAİN",
    "kategori": "Film / Dizi",
    "site": "gain.tv",
-   "populer": 9,
+   "populer": 13,
    "renk": "#0C0C24",
    "paketler": [
     {
@@ -1520,7 +1520,7 @@
    "ad": "TOD",
    "kategori": "Film / Dizi",
    "site": "tod.tv",
-   "populer": 22,
+   "populer": 14,
    "renk": "#FCB40C",
    "paketler": [
     {
@@ -1576,7 +1576,7 @@
    "ad": "MUBI",
    "kategori": "Film / Dizi",
    "site": "mubi.com",
-   "populer": 0,
+   "populer": 15,
    "renk": "#0C0C84",
    "paketler": [
     {
@@ -1614,7 +1614,7 @@
    "ad": "beIN CONNECT",
    "kategori": "Film / Dizi",
    "site": "beinconnect.com.tr",
-   "populer": 21,
+   "populer": 0,
    "renk": "#542484",
    "paketler": [
     {
@@ -1648,7 +1648,7 @@
    "ad": "Deezer",
    "kategori": "Müzik",
    "site": "deezer.com",
-   "populer": 23,
+   "populer": 0,
    "renk": "#9C3CFC",
    "paketler": [
     {
@@ -1714,7 +1714,7 @@
    "ad": "Fizy",
    "kategori": "Müzik",
    "site": "fizy.com",
-   "populer": 0,
+   "populer": 23,
    "renk": "#CCCCCC",
    "paketler": [
     {
@@ -1781,7 +1781,7 @@
    "ad": "Storytel",
    "kategori": "Müzik",
    "site": "storytel.com",
-   "populer": 0,
+   "populer": 25,
    "renk": "#FC5424",
    "paketler": [
     {
@@ -1823,7 +1823,7 @@
    "ad": "S Sport+",
    "kategori": "Spor",
    "site": "ssportplus.com",
-   "populer": 25,
+   "populer": 19,
    "renk": "#243C9C",
    "paketler": [
     {
@@ -1857,7 +1857,7 @@
    "ad": "Claude",
    "kategori": "Yapay zekâ",
    "site": "claude.ai",
-   "populer": 29,
+   "populer": 16,
    "renk": "#E46C54",
    "paketler": [
     {
@@ -1966,7 +1966,7 @@
    "ad": "Canva",
    "kategori": "Fotoğraf / Video",
    "site": "canva.com",
-   "populer": 19,
+   "populer": 22,
    "renk": "#0CB4CC",
    "paketler": [
     {
@@ -2274,7 +2274,7 @@
    "ad": "PlayStation",
    "kategori": "Oyun",
    "site": "playstation.com",
-   "populer": 18,
+   "populer": 17,
    "renk": "#242424",
    "paketler": [
     {
@@ -2463,7 +2463,7 @@
    "ad": "tabii",
    "kategori": "Film / Dizi",
    "site": "tabii.com",
-   "populer": 13,
+   "populer": 10,
    "renk": "#0CFC9C",
    "paketler": [
     {
@@ -3701,7 +3701,7 @@
    "ad": "iCloud+",
    "kategori": "Depolama",
    "site": "icloud.com",
-   "populer": 16,
+   "populer": 28,
    "renk": "#3CB4FC",
    "paketler": [
     {
@@ -6864,7 +6864,7 @@
    "ad": "Trendyol Plus",
    "kategori": "Alışveriş",
    "site": "trendyol.com",
-   "populer": 0,
+   "populer": 18,
    "renk": "#FC6C0C",
    "paketler": [
     {
@@ -6882,7 +6882,7 @@
    "ad": "Yemeksepeti Pro",
    "kategori": "Yemek / Ulaşım",
    "site": "yemeksepeti.com",
-   "populer": 27,
+   "populer": 0,
    "renk": "#FC0C54",
    "paketler": [
     {
@@ -6935,7 +6935,7 @@
    "ad": "Xbox Game Pass",
    "kategori": "Oyun",
    "site": "xbox.com",
-   "populer": 17,
+   "populer": 20,
    "renk": "#549C0C",
    "paketler": [
     {
@@ -7233,7 +7233,7 @@
    "ad": "Apple One",
    "kategori": "Depolama",
    "site": "apple.com",
-   "populer": 20,
+   "populer": 0,
    "renk": "#242424",
    "paketler": [
     {
@@ -7267,7 +7267,7 @@
    "ad": "Duolingo",
    "kategori": "Eğitim / Dil",
    "site": "duolingo.com",
-   "populer": 28,
+   "populer": 26,
    "renk": "#84CC0C",
    "paketler": [
     {
