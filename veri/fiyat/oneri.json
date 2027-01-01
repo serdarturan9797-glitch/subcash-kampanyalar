@@ -62,17 +62,19 @@
     "durum": "AYNI",
     "yeni": 270000,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "Aylık Premium TV+",
+    "ad": "Premium",
     "donem": "month",
-    "fiyatlar": [
-     16999
-    ]
+    "eski": 16999,
+    "web": null,
+    "app_store": 16999,
+    "durum": "AYNI",
+    "yeni": 16999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Premium TV+ Subscription",
@@ -82,11 +84,6 @@
    {
     "ad": "Premium TV+ Subscription",
     "fiyat": 14900,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Premium TV+ Subscription",
-    "fiyat": 16999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
@@ -162,10 +159,10 @@
     "ad": "Premium Lite",
     "donem": "month",
     "eski": 7999,
-    "web": 7999,
+    "web": null,
     "app_store": null,
-    "durum": "AYNI",
-    "yeni": 7999,
+    "durum": "OKUNAMADI",
+    "yeni": null,
     "neden": ""
    },
    {
@@ -213,47 +210,22 @@
   "belirsiz": [
    {
     "ad": "YouTube Premium",
-    "fiyat": 2999,
+    "fiyat": 15999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "YouTube Premium",
-    "fiyat": 3499,
+    "ad": "YouTube Premium Family",
+    "fiyat": 31999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "YouTube Red",
-    "fiyat": 1899,
+    "ad": "Premium Lite",
+    "fiyat": 9999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "YouTube Red",
-    "fiyat": 2099,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "YouTube Red",
-    "fiyat": 2399,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "YouTube Red",
-    "fiyat": 2699,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "YouTube Red",
-    "fiyat": 2999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Membership",
-    "fiyat": 3599,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Membership",
-    "fiyat": 4599,
+    "ad": "Aslan Paketi",
+    "fiyat": 3999,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -261,7 +233,9 @@
    59,
    5110000
   ],
-  "hata": {}
+  "hata": {
+   "web": "Premium Lite: bulunamadı"
+  }
  },
  {
   "id": "Apple TV+",
@@ -451,17 +425,17 @@
    {
     "ad": "Reklamlı",
     "donem": "month",
-    "eski": 6990,
-    "web": null,
+    "eski": 9990,
+    "web": 9990,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 9990,
     "neden": ""
    },
    {
     "ad": "Reklamsız",
     "donem": "month",
-    "eski": 13890,
+    "eski": 15980,
     "web": null,
     "app_store": null,
     "durum": "OKUNAMADI",
@@ -469,16 +443,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Prime",
-    "donem": "month",
-    "fiyatlar": [
-     9990
-    ],
-    "web": true
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    119,
@@ -598,24 +563,20 @@
     "durum": "OKUNAMADI",
     "yeni": null,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "Perplexity Pro",
+    "ad": "Pro (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     999999
-    ]
+    "eski": 999999,
+    "web": null,
+    "app_store": 999999,
+    "durum": "AYNI",
+    "yeni": 999999,
+    "neden": ""
    }
   ],
-  "belirsiz": [
-   {
-    "ad": "Perplexity Max",
-    "fiyat": 999999,
-    "neden": "aylık mı yıllık mı belli değil"
-   }
-  ],
+  "yeni_paketler": [],
+  "belirsiz": [],
   "google_play_aralik": [
    26499,
    10433999
@@ -677,7 +638,7 @@
     "neden": ""
    },
    {
-    "ad": "Avast SecureLine VPN – Mobile-Only (iOS)",
+    "ad": "Avast SecureLine VPN – Mobile-Only",
     "donem": "month",
     "eski": 1999,
     "web": null,
@@ -687,7 +648,7 @@
     "neden": ""
    },
    {
-    "ad": "Avast SecureLine VPN – Multi-Device (iOS)",
+    "ad": "Avast SecureLine VPN – Multi-Device",
     "donem": "month",
     "eski": 3099,
     "web": null,
@@ -697,7 +658,7 @@
     "neden": ""
    },
    {
-    "ad": "Avast SecureLine VPN – Mobile-Only (iOS, yıllık)",
+    "ad": "Avast SecureLine VPN – Mobile-Only (yıllık)",
     "donem": "year",
     "eski": 11799,
     "web": null,
@@ -707,7 +668,7 @@
     "neden": ""
    },
    {
-    "ad": "Avast SecureLine VPN – Multi-Device (iOS, yıllık)",
+    "ad": "Avast SecureLine VPN – Multi-Device (yıllık)",
     "donem": "year",
     "eski": 23499,
     "web": null,
@@ -715,58 +676,65 @@
     "durum": "OKUNAMADI",
     "yeni": null,
     "neden": ""
+   },
+   {
+    "ad": "Ultimate",
+    "donem": "year",
+    "eski": 249999,
+    "web": null,
+    "app_store": 14999,
+    "durum": "SUPHELI",
+    "yeni": 14999,
+    "neden": "değişim çok büyük"
    }
   ],
   "yeni_paketler": [
    {
-    "ad": "Avast Ultimate Yearly with 7D trial",
+    "ad": "1 Year Premium",
     "donem": "year",
     "fiyatlar": [
-     249999
+     10499
     ]
    },
    {
-    "ad": "Avast Ultimate Yearly",
+    "ad": "Monthly",
+    "donem": "month",
+    "fiyatlar": [
+     1799
+    ]
+   },
+   {
+    "ad": "Yearly subscription",
     "donem": "year",
     "fiyatlar": [
-     249999
+     7999
     ]
    }
   ],
   "belirsiz": [
    {
-    "ad": "Avast Mobile Security Ultimate",
-    "fiyat": 34999,
+    "ad": "Ultimate subscription",
+    "fiyat": 12999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Ultimate subscription",
+    "fiyat": 14999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Ultimate subscription",
+    "fiyat": 49999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
     "ad": "Avast Mobile Security Ultimate",
-    "fiyat": 449900,
+    "fiyat": 199999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Avast Mobile Security Premium",
-    "fiyat": 79999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Avast Mobile Security Premium",
-    "fiyat": 134999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Avast Mobile Security Premium",
-    "fiyat": 499999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "VPN Subscription",
-    "fiyat": 129999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "VPN Subscription",
-    "fiyat": 499999,
+    "ad": "Premium tier",
+    "fiyat": 7999,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -809,25 +777,19 @@
     "durum": "SUPHELI",
     "yeni": 19999,
     "neden": "değişim çok büyük"
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "1 month",
-    "donem": "month",
-    "fiyatlar": [
-     3299
-    ]
    },
    {
-    "ad": "1 Year",
-    "donem": "year",
-    "fiyatlar": [
-     7999,
-     19499
-    ]
+    "ad": "1 Ay",
+    "donem": "month",
+    "eski": 3299,
+    "web": null,
+    "app_store": 3299,
+    "durum": "AYNI",
+    "yeni": 3299,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Ultimate subscription",
@@ -1077,52 +1039,49 @@
     "durum": "AYNI",
     "yeni": 104900,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "Norton Mobile Security",
+    "ad": "Mobile Security",
     "donem": "month",
-    "fiyatlar": [
-     10999
-    ]
+    "eski": 10999,
+    "web": null,
+    "app_store": 10999,
+    "durum": "AYNI",
+    "yeni": 10999,
+    "neden": ""
    },
    {
-    "ad": "Norton Mobile Security",
+    "ad": "Mobile Security (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     69999
-    ]
-   },
-   {
-    "ad": "Yearly Plan",
-    "donem": "year",
-    "fiyatlar": [
-     9499
-    ]
-   },
-   {
-    "ad": "14 Day Trial Yearly Plan",
-    "donem": "year",
-    "fiyatlar": [
-     9999
-    ]
+    "eski": 69999,
+    "web": null,
+    "app_store": 69999,
+    "durum": "AYNI",
+    "yeni": 69999,
+    "neden": ""
    },
    {
     "ad": "Norton 360 for Mobile",
     "donem": "month",
-    "fiyatlar": [
-     35999
-    ]
+    "eski": 35999,
+    "web": null,
+    "app_store": 35999,
+    "durum": "AYNI",
+    "yeni": 35999,
+    "neden": ""
    },
    {
-    "ad": "Norton 360 for Mobile",
+    "ad": "Norton 360 for Mobile (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     229999
-    ]
+    "eski": 229999,
+    "web": null,
+    "app_store": 229999,
+    "durum": "AYNI",
+    "yeni": 229999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "NMS + Genie Pro",
@@ -1153,11 +1112,6 @@
   "yeni_paketler": [],
   "belirsiz": [
    {
-    "ad": "Norton Utilities Ultimate",
-    "fiyat": 35999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
     "ad": "Norton Cleaner iOS",
     "fiyat": 14999,
     "neden": "aylık mı yıllık mı belli değil"
@@ -1170,6 +1124,11 @@
    {
     "ad": "Norton Cleaner iOS",
     "fiyat": 89999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Norton Utilities Ultimate",
+    "fiyat": 35999,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -1184,13 +1143,13 @@
   "ad": "CapCut",
   "paketler": [
    {
-    "ad": "CapCut Standard",
+    "ad": "CapCut Standart",
     "donem": "month",
     "eski": 19999,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "app_store": 19999,
+    "durum": "AYNI",
+    "yeni": 19999,
     "neden": ""
    },
    {
@@ -1198,9 +1157,9 @@
     "donem": "month",
     "eski": 39999,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "app_store": 39999,
+    "durum": "AYNI",
+    "yeni": 39999,
     "neden": ""
    },
    {
@@ -1214,13 +1173,13 @@
     "neden": ""
    },
    {
-    "ad": "CapCut Standard (yıllık)",
+    "ad": "CapCut Standart (yıllık)",
     "donem": "year",
     "eski": 119999,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "app_store": 119999,
+    "durum": "AYNI",
+    "yeni": 119999,
     "neden": ""
    },
    {
@@ -1236,52 +1195,11 @@
   ],
   "yeni_paketler": [
    {
-    "ad": "10 seats/Monthly",
+    "ad": "Monthly Subscription",
     "donem": "month",
     "fiyatlar": [
-     1400000
-    ]
-   },
-   {
-    "ad": "10 seats/Yearly",
-    "donem": "year",
-    "fiyatlar": [
-     2549900
-    ]
-   },
-   {
-    "ad": "30 seats/Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     4199999
-    ]
-   },
-   {
-    "ad": "15 seats/Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     2099999
-    ]
-   },
-   {
-    "ad": "2 seats/Yearly",
-    "donem": "year",
-    "fiyatlar": [
-     2549900
-    ]
-   },
-   {
-    "ad": "30seats/Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     4199999
-    ]
-   },
-   {
-    "ad": "7 seats/Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     989999
+     18499,
+     24999
     ]
    }
   ],
@@ -1337,15 +1255,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Monthly Basic - US Only",
-    "donem": "month",
-    "fiyatlar": [
-     24999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": null,
   "hata": {}
@@ -1393,52 +1303,69 @@
     "durum": "SUPHELI",
     "yeni": 10499,
     "neden": "değişim çok büyük"
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "Picsart Gold - Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     5999
-    ]
    },
    {
-    "ad": "Picsart Gold - Annual",
+    "ad": "Gold (aylık)",
+    "donem": "month",
+    "eski": 5999,
+    "web": null,
+    "app_store": 5999,
+    "durum": "AYNI",
+    "yeni": 5999,
+    "neden": ""
+   },
+   {
+    "ad": "Gold (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     39999
-    ]
+    "eski": 39999,
+    "web": null,
+    "app_store": 39999,
+    "durum": "AYNI",
+    "yeni": 39999,
+    "neden": ""
    },
    {
-    "ad": "Picsart Pro Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     69999
-    ]
-   },
-   {
-    "ad": "Picsart Plus - Annual",
-    "donem": "year",
-    "fiyatlar": [
-     79999
-    ]
-   },
-   {
-    "ad": "Picsart Plus - Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     11999
-    ]
-   },
-   {
-    "ad": "Picsart Plus - Weekly",
+    "ad": "Plus (haftalık)",
     "donem": "week",
-    "fiyatlar": [
-     8399
-    ]
+    "eski": 8399,
+    "web": null,
+    "app_store": 8399,
+    "durum": "AYNI",
+    "yeni": 8399,
+    "neden": ""
+   },
+   {
+    "ad": "Plus (aylık)",
+    "donem": "month",
+    "eski": 11999,
+    "web": null,
+    "app_store": 11999,
+    "durum": "AYNI",
+    "yeni": 11999,
+    "neden": ""
+   },
+   {
+    "ad": "Plus (yıllık)",
+    "donem": "year",
+    "eski": 79999,
+    "web": null,
+    "app_store": 79999,
+    "durum": "AYNI",
+    "yeni": 79999,
+    "neden": ""
+   },
+   {
+    "ad": "Pro (aylık)",
+    "donem": "month",
+    "eski": 69999,
+    "web": null,
+    "app_store": 69999,
+    "durum": "AYNI",
+    "yeni": 69999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    206,
@@ -1511,36 +1438,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Freepik Premium Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     95000
-    ]
-   },
-   {
-    "ad": "Freepik Premium annual",
-    "donem": "year",
-    "fiyatlar": [
-     859999
-    ]
-   },
-   {
-    "ad": "Freepik Premium+ monthly",
-    "donem": "month",
-    "fiyatlar": [
-     204999
-    ]
-   },
-   {
-    "ad": "Freepik Premium+ annual",
-    "donem": "year",
-    "fiyatlar": [
-     1849900
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": null,
   "hata": {}
@@ -1603,7 +1501,9 @@
   "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": null,
-  "hata": {}
+  "hata": {
+   "web": "Pazarama Plus: bulunamadı; Pazarama Plus (yıllık): bulunamadı"
+  }
  },
  {
   "id": "Google One",
@@ -1680,7 +1580,7 @@
     "neden": ""
    },
    {
-    "ad": "Basic 100 GB (yıllık)",
+    "ad": "Temel 100 GB (yıllık)",
     "donem": "year",
     "eski": 83999,
     "web": null,
@@ -1702,13 +1602,12 @@
    {
     "ad": "Google AI Plus 2 TB (yıllık)",
     "donem": "year",
-    "eski": 364999,
+    "eski": 499999,
     "web": null,
     "app_store": 499999,
-    "durum": "DEGISTI",
+    "durum": "AYNI",
     "yeni": 499999,
-    "neden": "",
-    "teyit": true
+    "neden": ""
    },
    {
     "ad": "Google AI Pro 5 TB (yıllık)",
@@ -1723,11 +1622,6 @@
   ],
   "yeni_paketler": [],
   "belirsiz": [
-   {
-    "ad": "Google AI Ultra (20 TB)",
-    "fiyat": 499999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
    {
     "ad": "Google AI Pro (5 TB)",
     "fiyat": 99999,
@@ -1838,65 +1732,14 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Revisit generations in History",
-    "donem": "month",
-    "fiyatlar": [
-     59999
-    ]
-   },
-   {
-    "ad": "Revisit generations in History",
-    "donem": "year",
-    "fiyatlar": [
-     399999
-    ]
-   }
-  ],
-  "belirsiz": [
-   {
-    "ad": "Higgsfield: AI Video Generator",
-    "fiyat": 59999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Generate AI videos",
-    "fiyat": 5999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Generate AI videos",
-    "fiyat": 79999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Turn reference images",
-    "fiyat": 149999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Adjust video format",
-    "fiyat": 199999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Explore the Prompt Bank",
-    "fiyat": 499999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Use multiple images",
-    "fiyat": 299999,
-    "neden": "aylık mı yıllık mı belli değil"
-   }
-  ],
+  "yeni_paketler": [],
+  "belirsiz": [],
   "google_play_aralik": null,
   "hata": {}
  },
  {
   "id": "Max",
-  "ad": "Max",
+  "ad": "HBO Max",
   "paketler": [
    {
     "ad": "Standart",
@@ -1937,18 +1780,19 @@
     "durum": "AYNI",
     "yeni": 354999,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
     "ad": "Reklamlı Temel",
     "donem": "month",
-    "fiyatlar": [
-     19990
-    ],
-    "web": true
+    "eski": 19990,
+    "web": 19990,
+    "app_store": null,
+    "durum": "AYNI",
+    "yeni": 19990,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    4399,
@@ -2042,19 +1886,19 @@
     "eski": 16900,
     "web": null,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "durum": "AYNI",
+    "yeni": 16900,
+    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
     "ad": "Spor Dünyası",
     "donem": "month",
     "eski": 35000,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "app_store": 39900,
+    "durum": "SUPHELI",
+    "yeni": 39900,
+    "neden": "App Store fiyatı farklı; katalogdaki web fiyatı olabilir"
    },
    {
     "ad": "Taraftar",
@@ -2079,72 +1923,38 @@
    {
     "ad": "Süper Lig",
     "donem": "month",
-    "eski": 159000,
+    "eski": 199000,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "app_store": 199000,
+    "durum": "AYNI",
+    "yeni": 199000,
+    "neden": "App Store'da aynı adla başka fiyat da var"
    }
   ],
   "yeni_paketler": [
    {
-    "ad": "TOD 4K/HDR Monthly",
-    "donem": "month",
+    "ad": "Spor Dünyası Yıllık",
+    "donem": "year",
     "fiyatlar": [
-     149999
+     249900
     ]
    },
    {
-    "ad": "TOD Mobile Monthly",
+    "ad": "Eğlence Aylık 1 Ay Ücretsiz",
     "donem": "month",
     "fiyatlar": [
-     49999
+     12900
+    ]
+   },
+   {
+    "ad": "Super Dolu Yıllık",
+    "donem": "year",
+    "fiyatlar": [
+     639999
     ]
    }
   ],
-  "belirsiz": [
-   {
-    "ad": "TOD",
-    "fiyat": 69999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "TOD",
-    "fiyat": 99999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "TOD",
-    "fiyat": 149999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "TOD",
-    "fiyat": 699999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "TOD 4k",
-    "fiyat": 99999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "TOD 4k",
-    "fiyat": 199999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "TOD Mobile",
-    "fiyat": 39999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "TOD Mobile",
-    "fiyat": 99999,
-    "neden": "aylık mı yıllık mı belli değil"
-   }
-  ],
+  "belirsiz": [],
   "google_play_aralik": [
    2490,
    639900
@@ -2159,11 +1969,12 @@
     "ad": "Aylık",
     "donem": "month",
     "eski": 22900,
-    "web": null,
+    "web": 29900,
     "app_store": null,
-    "durum": "AYNI",
-    "yeni": 22900,
-    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
+    "durum": "DEGISTI",
+    "yeni": 29900,
+    "neden": "",
+    "teyit": true
    },
    {
     "ad": "Yıllık",
@@ -2174,32 +1985,33 @@
     "durum": "OKUNAMADI",
     "yeni": null,
     "neden": ""
+   },
+   {
+    "ad": "GO",
+    "donem": "month",
+    "eski": 12900,
+    "web": null,
+    "app_store": 12900,
+    "durum": "AYNI",
+    "yeni": 12900,
+    "neden": ""
    }
   ],
   "yeni_paketler": [
    {
-    "ad": "MUBI Classic Yearly",
-    "donem": "year",
-    "fiyatlar": [
-     197999
-    ]
-   },
-   {
-    "ad": "MUBI Monthly",
+    "ad": "MUBI Classic Monthly",
     "donem": "month",
     "fiyatlar": [
-     12900
-    ]
-   },
-   {
-    "ad": "MUBI GO Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     12900
+     29900
     ]
    }
   ],
   "belirsiz": [
+   {
+    "ad": "MUBI Classic",
+    "fiyat": 29900,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
    {
     "ad": "MUBI",
     "fiyat": 549,
@@ -2350,13 +2162,13 @@
   "yeni_paketler": [],
   "belirsiz": [
    {
-    "ad": "Deezer Premium for Turkey",
-    "fiyat": 3899,
+    "ad": "Deezer Premium",
+    "fiyat": 7499,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Deezer Premium",
-    "fiyat": 7499,
+    "ad": "Deezer Premium for Turkey",
+    "fiyat": 3899,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
@@ -2461,7 +2273,7 @@
   ],
   "google_play_aralik": [
    239,
-   49990
+   14999
   ],
   "hata": {}
  },
@@ -2546,6 +2358,11 @@
     "ad": "Storytel Basic (Germany)",
     "fiyat": 29999,
     "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Storytel Unlimited (SA)",
+    "fiyat": 5899,
+    "neden": "aylık mı yıllık mı belli değil"
    }
   ],
   "google_play_aralik": [
@@ -2577,24 +2394,20 @@
     "durum": "AYNI",
     "yeni": 279900,
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
     "ad": "Haftanın Kombinesi",
     "donem": "week",
-    "fiyatlar": [
-     5999
-    ]
+    "eski": 5999,
+    "web": null,
+    "app_store": 5999,
+    "durum": "AYNI",
+    "yeni": 5999,
+    "neden": ""
    }
   ],
-  "belirsiz": [
-   {
-    "ad": "S Sport Plus Çifte Kapışma",
-    "fiyat": 5999,
-    "neden": "aylık mı yıllık mı belli değil"
-   }
-  ],
+  "yeni_paketler": [],
+  "belirsiz": [],
   "google_play_aralik": [
    449,
    279900
@@ -2644,28 +2457,33 @@
     "durum": "AYNI",
     "yeni": 1199999,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "Claude Max - Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     699999
-    ]
    },
    {
-    "ad": "Claude Ultra - Monthly",
+    "ad": "Max",
     "donem": "month",
-    "fiyatlar": [
-     1299999
-    ]
+    "eski": 699999,
+    "web": null,
+    "app_store": 699999,
+    "durum": "AYNI",
+    "yeni": 699999,
+    "neden": ""
+   },
+   {
+    "ad": "Ultra",
+    "donem": "month",
+    "eski": 1299999,
+    "web": null,
+    "app_store": 1299999,
+    "durum": "AYNI",
+    "yeni": 1299999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    99999,
-   1299999
+   4199999
   ],
   "hata": {}
  },
@@ -2726,11 +2544,11 @@
    {
     "ad": "Pro",
     "donem": "month",
-    "eski": 9999,
-    "web": null,
-    "app_store": 9999,
+    "eski": 23999,
+    "web": 23999,
+    "app_store": 23999,
     "durum": "AYNI",
-    "yeni": 9999,
+    "yeni": 23999,
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
@@ -2752,24 +2570,29 @@
     "durum": "AYNI",
     "yeni": 84999,
     "neden": "App Store'da aynı adla başka fiyat da var"
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "Canva Business - Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     33999
-    ]
    },
    {
-    "ad": "Canva Business - Yearly",
+    "ad": "Business",
+    "donem": "month",
+    "eski": 33999,
+    "web": 33999,
+    "app_store": 33999,
+    "durum": "AYNI",
+    "yeni": 33999,
+    "neden": ""
+   },
+   {
+    "ad": "Business (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     339999
-    ]
+    "eski": 339999,
+    "web": null,
+    "app_store": 339999,
+    "durum": "AYNI",
+    "yeni": 339999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    619,
@@ -2812,7 +2635,7 @@
     "neden": ""
    },
    {
-    "ad": "Standard (yıllık)",
+    "ad": "Standart (yıllık)",
     "donem": "year",
     "eski": 799999,
     "web": null,
@@ -2822,7 +2645,15 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [],
+  "yeni_paketler": [
+   {
+    "ad": "Max - Monthly",
+    "donem": "month",
+    "fiyatlar": [
+     499999
+    ]
+   }
+  ],
   "belirsiz": [],
   "google_play_aralik": [
    39999,
@@ -2973,7 +2804,7 @@
   "ad": "Google Drive",
   "paketler": [
    {
-    "ad": "Google One Basic 100 GB",
+    "ad": "Google One Temel 100 GB",
     "donem": "month",
     "eski": 8499,
     "web": null,
@@ -3003,7 +2834,7 @@
     "neden": ""
    },
    {
-    "ad": "Google One Basic 100 GB (yıllık)",
+    "ad": "Google One Temel 100 GB (yıllık)",
     "donem": "year",
     "eski": 83999,
     "web": null,
@@ -3032,7 +2863,7 @@
   "ad": "Epic Games",
   "paketler": [
    {
-    "ad": "Fortnite Tayfası (Fortnite Crew) – iOS",
+    "ad": "Fortnite Tayfası (Fortnite Crew)",
     "donem": "month",
     "eski": 7900,
     "web": null,
@@ -3192,7 +3023,7 @@
     "neden": ""
    },
    {
-    "ad": "Lightroom mobil Premium yearly 100GB (iOS)",
+    "ad": "Lightroom mobil Premium Yıllık 100GB",
     "donem": "year",
     "eski": 49900,
     "web": null,
@@ -3202,32 +3033,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Premium monthly 40GB",
-    "donem": "month",
-    "fiyatlar": [
-     1900,
-     4299
-    ]
-   },
-   {
-    "ad": "Premium Yearly 40GB",
-    "donem": "year",
-    "fiyatlar": [
-     19900,
-     21499
-    ]
-   },
-   {
-    "ad": "Premium Monthly 100GB",
-    "donem": "month",
-    "fiyatlar": [
-     1799,
-     4900
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Premium",
@@ -3254,41 +3060,19 @@
     "durum": "OKUNAMADI",
     "yeni": null,
     "neden": ""
+   },
+   {
+    "ad": "AI Plus+ (haftalık)",
+    "donem": "week",
+    "eski": 29999,
+    "web": null,
+    "app_store": 29999,
+    "durum": "AYNI",
+    "yeni": 29999,
+    "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Prequel Gold Weekly",
-    "donem": "week",
-    "fiyatlar": [
-     3399,
-     9999,
-     19999
-    ]
-   },
-   {
-    "ad": "Prequel Gold Yearly",
-    "donem": "year",
-    "fiyatlar": [
-     59999,
-     99999
-    ]
-   },
-   {
-    "ad": "Prequel Gold Weekly Special",
-    "donem": "week",
-    "fiyatlar": [
-     1999
-    ]
-   },
-   {
-    "ad": "Prequel AI Plus+ Weekly",
-    "donem": "week",
-    "fiyatlar": [
-     29999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    929,
@@ -3402,17 +3186,19 @@
     "durum": "AYNI",
     "yeni": 74900,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "Monthly Premium+ Membership",
+    "ad": "Premium+",
     "donem": "month",
-    "fiyatlar": [
-     6399
-    ]
+    "eski": 6399,
+    "web": null,
+    "app_store": 6399,
+    "durum": "AYNI",
+    "yeni": 6399,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Ultimate Fan",
@@ -3703,33 +3489,33 @@
     "durum": "AYNI",
     "yeni": 79999,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "1 Month",
-    "donem": "month",
-    "fiyatlar": [
-     39999
-    ]
    },
    {
-    "ad": "1 Year",
+    "ad": "1 Ay",
+    "donem": "month",
+    "eski": 39999,
+    "web": null,
+    "app_store": 39999,
+    "durum": "AYNI",
+    "yeni": 39999,
+    "neden": ""
+   },
+   {
+    "ad": "1 Yıl",
     "donem": "year",
-    "fiyatlar": [
-     399999
-    ]
+    "eski": 399999,
+    "web": null,
+    "app_store": 399999,
+    "durum": "AYNI",
+    "yeni": 399999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Strava + Runna Subscription",
     "fiyat": 159999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Runna Standalone Subscription",
-    "fiyat": 39999,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -3744,7 +3530,7 @@
   "ad": "YouTube Music",
   "paketler": [
    {
-    "ad": "YouTube Music Premium Bireysel (iOS)",
+    "ad": "YouTube Music Premium Bireysel",
     "donem": "month",
     "eski": 11999,
     "web": 8999,
@@ -3754,7 +3540,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "YouTube Premium (Music dahil) Bireysel (iOS)",
+    "ad": "YouTube Premium (Music dahil) Bireysel",
     "donem": "month",
     "eski": 15999,
     "web": null,
@@ -3764,7 +3550,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "YouTube Music Premium Aile (iOS)",
+    "ad": "YouTube Music Premium Aile",
     "donem": "month",
     "eski": 19999,
     "web": 14999,
@@ -3774,7 +3560,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "YouTube Premium Aile (iOS)",
+    "ad": "YouTube Premium Aile",
     "donem": "month",
     "eski": 31999,
     "web": 14999,
@@ -3969,24 +3755,29 @@
     "durum": "AYNI",
     "yeni": 719999,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "Microsoft 365 Personal",
-    "donem": "month",
-    "fiyatlar": [
-     32999
-    ]
    },
    {
-    "ad": "Microsoft 365 Premium Monthly",
+    "ad": "Microsoft 365 Bireysel",
     "donem": "month",
-    "fiyatlar": [
-     71999
-    ]
+    "eski": 32999,
+    "web": null,
+    "app_store": 32999,
+    "durum": "AYNI",
+    "yeni": 32999,
+    "neden": ""
+   },
+   {
+    "ad": "Microsoft 365 Premium",
+    "donem": "month",
+    "eski": 71999,
+    "web": null,
+    "app_store": 71999,
+    "durum": "AYNI",
+    "yeni": 71999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Microsoft 365 Family",
@@ -4007,7 +3798,7 @@
   "ad": "GitHub Copilot",
   "paketler": [
    {
-    "ad": "Copilot Pro (iOS)",
+    "ad": "Copilot Pro",
     "donem": "month",
     "eski": 29999,
     "web": null,
@@ -4017,7 +3808,7 @@
     "neden": "değişim çok büyük; Google Play aralığının çok dışında"
    },
    {
-    "ad": "Copilot Pro+ (iOS)",
+    "ad": "Copilot Pro+",
     "donem": "month",
     "eski": 179999,
     "web": null,
@@ -4027,7 +3818,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Copilot Max (iOS)",
+    "ad": "Copilot Max",
     "donem": "month",
     "eski": 399999,
     "web": null,
@@ -4168,26 +3959,23 @@
     "durum": "OKUNAMADI",
     "yeni": null,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "SuperGrok",
+    "ad": "SuperGrok (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     1299999
-    ]
+    "eski": 1299999,
+    "web": null,
+    "app_store": 1299999,
+    "durum": "AYNI",
+    "yeni": 1299999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "SuperGrok Lite",
     "fiyat": 49999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "SuperGrok Heavy",
-    "fiyat": 1299999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
@@ -4207,7 +3995,7 @@
   "ad": "Poe",
   "paketler": [
    {
-    "ad": "Poe Basic",
+    "ad": "Poe Temel",
     "donem": "month",
     "eski": 24999,
     "web": null,
@@ -4237,7 +4025,7 @@
     "neden": ""
    },
    {
-    "ad": "Poe Basic (yıllık)",
+    "ad": "Poe Temel (yıllık)",
     "donem": "year",
     "eski": 249999,
     "web": null,
@@ -4298,40 +4086,29 @@
     "durum": "AYNI",
     "yeni": 110000,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "Pro Plan",
-    "donem": "year",
-    "fiyatlar": [
-     499999
-    ]
-   },
-   {
-    "ad": "Premier Plan",
-    "donem": "year",
-    "fiyatlar": [
-     1499999
-    ]
    },
    {
     "ad": "Pro (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     384000
-    ],
-    "web": true
+    "eski": 384000,
+    "web": 384000,
+    "app_store": 499999,
+    "durum": "AYNI",
+    "yeni": 384000,
+    "neden": ""
    },
    {
     "ad": "Premier (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     1140000
-    ],
-    "web": true
+    "eski": 1140000,
+    "web": 1140000,
+    "app_store": 1499999,
+    "durum": "AYNI",
+    "yeni": 1140000,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    16499,
@@ -4415,31 +4192,39 @@
     "durum": "AYNI",
     "yeni": 1999999,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "Essential",
-    "donem": "month",
-    "fiyatlar": [
-     39999
-    ]
    },
    {
-    "ad": "Premium",
+    "ad": "Essential (aylık)",
     "donem": "month",
-    "fiyatlar": [
-     99999
-    ]
+    "eski": 39999,
+    "web": null,
+    "app_store": 39999,
+    "durum": "AYNI",
+    "yeni": 39999,
+    "neden": ""
    },
    {
-    "ad": "Ultimate",
+    "ad": "Premium (aylık)",
     "donem": "month",
-    "fiyatlar": [
-     199999
-    ]
+    "eski": 99999,
+    "web": null,
+    "app_store": 99999,
+    "durum": "AYNI",
+    "yeni": 99999,
+    "neden": ""
+   },
+   {
+    "ad": "Ultimate (aylık)",
+    "donem": "month",
+    "eski": 199999,
+    "web": null,
+    "app_store": 199999,
+    "durum": "AYNI",
+    "yeni": 199999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    46499,
@@ -4482,28 +4267,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     34999,
-     73999,
-     99999,
-     219999
-    ]
-   },
-   {
-    "ad": "Annual",
-    "donem": "year",
-    "fiyatlar": [
-     349999,
-     759999,
-     999999,
-     2299900
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    34999,
@@ -4580,32 +4344,27 @@
   "ad": "Character.AI",
   "paketler": [
    {
-    "ad": "c.ai+",
+    "ad": "Character.AI+",
     "donem": "month",
-    "eski": null,
+    "eski": 49999,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "app_store": 49999,
+    "durum": "AYNI",
+    "yeni": 49999,
+    "neden": ""
+   },
+   {
+    "ad": "Character.AI+ (yıllık)",
+    "donem": "year",
+    "eski": 499999,
+    "web": null,
+    "app_store": 499999,
+    "durum": "AYNI",
+    "yeni": 499999,
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Character.AI+",
-    "donem": "month",
-    "fiyatlar": [
-     49999
-    ]
-   },
-   {
-    "ad": "Character.AI+",
-    "donem": "year",
-    "fiyatlar": [
-     499999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Charms Starter Pack",
@@ -4628,22 +4387,22 @@
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Charms Medium Pack",
-    "fiyat": 29999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
     "ad": "Charms Large Pack",
     "fiyat": 59999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Charms Extra Extra Extra Large Pack",
-    "fiyat": 299999,
+    "ad": "Charms Medium Pack",
+    "fiyat": 29999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Charms Extra Extra Extra Large Pack",
+    "ad": "Charms Extra Large Pack",
+    "fiyat": 149999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Charms Extra Large Pack",
     "fiyat": 599999,
     "neden": "aylık mı yıllık mı belli değil"
    }
@@ -4703,7 +4462,7 @@
   "ad": "Kling AI",
   "paketler": [
    {
-    "ad": "Standard plan",
+    "ad": "Standart Paket",
     "donem": "month",
     "eski": 44999,
     "web": null,
@@ -4713,7 +4472,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Pro plan",
+    "ad": "Pro Paket",
     "donem": "month",
     "eski": 149999,
     "web": null,
@@ -4723,17 +4482,17 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Premier plan",
+    "ad": "Premier Paket",
     "donem": "month",
     "eski": 399999,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "app_store": 399999,
+    "durum": "AYNI",
+    "yeni": 399999,
+    "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Standard Membership (ikinci SKU)",
+    "ad": "Standart Üyelik (ikinci SKU)",
     "donem": "week",
     "eski": 5999,
     "web": null,
@@ -4743,17 +4502,39 @@
     "neden": ""
    },
    {
-    "ad": "Standard Membership",
+    "ad": "Standart Üyelik",
     "donem": "week",
     "eski": 7999,
     "web": null,
     "app_store": null,
-    "durum": "SUPHELI",
+    "durum": "OKUNAMADI",
     "yeni": null,
-    "neden": "App Store'da aynı adla birkaç fiyat: ₺69,99, ₺99,99"
+    "neden": ""
    }
   ],
-  "yeni_paketler": [],
+  "yeni_paketler": [
+   {
+    "ad": "Standard plan (annual)",
+    "donem": "year",
+    "fiyatlar": [
+     499999
+    ]
+   },
+   {
+    "ad": "Pro plan (annual)",
+    "donem": "year",
+    "fiyatlar": [
+     1999999
+    ]
+   },
+   {
+    "ad": "Premier plan (annual)",
+    "donem": "year",
+    "fiyatlar": [
+     4499999
+    ]
+   }
+  ],
   "belirsiz": [],
   "google_play_aralik": [
    3199,
@@ -4766,7 +4547,7 @@
   "ad": "Pika",
   "paketler": [
    {
-    "ad": "Standard",
+    "ad": "Standart",
     "donem": "month",
     "eski": 59999,
     "web": null,
@@ -4796,7 +4577,7 @@
     "neden": ""
    },
    {
-    "ad": "Standard (yıllık)",
+    "ad": "Standart (yıllık)",
     "donem": "year",
     "eski": 399999,
     "web": null,
@@ -4813,7 +4594,7 @@
     "app_store": 799999,
     "durum": "AYNI",
     "yeni": 799999,
-    "neden": "App Store'da aynı adla başka fiyat da var; Google Play aralığının çok dışında"
+    "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
     "ad": "Pro (ikinci yıllık SKU)",
@@ -4826,7 +4607,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Standard (haftalık)",
+    "ad": "Standart (haftalık)",
     "donem": "week",
     "eski": 34999,
     "web": null,
@@ -4854,10 +4635,7 @@
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
-  "google_play_aralik": [
-   32499,
-   332999
-  ],
+  "google_play_aralik": null,
   "hata": {}
  },
  {
@@ -4945,7 +4723,7 @@
     "neden": ""
    },
    {
-    "ad": "Dropbox Family",
+    "ad": "Dropbox Aile",
     "donem": "month",
     "eski": 13499,
     "web": null,
@@ -5109,24 +4887,29 @@
     "durum": "AYNI",
     "yeni": 149999,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "Premium Plus",
-    "donem": "month",
-    "fiyatlar": [
-     39999
-    ]
    },
    {
     "ad": "Premium Plus",
+    "donem": "month",
+    "eski": 39999,
+    "web": null,
+    "app_store": 39999,
+    "durum": "AYNI",
+    "yeni": 39999,
+    "neden": ""
+   },
+   {
+    "ad": "Premium Plus (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     399999
-    ]
+    "eski": 399999,
+    "web": null,
+    "app_store": 399999,
+    "durum": "AYNI",
+    "yeni": 399999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Add Extra 2TB Lifetime Storage",
@@ -5195,7 +4978,7 @@
     "neden": ""
    },
    {
-    "ad": "Proton Unlimited",
+    "ad": "Proton Sınırsız",
     "donem": "month",
     "eski": 48990,
     "web": null,
@@ -5225,7 +5008,7 @@
     "neden": ""
    },
    {
-    "ad": "Proton Unlimited (yıllık)",
+    "ad": "Proton Sınırsız (yıllık)",
     "donem": "year",
     "eski": 454999,
     "web": null,
@@ -5398,7 +5181,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "1 Month Subscription (3 cihaz, 1 kullanıcı)",
+    "ad": "1 Aylık Abonelik (3 cihaz, 1 kullanıcı)",
     "donem": "month",
     "eski": 3999,
     "web": null,
@@ -5408,7 +5191,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "1 Year Subscription (1 cihaz)",
+    "ad": "1 Yıllık Abonelik (1 cihaz)",
     "donem": "year",
     "eski": 8999,
     "web": null,
@@ -5604,7 +5387,7 @@
     "neden": ""
    },
    {
-    "ad": "Ultimate Security Individual",
+    "ad": "Ultimate Security Bireysel",
     "donem": "year",
     "eski": 699999,
     "web": null,
@@ -5614,15 +5397,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Dedicated IP - Monthly Subscription",
-    "donem": "month",
-    "fiyatlar": [
-     29999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    300,
@@ -5635,7 +5410,7 @@
   "ad": "McAfee",
   "paketler": [
    {
-    "ad": "Basic Monthly (App Store TR)",
+    "ad": "Temel Aylık",
     "donem": "month",
     "eski": 1999,
     "web": null,
@@ -5645,7 +5420,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Total Protection Monthly (App Store TR)",
+    "ad": "Total Protection Aylık",
     "donem": "month",
     "eski": 9999,
     "web": null,
@@ -5655,7 +5430,7 @@
     "neden": ""
    },
    {
-    "ad": "Basic Yearly (App Store TR)",
+    "ad": "Temel Yıllık",
     "donem": "year",
     "eski": 19999,
     "web": null,
@@ -5685,7 +5460,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Total Protection Yearly (App Store TR)",
+    "ad": "Total Protection Yıllık",
     "donem": "year",
     "eski": 129999,
     "web": null,
@@ -5703,45 +5478,59 @@
     "durum": "OKUNAMADI",
     "yeni": null,
     "neden": ""
+   },
+   {
+    "ad": "Standart Aylık",
+    "donem": "month",
+    "eski": 1299,
+    "web": null,
+    "app_store": 1299,
+    "durum": "AYNI",
+    "yeni": 1299,
+    "neden": ""
+   },
+   {
+    "ad": "Standart Yıllık",
+    "donem": "year",
+    "eski": 15999,
+    "web": null,
+    "app_store": 15999,
+    "durum": "AYNI",
+    "yeni": 15999,
+    "neden": ""
+   },
+   {
+    "ad": "Plus Aylık",
+    "donem": "month",
+    "eski": 5499,
+    "web": null,
+    "app_store": 5499,
+    "durum": "AYNI",
+    "yeni": 5499,
+    "neden": ""
+   },
+   {
+    "ad": "Advanced Aylık",
+    "donem": "month",
+    "eski": 2499,
+    "web": null,
+    "app_store": 2499,
+    "durum": "AYNI",
+    "yeni": 2499,
+    "neden": ""
+   },
+   {
+    "ad": "Advanced Yıllık",
+    "donem": "year",
+    "eski": 24999,
+    "web": null,
+    "app_store": 24999,
+    "durum": "AYNI",
+    "yeni": 24999,
+    "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Monthly Standard Subscription",
-    "donem": "month",
-    "fiyatlar": [
-     1299
-    ]
-   },
-   {
-    "ad": "Yearly Standard Subscription",
-    "donem": "year",
-    "fiyatlar": [
-     15999
-    ]
-   },
-   {
-    "ad": "Monthly Plus Subscription",
-    "donem": "month",
-    "fiyatlar": [
-     5499
-    ]
-   },
-   {
-    "ad": "Monthly Advanced Subscription",
-    "donem": "month",
-    "fiyatlar": [
-     2499
-    ]
-   },
-   {
-    "ad": "Yearly Advanced Subscription",
-    "donem": "year",
-    "fiyatlar": [
-     24999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    222,
@@ -5784,14 +5573,14 @@
   "ad": "Trend Micro",
   "paketler": [
    {
-    "ad": "Mobile Security Monthly (App Store TR)",
+    "ad": "Mobile Security Aylık",
     "donem": "month",
     "eski": 2999,
     "web": null,
     "app_store": null,
-    "durum": "AYNI",
-    "yeni": 2999,
-    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
    },
    {
     "ad": "Trend Micro VPN",
@@ -5804,7 +5593,7 @@
     "neden": ""
    },
    {
-    "ad": "Mobile Security Yearly (App Store TR)",
+    "ad": "Mobile Security Yıllık",
     "donem": "year",
     "eski": 29999,
     "web": null,
@@ -5862,17 +5651,19 @@
     "durum": "OKUNAMADI",
     "yeni": null,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "1 Year License",
+    "ad": "1 Yıllık Lisans",
     "donem": "year",
-    "fiyatlar": [
-     199999
-    ]
+    "eski": 199999,
+    "web": null,
+    "app_store": 199999,
+    "durum": "AYNI",
+    "yeni": 199999,
+    "neden": "App Store'da aynı adla başka fiyat da var"
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "2 Years License",
@@ -5880,13 +5671,13 @@
     "neden": "dönem katalogda yok"
    },
    {
-    "ad": "Subscription",
-    "fiyat": 799,
-    "neden": "aylık mı yıllık mı belli değil"
+    "ad": "2 Years License",
+    "fiyat": 249999,
+    "neden": "dönem katalogda yok"
    },
    {
     "ad": "Subscription",
-    "fiyat": 7999,
+    "fiyat": 12999,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -5898,7 +5689,7 @@
   "ad": "F-Secure",
   "paketler": [
    {
-    "ad": "VPN — 12 Months (App Store TR)",
+    "ad": "VPN — 12 Aylık",
     "donem": "year",
     "eski": 199999,
     "web": null,
@@ -5908,7 +5699,7 @@
     "neden": ""
    },
    {
-    "ad": "Mobile Security — 12 Months (App Store TR)",
+    "ad": "Mobile Security — 12 Aylık",
     "donem": "year",
     "eski": 299999,
     "web": null,
@@ -5918,7 +5709,7 @@
     "neden": ""
    },
    {
-    "ad": "Total — 12 months 5 devices (App Store TR)",
+    "ad": "Total — 12 Aylık 5 cihaz",
     "donem": "year",
     "eski": 599999,
     "web": null,
@@ -5941,7 +5732,7 @@
   "ad": "1Password",
   "paketler": [
    {
-    "ad": "Individual Monthly",
+    "ad": "Bireysel Aylık",
     "donem": "month",
     "eski": 22999,
     "web": null,
@@ -5951,7 +5742,7 @@
     "neden": ""
    },
    {
-    "ad": "Family Monthly",
+    "ad": "Aile Aylık",
     "donem": "month",
     "eski": 34999,
     "web": null,
@@ -5961,7 +5752,7 @@
     "neden": ""
    },
    {
-    "ad": "Teams Monthly",
+    "ad": "Teams Aylık",
     "donem": "month",
     "eski": 129999,
     "web": null,
@@ -5971,7 +5762,7 @@
     "neden": ""
    },
    {
-    "ad": "Individual Annual",
+    "ad": "Bireysel Yıllık",
     "donem": "year",
     "eski": 199999,
     "web": null,
@@ -5981,7 +5772,7 @@
     "neden": ""
    },
    {
-    "ad": "Family Annual",
+    "ad": "Aile Yıllık",
     "donem": "year",
     "eski": 299999,
     "web": null,
@@ -5991,7 +5782,7 @@
     "neden": ""
    },
    {
-    "ad": "Teams Annual",
+    "ad": "Teams Yıllık",
     "donem": "year",
     "eski": 1499999,
     "web": null,
@@ -6044,7 +5835,7 @@
   "ad": "LastPass",
   "paketler": [
    {
-    "ad": "Premium (App Store TR)",
+    "ad": "Premium",
     "donem": "year",
     "eski": 22999,
     "web": null,
@@ -6067,7 +5858,7 @@
   "ad": "Proton Pass",
   "paketler": [
    {
-    "ad": "Pass Plus (12 months) — App Store TR",
+    "ad": "Pass Plus (12 Aylık) — App Store TR",
     "donem": "year",
     "eski": 136999,
     "web": null,
@@ -6077,7 +5868,7 @@
     "neden": ""
    },
    {
-    "ad": "Proton Unlimited (12 months) — App Store TR",
+    "ad": "Proton Sınırsız (12 Aylık) — App Store TR",
     "donem": "year",
     "eski": 454999,
     "web": null,
@@ -6100,7 +5891,7 @@
   "ad": "NordVPN",
   "paketler": [
    {
-    "ad": "1-month plan (App Store TR)",
+    "ad": "1 Aylık Paket",
     "donem": "month",
     "eski": 29999,
     "web": null,
@@ -6110,7 +5901,7 @@
     "neden": "App Store'da aynı adla birkaç fiyat: ₺44,99, ₺64,99, ₺132,99"
    },
    {
-    "ad": "12-Month Plan (App Store TR)",
+    "ad": "12 Aylık Paket",
     "donem": "year",
     "eski": 45999,
     "web": null,
@@ -6120,7 +5911,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "1-year plan / best price (App Store TR)",
+    "ad": "1 Yıllık Paket / en uygun fiyat",
     "donem": "year",
     "eski": 99999,
     "web": null,
@@ -6128,17 +5919,19 @@
     "durum": "AYNI",
     "yeni": 99999,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "30 Day Subscription",
+    "ad": "30 Günlük Abonelik",
     "donem": "month",
-    "fiyatlar": [
-     3599
-    ]
+    "eski": 3599,
+    "web": null,
+    "app_store": 3599,
+    "durum": "AYNI",
+    "yeni": 3599,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    2099,
@@ -6151,7 +5944,7 @@
   "ad": "ExpressVPN",
   "paketler": [
    {
-    "ad": "1-Month Subscription (App Store TR)",
+    "ad": "1 Aylık Abonelik",
     "donem": "month",
     "eski": 23999,
     "web": null,
@@ -6161,7 +5954,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "1-Month Plan Basic (App Store TR)",
+    "ad": "1 Aylık Paket Temel",
     "donem": "month",
     "eski": 59999,
     "web": null,
@@ -6171,7 +5964,7 @@
     "neden": ""
    },
    {
-    "ad": "12-Month Subscription (App Store TR)",
+    "ad": "12 Aylık Abonelik",
     "donem": "year",
     "eski": 179999,
     "web": null,
@@ -6181,7 +5974,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "12-Month Plan Basic (App Store TR)",
+    "ad": "12 Aylık Paket Temel",
     "donem": "year",
     "eski": 399999,
     "web": null,
@@ -6191,7 +5984,7 @@
     "neden": ""
    },
    {
-    "ad": "12-Month Subscription alternatif (App Store TR)",
+    "ad": "12 Aylık Abonelik alternatif",
     "donem": "year",
     "eski": 449999,
     "web": null,
@@ -6199,17 +5992,19 @@
     "durum": "AYNI",
     "yeni": 449999,
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "1-Week Subscription",
+    "ad": "1 Haftalık Abonelik",
     "donem": "week",
-    "fiyatlar": [
-     22999
-    ]
+    "eski": 22999,
+    "web": null,
+    "app_store": 22999,
+    "durum": "AYNI",
+    "yeni": 22999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    3487,
@@ -6222,7 +6017,7 @@
   "ad": "Surfshark",
   "paketler": [
    {
-    "ad": "1 Month Unlimited VPN (App Store TR)",
+    "ad": "1 Aylık Sınırsız VPN",
     "donem": "month",
     "eski": 29999,
     "web": null,
@@ -6232,7 +6027,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "12 Months Unlimited VPN (App Store TR)",
+    "ad": "12 Aylık Sınırsız VPN",
     "donem": "year",
     "eski": 159900,
     "web": null,
@@ -6240,17 +6035,19 @@
     "durum": "AYNI",
     "yeni": 159900,
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "1 Month",
+    "ad": "1 Aylık",
     "donem": "month",
-    "fiyatlar": [
-     39999
-    ]
+    "eski": 39999,
+    "web": null,
+    "app_store": 39999,
+    "durum": "AYNI",
+    "yeni": 39999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "6 Months of Unlimited VPN!",
@@ -6274,7 +6071,7 @@
   "ad": "Proton VPN",
   "paketler": [
    {
-    "ad": "VPN Plus (App Store TR)",
+    "ad": "VPN Plus",
     "donem": "month",
     "eski": 37990,
     "web": null,
@@ -6284,7 +6081,7 @@
     "neden": ""
    },
    {
-    "ad": "Proton Unlimited (App Store TR)",
+    "ad": "Proton Sınırsız",
     "donem": "month",
     "eski": 48990,
     "web": null,
@@ -6294,7 +6091,7 @@
     "neden": ""
    },
    {
-    "ad": "VPN Plus (App Store TR) (yıllık)",
+    "ad": "VPN Plus (yıllık)",
     "donem": "year",
     "eski": 319900,
     "web": null,
@@ -6304,7 +6101,7 @@
     "neden": ""
    },
    {
-    "ad": "Proton Unlimited (App Store TR) (yıllık)",
+    "ad": "Proton Sınırsız (yıllık)",
     "donem": "year",
     "eski": 454999,
     "web": null,
@@ -6327,7 +6124,7 @@
   "ad": "CyberGhost",
   "paketler": [
    {
-    "ad": "1-Month Plan (App Store TR)",
+    "ad": "1 Aylık Paket",
     "donem": "month",
     "eski": 4899,
     "web": null,
@@ -6337,7 +6134,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "12-Month Plan (App Store TR)",
+    "ad": "12 Aylık Paket",
     "donem": "year",
     "eski": 41999,
     "web": null,
@@ -6347,7 +6144,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "12-Month Plan alternatif (App Store TR)",
+    "ad": "12 Aylık Paket alternatif",
     "donem": "year",
     "eski": 159900,
     "web": null,
@@ -6357,26 +6154,46 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "12 month subscription alternatif (App Store TR)",
+    "ad": "12 Aylık Abonelik alternatif",
     "donem": "year",
     "eski": 249999,
     "web": null,
     "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
+   },
+   {
+    "ad": "1 Haftalık Paket",
+    "donem": "week",
+    "eski": 4299,
+    "web": null,
+    "app_store": 4299,
     "durum": "AYNI",
-    "yeni": 249999,
-    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
+    "yeni": 4299,
+    "neden": ""
    }
   ],
   "yeni_paketler": [
    {
-    "ad": "1-Week Plan",
+    "ad": "7-Day Prepaid",
     "donem": "week",
     "fiyatlar": [
-     4299
+     11999
     ]
    }
   ],
   "belirsiz": [
+   {
+    "ad": "3 Months Plan",
+    "fiyat": 16999,
+    "neden": "dönem katalogda yok"
+   },
+   {
+    "ad": "6 Months Plan",
+    "fiyat": 26999,
+    "neden": "dönem katalogda yok"
+   },
    {
     "ad": "3 Months Plan",
     "fiyat": 9999,
@@ -6394,7 +6211,7 @@
   "ad": "Mullvad",
   "paketler": [
    {
-    "ad": "30 day subscription (App Store TR)",
+    "ad": "30 Günlük Abonelik",
     "donem": "month",
     "eski": 27900,
     "web": null,
@@ -6404,7 +6221,7 @@
     "neden": ""
    },
    {
-    "ad": "30 day subscription alternatif (App Store TR)",
+    "ad": "30 Günlük Abonelik alternatif",
     "donem": "month",
     "eski": 27900,
     "web": null,
@@ -6412,26 +6229,28 @@
     "durum": "AYNI",
     "yeni": 27900,
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "30 days subscription",
-    "donem": "month",
-    "fiyatlar": [
-     24499
-    ]
-   }
-  ],
-  "belirsiz": [
-   {
-    "ad": "90 days subscription",
-    "fiyat": 72999,
-    "neden": "aylık mı yıllık mı belli değil"
    },
+   {
+    "ad": "30 Günlük Abonelik (2)",
+    "donem": "month",
+    "eski": 24499,
+    "web": null,
+    "app_store": 24499,
+    "durum": "AYNI",
+    "yeni": 24499,
+    "neden": ""
+   }
+  ],
+  "yeni_paketler": [],
+  "belirsiz": [
    {
     "ad": "90 day subscription",
     "fiyat": 82999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "90 days subscription",
+    "fiyat": 72999,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -6446,7 +6265,7 @@
   "ad": "IPVanish",
   "paketler": [
    {
-    "ad": "1-Month Subscription (App Store TR)",
+    "ad": "1 Aylık Abonelik",
     "donem": "month",
     "eski": 39999,
     "web": null,
@@ -6456,7 +6275,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "1-Month Subscription alternatif (App Store TR)",
+    "ad": "1 Aylık Abonelik alternatif",
     "donem": "month",
     "eski": 49999,
     "web": null,
@@ -6466,7 +6285,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "1 Year Subscription (App Store TR)",
+    "ad": "1 Yıllık Abonelik",
     "donem": "year",
     "eski": 99999,
     "web": null,
@@ -6474,17 +6293,19 @@
     "durum": "AYNI",
     "yeni": 99999,
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "IPVanish 1 Week Subscription",
+    "ad": "IPVanish 1 Haftalık Abonelik",
     "donem": "week",
-    "fiyatlar": [
-     14999
-    ]
+    "eski": 14999,
+    "web": null,
+    "app_store": 14999,
+    "durum": "AYNI",
+    "yeni": 14999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "IPVanish Speedtest promo",
@@ -6503,7 +6324,7 @@
   "ad": "Windscribe",
   "paketler": [
    {
-    "ad": "Monthly Subscription (App Store TR)",
+    "ad": "Aylık Abonelik",
     "donem": "month",
     "eski": 19999,
     "web": null,
@@ -6513,7 +6334,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Pro Monthly (App Store TR)",
+    "ad": "Pro Aylık",
     "donem": "month",
     "eski": 49999,
     "web": null,
@@ -6523,7 +6344,7 @@
     "neden": ""
    },
    {
-    "ad": "Yearly Pro alternatif (App Store TR)",
+    "ad": "Yıllık Pro alternatif",
     "donem": "year",
     "eski": 149999,
     "web": null,
@@ -6533,7 +6354,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Pro Yearly (App Store TR)",
+    "ad": "Pro Yıllık",
     "donem": "year",
     "eski": 249999,
     "web": null,
@@ -6562,7 +6383,7 @@
   "ad": "TunnelBear",
   "paketler": [
    {
-    "ad": "Monthly - 8.99 (App Store TR)",
+    "ad": "Aylık - 8.99",
     "donem": "month",
     "eski": 39999,
     "web": null,
@@ -6572,7 +6393,7 @@
     "neden": ""
    },
    {
-    "ad": "Monthly - 10.99 (App Store TR)",
+    "ad": "Aylık - 10.99",
     "donem": "month",
     "eski": 59999,
     "web": null,
@@ -6582,7 +6403,7 @@
     "neden": ""
    },
    {
-    "ad": "Black Friday Cyber Monday (App Store TR)",
+    "ad": "Black Friday Cyber Monday",
     "donem": "year",
     "eski": 199999,
     "web": null,
@@ -6592,36 +6413,52 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Annual Default (App Store TR)",
+    "ad": "Yıllık",
     "donem": "year",
     "eski": 399999,
     "web": null,
     "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
+   },
+   {
+    "ad": "Aylık",
+    "donem": "month",
+    "eski": 3699,
+    "web": null,
+    "app_store": 3699,
     "durum": "AYNI",
-    "yeni": 399999,
-    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
+    "yeni": 3699,
+    "neden": ""
+   },
+   {
+    "ad": "Sınırsız veri, 5 cihaz",
+    "donem": "month",
+    "eski": 1899,
+    "web": null,
+    "app_store": 1899,
+    "durum": "AYNI",
+    "yeni": 1899,
+    "neden": ""
+   },
+   {
+    "ad": "Sınırsız veri, 5 cihaz (yıllık)",
+    "donem": "year",
+    "eski": 12999,
+    "web": null,
+    "app_store": 12999,
+    "durum": "AYNI",
+    "yeni": 12999,
+    "neden": ""
    }
   ],
   "yeni_paketler": [
    {
-    "ad": "Monthly",
+    "ad": "Monthly - 11.99",
     "donem": "month",
     "fiyatlar": [
-     3699
-    ]
-   },
-   {
-    "ad": "Unlimited data for any 5 devices",
-    "donem": "month",
-    "fiyatlar": [
-     1899
-    ]
-   },
-   {
-    "ad": "Unlimited data for any 5 devices",
-    "donem": "year",
-    "fiyatlar": [
-     12999
+     49999
     ]
    }
   ],
@@ -6653,7 +6490,7 @@
   "ad": "Notion",
   "paketler": [
    {
-    "ad": "Plus Monthly (App Store TR)",
+    "ad": "Plus Aylık",
     "donem": "month",
     "eski": 49999,
     "web": null,
@@ -6663,7 +6500,7 @@
     "neden": ""
    },
    {
-    "ad": "Business (App Store TR)",
+    "ad": "Business",
     "donem": "month",
     "eski": 129999,
     "web": null,
@@ -6673,7 +6510,7 @@
     "neden": ""
    },
    {
-    "ad": "Plus Yearly (App Store TR)",
+    "ad": "Plus Yıllık",
     "donem": "year",
     "eski": 499999,
     "web": null,
@@ -6683,7 +6520,7 @@
     "neden": ""
    },
    {
-    "ad": "Business (App Store TR) (yıllık)",
+    "ad": "Business (yıllık)",
     "donem": "year",
     "eski": 1299999,
     "web": null,
@@ -6706,7 +6543,7 @@
   "ad": "Evernote",
   "paketler": [
    {
-    "ad": "Personal Monthly (App Store TR)",
+    "ad": "Personal Aylık",
     "donem": "month",
     "eski": 35999,
     "web": null,
@@ -6716,7 +6553,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Personal Monthly alternatif (App Store TR)",
+    "ad": "Personal Aylık alternatif",
     "donem": "month",
     "eski": 40999,
     "web": null,
@@ -6726,7 +6563,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Premium (App Store TR)",
+    "ad": "Premium",
     "donem": "month",
     "eski": 45999,
     "web": null,
@@ -6736,7 +6573,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Personal (App Store TR)",
+    "ad": "Personal",
     "donem": "year",
     "eski": 350000,
     "web": null,
@@ -6746,7 +6583,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Professional Weekly (App Store TR)",
+    "ad": "Professional Haftalık",
     "donem": "week",
     "eski": 15499,
     "web": null,
@@ -6754,26 +6591,29 @@
     "durum": "AYNI",
     "yeni": 15499,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
     "ad": "Starter (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     75999
-    ],
-    "web": true
+    "eski": 75999,
+    "web": 75999,
+    "app_store": null,
+    "durum": "AYNI",
+    "yeni": 75999,
+    "neden": ""
    },
    {
     "ad": "Advanced (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     539900
-    ],
-    "web": true
+    "eski": 539900,
+    "web": 539900,
+    "app_store": null,
+    "durum": "AYNI",
+    "yeni": 539900,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Yinxiang Biji Premium",
@@ -6792,7 +6632,7 @@
   "ad": "Todoist",
   "paketler": [
    {
-    "ad": "Pro Monthly (App Store TR)",
+    "ad": "Pro Aylık",
     "donem": "month",
     "eski": 24999,
     "web": null,
@@ -6802,7 +6642,7 @@
     "neden": ""
    },
    {
-    "ad": "Pro Yearly (App Store TR)",
+    "ad": "Pro Yıllık",
     "donem": "year",
     "eski": 199900,
     "web": null,
@@ -6825,7 +6665,7 @@
   "ad": "Zoom",
   "paketler": [
    {
-    "ad": "My Notes (Monthly) — eklenti",
+    "ad": "My Notes (Aylık) — eklenti",
     "donem": "month",
     "eski": 45900,
     "web": null,
@@ -6835,7 +6675,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Zoom Workplace Pro (Monthly)",
+    "ad": "Zoom Workplace Pro (Aylık)",
     "donem": "month",
     "eski": 77900,
     "web": null,
@@ -6845,7 +6685,7 @@
     "neden": ""
    },
    {
-    "ad": "My Notes (Annual) — eklenti",
+    "ad": "My Notes (Yıllık) — eklenti",
     "donem": "year",
     "eski": 459900,
     "web": null,
@@ -6855,7 +6695,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Zoom Workplace Pro (Annual)",
+    "ad": "Zoom Workplace Pro (Yıllık)",
     "donem": "year",
     "eski": 779999,
     "web": null,
@@ -7078,17 +6918,17 @@
   "ad": "Adobe Acrobat",
   "paketler": [
    {
-    "ad": "Acrobat Premium - Monthly",
+    "ad": "Acrobat Premium - Aylık",
     "donem": "month",
     "eski": 4299,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "app_store": 4299,
+    "durum": "AYNI",
+    "yeni": 4299,
+    "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "PDF Edit and Convert Monthly",
+    "ad": "PDF Edit and Convert Aylık",
     "donem": "month",
     "eski": 6699,
     "web": null,
@@ -7098,14 +6938,14 @@
     "neden": ""
    },
    {
-    "ad": "Acrobat Premium - Monthly (2. SKU)",
+    "ad": "Acrobat Premium - Aylık (2. SKU)",
     "donem": "month",
     "eski": 7299,
     "web": null,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "durum": "AYNI",
+    "yeni": 7299,
+    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
     "ad": "AI Assistant for Acrobat — eklenti",
@@ -7118,7 +6958,7 @@
     "neden": ""
    },
    {
-    "ad": "Acrobat Premium - Monthly (3. SKU)",
+    "ad": "Acrobat Premium - Aylık (3. SKU)",
     "donem": "month",
     "eski": 24999,
     "web": null,
@@ -7142,19 +6982,19 @@
     "donem": "month",
     "eski": 66900,
     "web": 66900,
-    "app_store": null,
+    "app_store": 69999,
     "durum": "AYNI",
     "yeni": 66900,
     "neden": ""
    },
    {
-    "ad": "Adobe Acrobat Pro - Monthly",
+    "ad": "Adobe Acrobat Pro - Aylık",
     "donem": "month",
     "eski": 69999,
     "web": 66900,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "app_store": 69999,
+    "durum": "AYNI",
+    "yeni": 69999,
     "neden": ""
    },
    {
@@ -7168,34 +7008,34 @@
     "neden": ""
    },
    {
-    "ad": "Acrobat Premium - Yearly",
+    "ad": "Acrobat Premium - Yıllık",
     "donem": "year",
     "eski": 31999,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "app_store": 31999,
+    "durum": "AYNI",
+    "yeni": 31999,
+    "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Acrobat Premium - Yearly (2. SKU)",
+    "ad": "Acrobat Premium - Yıllık (2. SKU)",
     "donem": "year",
     "eski": 49999,
     "web": null,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "durum": "AYNI",
+    "yeni": 49999,
+    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Acrobat Premium - Yearly (3. SKU)",
+    "ad": "Acrobat Premium - Yıllık (3. SKU)",
     "donem": "year",
     "eski": 119999,
     "web": null,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "durum": "AYNI",
+    "yeni": 119999,
+    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
     "ad": "Acrobat Standard (yıllık peşin)",
@@ -7251,43 +7091,8 @@
   "yeni_paketler": [],
   "belirsiz": [
    {
-    "ad": "Adobe ExportPDF",
-    "fiyat": 6299,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Adobe PDF Pack",
-    "fiyat": 26499,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
     "ad": "PDF Pack - Doc Creator",
     "fiyat": 2699,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Adobe Acrobat Pro",
-    "fiyat": 6499,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Adobe CreatePDF",
-    "fiyat": 1299,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Adobe Acrobat Premium",
-    "fiyat": 3499,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Adobe Acrobat Premium",
-    "fiyat": 5499,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Premium - Edit & Create PDF",
-    "fiyat": 6899,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -7302,7 +7107,7 @@
   "ad": "Adobe Photoshop",
   "paketler": [
    {
-    "ad": "Adobe Design Mobile - Monthly (paket)",
+    "ad": "Adobe Design Mobile - Aylık (paket)",
     "donem": "month",
     "eski": 10999,
     "web": null,
@@ -7312,7 +7117,7 @@
     "neden": ""
    },
    {
-    "ad": "Ps Mobile & Web Monthly (ek SKU 2)",
+    "ad": "Ps Mobile & Web Aylık (ek SKU 2)",
     "donem": "month",
     "eski": 17999,
     "web": null,
@@ -7322,7 +7127,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Photoshop on the iPad - Monthly",
+    "ad": "Photoshop on the iPad - Aylık",
     "donem": "month",
     "eski": 18999,
     "web": null,
@@ -7332,7 +7137,7 @@
     "neden": ""
    },
    {
-    "ad": "Photoshop Mobile Firefly Monthly",
+    "ad": "Photoshop Mobile Firefly Aylık",
     "donem": "month",
     "eski": 24999,
     "web": null,
@@ -7342,7 +7147,7 @@
     "neden": ""
    },
    {
-    "ad": "Photoshop Mobile & Web Monthly",
+    "ad": "Photoshop Mobile & Web Aylık",
     "donem": "month",
     "eski": 34999,
     "web": null,
@@ -7362,7 +7167,7 @@
     "neden": ""
    },
    {
-    "ad": "Ps Mobile & Web Monthly (ek SKU)",
+    "ad": "Ps Mobile & Web Aylık (ek SKU)",
     "donem": "month",
     "eski": 149999,
     "web": null,
@@ -7372,7 +7177,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Photoshop on the iPad - Yearly",
+    "ad": "Photoshop on the iPad - Yıllık",
     "donem": "year",
     "eski": 94999,
     "web": null,
@@ -7382,7 +7187,7 @@
     "neden": ""
    },
    {
-    "ad": "Adobe Design Mobile - Yearly (paket)",
+    "ad": "Adobe Design Mobile - Yıllık (paket)",
     "donem": "year",
     "eski": 109999,
     "web": null,
@@ -7392,7 +7197,7 @@
     "neden": ""
    },
    {
-    "ad": "Photoshop Mobile Firefly Yearly",
+    "ad": "Photoshop Mobile Firefly Yıllık",
     "donem": "year",
     "eski": 249999,
     "web": null,
@@ -7402,7 +7207,7 @@
     "neden": ""
    },
    {
-    "ad": "Photoshop Mobile & Web Yearly",
+    "ad": "Photoshop Mobile & Web Yıllık",
     "donem": "year",
     "eski": 299999,
     "web": null,
@@ -7442,7 +7247,7 @@
   "ad": "Adobe Premiere Pro",
   "paketler": [
    {
-    "ad": "Premiere Mobile Monthly",
+    "ad": "Premiere Mobile Aylık",
     "donem": "month",
     "eski": 34999,
     "web": null,
@@ -7462,7 +7267,7 @@
     "neden": ""
    },
    {
-    "ad": "Premiere Mobile Yearly",
+    "ad": "Premiere Mobile Yıllık",
     "donem": "year",
     "eski": 299999,
     "web": null,
@@ -7505,7 +7310,7 @@
   "ad": "Adobe Express",
   "paketler": [
    {
-    "ad": "Express Subscription - Monthly",
+    "ad": "Express Abonelik - Aylık",
     "donem": "month",
     "eski": 3499,
     "web": null,
@@ -7515,7 +7320,7 @@
     "neden": ""
    },
    {
-    "ad": "Adobe Express Monthly",
+    "ad": "Adobe Express Aylık",
     "donem": "month",
     "eski": 9799,
     "web": null,
@@ -7525,7 +7330,7 @@
     "neden": ""
    },
    {
-    "ad": "Adobe Design Mobile - Monthly (paket)",
+    "ad": "Adobe Design Mobile - Aylık (paket)",
     "donem": "month",
     "eski": 10999,
     "web": null,
@@ -7545,7 +7350,7 @@
     "neden": ""
    },
    {
-    "ad": "Adobe Express - Yearly",
+    "ad": "Adobe Express - Yıllık",
     "donem": "year",
     "eski": 34999,
     "web": null,
@@ -7555,7 +7360,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Adobe Express Yearly",
+    "ad": "Adobe Express Yıllık",
     "donem": "year",
     "eski": 94999,
     "web": null,
@@ -7565,7 +7370,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Adobe Design Mobile - Yearly (paket)",
+    "ad": "Adobe Design Mobile - Yıllık (paket)",
     "donem": "year",
     "eski": 109999,
     "web": null,
@@ -7575,7 +7380,7 @@
     "neden": ""
    },
    {
-    "ad": "Adobe Express Yearly (2. SKU)",
+    "ad": "Adobe Express Yıllık (2. SKU)",
     "donem": "year",
     "eski": 119999,
     "web": null,
@@ -7585,7 +7390,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Adobe Express Premium - Annual",
+    "ad": "Adobe Express Premium - Yıllık",
     "donem": "year",
     "eski": 449999,
     "web": null,
@@ -7802,24 +7607,29 @@
     "durum": "OKUNAMADI",
     "yeni": null,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "Premium Career",
-    "donem": "year",
-    "fiyatlar": [
-     65999
-    ]
    },
    {
-    "ad": "Premium Business",
+    "ad": "Career (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     179999
-    ]
+    "eski": 65999,
+    "web": null,
+    "app_store": 65999,
+    "durum": "AYNI",
+    "yeni": 65999,
+    "neden": ""
+   },
+   {
+    "ad": "Business (yıllık)",
+    "donem": "year",
+    "eski": 179999,
+    "web": null,
+    "app_store": 179999,
+    "durum": "AYNI",
+    "yeni": 179999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    8199,
@@ -7832,32 +7642,27 @@
   "ad": "Videoleap",
   "paketler": [
    {
-    "ad": "Pro",
+    "ad": "Videoleap (aylık)",
     "donem": "month",
-    "eski": null,
+    "eski": 21999,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "app_store": 21999,
+    "durum": "AYNI",
+    "yeni": 21999,
+    "neden": ""
+   },
+   {
+    "ad": "Videoleap (yıllık)",
+    "donem": "year",
+    "eski": 159999,
+    "web": null,
+    "app_store": 159999,
+    "durum": "AYNI",
+    "yeni": 159999,
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Videoleap Subscription",
-    "donem": "month",
-    "fiyatlar": [
-     21999
-    ]
-   },
-   {
-    "ad": "Videoleap Subscription",
-    "donem": "year",
-    "fiyatlar": [
-     159999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Unlimited Access",
@@ -7871,22 +7676,12 @@
    },
    {
     "ad": "Unlimited Access",
-    "fiyat": 21999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Unlimited Access",
     "fiyat": 29999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
     "ad": "Unlimited Access",
     "fiyat": 44999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Unlimited Access",
-    "fiyat": 159999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
@@ -7911,7 +7706,7 @@
   "ad": "Remini",
   "paketler": [
    {
-    "ad": "Remini Lite Weekly",
+    "ad": "Remini Lite Haftalık",
     "donem": "week",
     "eski": 9999,
     "web": null,
@@ -7921,7 +7716,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Remini Lite Weekly (2)",
+    "ad": "Remini Lite Haftalık (2)",
     "donem": "week",
     "eski": 11999,
     "web": null,
@@ -7931,7 +7726,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Remini Pro Weekly (3)",
+    "ad": "Remini Pro Haftalık (3)",
     "donem": "week",
     "eski": 19999,
     "web": null,
@@ -7941,7 +7736,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Remini Pro Weekly (2)",
+    "ad": "Remini Pro Haftalık (2)",
     "donem": "week",
     "eski": 21999,
     "web": null,
@@ -7951,7 +7746,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Remini Pro Weekly",
+    "ad": "Remini Pro Haftalık",
     "donem": "week",
     "eski": 24999,
     "web": null,
@@ -7961,7 +7756,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Remini Lite Weekly (3)",
+    "ad": "Remini Lite Haftalık (3)",
     "donem": "week",
     "eski": 29999,
     "web": null,
@@ -8081,11 +7876,6 @@
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Unlimited access",
-    "fiyat": 299999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
     "ad": "Retouch and Enhance Photos",
     "fiyat": 21499,
     "neden": "aylık mı yıllık mı belli değil"
@@ -8139,7 +7929,7 @@
     "app_store": 99999,
     "durum": "AYNI",
     "yeni": 99999,
-    "neden": ""
+    "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
     "ad": "VSCO Pro (yıllık)",
@@ -8175,22 +7965,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Monthly Basic Plan (Exp)",
-    "donem": "month",
-    "fiyatlar": [
-     7299
-    ]
-   },
-   {
-    "ad": "Monthly Basic Plan (Exp A)",
-    "donem": "month",
-    "fiyatlar": [
-     9999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Photoroom PRO",
@@ -8389,20 +8164,20 @@
     "ad": "Aylık",
     "donem": "month",
     "eski": 24999,
-    "web": null,
+    "web": 24999,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 24999,
     "neden": ""
    },
    {
     "ad": "Yıllık",
     "donem": "year",
     "eski": 249990,
-    "web": null,
+    "web": 249990,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "durum": "AYNI",
+    "yeni": 249990,
     "neden": ""
    }
   ],
@@ -8889,6 +8664,16 @@
    },
    {
     "ad": "Super Duolingo",
+    "fiyat": 60999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Super Duolingo",
+    "fiyat": 61900,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Super Duolingo",
     "fiyat": 96999,
     "neden": "aylık mı yıllık mı belli değil"
    },
@@ -8938,12 +8723,27 @@
   "belirsiz": [
    {
     "ad": "Course Certificate",
+    "fiyat": 199999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Course Certificate",
     "fiyat": 299999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Specialization Subscription",
-    "fiyat": 199999,
+    "ad": "Specialization Certificate",
+    "fiyat": 1499999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Specialization Certificate",
+    "fiyat": 1999999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Specialization Certificate",
+    "fiyat": 2999999,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -8958,7 +8758,7 @@
   "ad": "Udemy",
   "paketler": [
    {
-    "ad": "Personal Plan - Monthly (App Store TR)",
+    "ad": "Personal Paket - Aylık",
     "donem": "month",
     "eski": 38999,
     "web": null,
@@ -9067,68 +8867,109 @@
   "ad": "Busuu",
   "paketler": [
    {
-    "ad": "Monthly Subscription (App Store TR)",
+    "ad": "Aylık Abonelik",
     "donem": "month",
     "eski": 3499,
     "web": null,
-    "app_store": 3499,
-    "durum": "AYNI",
-    "yeni": 3499,
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
     "neden": ""
    },
    {
-    "ad": "Monthly Premium Plan (App Store TR)",
+    "ad": "Aylık Premium Paket",
     "donem": "month",
     "eski": 8490,
     "web": null,
-    "app_store": 8490,
-    "durum": "AYNI",
-    "yeni": 8490,
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
     "neden": ""
    },
    {
-    "ad": "Annual Subscription (App Store TR)",
+    "ad": "Yıllık Abonelik",
     "donem": "year",
     "eski": 9999,
     "web": null,
-    "app_store": 9999,
+    "app_store": null,
     "durum": "AYNI",
     "yeni": 9999,
-    "neden": ""
+    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "12 Months Premium (App Store TR)",
+    "ad": "12 Aylık Premium",
     "donem": "year",
     "eski": 50900,
     "web": null,
-    "app_store": 50900,
-    "durum": "AYNI",
-    "yeni": 50900,
-    "neden": "App Store'da aynı adla başka fiyat da var"
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
    },
    {
-    "ad": "12 Months Premium alternatif (App Store TR)",
+    "ad": "12 Aylık Premium alternatif",
     "donem": "year",
     "eski": 109900,
     "web": null,
     "app_store": null,
-    "durum": "AYNI",
-    "yeni": 109900,
-    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
    },
    {
-    "ad": "12 Months Premium Plus (App Store TR)",
+    "ad": "12 Aylık Premium Plus",
     "donem": "year",
     "eski": 152999,
     "web": null,
-    "app_store": 152999,
-    "durum": "AYNI",
-    "yeni": 152999,
-    "neden": "App Store'da aynı adla başka fiyat da var"
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
    }
   ],
   "yeni_paketler": [],
-  "belirsiz": [],
+  "belirsiz": [
+   {
+    "ad": "Premium Membership",
+    "fiyat": 1599,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Premium Membership",
+    "fiyat": 2099,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Premium Membership",
+    "fiyat": 2699,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Premium Membership",
+    "fiyat": 7499,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Premium Membership",
+    "fiyat": 9499,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Premium Membership",
+    "fiyat": 12299,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Premium Membership",
+    "fiyat": 12999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Premium Membership",
+    "fiyat": 16999,
+    "neden": "aylık mı yıllık mı belli değil"
+   }
+  ],
   "google_play_aralik": [
    200,
    495999
@@ -9140,7 +8981,7 @@
   "ad": "Memrise",
   "paketler": [
    {
-    "ad": "Memrise Examprep Monthly",
+    "ad": "Memrise Examprep Aylık",
     "donem": "month",
     "eski": 99999,
     "web": null,
@@ -9150,7 +8991,7 @@
     "neden": ""
    },
    {
-    "ad": "Memrise Advanced Speaking Monthly",
+    "ad": "Memrise Advanced Speaking Aylık",
     "donem": "month",
     "eski": 119999,
     "web": null,
@@ -9160,7 +9001,7 @@
     "neden": ""
    },
    {
-    "ad": "Memrise Advanced Speaking Annual",
+    "ad": "Memrise Advanced Speaking Yıllık",
     "donem": "year",
     "eski": 799999,
     "web": null,
@@ -9170,7 +9011,7 @@
     "neden": ""
    },
    {
-    "ad": "Memrise Examprep Annual",
+    "ad": "Memrise Examprep Yıllık",
     "donem": "year",
     "eski": 1999999,
     "web": null,
@@ -9178,38 +9019,39 @@
     "durum": "OKUNAMADI",
     "yeni": null,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "Monthly Language Learning Plan",
+    "ad": "Language Learning",
     "donem": "month",
-    "fiyatlar": [
-     43999
-    ]
+    "eski": 43999,
+    "web": null,
+    "app_store": 43999,
+    "durum": "AYNI",
+    "yeni": 43999,
+    "neden": ""
    },
    {
-    "ad": "Annual Language Learning Plan",
+    "ad": "Language Learning (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     186999
-    ]
+    "eski": 186999,
+    "web": null,
+    "app_store": 186999,
+    "durum": "AYNI",
+    "yeni": 186999,
+    "neden": ""
    },
    {
-    "ad": "Weekly Language Learning Plan",
-    "donem": "week",
-    "fiyatlar": [
-     1199
-    ]
-   },
-   {
-    "ad": "Memrise Annual Pro",
+    "ad": "Pro (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     191999
-    ]
+    "eski": 191999,
+    "web": null,
+    "app_store": 191999,
+    "durum": "AYNI",
+    "yeni": 191999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "3-Month Language Learning Plan",
@@ -9218,7 +9060,7 @@
    },
    {
     "ad": "Lifetime Plan Offer",
-    "fiyat": 344999,
+    "fiyat": 254999,
     "neden": "dönem katalogda yok"
    },
    {
@@ -9229,11 +9071,6 @@
    {
     "ad": "Memrise Subscription Offer",
     "fiyat": 139999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Memrise Subscription Offer",
-    "fiyat": 186999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
@@ -9367,34 +9204,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Fitbit Premium Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     6599,
-     6699,
-     9799,
-     10999,
-     29999
-    ]
-   },
-   {
-    "ad": "Fitbit Premium Annual",
-    "donem": "year",
-    "fiyatlar": [
-     52999,
-     89999
-    ]
-   },
-   {
-    "ad": "Premium Annual",
-    "donem": "year",
-    "fiyatlar": [
-     499999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    5399,
@@ -9429,11 +9239,6 @@
   ],
   "yeni_paketler": [],
   "belirsiz": [
-   {
-    "ad": "Calm Premium",
-    "fiyat": 4199,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
    {
     "ad": "Calm Premium",
     "fiyat": 9999,
@@ -9698,14 +9503,14 @@
     "neden": ""
    },
    {
-    "ad": "Telegram Premium (aylık, iOS)",
+    "ad": "Telegram Premium (aylık)",
     "donem": "month",
-    "eski": null,
+    "eski": 18999,
     "web": null,
     "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "durum": "AYNI",
+    "yeni": 18999,
+    "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    }
   ],
   "yeni_paketler": [],
@@ -9713,11 +9518,6 @@
    {
     "ad": "100 Telegram Stars",
     "fiyat": 9999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Telegram Premium",
-    "fiyat": 18999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
@@ -9766,10 +9566,10 @@
     "donem": "month",
     "eski": 37999,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
-    "neden": ""
+    "app_store": 214999,
+    "durum": "SUPHELI",
+    "yeni": 214999,
+    "neden": "değişim çok büyük"
    },
    {
     "ad": "Premium",
@@ -9802,8 +9602,63 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [],
-  "belirsiz": [],
+  "yeni_paketler": [
+   {
+    "ad": "X Premium (Monthly)",
+    "donem": "month",
+    "fiyatlar": [
+     19999
+    ]
+   },
+   {
+    "ad": "X Premium (Annual)",
+    "donem": "year",
+    "fiyatlar": [
+     197999
+    ]
+   },
+   {
+    "ad": "X Premium Basic (Monthly)",
+    "donem": "month",
+    "fiyatlar": [
+     7999
+    ]
+   },
+   {
+    "ad": "X Premium Basic (Annual)",
+    "donem": "year",
+    "fiyatlar": [
+     77999
+    ]
+   }
+  ],
+  "belirsiz": [
+   {
+    "ad": "@ProfDemirtas Subscription",
+    "fiyat": 69999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Promote Post",
+    "fiyat": 59999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "@hoccabazzzz Subscription",
+    "fiyat": 34999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "@TuncSatiroglu Subscription",
+    "fiyat": 12999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Promote Post for $25",
+    "fiyat": 149999,
+    "neden": "aylık mı yıllık mı belli değil"
+   }
+  ],
   "google_play_aralik": [
    999,
    12499990
@@ -9833,17 +9688,19 @@
     "durum": "AYNI",
     "yeni": 7999,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "Snapchat+ Annual Plan",
+    "ad": "Snapchat+ (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     69999
-    ]
+    "eski": 69999,
+    "web": null,
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Snapchat+ 3 Month Gift",
@@ -9858,6 +9715,11 @@
    {
     "ad": "Snapstreak Restore",
     "fiyat": 5999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Snapstreak Restore",
+    "fiyat": 9999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
@@ -9969,31 +9831,39 @@
     "durum": "OKUNAMADI",
     "yeni": null,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "7 Days Bumble Premium Plus",
-    "donem": "week",
-    "fiyatlar": [
-     29999
-    ]
    },
    {
-    "ad": "7 Days Bumble Premium",
+    "ad": "7 Günlük Premium",
     "donem": "week",
-    "fiyatlar": [
-     12999
-    ]
+    "eski": 12999,
+    "web": null,
+    "app_store": 12999,
+    "durum": "AYNI",
+    "yeni": 12999,
+    "neden": ""
    },
    {
-    "ad": "1 Month Bumble Premium Plus",
+    "ad": "7 Günlük Premium Plus",
+    "donem": "week",
+    "eski": 29999,
+    "web": null,
+    "app_store": 29999,
+    "durum": "AYNI",
+    "yeni": 29999,
+    "neden": ""
+   },
+   {
+    "ad": "1 Aylık Premium Plus",
     "donem": "month",
-    "fiyatlar": [
-     59999
-    ]
+    "eski": 59999,
+    "web": null,
+    "app_store": 59999,
+    "durum": "AYNI",
+    "yeni": 59999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Bumble Premium",
@@ -10075,13 +9945,13 @@
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Roses 3-Pack",
-    "fiyat": 29999,
+    "ad": "Bundle of three Roses",
+    "fiyat": 21999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Bundle of three Roses",
-    "fiyat": 21999,
+    "ad": "Roses 3-Pack",
+    "fiyat": 29999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
@@ -10109,17 +9979,19 @@
     "durum": "AYNI",
     "yeni": 43999,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "Reddit Premium",
+    "ad": "Reddit Premium (aylık)",
     "donem": "month",
-    "fiyatlar": [
-     4899
-    ]
+    "eski": 4899,
+    "web": null,
+    "app_store": 4899,
+    "durum": "AYNI",
+    "yeni": 4899,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Reddit Gold",
@@ -10242,7 +10114,7 @@
   "ad": "Instagram",
   "paketler": [
    {
-    "ad": "Meta Verified Standard",
+    "ad": "Meta Verified Standart",
     "donem": "month",
     "eski": 25999,
     "web": null,
@@ -10289,12 +10161,12 @@
   "belirsiz": [
    {
     "ad": "Supporter",
-    "fiyat": 1399,
+    "fiyat": 2199,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "45 Stars",
-    "fiyat": 5999,
+    "ad": "Supporter",
+    "fiyat": 2299,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
@@ -10303,13 +10175,8 @@
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "99 Stars",
-    "fiyat": 5999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "145 Stars",
-    "fiyat": 19999,
+    "ad": "250 Stars",
+    "fiyat": 29999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
@@ -10318,23 +10185,13 @@
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "250 Stars",
-    "fiyat": 29999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Meta Verified Standard",
-    "fiyat": 25999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
     "ad": "1200 Stars",
     "fiyat": 129999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "310 Stars",
-    "fiyat": 39999,
+    "ad": "3000 Stars",
+    "fiyat": 299999,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -10453,7 +10310,7 @@
   "ad": "TopView",
   "paketler": [
    {
-    "ad": "Basic",
+    "ad": "Temel",
     "donem": "month",
     "eski": 59999,
     "web": null,
@@ -10503,7 +10360,7 @@
     "neden": ""
    },
    {
-    "ad": "Basic (yıllık)",
+    "ad": "Temel (yıllık)",
     "donem": "year",
     "eski": 599999,
     "web": null,
@@ -10536,7 +10393,7 @@
   "ad": "Audible",
   "paketler": [
    {
-    "ad": "US Premium Plus Monthly",
+    "ad": "US Premium Plus Aylık",
     "donem": "month",
     "eski": 11499,
     "web": null,
@@ -10546,7 +10403,7 @@
     "neden": ""
    },
    {
-    "ad": "US Plus Monthly",
+    "ad": "US Plus Aylık",
     "donem": "month",
     "eski": 5399,
     "web": null,
@@ -10556,32 +10413,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "US Premium Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     10799,
-     36999
-    ]
-   },
-   {
-    "ad": "UK Premium Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     7399,
-     36900
-    ]
-   },
-   {
-    "ad": "DE - Audible iOS Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     18999,
-     22999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "UK - Audible iOS Standard Plan",
@@ -10665,15 +10497,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Aylık Maxi 250 Müzik Paketi",
-    "donem": "month",
-    "fiyatlar": [
-     499
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Tekil Şarkı",
@@ -10692,7 +10516,7 @@
   "ad": "Lifebox",
   "paketler": [
    {
-    "ad": "Premium Monthly",
+    "ad": "Premium Aylık",
     "donem": "month",
     "eski": 799,
     "web": null,
@@ -10702,7 +10526,7 @@
     "neden": ""
    },
    {
-    "ad": "250GB Monthly",
+    "ad": "250GB Aylık",
     "donem": "month",
     "eski": 6499,
     "web": null,
@@ -10742,7 +10566,7 @@
   ],
   "google_play_aralik": [
    799,
-   159999
+   699999
   ],
   "hata": {}
  },
@@ -10751,7 +10575,7 @@
   "ad": "Getcontact",
   "paketler": [
    {
-    "ad": "Getcontact Premium Monthly",
+    "ad": "Getcontact Premium Aylık",
     "donem": "month",
     "eski": 5999,
     "web": null,
@@ -10761,7 +10585,7 @@
     "neden": ""
    },
    {
-    "ad": "Professional Monthly",
+    "ad": "Professional Aylık",
     "donem": "month",
     "eski": 11999,
     "web": null,
@@ -10771,7 +10595,7 @@
     "neden": ""
    },
    {
-    "ad": "Getcontact Premium New Yearly",
+    "ad": "Getcontact Premium New Yıllık",
     "donem": "year",
     "eski": 54900,
     "web": null,
@@ -10810,7 +10634,7 @@
   "ad": "Babbel",
   "paketler": [
    {
-    "ad": "All Languages – 12-month plan",
+    "ad": "All Languages – 12 Aylık Paket",
     "donem": "year",
     "eski": 339900,
     "web": null,
@@ -10820,7 +10644,7 @@
     "neden": ""
    },
    {
-    "ad": "German 1 year",
+    "ad": "German 1 Yıllık",
     "donem": "year",
     "eski": 94999,
     "web": null,
@@ -10830,16 +10654,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "German 1 month",
-    "donem": "month",
-    "fiyatlar": [
-     2699,
-     14999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Learn German – 3-month plan",
@@ -10873,45 +10688,28 @@
   "ad": "Headspace",
   "paketler": [
    {
-    "ad": "Annual Subscription",
+    "ad": "Yıllık Abonelik",
     "donem": "year",
     "eski": 24999,
     "web": null,
     "app_store": 24999,
     "durum": "AYNI",
     "yeni": 24999,
-    "neden": ""
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "Monthly Subscription",
-    "donem": "month",
-    "fiyatlar": [
-     3499,
-     14299
-    ]
+    "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
     "ad": "Headspace",
     "donem": "month",
-    "fiyatlar": [
-     3499
-    ]
+    "eski": 3499,
+    "web": null,
+    "app_store": 3499,
+    "durum": "AYNI",
+    "yeni": 3499,
+    "neden": ""
    }
   ],
-  "belirsiz": [
-   {
-    "ad": "Headspace Plus",
-    "fiyat": 3499,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Headspace Plus",
-    "fiyat": 24499,
-    "neden": "aylık mı yıllık mı belli değil"
-   }
-  ],
+  "yeni_paketler": [],
+  "belirsiz": [],
   "google_play_aralik": [
    1899,
    364999
@@ -10923,7 +10721,7 @@
   "ad": "Meditopia",
   "paketler": [
    {
-    "ad": "Meditopia Premium Annual",
+    "ad": "Meditopia Premium Yıllık",
     "donem": "year",
     "eski": 159999,
     "web": null,
@@ -10933,7 +10731,7 @@
     "neden": ""
    },
    {
-    "ad": "Meditopia Premium Monthly",
+    "ad": "Meditopia Premium Aylık",
     "donem": "month",
     "eski": 35900,
     "web": null,
@@ -10943,7 +10741,7 @@
     "neden": ""
    },
    {
-    "ad": "Meditopia Premium Weekly",
+    "ad": "Meditopia Premium Haftalık",
     "donem": "week",
     "eski": 999,
     "web": null,
@@ -10953,7 +10751,7 @@
     "neden": ""
    },
    {
-    "ad": "Meditopia Premium Annual Promo",
+    "ad": "Meditopia Premium Yıllık Promo",
     "donem": "year",
     "eski": 17999,
     "web": null,
@@ -10982,7 +10780,7 @@
   "ad": "CamScanner",
   "paketler": [
    {
-    "ad": "CamScanner Premium(1 week)",
+    "ad": "CamScanner Premium (1 Haftalık)",
     "donem": "week",
     "eski": 29999,
     "web": null,
@@ -10992,7 +10790,7 @@
     "neden": ""
    },
    {
-    "ad": "Premium Account(1 Month)",
+    "ad": "Premium Hesap (1 Aylık)",
     "donem": "month",
     "eski": 7299,
     "web": null,
@@ -11002,7 +10800,7 @@
     "neden": ""
    },
    {
-    "ad": "Premium Account(1 year)",
+    "ad": "Premium Hesap (1 Yıllık)",
     "donem": "year",
     "eski": 43999,
     "web": null,
@@ -11046,37 +10844,37 @@
   "ad": "HeyGen",
   "paketler": [
    {
-    "ad": "Creator Monthly",
+    "ad": "Creator Aylık",
     "donem": "month",
     "eski": 99999,
     "web": null,
     "app_store": 4999999,
     "durum": "SUPHELI",
     "yeni": 4999999,
-    "neden": "değişim çok büyük; Google Play aralığının çok dışında"
+    "neden": "değişim çok büyük"
    },
    {
-    "ad": "HeyGen Creator Weekly",
+    "ad": "HeyGen Creator Haftalık",
     "donem": "week",
     "eski": 44999,
     "web": null,
     "app_store": 4999999,
     "durum": "SUPHELI",
     "yeni": 4999999,
-    "neden": "değişim çok büyük; Google Play aralığının çok dışında"
+    "neden": "değişim çok büyük"
    },
    {
-    "ad": "Starter Monthly",
+    "ad": "Starter Aylık",
     "donem": "month",
     "eski": 44999,
     "web": null,
     "app_store": 4999999,
     "durum": "SUPHELI",
     "yeni": 4999999,
-    "neden": "değişim çok büyük; Google Play aralığının çok dışında"
+    "neden": "değişim çok büyük"
    },
    {
-    "ad": "Team Monthly",
+    "ad": "Team Aylık",
     "donem": "month",
     "eski": 349999,
     "web": null,
@@ -11088,38 +10886,17 @@
   ],
   "yeni_paketler": [
    {
-    "ad": "HeyGen Creator Credit Weekly",
-    "donem": "week",
-    "fiyatlar": [
-     49999
-    ]
-   },
-   {
-    "ad": "HeyGen Creator Credit Monthly",
+    "ad": "HeyGen Pro 2000 Credit Monthly",
     "donem": "month",
     "fiyatlar": [
-     149999
-    ]
-   },
-   {
-    "ad": "HeyGen Pro 1000 Credit Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     249999
-    ]
-   },
-   {
-    "ad": "HeyGen Pro 1500 Credit Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     399999
+     499999
     ]
    }
   ],
   "belirsiz": [],
   "google_play_aralik": [
-   15999,
-   358999
+   26499,
+   2702999
   ],
   "hata": {}
  },
@@ -11128,7 +10905,7 @@
   "ad": "Manus",
   "paketler": [
    {
-    "ad": "Manus Basic - Monthly",
+    "ad": "Manus Temel - Aylık",
     "donem": "month",
     "eski": 99999,
     "web": null,
@@ -11138,7 +10915,7 @@
     "neden": ""
    },
    {
-    "ad": "Manus Plus - Monthly",
+    "ad": "Manus Plus - Aylık",
     "donem": "month",
     "eski": 199999,
     "web": null,
@@ -11148,24 +10925,30 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [],
-  "belirsiz": [
+  "yeni_paketler": [
    {
-    "ad": "Manus Pro",
-    "fiyat": 299999,
-    "neden": "aylık mı yıllık mı belli değil"
+    "ad": "Manus Pro - Monthly",
+    "donem": "month",
+    "fiyatlar": [
+     999999
+    ]
    },
    {
-    "ad": "Manus Pro",
-    "fiyat": 399999,
-    "neden": "aylık mı yıllık mı belli değil"
+    "ad": "Manus Plus - Annual",
+    "donem": "year",
+    "fiyatlar": [
+     1999999
+    ]
    },
    {
-    "ad": "Manus Pro",
-    "fiyat": 1499999,
-    "neden": "aylık mı yıllık mı belli değil"
+    "ad": "Manus Basic - Annual",
+    "donem": "year",
+    "fiyatlar": [
+     999999
+    ]
    }
   ],
+  "belirsiz": [],
   "google_play_aralik": [
    58999,
    29634999
@@ -11177,7 +10960,7 @@
   "ad": "ChatOn",
   "paketler": [
    {
-    "ad": "Weekly PRO access (free trial)",
+    "ad": "Haftalık PRO access (ücretsiz deneme)",
     "donem": "week",
     "eski": 24999,
     "web": null,
@@ -11205,13 +10988,13 @@
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Premium access",
-    "fiyat": 49999,
+    "ad": "3 Videos Pack",
+    "fiyat": 7499,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "3 Videos Pack",
-    "fiyat": 7499,
+    "ad": "Premium access",
+    "fiyat": 49999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
@@ -11236,7 +11019,7 @@
   "ad": "Captions",
   "paketler": [
    {
-    "ad": "Captions Basic - weekly",
+    "ad": "Captions Temel - Haftalık",
     "donem": "week",
     "eski": 19999,
     "web": null,
@@ -11246,7 +11029,7 @@
     "neden": ""
    },
    {
-    "ad": "Caption Basic - yearly",
+    "ad": "Caption Temel - Yıllık",
     "donem": "year",
     "eski": 199999,
     "web": null,
@@ -11256,16 +11039,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Captions Basic - monthly",
-    "donem": "month",
-    "fiyatlar": [
-     23499,
-     39999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Captions Max",
@@ -11289,31 +11063,61 @@
   "ad": "InShot",
   "paketler": [
    {
-    "ad": "InShot Pro - Monthly",
+    "ad": "InShot Pro - Aylık",
     "donem": "month",
     "eski": 22999,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "app_store": 22999,
+    "durum": "AYNI",
+    "yeni": 22999,
     "neden": ""
    },
    {
-    "ad": "InShot Pro - Yearly",
+    "ad": "InShot Pro - Yıllık",
     "donem": "year",
     "eski": 79999,
     "web": null,
-    "app_store": null,
-    "durum": "OKUNAMADI",
-    "yeni": null,
+    "app_store": 79999,
+    "durum": "AYNI",
+    "yeni": 79999,
     "neden": ""
    }
   ],
   "yeni_paketler": [],
   "belirsiz": [
    {
+    "ad": "InShot Pro - Lifetime",
+    "fiyat": 299999,
+    "neden": "dönem katalogda yok"
+   },
+   {
     "ad": "Remove ads",
     "fiyat": 24999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Video Effect - FORM Pack",
+    "fiyat": 11999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Filter pack - CINEMA",
+    "fiyat": 11999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Transition pack - Power",
+    "fiyat": 24999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Filter pack - FILM",
+    "fiyat": 11999,
+    "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Filter pack - CREATE",
+    "fiyat": 11999,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -11328,7 +11132,7 @@
   "ad": "Meitu",
   "paketler": [
    {
-    "ad": "Monthly Auto-renew VIP",
+    "ad": "Aylık VIP",
     "donem": "month",
     "eski": 39999,
     "web": null,
@@ -11338,7 +11142,7 @@
     "neden": ""
    },
    {
-    "ad": "Weekly Auto-renew VIP",
+    "ad": "Haftalık VIP",
     "donem": "week",
     "eski": 39999,
     "web": null,
@@ -11348,17 +11152,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Yearly Auto-renew VIP",
-    "donem": "year",
-    "fiyatlar": [
-     129999,
-     179999,
-     299999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    339,
@@ -11371,7 +11165,7 @@
   "ad": "BeautyPlus",
   "paketler": [
    {
-    "ad": "BeautyPlus Pro - Annual",
+    "ad": "BeautyPlus Pro - Yıllık",
     "donem": "year",
     "eski": 99999,
     "web": null,
@@ -11381,7 +11175,7 @@
     "neden": ""
    },
    {
-    "ad": "BeautyPlus Pro - Monthly",
+    "ad": "BeautyPlus Pro - Aylık",
     "donem": "month",
     "eski": 29999,
     "web": null,
@@ -11391,25 +11185,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "BeautyPlus Premium - Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     7799,
-     15499
-    ]
-   },
-   {
-    "ad": "BeautyPlus Premium - Annual",
-    "donem": "year",
-    "fiyatlar": [
-     32999,
-     59999,
-     65999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Beautyplus Premium",
@@ -11429,7 +11205,7 @@
   ],
   "google_play_aralik": [
    309,
-   344999
+   370999
   ],
   "hata": {}
  },
@@ -11438,7 +11214,7 @@
   "ad": "WeTransfer",
   "paketler": [
    {
-    "ad": "Ultimate - Monthly",
+    "ad": "Ultimate - Aylık",
     "donem": "month",
     "eski": 32999,
     "web": null,
@@ -11448,7 +11224,7 @@
     "neden": ""
    },
    {
-    "ad": "Transfer plan - Monthly",
+    "ad": "Transfer Paket - Aylık",
     "donem": "month",
     "eski": 79999,
     "web": null,
@@ -11458,24 +11234,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Ultimate - Weekly",
-    "donem": "week",
-    "fiyatlar": [
-     29999,
-     69999
-    ]
-   },
-   {
-    "ad": "Starter - Weekly",
-    "donem": "week",
-    "fiyatlar": [
-     9999,
-     17999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    14300,
@@ -11488,7 +11247,7 @@
   "ad": "WPS Office",
   "paketler": [
    {
-    "ad": "WPS VIP Monthly",
+    "ad": "WPS VIP Aylık",
     "donem": "month",
     "eski": 2699,
     "web": null,
@@ -11500,39 +11259,14 @@
   ],
   "yeni_paketler": [
    {
-    "ad": "WPS 1-Year Plan",
-    "donem": "year",
+    "ad": "WPS Pro AI Monthly",
+    "donem": "month",
     "fiyatlar": [
-     199999,
-     249999,
-     499999
-    ]
-   },
-   {
-    "ad": "WPS Pro Yearly",
-    "donem": "year",
-    "fiyatlar": [
-     39999,
-     69999,
-     89999
-    ]
-   },
-   {
-    "ad": "WPS Pro AI Yearly",
-    "donem": "year",
-    "fiyatlar": [
-     59999,
-     69999
+     14999
     ]
    }
   ],
-  "belirsiz": [
-   {
-    "ad": "WPS Pro AI Quaterly",
-    "fiyat": 29999,
-    "neden": "aylık mı yıllık mı belli değil"
-   }
-  ],
+  "belirsiz": [],
   "google_play_aralik": [
    199,
    1420999
@@ -11544,7 +11278,7 @@
   "ad": "VeePN",
   "paketler": [
    {
-    "ad": "VeePN: Weekly trial",
+    "ad": "VeePN: Haftalık Deneme",
     "donem": "week",
     "eski": 59999,
     "web": null,
@@ -11554,7 +11288,7 @@
     "neden": ""
    },
    {
-    "ad": "Weekly Offer",
+    "ad": "Haftalık Teklif",
     "donem": "week",
     "eski": 19999,
     "web": null,
@@ -11564,7 +11298,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Weekly VeePN Premium",
+    "ad": "Haftalık VeePN Premium",
     "donem": "week",
     "eski": 6599,
     "web": null,
@@ -11574,7 +11308,7 @@
     "neden": ""
    },
    {
-    "ad": "Annual VPN Subscription",
+    "ad": "Yıllık VPN Abonelik",
     "donem": "year",
     "eski": 45999,
     "web": null,
@@ -11586,10 +11320,7 @@
   ],
   "yeni_paketler": [],
   "belirsiz": [],
-  "google_play_aralik": [
-   1699,
-   309999
-  ],
+  "google_play_aralik": null,
   "hata": {}
  },
  {
@@ -11597,7 +11328,7 @@
   "ad": "Blinkist",
   "paketler": [
    {
-    "ad": "Blinkist Premium (1 Year)",
+    "ad": "Blinkist Premium (1 Yıllık)",
     "donem": "year",
     "eski": 20999,
     "web": null,
@@ -11607,7 +11338,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Blinkist Premium (1 Month)",
+    "ad": "Blinkist Premium (1 Aylık)",
     "donem": "month",
     "eski": 4399,
     "web": null,
@@ -11617,7 +11348,7 @@
     "neden": ""
    },
    {
-    "ad": "Blinkist Premium (1 year, 2. fiyat)",
+    "ad": "Blinkist Premium (1 Yıllık, 2. fiyat)",
     "donem": "year",
     "eski": 45999,
     "web": null,
@@ -11656,7 +11387,7 @@
   "ad": "Smule",
   "paketler": [
    {
-    "ad": "Weekly VIP Access",
+    "ad": "Haftalık VIP Access",
     "donem": "week",
     "eski": 2399,
     "web": null,
@@ -11666,7 +11397,7 @@
     "neden": ""
    },
    {
-    "ad": "Monthly VIP Access",
+    "ad": "Aylık VIP Access",
     "donem": "month",
     "eski": 5899,
     "web": null,
@@ -11715,7 +11446,7 @@
   "ad": "Praktika",
   "paketler": [
    {
-    "ad": "Praktika Premium Annual",
+    "ad": "Praktika Premium Yıllık",
     "donem": "year",
     "eski": 99999,
     "web": null,
@@ -11725,7 +11456,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Praktika Premium, 1 month",
+    "ad": "Praktika Premium, 1 Aylık",
     "donem": "month",
     "eski": 29999,
     "web": null,
@@ -11761,6 +11492,11 @@
     "ad": "Praktika Premium 3 Mon + Trial",
     "fiyat": 89999,
     "neden": "aylık mı yıllık mı belli değil"
+   },
+   {
+    "ad": "Praktika Premium",
+    "fiyat": 39999,
+    "neden": "aylık mı yıllık mı belli değil"
    }
   ],
   "google_play_aralik": [
@@ -11774,63 +11510,49 @@
   "ad": "Speak",
   "paketler": [
    {
-    "ad": "Annual Premium",
+    "ad": "Yıllık Premium",
     "donem": "year",
     "eski": 249999,
     "web": null,
-    "app_store": 249999,
-    "durum": "AYNI",
-    "yeni": 249999,
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
     "neden": ""
    },
    {
-    "ad": "Monthly Premium Plus",
+    "ad": "Aylık Premium Plus",
     "donem": "month",
     "eski": 129999,
     "web": null,
-    "app_store": 129999,
-    "durum": "AYNI",
-    "yeni": 129999,
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
     "neden": ""
    },
    {
-    "ad": "Monthly Subscription",
+    "ad": "Aylık Abonelik",
     "donem": "month",
     "eski": 14499,
     "web": null,
     "app_store": 14499,
     "durum": "AYNI",
     "yeni": 14499,
-    "neden": ""
+    "neden": "App Store'da aynı adla başka fiyat da var"
    }
   ],
-  "yeni_paketler": [
+  "yeni_paketler": [],
+  "belirsiz": [
    {
-    "ad": "Monthly Premium",
-    "donem": "month",
-    "fiyatlar": [
-     15999,
-     59999
-    ]
+    "ad": "Lifetime Membership",
+    "fiyat": 1999999,
+    "neden": "dönem katalogda yok"
    },
    {
-    "ad": "Annual Subscription",
-    "donem": "year",
-    "fiyatlar": [
-     69999,
-     199999
-    ]
-   },
-   {
-    "ad": "Annual Premium Plus",
-    "donem": "year",
-    "fiyatlar": [
-     289999,
-     799999
-    ]
+    "ad": "Launch Special",
+    "fiyat": 59999,
+    "neden": "aylık mı yıllık mı belli değil"
    }
   ],
-  "belirsiz": [],
   "google_play_aralik": [
    14499,
    932999
@@ -11842,7 +11564,7 @@
   "ad": "HelloTalk",
   "paketler": [
    {
-    "ad": "VIP Membership Yearly",
+    "ad": "VIP Üyelik Yıllık",
     "donem": "year",
     "eski": 269900,
     "web": null,
@@ -11852,7 +11574,7 @@
     "neden": ""
    },
    {
-    "ad": "Pro VIP Membership Monthly",
+    "ad": "Pro VIP Üyelik Aylık",
     "donem": "month",
     "eski": 61900,
     "web": null,
@@ -11875,7 +11597,7 @@
   "ad": "YAZIO",
   "paketler": [
    {
-    "ad": "12 months",
+    "ad": "12 Aylık",
     "donem": "year",
     "eski": 41999,
     "web": null,
@@ -11929,7 +11651,7 @@
   "ad": "Badoo",
   "paketler": [
    {
-    "ad": "1 Month Badoo Premium",
+    "ad": "1 Aylık Badoo Premium",
     "donem": "month",
     "eski": 5999,
     "web": null,
@@ -11937,26 +11659,23 @@
     "durum": "AYNI",
     "yeni": 5999,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "7 Days Badoo Premium",
+    "ad": "7 Günlük Premium",
     "donem": "week",
-    "fiyatlar": [
-     1999
-    ]
+    "eski": 1999,
+    "web": null,
+    "app_store": 1999,
+    "durum": "AYNI",
+    "yeni": 1999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Premium",
     "fiyat": 1599,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Premium",
-    "fiyat": 1999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
@@ -11981,7 +11700,7 @@
   "ad": "Transkriptor",
   "paketler": [
    {
-    "ad": "2400 Mins/Month (Annually)",
+    "ad": "2400 Mins/Month (Yıllık)",
     "donem": "year",
     "eski": 499999,
     "web": null,
@@ -11991,7 +11710,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "300 Minutes (Monthly)",
+    "ad": "300 Minutes (Aylık)",
     "donem": "month",
     "eski": 49999,
     "web": null,
@@ -12001,7 +11720,7 @@
     "neden": ""
    },
    {
-    "ad": "2400 Mins (Monthly)",
+    "ad": "2400 Mins (Aylık)",
     "donem": "month",
     "eski": 89999,
     "web": null,
@@ -12011,7 +11730,7 @@
     "neden": ""
    },
    {
-    "ad": "3000 Minutes (Monthly)",
+    "ad": "3000 Minutes (Aylık)",
     "donem": "month",
     "eski": 42999,
     "web": null,
@@ -12021,7 +11740,7 @@
     "neden": ""
    },
    {
-    "ad": "2400 Mins/Month (Yearly)",
+    "ad": "2400 Mins/Month (Yıllık) (2)",
     "donem": "year",
     "eski": 249999,
     "web": null,
@@ -12029,25 +11748,19 @@
     "durum": "AYNI",
     "yeni": 249999,
     "neden": "App Store'da aynı adla başka fiyat da var"
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
     "ad": "300 Minutes/Month (Yearly)",
     "donem": "year",
-    "fiyatlar": [
-     299999
-    ]
-   },
-   {
-    "ad": "2400 Minutes (Monthly)",
-    "donem": "month",
-    "fiyatlar": [
-     44999,
-     99999
-    ]
+    "eski": 299999,
+    "web": null,
+    "app_store": null,
+    "durum": "OKUNAMADI",
+    "yeni": null,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    7999,
@@ -12060,7 +11773,7 @@
   "ad": "Gamma",
   "paketler": [
    {
-    "ad": "Plus Monthly",
+    "ad": "Plus Aylık",
     "donem": "month",
     "eski": 59999,
     "web": null,
@@ -12070,7 +11783,7 @@
     "neden": ""
    },
    {
-    "ad": "Plus Annual",
+    "ad": "Plus Yıllık",
     "donem": "year",
     "eski": 599999,
     "web": null,
@@ -12078,31 +11791,39 @@
     "durum": "AYNI",
     "yeni": 599999,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "Ultra Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     499999
-    ]
-   },
-   {
-    "ad": "Pro Annual",
-    "donem": "year",
-    "fiyatlar": [
-     1199999
-    ]
    },
    {
     "ad": "Pro Monthly",
     "donem": "month",
-    "fiyatlar": [
-     129999
-    ]
+    "eski": 129999,
+    "web": null,
+    "app_store": 129999,
+    "durum": "AYNI",
+    "yeni": 129999,
+    "neden": ""
+   },
+   {
+    "ad": "Pro Annual",
+    "donem": "year",
+    "eski": 1199999,
+    "web": null,
+    "app_store": 1199999,
+    "durum": "AYNI",
+    "yeni": 1199999,
+    "neden": ""
+   },
+   {
+    "ad": "Ultra Monthly",
+    "donem": "month",
+    "eski": 499999,
+    "web": null,
+    "app_store": 499999,
+    "durum": "AYNI",
+    "yeni": 499999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    29999,
@@ -12115,18 +11836,23 @@
   "ad": "Speechify",
   "paketler": [
    {
-    "ad": "Premium Monthly",
+    "ad": "Premium Aylık",
     "donem": "month",
     "eski": 29999,
     "web": null,
     "app_store": 29999,
     "durum": "AYNI",
     "yeni": 29999,
-    "neden": ""
+    "neden": "App Store'da aynı adla başka fiyat da var"
    }
   ],
   "yeni_paketler": [],
   "belirsiz": [
+   {
+    "ad": "Premium Quarterly",
+    "fiyat": 124999,
+    "neden": "dönem katalogda yok"
+   },
    {
     "ad": "Premium",
     "fiyat": 94999,
@@ -12138,22 +11864,7 @@
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Premium",
-    "fiyat": 499999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Premium",
-    "fiyat": 799999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Speechify Library",
-    "fiyat": 149999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "Speechify Library",
+    "ad": "Speechify Pro",
     "fiyat": 199999,
     "neden": "aylık mı yıllık mı belli değil"
    }
@@ -12169,7 +11880,7 @@
   "ad": "Lingokids",
   "paketler": [
    {
-    "ad": "Lingokids Monthly Subscription",
+    "ad": "Lingokids Aylık Abonelik",
     "donem": "month",
     "eski": 19999,
     "web": null,
@@ -12179,7 +11890,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Lingokids Monthly Plan",
+    "ad": "Lingokids Aylık Paket",
     "donem": "month",
     "eski": 9799,
     "web": null,
@@ -12189,7 +11900,7 @@
     "neden": "App Store'da aynı adla başka fiyat da var"
    },
    {
-    "ad": "Plus Yearly Membership",
+    "ad": "Plus Yıllık Üyelik",
     "donem": "year",
     "eski": 58999,
     "web": null,
@@ -12199,16 +11910,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Lingokids Yearly Subscription",
-    "donem": "year",
-    "fiyatlar": [
-     26499,
-     95999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Unlimited Membership",
@@ -12232,7 +11934,7 @@
   "ad": "Bundle",
   "paketler": [
    {
-    "ad": "Annual Subscription",
+    "ad": "Yıllık Abonelik",
     "donem": "year",
     "eski": 38990,
     "web": null,
@@ -12242,7 +11944,7 @@
     "neden": ""
    },
    {
-    "ad": "Weekly Subscription",
+    "ad": "Haftalık Abonelik",
     "donem": "week",
     "eski": 1899,
     "web": null,
@@ -12250,39 +11952,29 @@
     "durum": "AYNI",
     "yeni": 1899,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
-   {
-    "ad": "Monthly Subscription",
-    "donem": "month",
-    "fiyatlar": [
-     2490,
-     3899
-    ]
    },
    {
-    "ad": "Bundle Premium Yıllık",
+    "ad": "Premium",
+    "donem": "month",
+    "eski": 2699,
+    "web": null,
+    "app_store": 2699,
+    "durum": "AYNI",
+    "yeni": 2699,
+    "neden": ""
+   },
+   {
+    "ad": "Premium (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     27499
-    ]
-   },
-   {
-    "ad": "Bundle Premium Aylık",
-    "donem": "month",
-    "fiyatlar": [
-     2699
-    ]
-   },
-   {
-    "ad": "Bundle Premium – Özel Fırsat",
-    "donem": "month",
-    "fiyatlar": [
-     3899
-    ]
+    "eski": 27499,
+    "web": null,
+    "app_store": 27499,
+    "durum": "AYNI",
+    "yeni": 27499,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    399,
@@ -12485,7 +12177,7 @@
   "ad": "Adobe Illustrator (iPad)",
   "paketler": [
    {
-    "ad": "Illustrator on iPad (aylık, iOS)",
+    "ad": "Illustrator on iPad (aylık)",
     "donem": "month",
     "eski": 6699,
     "web": null,
@@ -12495,7 +12187,7 @@
     "neden": ""
    },
    {
-    "ad": "Illustrator on iPad (yıllık, iOS)",
+    "ad": "Illustrator on iPad (yıllık)",
     "donem": "year",
     "eski": 84999,
     "web": null,
@@ -12755,7 +12447,7 @@
     "neden": ""
    },
    {
-    "ad": "Firefly Mobile Monthly (iOS)",
+    "ad": "Firefly Mobile Aylık",
     "donem": "month",
     "eski": 22999,
     "web": null,
@@ -12765,7 +12457,7 @@
     "neden": ""
    },
    {
-    "ad": "Firefly Mobile Yearly (iOS)",
+    "ad": "Firefly Mobile Yıllık",
     "donem": "year",
     "eski": 229999,
     "web": null,
@@ -12785,7 +12477,7 @@
   "ad": "Photoshop Express",
   "paketler": [
    {
-    "ad": "Photoshop Express Monthly (iOS)",
+    "ad": "Photoshop Express Aylık",
     "donem": "month",
     "eski": 3299,
     "web": null,
@@ -12795,7 +12487,7 @@
     "neden": ""
    },
    {
-    "ad": "Ps Express + Adobe Express (yıllık, iOS)",
+    "ad": "Ps Express + Adobe Express (yıllık)",
     "donem": "year",
     "eski": 199999,
     "web": null,
@@ -12843,8 +12535,8 @@
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
-    "ad": "Ps Express + Adobe Express : M",
-    "fiyat": 22999,
+    "ad": "Ps Express + Adobe Express : Y",
+    "fiyat": 229999,
     "neden": "aylık mı yıllık mı belli değil"
    }
   ],
@@ -12859,7 +12551,7 @@
   "ad": "Adobe Scan",
   "paketler": [
    {
-    "ad": "Adobe Scan Plus - Monthly (iOS)",
+    "ad": "Adobe Scan Plus - Aylık",
     "donem": "month",
     "eski": 14999,
     "web": null,
@@ -12869,7 +12561,7 @@
     "neden": ""
    },
    {
-    "ad": "Adobe Scan Plus - Yearly (iOS)",
+    "ad": "Adobe Scan Plus - Yıllık",
     "donem": "year",
     "eski": 59999,
     "web": null,
@@ -12877,17 +12569,19 @@
     "durum": "AYNI",
     "yeni": 59999,
     "neden": ""
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
-    "ad": "Scan premium -monthly",
+    "ad": "Premium",
     "donem": "month",
-    "fiyatlar": [
-     7299
-    ]
+    "eski": 7299,
+    "web": null,
+    "app_store": 7299,
+    "durum": "AYNI",
+    "yeni": 7299,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Adobe Scan Premium",
@@ -12951,22 +12645,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Donate 6 EUR/USD a month",
-    "donem": "month",
-    "fiyatlar": [
-     3499
-    ]
-   },
-   {
-    "ad": "Donate 3 EUR/USD a month",
-    "donem": "month",
-    "fiyatlar": [
-     1699
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "Windy Premium",
@@ -12985,7 +12664,7 @@
   "ad": "The Weather Channel",
   "paketler": [
    {
-    "ad": "Premium (aylık, iOS)",
+    "ad": "Premium (aylık)",
     "donem": "month",
     "eski": 3399,
     "web": null,
@@ -12995,7 +12674,7 @@
     "neden": ""
    },
    {
-    "ad": "Reklamsız / Ad Free (aylık, iOS)",
+    "ad": "Reklamsız / Ad Free (aylık)",
     "donem": "month",
     "eski": 4699,
     "web": null,
@@ -13005,7 +12684,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Reklamsız / Ad Free (yıllık, iOS)",
+    "ad": "Reklamsız / Ad Free (yıllık)",
     "donem": "year",
     "eski": 22999,
     "web": null,
@@ -13015,38 +12694,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "Premium Annual",
-    "donem": "year",
-    "fiyatlar": [
-     19999,
-     129999,
-     149999
-    ]
-   },
-   {
-    "ad": "Legacy Monthly",
-    "donem": "month",
-    "fiyatlar": [
-     599
-    ]
-   },
-   {
-    "ad": "Legacy Annual",
-    "donem": "year",
-    "fiyatlar": [
-     79999
-    ]
-   },
-   {
-    "ad": "1 Year Auto-Renew $29.99 Premium",
-    "donem": "year",
-    "fiyatlar": [
-     149999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [],
   "google_play_aralik": [
    619,
@@ -13059,7 +12707,7 @@
   "ad": "Windy.app",
   "paketler": [
    {
-    "ad": "WINDY PRO (aylık, iOS)",
+    "ad": "WINDY PRO (aylık)",
     "donem": "month",
     "eski": 11999,
     "web": null,
@@ -13067,17 +12715,19 @@
     "durum": "AYNI",
     "yeni": 11999,
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
-   }
-  ],
-  "yeni_paketler": [
+   },
    {
     "ad": "WINDY PRO access",
     "donem": "year",
-    "fiyatlar": [
-     149999
-    ]
+    "eski": 149999,
+    "web": null,
+    "app_store": 149999,
+    "durum": "AYNI",
+    "yeni": 149999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "WINDY PRO account",
@@ -13097,11 +12747,6 @@
    {
     "ad": "WINDY PRO account",
     "fiyat": 119999,
-    "neden": "aylık mı yıllık mı belli değil"
-   },
-   {
-    "ad": "WINDY PRO account",
-    "fiyat": 149999,
     "neden": "aylık mı yıllık mı belli değil"
    },
    {
@@ -13131,7 +12776,7 @@
   "ad": "AccuWeather",
   "paketler": [
    {
-    "ad": "AccuWeather Premium (aylık, iOS)",
+    "ad": "AccuWeather Premium (aylık)",
     "donem": "month",
     "eski": 4999,
     "web": null,
@@ -13141,7 +12786,7 @@
     "neden": ""
    },
    {
-    "ad": "AccuWeather Premium (yıllık, iOS)",
+    "ad": "AccuWeather Premium (yıllık)",
     "donem": "year",
     "eski": 39999,
     "web": null,
@@ -13151,7 +12796,7 @@
     "neden": ""
    },
    {
-    "ad": "AccuWeather Premium+ (aylık, iOS)",
+    "ad": "AccuWeather Premium+ (aylık)",
     "donem": "month",
     "eski": 22999,
     "web": null,
@@ -13161,16 +12806,7 @@
     "neden": ""
    }
   ],
-  "yeni_paketler": [
-   {
-    "ad": "AccuWeather Premium+ (Annual)",
-    "donem": "year",
-    "fiyatlar": [
-     129999,
-     149999
-    ]
-   }
-  ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "AccuWeather Premium+ Family Plan",
@@ -13189,7 +12825,7 @@
   "ad": "Hava Durumu Radar",
   "paketler": [
    {
-    "ad": "Reklamsız (Ad-free) aylık, iOS",
+    "ad": "Reklamsız (Ad-free) aylık",
     "donem": "month",
     "eski": 2699,
     "web": null,
@@ -13199,7 +12835,7 @@
     "neden": "fiyat App Store'da var, paket adı farklı yazılmış"
    },
    {
-    "ad": "Reklamsız (Ad-free) yıllık, iOS",
+    "ad": "Reklamsız (Ad-free) yıllık",
     "donem": "year",
     "eski": 17999,
     "web": null,
@@ -13220,23 +12856,29 @@
  {
   "id": "Shahid",
   "ad": "Shahid",
-  "paketler": [],
-  "yeni_paketler": [
+  "paketler": [
    {
-    "ad": "VIP | Sports",
+    "ad": "VIP Sports",
     "donem": "month",
-    "fiyatlar": [
-     30999
-    ]
+    "eski": 30999,
+    "web": null,
+    "app_store": 30999,
+    "durum": "AYNI",
+    "yeni": 30999,
+    "neden": ""
    },
    {
-    "ad": "VIP | Sports",
+    "ad": "VIP Sports (yıllık)",
     "donem": "year",
-    "fiyatlar": [
-     329999
-    ]
+    "eski": 329999,
+    "web": null,
+    "app_store": 329999,
+    "durum": "AYNI",
+    "yeni": 329999,
+    "neden": ""
    }
   ],
+  "yeni_paketler": [],
   "belirsiz": [
    {
     "ad": "VIP",
