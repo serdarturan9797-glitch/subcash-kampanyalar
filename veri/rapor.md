@@ -1,6 +1,6 @@
-# Abonelik kampanyaları (69 etkin)
+# Abonelik kampanyaları (74 etkin)
 
-Toplama: 2027-01-02T01:32:45 · biten: 50 · elenen (abonelikle ilgisiz): 618 · denetimde elenen: 4
+Toplama: 2027-01-02T16:44:21 · biten: 43 · elenen (abonelikle ilgisiz): 607 · denetimde elenen: 4
 
 ## Denetim: yayına çıkmayanlar
 
@@ -25,11 +25,11 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - ⚠️ Vodafone · Sınırsız ChatGPT Paketi ([kaynak](https://www.vodafone.com.tr/kampanyalar/chatgpt-kampanyasi))
 - ⚠️ Vodafone · 3 Ay Amazon Prime Üyeliği Vodafone'dan ([kaynak](https://www.vodafone.com.tr/kampanyalar/amazon-prime-uyeliginiz-ilk-3-ay-vodafonedan))
 
-## Bakılacak şartlar (0)
+## Bakılacak şartlar (1)
 
 Şart olabilecek ama tanınmayan cümleler. Bakılınca izi toplayici/sart_bakilanlar.json'a yazılır, bir daha çıkmaz.
 
-- yok
+- ❔ Pazarama · Yeni Plus'lıların İlk Siparişine Özel 1 Aylık TV+ Premium Ayrıcalığı Hediye!: “Kampanyadan yalnızca yeni Pazarama Plus üyesi olmuş ve ilk siparişini verenler faydalanabilir.” `fe084904dd47` ([kaynak](https://www.pazarama.com/pazarama-plus/kampanya/detay/yeni-pluslilara-tvplus-premiumx-hbo-max-hediye))
 
 ## Uygulamada karşılığı olmayan servis adları
 
@@ -130,6 +130,16 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Ön koşul:** 2003 yılı veya sonrasında doğmuş olmanız ve sistemlerimizdeki çalışma durumunuzun “Öğrenci” olarak gözükmesi,
 - **Kart:** Kampanya sadece sistemlerimizdeki çalışma durumu “Öğrenci” olan ve 01.01.2003 ve sonrasında doğan müşterilerimiz için geçerlidir. Encard Genç ile yapılan harcamalar kampanya kapsamında değildir.
 - [Kaynak](https://www.enpara.com/kampanyalar/ogrenci-kampanyasi)
+
+### Hadi · Dijital Platform ve Yapay Zeka Ödemelerinde %50’ye Varan İade Hadi Black Kredi Kartın’dan!
+- **Servisler:** YouTube Premium, Disney+, Netflix, Spotify, Max, ChatGPT, Gemini, tabii, Exxen, MUBI, GAİN, TOD
+- **Ödül:** NAKIT %50 · ayda en çok 500 TL; işlem başı en çok 50 TL · yenilenme: aylik
+- **Dönem:** 2027-01-01 → 2027-01-31 · **İade:** ertesi ayın 15. iş günü
+- **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
+- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor)
+- **Şartlar:** önce katıl
+- ⚠️ **Kontrol:** kanal belirsiz
+- [Kaynak](https://tombankhadi.com/kampanyalar/dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade)
 
 ### Hayat Finans · Dijital Üyeliklerde Nakit İade Fırsatı!
 - **Servisler:** tabii, Spotify, Netflix, ChatGPT, Max, YouTube Premium, TOD, Disney+, Amazon Prime, Claude
@@ -274,6 +284,30 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Kart:** ON Kredi Kartı ChatGPT Kampanyası ON Kredi Kartı Sağlık Sonradan Taksitlendirme Kampanyası ON Kredi Kartı Otomatik Fatura Ödeme Kampanyası ON Extra Bellona Kampanyası Troy Club Üyelerine Özel Kampanya
 - [Kaynak](https://on.com.tr/kampanyalar/on-kredi-karti-chatgpt-kampanyasi)
 
+### Papara · App Store / Play Store
+- **Servisler:** — · mağaza: App Store, Google Play
+- **Ödül:** NAKIT %25 · ayda en çok 50 TL; 200 TL harcamaya kadar · yenilenme: aylik
+- **Dönem:** 2027-01-01 → 2027-01-31 · **İade:** hemen
+- **Kanal:** App Store, Google Play — Kampanyanın App Store ve Google Play için ayrı sayfaları var; burada birleştirildi
+- **Ön koşul:** Kazanmak için Aralık ve Ocak aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.
+- [Kaynak](https://www.papara.com/cashback/app-store)
+
+### Papara · Platform Cashback
+- **Servisler:** Amazon Prime, Netflix, YouTube Premium, Spotify, Disney+, Max, tabii, Exxen, TOD
+- **Ödül:** NAKIT %50 · ayda en çok 150 TL; 300 TL harcamaya kadar · yenilenme: aylik
+- **Dönem:** 2027-01-01 → 2027-01-31 · **İade:** hemen
+- **Kanal:** web/uygulama — Yalnız servisin web sitesinden ödemeler sayılır
+- **Ön koşul:** Kazanmak için Aralık ve Ocak aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.
+- [Kaynak](https://www.papara.com/cashback/platform-cashback)
+
+### Papara · Yapay Zeka Cashback
+- **Servisler:** Google One, ChatGPT, Claude
+- **Ödül:** NAKIT %20 · ayda en çok 300 TL; 1.500 TL harcamaya kadar · yenilenme: aylik
+- **Dönem:** 2027-01-01 → 2027-01-31 · **İade:** hemen
+- **Kanal:** web/uygulama — Yalnız servisin web sitesinden ödemeler sayılır
+- **Ön koşul:** Kazanmak için Aralık ve Ocak aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.
+- [Kaynak](https://www.papara.com/cashback/yapay-zeka-cashback)
+
 ### Paraf · Paraf Körfez Kredi Kart Sahibi ilk 10.000 müşteriye 1 yıl geçerli TOD Kocaelispor Taraftar Paketi hediye!
 - **Servisler:** TOD
 - **Ödül:** BEDAVA_DONEM ? · kişi başı bir kez
@@ -390,6 +424,16 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - **Şartlar:** önce katıl, ödeme: Faturana Yansıt (Turkcell hattı), Turkcell müşterisi
 - ⚠️ **Kontrol:** kanal belirsiz, iade zamanı
 - [Kaynak](https://paycell.com.tr/kampanyalar/xbox-game-pass-aboneliginizin-225-tl-si-paycellden)
+
+### Pazarama · Yeni Plus'lıların İlk Siparişine Özel 1 Aylık TV+ Premium Ayrıcalığı Hediye!
+- **Servisler:** TV+, Max
+- **Ödül:** BEDAVA_DONEM ? · sınır yok/okunamadı
+- **Dönem:** 2026-12-28 → 2027-01-03 · **İade:** ?
+- **Kanal:** belirsiz — Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor
+- **Sorulacak:** Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play); Kampanyaya katıldın mı? (bu kampanya katılım istiyor); Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)
+- **Şartlar:** önce katıl, kişi başına
+- ⚠️ **Kontrol:** ödül değeri, kanal belirsiz, iade zamanı
+- [Kaynak](https://www.pazarama.com/pazarama-plus/kampanya/detay/yeni-pluslilara-tvplus-premiumx-hbo-max-hediye)
 
 ### TEB · Dijital Platformlarda %50 Puan Fırsatı!
 - **Servisler:** YouTube Premium, Amazon Prime, beIN CONNECT, Apple Music, Netflix, Spotify, TV+, S Sport+, ChatGPT, Deezer, iTunes, Max, Exxen, Fizy, MUBI, GAİN, Xbox Game Pass
@@ -732,7 +776,6 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 ## Elenenler
 
 - Papara · CarrefourSA (servis yok)
-- Papara · 10. Yıl Cashback (servis yok)
 - Papara · Market Cashback (başlık ilgisiz)
 - Papara · Kahve Cashback (başlık ilgisiz)
 - Papara · İnternet & TV Faturası (servis yok)
@@ -839,7 +882,6 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Maximum · Kültür ve Eğlence Harcamalarınıza Maximum Fırsatlar (servis yok)
 - Maximum · Maximum'dan MACFit’te 1000 TL İndirim Fırsatı! (servis yok)
 - Maximum · Maximum Eğlence Günleri (servis yok)
-- Axess · CarrefourSA’nın dijital cüzdanı Payfour’dan tek seferde yapacağınız 3.000 TL ve üzeri ilk yüklemenize 150 TL chip-para! (servis yok)
 - Axess · Kampanyalar (servis yok)
 - QNB · QNB Dijital Ödeme Çözümleriyle 750 TL İndirim Fırsatı! (servis yok)
 - QNB · Trendyol'da peşin fiyatına 6 taksit! (başlık ilgisiz)
@@ -858,20 +900,20 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - N Kolay · N Kolay kartınla ara tatile özel eğlence harcamana %10 iade! (servis yok)
 - N Kolay · N Kolay kartınla ara tatile özel eğlence harcamana %10 hediye! (servis yok)
 - N Kolay · N Kolay sanal kart ile ara tatile özel eğlence harcamana %10 hediye! (servis yok)
-- Hadi · A101’de her alışverişte %1'e varan nakit iade! (servis yok)
+- Hadi · Market Harcamalarına %10’a Varan İade! (başlık ilgisiz)
+- Hadi · Giyim Alışverişlerinde Vade Farksız 6 Taksit! (başlık ilgisiz)
+- Hadi · Enterprise’da Anında %30 İndirim! (servis yok)
 - Hadi · Kart borcunu güvence altına al, gülüşüne değer kat! (başlık ilgisiz)
 - Hadi · Yeni yatırım hesabına hisse işlemlerinde %0 komisyon! (servis yok)
 - Hadi · Kredi Kartın ile Altın Birikimine Gümüş Hediye! (başlık ilgisiz)
 - Hadi · Davet Et, Kazan! 2.000 TL’ye Varan A101 Hediye Bakiye Kazan! (başlık ilgisiz)
 - Hadi · Akaryakıt Harcamalarına 500 TL’ye Varan İade! (başlık ilgisiz)
-- Hadi · Market Harcamalarına 1.000 TL’ye Varan İade! (başlık ilgisiz)
 - Hadi · POS’tan QR Kredi Binlerce Noktada Yanında! Üstelik 24 Aya Varan Taksitle! (başlık ilgisiz)
 - Hadi · Hadi Alışveriş Kredisi Sağlık Kampanyaları (servis yok)
 - Hadi · Mağazadan Alışveriş Kredisi Cep Telefonu & Elektronik Kampanyaları (başlık ilgisiz)
 - Hadi · Mağazadan Alışveriş Kredisi Beyaz Eşya Kampanyaları (başlık ilgisiz)
 - Hadi · Hadi Alışveriş Kredisi Eğitim Kampanyaları (servis yok)
 - Hadi · Mağazadan Alışveriş Kredisi Mobilya Kampanyaları (başlık ilgisiz)
-- Hadi · Giyim Alışverişlerinde Vade Farksız 3 Taksit! Çok Kazananlar Kulübü’ne Özel Vade Farksız 6 Taksit! (başlık ilgisiz)
 - Hadi · Cep telefonlarında Çok Kazananlar Kulübü’ne Özel Hadi Alışveriş Kredisi %2,99 Kredi Oranı Fırsatı! (servis yok)
 - Hadi · Hadi Veresiye Çok Kazananlar Kulübüne Özel %2,99 Kredi Oran Fırsatı! (servis yok)
 - Hadi · Hadi Black Kredi Kartı ile Zorlu PSM'nin düzenlediği etkinliklerde %20 indirim! (servis yok)
@@ -884,9 +926,6 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Hadi · Ücretsiz ve Vade Farksız Taksitli Nakit Avans! (başlık ilgisiz)
 - Hadi · Çok Kazananlar Kulübü’ne yeniden katıl, 1.000 TL’ye varan hediye bakiye kazan! (servis yok)
 - Hadi · Sana Özel! Hadi Banka Kartınla 200 TL’ye kadar nakit iade! (servis yok)
-- Hadi · A101’lerde meyve sebze alışverişlerinde %2,5 nakit iade! (servis yok)
-- Hadi · English Home alışverişlerinde %10 nakit iade! (servis yok)
-- Hadi · Eve alışverişlerinde %10 nakit iade! (servis yok)
 - Hadi · Kahvelerin Hadi Kartı’ndan! (GEÇMŞİ KAMPANYA) (başlık ilgisiz)
 - Getirfinans · yeni yıl çekilişi başladı! (servis yalnız anılmış)
 - Getirfinans · getirmarket ve bitaksi'de %3 getirpara (başlık ilgisiz)
@@ -1104,15 +1143,12 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - Getirfinans · ₺500 işlemine ₺500 getirpara hediye! (servis yok)
 - Getirfinans · GetirAraç'ta 1.000 TL indirim (servis yok)
 - Getirfinans · bu hafta dondurmalar getirfinans'tan! (servis yok)
-- İstanbulkart · İstanbulkart Plus’ı Ücretsiz Al!❤️ (servis yok)
-- İstanbulkart · İstanbulkart Plus’a Özel İlk 2 Geçişin İade! (servis yok)
 - İstanbulkart · İstanbulkart Plus’la BİM’de 200 TL’ye varan iade! (servis yok)
 - İstanbulkart · Yeme-içme harcamalarında %10 iade kazan! (servis yok)
 - İstanbulkart · Lansmana Özel Ulaşım Geçişin Nakit İade! (servis yok)
 - İstanbulkart · Kitap Alışverişine İstanbulkart Plus’la %30 İade! 📚 (servis yok)
 - İstanbulkart · İstanbulkart Plus’tan İBB Şehir Tiyatroları’nda %20 Nakit İade! (servis yok)
 - İstanbulkart · İstanbul Halk Ekmek Büfeleri’nde İstanbulkart’a %15 İade Fırsatı! 🥖 (servis yok)
-- İstanbulkart · İstanbulkart Plus’tan LC Waikiki Online’da 500 TL İndirim! (servis yok)
 - İstanbulkart · İstanbulkart Plus Kapına Ücretsiz Gelsin! (servis yok)
 - İstanbulkart · 1.500 TL ve 2.000 TL'lik Yüklemelerinde İşlem Ücreti Bizden! (servis yok)
 - İstanbulkart · İstanbulkart Plus ile Beltur Lezzetlerinde %10 Nakit İade! (servis yok)
@@ -1324,28 +1360,25 @@ Kaynak başlangıç da bitiş de yazmıyor: çoğu süresiz teklif, ama kampanya
 - American Express · Yurt dışı harcamalarınıza 5.000 TL indirim! (başlık ilgisiz)
 - American Express · Yurt dışı harcamalarınıza 2.500 TL indirim! (başlık ilgisiz)
 - Opet · Fasty Match Oyun Kampanyası (servis yok)
-- Pazarama · Banka Puanlarını İlk Kez Pazarama’ya Aktar, Aktardığın Puanına Ek 3 Katı Bizden Hediye! (servis yalnız anılmış)
-- Pazarama · Maximum Kart'ınızla Pazarama'dan yapacağınız alışverişlerinizde anında %3 PazaramaPuan (servis yalnız anılmış)
-- Pazarama · VDFPAY200 Kupon Koduyla Vodafone Pay Ödemelerinde 200 TL İndirim Seni Bekliyor! (servis yalnız anılmış)
-- Pazarama · Pazarama'da 400 TL Jest Lira ve 6 Taksit Fırsatı (başlık ilgisiz)
-- Pazarama · 1-31 Aralık 2026 tarihleri arasında Pazarama'dan tek seferde yapacağınız 3.000 TL ve üzeri ilk alışverişinize 350 TL PazaramaPuan! (servis yalnız anılmış)
-- Pazarama · SELAM200 Kupon Kodu ile İlk Alışverişinde 500 TL ve üzeri alışverişe 200 TL İndirim Seni Bekliyor! (servis yalnız anılmış)
-- Pazarama · PLUS200 Kupon Kodu ile Plus'lı İlk Siparişine Özel Alt Limitsiz 200 TL İndirim Seni Bekliyor! (servis yalnız anılmış)
+- Pazarama · Maximum Kart'ınızla Pazarama'dan yapacağınız her alışverişinizde anında %3 PazaramaPuan (servis yok)
+- Pazarama · Pazarama’da Ailekart ile Ödemelere %4 Nakit İade + Seçili Satıcılarda Ekstra %4 Anında İndirim Fırsatı! (servis yok)
+- Pazarama · Banka Puanlarını İlk Kez Pazarama’ya Aktar, Aktardığın Puanına Ek 3 Katı Bizden Hediye! (servis yok)
+- Pazarama · Pazarama'dan tek seferde yapacağınız 3.000 TL ve üzeri ilk alışverişinize 350 TL PazaramaPuan! (servis yok)
+- Pazarama · PAZARAMA’DA 400 TL JEST LİRA VE 6 TAKSİT (başlık ilgisiz)
 - Pazarama · Pazarama Plus'lılara Biletix'te %50'ye varan İndirim (başlık ilgisiz)
-- Pazarama · Anadolu Hayat Emeklilik müşterilerine özel, Anadolu Sigorta poliçelerinde %35’e varan indirimler Pazarama Sigorta’da! (başlık ilgisiz)
-- Pazarama · Bireysel emeklilik yaptırın, 10.000 TL’ye kadar katkı payı kazanın! (servis yok)
-- Pazarama · BES'te Çifte Kazanç (servis yalnız anılmış)
-- Pazarama · Puanlarını Aktarma Fırsatı (servis yalnız anılmış)
-- Pazarama · Çocuğunun Geleceğini Planlayan BES Model Oluyor (servis yalnız anılmış)
-- Pazarama · Pazarama'da Pluxee Yemek Kartıyla Alışveriş Fırsatı (servis yalnız anılmış)
-- Pazarama · Pazarama Plus üyelerine özel binbin Scooter'da 150 TL İndirim (servis yok)
-- Pazarama · Pluslılara Vizavis'te Vize Hazırlık Paketlerinde %40 İndirim (servis yok)
+- Pazarama · Puanlarını Aktarma Fırsatı (servis yok)
 - Pazarama · Pluslılara Özel Nota Çiçek'te %20 İndirim (servis yok)
 - Pazarama · Pluslılara Özel Bambu Çiçek'te %20 İndirim (servis yok)
-- Pazarama · Pluslılara Özel eSimBooking'te %40 İndirim (servis yalnız anılmış)
+- Pazarama · Pluslılara Kahve Dünyası'nda Kahve Bizden (başlık ilgisiz)
+- Pazarama · Pluslılara Özel eSimBooking'te %40 İndirim (servis yok)
 - Pazarama · Pluslılara Özel eSimBooking'te 4 USD Hediye (servis yok)
-- Pazarama · Vodafone Pay ile Faturana Yansıt ödeme seçeneği ile yapılacak 500 TL ve üzeri harcamalara özel 150 TL indirim! (servis yalnız anılmış)
-- Pazarama · Pluxee ile Ödeme Ayrıcalığı Pazarama’da! (servis yalnız anılmış)
+- Pazarama · SELAM200 Kupon Kodu ile İlk Alışverişinde 500 TL ve üzeri alışverişe 200 TL İndirim Seni Bekliyor! (servis yok)
+- Pazarama · PLUS200 Kupon Kodu ile Plus'lı İlk Siparişine Özel Alt Limitsiz 200 TL İndirim Seni Bekliyor! (servis yok)
+- Pazarama · Aylık BES Prime Emeklilik Planı yaptırın, 20.000 TL’ye kadar katkı payı kazanın! (servis yok)
+- Pazarama · Plus'a özel Kasko Sigortası'nda %15 Hediye Çeki (başlık ilgisiz)
+- Pazarama · Sağlık Sigortası'nda 15.000 TL'ye varan Hediye Çeki (başlık ilgisiz)
+- Pazarama · Güvenceni Seç %10 Hediye Çekini Kap (servis yok)
+- Pazarama · Pluxee ile Ödeme Ayrıcalığı Pazarama’da! (servis yok)
 - Chippin · Beko'da %3 ChipPuan toplamda 4.800 TL'ye varan puan hediye (servis yok)
 - Chippin · Ocak ayı boyunca Beko'da seçili ürün alışverişlerine 2.500 TL'ye varan ChipPuan (servis yok)
 - Chippin · Ocak ayı boyunca Arçelik'te seçili ürün alışverişlerine 2.500 TL'ye varan ChipPuan (servis yok)

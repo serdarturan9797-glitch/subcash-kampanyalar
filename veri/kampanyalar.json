@@ -1,7 +1,280 @@
 {
  "surum": 1,
- "uretim": "2027-01-02T01:32:45",
+ "uretim": "2027-01-02T16:44:21",
  "kampanyalar": [
+  {
+   "id": "papara:app-store",
+   "kurum": "Papara",
+   "baslik": "App Store / Play Store",
+   "kaynak": "https://www.papara.com/cashback/app-store",
+   "gorsel": null,
+   "servisler": [],
+   "magaza_kampanyasi": [
+    "app_store",
+    "google_play"
+   ],
+   "servis_belirsiz": false,
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 25.0,
+    "tutar": null,
+    "kademeler": []
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 50.0,
+    "islem_tavani": null,
+    "harcama_tabani": 200.0,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK",
+    "limit_kime": null,
+    "ortak_limit": false
+   },
+   "donem": {
+    "baslangic": "2027-01-01",
+    "bitis": "2027-01-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "app_store",
+     "google_play"
+    ],
+    "yalniz_web": false,
+    "not": "Kampanyanın App Store ve Google Play için ayrı sayfaları var; burada birleştirildi",
+    "belirsiz": false
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "odeme_yoluna_yeni": false,
+    "on_kosul": "Kazanmak için Aralık ve Ocak aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.",
+    "kart_notu": null,
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "HARCAMA",
+      "kimlik": "harcama:2ay:750",
+      "soru": "Papara Card ile iki ayda toplam en az 750 TL harcıyor musun?",
+      "cumle": "Kazanmak için Aralık ve Ocak aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+     }
+    ]
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "App Store",
+    "Dijital Ürünler",
+    "Her ay 50 TL anında nakit kazan",
+    "1 Ocak - 31 Ocak",
+    "App Store’da Papara Card’ın ile yapacağın toplam 200 TL’ye kadar olan harcamanın %25 'i hesabına anında nakit olarak geçer.",
+    "Kazanmak için Aralık ve Ocak aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+   ],
+   "sorulacak": [],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "mağaza",
+   "kopyalar": [
+    "papara:play-store"
+   ],
+   "kaynaklar": [
+    "https://www.papara.com/cashback/app-store",
+    "https://www.papara.com/cashback/play-store"
+   ]
+  },
+  {
+   "id": "papara:platform-cashback",
+   "kurum": "Papara",
+   "baslik": "Platform Cashback",
+   "kaynak": "https://www.papara.com/cashback/platform-cashback",
+   "gorsel": null,
+   "servisler": [
+    "Amazon Prime",
+    "Netflix",
+    "YouTube Premium",
+    "Spotify",
+    "Disney+",
+    "Max",
+    "tabii",
+    "Exxen",
+    "TOD"
+   ],
+   "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null,
+    "kademeler": []
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 150.0,
+    "islem_tavani": null,
+    "harcama_tabani": 300.0,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK",
+    "limit_kime": null,
+    "ortak_limit": false
+   },
+   "donem": {
+    "baslangic": "2027-01-01",
+    "bitis": "2027-01-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": true,
+    "not": "Yalnız servisin web sitesinden ödemeler sayılır",
+    "belirsiz": false
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "odeme_yoluna_yeni": false,
+    "on_kosul": "Kazanmak için Aralık ve Ocak aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.",
+    "kart_notu": null,
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "HARCAMA",
+      "kimlik": "harcama:2ay:750",
+      "soru": "Papara Card ile iki ayda toplam en az 750 TL harcıyor musun?",
+      "cumle": "Kazanmak için Aralık ve Ocak aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+     }
+    ]
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Platform Cashback",
+    "Platform",
+    "Her ay 150 TL anında nakit kazan",
+    "1 Ocak - 31 Ocak",
+    "Seçili dijital platformlarda Papara Card’ın ile yapacağın toplam 300 TL’ye kadar olan harcamanın %50 ’si hesabına anında nakit olarak geçer.",
+    "YouTube, Netflix, Spotify, Amazon Prime, Disney+, HBO Max, tabii, TOD ve Exxen web siteleri üzerinden yapılan harcamalarda geçerlidir.",
+    "Kazanmak için Aralık ve Ocak aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+   ],
+   "sorulacak": [],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "metin"
+  },
+  {
+   "id": "papara:yapay-zeka-cashback",
+   "kurum": "Papara",
+   "baslik": "Yapay Zeka Cashback",
+   "kaynak": "https://www.papara.com/cashback/yapay-zeka-cashback",
+   "gorsel": null,
+   "servisler": [
+    "Google One",
+    "ChatGPT",
+    "Claude"
+   ],
+   "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 20.0,
+    "tutar": null,
+    "kademeler": []
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 300.0,
+    "islem_tavani": null,
+    "harcama_tabani": 1500.0,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK",
+    "limit_kime": null,
+    "ortak_limit": false
+   },
+   "donem": {
+    "baslangic": "2027-01-01",
+    "bitis": "2027-01-31"
+   },
+   "kanal": {
+    "kanallar": [
+     "direct"
+    ],
+    "yalniz_web": true,
+    "not": "Yalnız servisin web sitesinden ödemeler sayılır",
+    "belirsiz": false
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": false,
+    "kimlik_dogrulama": false,
+    "odeme_yoluna_yeni": false,
+    "on_kosul": "Kazanmak için Aralık ve Ocak aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir.",
+    "kart_notu": null,
+    "birlesmez": false,
+    "sartlar": [
+     {
+      "tur": "HARCAMA",
+      "kimlik": "harcama:2ay:750",
+      "soru": "Papara Card ile iki ayda toplam en az 750 TL harcıyor musun?",
+      "cumle": "Kazanmak için Aralık ve Ocak aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+     }
+    ]
+   },
+   "odeme": {
+    "tip": "HEMEN",
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Yapay Zeka Cashback",
+    "Yapay Zeka",
+    "Her ay 300 TL anında nakit kazan",
+    "1 Ocak - 31 Ocak",
+    "Seçili yapay zeka üyeliklerinde Papara Card’ın ile yapacağın toplam 1.500 TL’ye kadar olan harcamanın %20 ’si hesabına anında nakit olarak geçer.",
+    "ChatGPT, Claude ve Google One web siteleri üzerinden yapılan harcamalarda geçerlidir.",
+    "Kazanmak için Aralık ve Ocak aylarında Papara Card ile toplamda en az 750 TL harcama yapman gerekir."
+   ],
+   "sorulacak": [],
+   "kontrol": [],
+   "bitti": false,
+   "ilgi": "genel"
+  },
   {
    "id": "paycell:ubisoft-keyfini-paycell-ile-katla",
    "kurum": "Paycell",
@@ -4975,6 +5248,113 @@
    "ilgi": "genel"
   },
   {
+   "id": "hadi:dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade",
+   "kurum": "Hadi",
+   "baslik": "Dijital Platform ve Yapay Zeka Ödemelerinde %50’ye Varan İade Hadi Black Kredi Kartın’dan!",
+   "kaynak": "https://tombankhadi.com/kampanyalar/dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade",
+   "gorsel": null,
+   "servisler": [
+    "YouTube Premium",
+    "Disney+",
+    "Netflix",
+    "Spotify",
+    "Max",
+    "ChatGPT",
+    "Gemini",
+    "tabii",
+    "Exxen",
+    "MUBI",
+    "GAİN",
+    "TOD"
+   ],
+   "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
+   "odul": {
+    "tur": "NAKIT",
+    "birim": "TL",
+    "deger_tipi": "YUZDE",
+    "oran": 50.0,
+    "tutar": null,
+    "kademeler": []
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": 500.0,
+    "islem_tavani": 50.0,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": "AYLIK",
+    "limit_kime": null,
+    "ortak_limit": false
+   },
+   "donem": {
+    "baslangic": "2027-01-01",
+    "bitis": "2027-01-31"
+   },
+   "kanal": {
+    "kanallar": [],
+    "yalniz_web": false,
+    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
+    "belirsiz": true
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "odeme_yoluna_yeni": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false,
+    "sartlar": []
+   },
+   "odeme": {
+    "tip": "ERTESI_AY_GUNU",
+    "gun": 15,
+    "is_gunu": true,
+    "tarih": null
+   },
+   "kosullar": [
+    "Kampanya Bilgileri:",
+    "Hadi Black Kredi Kartın ile yapacağın Netflix, Tabii, Youtube Premium, Gain, Spotify, Disney Plus, Exxen, Mubi, HBO Max, TOD, ChatGPT ve Google Gemini ödemelerinde %50'ye varan iade ile ayda 500 TL iade seni bekliyor!",
+    "Hadi hemen Hadi uygulamasından Hadi Black Kredi Kart sahibi ol, kazanmaya başla!",
+    "Kampanya Detayları:",
+    "Kampanya 1 Ocak 2027 – 31 Ocak 2027 tarihleri arasında yapılacak harcamalarda geçerlidir.",
+    "Kampanyadan yararlanmak için harcama öncesinde Hadi uygulamasında yer alan kampanya sayfasındaki “Katıl” butonuna basılması zorunludur.",
+    "Kampanya; Netflix, Tabii, YouTube Premium, Gain, Spotify, Disney Plus, Exxen, Mubi, HBO Max, TOD, ChatGPT ve Google Gemini abonelik ödemelerinde yapılan harcamaları kapsamaktadır.",
+    "Kampanya katılımı sonrasında Hadi Black Kredi Kartı ile bir takvim ayı içerisinde yapacağın seçili platform ödemelerinde %50 iade ile plaftorm ödemesi başına en fazla 50 TL iade kazanabileceksin.",
+    "Bir takvim ayı içerisinde kazanılabilecek maksimum iade 500 TL ile sınırlıdır.",
+    "Ödül yüklemesi için son ekstrenin minimum ödeme tutarını zamanında ödemelisin.",
+    "Kampanya ödül yüklemeleri ödemenin yapıldığı ayı takiben her ayın 15. İş gününde yapılacaktır.",
+    "Kampanyaya konu dijital platformların üyelik şart ve koşulları ile fiyatlama politikaları ilgili marka ve kurumların yetkisindedir.",
+    "Hadi Black Kredi Kartı sahibi değilsen, Hadi Black Kredi Kartı’na başvurabilirsin. Kredi Kartı başvuruları Banka politikasına göre değerlendirilip, sonuçlandırılacaktır.",
+    "Kampanya kapsamındaki alışverişlerin iptal/iade olması durumlarında, iade kazanılmaz. Önceki dönemden bir kazanım var ise, kazanım tutarı kredi kartına borç olarak yansıtılır.",
+    "HadiBank kampanyayı durdurma, iptal etme, kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
+    "HadiBank kredi kartı limitini kendi politikaları nezdinde özgürce belirleme hakkına sahiptir. Black kart ile ilgili detaylar için tıklayın"
+   ],
+   "sorulacak": [
+    {
+     "kod": "kanal",
+     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
+    },
+    {
+     "kod": "katilim",
+     "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
+    }
+   ],
+   "kontrol": [
+    "kanal belirsiz"
+   ],
+   "bitti": false,
+   "ilgi": "genel"
+  },
+  {
    "id": "i̇stanbulkart:detay?id=2760",
    "kurum": "İstanbulkart",
    "baslik": "İstanbulkart Plus ile Dijital Platform Ödemelerine %50 İade!",
@@ -6928,6 +7308,109 @@
    "ilgi": "servis"
   },
   {
+   "id": "pazarama:yeni-pluslilara-tvplus-premiumx-hbo-max-hediye",
+   "kurum": "Pazarama",
+   "baslik": "Yeni Plus'lıların İlk Siparişine Özel 1 Aylık TV+ Premium Ayrıcalığı Hediye!",
+   "kaynak": "https://www.pazarama.com/pazarama-plus/kampanya/detay/yeni-pluslilara-tvplus-premiumx-hbo-max-hediye",
+   "gorsel": null,
+   "servisler": [
+    "TV+",
+    "Max"
+   ],
+   "magaza_kampanyasi": [],
+   "servis_belirsiz": false,
+   "odul": {
+    "tur": "BEDAVA_DONEM",
+    "birim": "TL",
+    "deger_tipi": null,
+    "oran": null,
+    "tutar": null,
+    "kademeler": []
+   },
+   "limitler": {
+    "toplam_tavan": null,
+    "aylik_tavan": null,
+    "islem_tavani": null,
+    "harcama_tabani": null,
+    "en_az_harcama": null,
+    "tek_islemde": false,
+    "aylik_islem_siniri": null,
+    "musteri_basina_bir_kez": false,
+    "ilk_harcama": false,
+    "yenilenme": null,
+    "limit_kime": "KISI",
+    "ortak_limit": false
+   },
+   "donem": {
+    "baslangic": "2026-12-28",
+    "bitis": "2027-01-03"
+   },
+   "kanal": {
+    "kanallar": [],
+    "yalniz_web": false,
+    "not": "Kaynak ödeme yerini (servisin sitesi / App Store / Google Play) belirtmiyor",
+    "belirsiz": true
+   },
+   "uygunluk": {
+    "yeni_musteri": false,
+    "servise_yeni": false,
+    "odeme_yolu": null,
+    "operator": null,
+    "katilim_gerekli": true,
+    "kimlik_dogrulama": false,
+    "odeme_yoluna_yeni": false,
+    "on_kosul": null,
+    "kart_notu": null,
+    "birlesmez": false,
+    "sartlar": []
+   },
+   "odeme": {
+    "tip": null,
+    "gun": null,
+    "is_gunu": false,
+    "tarih": null
+   },
+   "kosullar": [
+    "Plus Kampanyalarım",
+    "Yeni Plus'lıların İlk Siparişine Özel 1 Aylık TV+ Premium Ayrıcalığı Hediye!",
+    "Kampanyadan yalnızca yeni Pazarama Plus üyesi olmuş ve ilk siparişini verenler faydalanabilir.",
+    "Kampanyadan faydalanmak için aşağıda yer alan ‘’Kampanyaya katıl’’ butonuna tıklanmış olması gerekmektedir.",
+    "İlk sipariş verildikten 15 gün sonra, kazanılan hediye kodu Pazarama Plus'a kayıtlı e-posta adresinize mail ile iletilecektir.",
+    "Kampanya 5.000 kod ile sınırlıdır.",
+    "Kampanya 28 Aralık 2026-3 Ocak 2027 tarihleri arasında geçerlidir.",
+    "Her kullanıcı kampanyadan 1 kez yararlanabilir.",
+    "Kampanyadan faydalanabilmek için kampanya kodunun https://tvplus.com.tr/promo adresine telefon numarası ve \"Hediye Kodu\" alanına girilerek aktive edilmesi gerekmektedir.",
+    "Her kod tek kullanımlıktır.",
+    "Mevcutta aktif TV+ üyeliği bulunan kullanıcılar kampanyadan yararlanamaz.",
+    "Üyeliğinizi iptal etmediğiniz takdirde kampanya döneminin ardından TV+ Premium aylık paket üyeliğiniz, otomatik yenileme özelliği ile takip eden dönem için güncel fiyatlar ile yenilenir.",
+    "Üyeliğiniz başladıktan sonra TV+’ı cep telefonunuzdan, tabletinizden, bilgisayarınızdan ya da akıllı televizyonunuzdan indirip hemen izlemeye başlayabilirsiniz.",
+    "HBO Max Standard plan, TV+ paketlerine dahildir. Bazı HBO Max içerikleri, dönemsel spor kanalları ve canlı etkinlikler TV+ üzerinden sunulan TV+ paketlerinde yer almayabilir. HBO Max üzerinden izleyebilmek için HBO Max hesabı oluşturulması gerekmektedir. HBO Max Kullanım Koşulları geçerlidir. 18+ Detaylar: https://tvplus.com.tr/destek/sss Her hakkı saklıdır.",
+    "Lifecell TV ve Pazarama kampanya koşullarında değişiklik yapma hakkını saklı tutar.",
+    "Kampanyaya katılan herkes yukarıda belirtilen kampanya şartlarını kabul etmiş sayılır."
+   ],
+   "sorulacak": [
+    {
+     "kod": "kanal",
+     "soru": "Bu servisi nereden ödüyorsun? (servisin sitesi / App Store / Google Play)"
+    },
+    {
+     "kod": "katilim",
+     "soru": "Kampanyaya katıldın mı? (bu kampanya katılım istiyor)"
+    },
+    {
+     "kod": "odul",
+     "soru": "Kampanyanın ödülü ne kadar? (toplayıcı okuyamadı)"
+    }
+   ],
+   "kontrol": [
+    "ödül değeri",
+    "kanal belirsiz",
+    "iade zamanı"
+   ],
+   "bitti": false,
+   "ilgi": "servis"
+  },
+  {
    "id": "chippin:kampanyalar#O2LC1BE8UCJBFBUFOVVUA5YJNR49Z90Y",
    "kurum": "Chippin",
    "baslik": "Digiturk 12 Ay Taahhütlü Kutulu ve Kutusuz TV Paketleri",
@@ -7127,12 +7610,17 @@
    "ilgi": "servis"
   }
  ],
- "bakilacak_sartlar": [],
+ "bakilacak_sartlar": [
+  {
+   "kurum": "Pazarama",
+   "baslik": "Yeni Plus'lıların İlk Siparişine Özel 1 Aylık TV+ Premium Ayrıcalığı Hediye!",
+   "kaynak": "https://www.pazarama.com/pazarama-plus/kampanya/detay/yeni-pluslilara-tvplus-premiumx-hbo-max-hediye",
+   "cumle": "Kampanyadan yalnızca yeni Pazarama Plus üyesi olmuş ve ilk siparişini verenler faydalanabilir.",
+   "iz": "fe084904dd47",
+   "kampanya_sayisi": 1
+  }
+ ],
  "bitenler": [
-  "papara:app-store",
-  "papara:oyun-cashback",
-  "papara:platform-cashback",
-  "papara:yapay-zeka-cashback",
   "maximum:is-bankasi-visa-logolu-kartlariniz-ile-hepsiburada-premium-uyelerine-ozel-indirim",
   "maximum:digiturk-yildiz-dolu-paketinde-yillik-aboneliklere-maxipuan",
   "maximum:macfitlerde-genclere-ozel-yillik-uyeliklerde-indirim-firsati",
@@ -7155,7 +7643,6 @@
   "n kolay:s-sport-plus-uyelik-500tl-hediye",
   "n kolay:google-play-kampanyasi",
   "n kolay:dijital-oyun-harcamasi-iade-kampanyasi",
-  "hadi:dijital-platform-ve-yapay-zeka-odemelerinde-50-ye-varan-iade",
   "getirfinans:prime-video-nakit-iade",
   "getirfinans:spotify-nakit-iade",
   "getirfinans:chatgpt-claude-nakit-iade",
@@ -7173,8 +7660,6 @@
   "getirfinans:ogrenirken-getirpara",
   "getirfinans:oynarken-getirpara",
   "getirfinans:izlerken-getirpara",
-  "paraf:app-store-harcamalariniza-100-tl-parafpara2211.html",
-  "paraf:digiturkte-1000tl-parafpara.html",
   "paraf:paraf-premiumdan-amazon-prime-uyeligi-hediye.html",
   "vakıf katılım:vakif-katilimli-olanlara-tabiiden-premium-uyelik",
   "vakıf katılım:google-play-harcamalarinda-50-iade",
@@ -7184,11 +7669,6 @@
   {
    "kurum": "Papara",
    "baslik": "CarrefourSA",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Papara",
-   "baslik": "10. Yıl Cashback",
    "neden": "servis yok"
   },
   {
@@ -7723,11 +8203,6 @@
   },
   {
    "kurum": "Axess",
-   "baslik": "CarrefourSA’nın dijital cüzdanı Payfour’dan tek seferde yapacağınız 3.000 TL ve üzeri ilk yüklemenize 150 TL chip-para!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Axess",
    "baslik": "Kampanyalar",
    "neden": "servis yok"
   },
@@ -7818,7 +8293,17 @@
   },
   {
    "kurum": "Hadi",
-   "baslik": "A101’de her alışverişte %1'e varan nakit iade!",
+   "baslik": "Market Harcamalarına %10’a Varan İade!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Hadi",
+   "baslik": "Giyim Alışverişlerinde Vade Farksız 6 Taksit!",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Hadi",
+   "baslik": "Enterprise’da Anında %30 İndirim!",
    "neden": "servis yok"
   },
   {
@@ -7844,11 +8329,6 @@
   {
    "kurum": "Hadi",
    "baslik": "Akaryakıt Harcamalarına 500 TL’ye Varan İade!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Hadi",
-   "baslik": "Market Harcamalarına 1.000 TL’ye Varan İade!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -7879,11 +8359,6 @@
   {
    "kurum": "Hadi",
    "baslik": "Mağazadan Alışveriş Kredisi Mobilya Kampanyaları",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Hadi",
-   "baslik": "Giyim Alışverişlerinde Vade Farksız 3 Taksit! Çok Kazananlar Kulübü’ne Özel Vade Farksız 6 Taksit!",
    "neden": "başlık ilgisiz"
   },
   {
@@ -7944,21 +8419,6 @@
   {
    "kurum": "Hadi",
    "baslik": "Sana Özel! Hadi Banka Kartınla 200 TL’ye kadar nakit iade!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Hadi",
-   "baslik": "A101’lerde meyve sebze alışverişlerinde %2,5 nakit iade!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Hadi",
-   "baslik": "English Home alışverişlerinde %10 nakit iade!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Hadi",
-   "baslik": "Eve alışverişlerinde %10 nakit iade!",
    "neden": "servis yok"
   },
   {
@@ -9048,16 +9508,6 @@
   },
   {
    "kurum": "İstanbulkart",
-   "baslik": "İstanbulkart Plus’ı Ücretsiz Al!❤️",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "İstanbulkart",
-   "baslik": "İstanbulkart Plus’a Özel İlk 2 Geçişin İade!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "İstanbulkart",
    "baslik": "İstanbulkart Plus’la BİM’de 200 TL’ye varan iade!",
    "neden": "servis yok"
   },
@@ -9084,11 +9534,6 @@
   {
    "kurum": "İstanbulkart",
    "baslik": "İstanbul Halk Ekmek Büfeleri’nde İstanbulkart’a %15 İade Fırsatı! 🥖",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "İstanbulkart",
-   "baslik": "İstanbulkart Plus’tan LC Waikiki Online’da 500 TL İndirim!",
    "neden": "servis yok"
   },
   {
@@ -10148,38 +10593,28 @@
   },
   {
    "kurum": "Pazarama",
+   "baslik": "Maximum Kart'ınızla Pazarama'dan yapacağınız her alışverişinizde anında %3 PazaramaPuan",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Pazarama’da Ailekart ile Ödemelere %4 Nakit İade + Seçili Satıcılarda Ekstra %4 Anında İndirim Fırsatı!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Pazarama",
    "baslik": "Banka Puanlarını İlk Kez Pazarama’ya Aktar, Aktardığın Puanına Ek 3 Katı Bizden Hediye!",
-   "neden": "servis yalnız anılmış"
+   "neden": "servis yok"
   },
   {
    "kurum": "Pazarama",
-   "baslik": "Maximum Kart'ınızla Pazarama'dan yapacağınız alışverişlerinizde anında %3 PazaramaPuan",
-   "neden": "servis yalnız anılmış"
+   "baslik": "Pazarama'dan tek seferde yapacağınız 3.000 TL ve üzeri ilk alışverişinize 350 TL PazaramaPuan!",
+   "neden": "servis yok"
   },
   {
    "kurum": "Pazarama",
-   "baslik": "VDFPAY200 Kupon Koduyla Vodafone Pay Ödemelerinde 200 TL İndirim Seni Bekliyor!",
-   "neden": "servis yalnız anılmış"
-  },
-  {
-   "kurum": "Pazarama",
-   "baslik": "Pazarama'da 400 TL Jest Lira ve 6 Taksit Fırsatı",
+   "baslik": "PAZARAMA’DA 400 TL JEST LİRA VE 6 TAKSİT",
    "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Pazarama",
-   "baslik": "1-31 Aralık 2026 tarihleri arasında Pazarama'dan tek seferde yapacağınız 3.000 TL ve üzeri ilk alışverişinize 350 TL PazaramaPuan!",
-   "neden": "servis yalnız anılmış"
-  },
-  {
-   "kurum": "Pazarama",
-   "baslik": "SELAM200 Kupon Kodu ile İlk Alışverişinde 500 TL ve üzeri alışverişe 200 TL İndirim Seni Bekliyor!",
-   "neden": "servis yalnız anılmış"
-  },
-  {
-   "kurum": "Pazarama",
-   "baslik": "PLUS200 Kupon Kodu ile Plus'lı İlk Siparişine Özel Alt Limitsiz 200 TL İndirim Seni Bekliyor!",
-   "neden": "servis yalnız anılmış"
   },
   {
    "kurum": "Pazarama",
@@ -10188,42 +10623,7 @@
   },
   {
    "kurum": "Pazarama",
-   "baslik": "Anadolu Hayat Emeklilik müşterilerine özel, Anadolu Sigorta poliçelerinde %35’e varan indirimler Pazarama Sigorta’da!",
-   "neden": "başlık ilgisiz"
-  },
-  {
-   "kurum": "Pazarama",
-   "baslik": "Bireysel emeklilik yaptırın, 10.000 TL’ye kadar katkı payı kazanın!",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Pazarama",
-   "baslik": "BES'te Çifte Kazanç",
-   "neden": "servis yalnız anılmış"
-  },
-  {
-   "kurum": "Pazarama",
    "baslik": "Puanlarını Aktarma Fırsatı",
-   "neden": "servis yalnız anılmış"
-  },
-  {
-   "kurum": "Pazarama",
-   "baslik": "Çocuğunun Geleceğini Planlayan BES Model Oluyor",
-   "neden": "servis yalnız anılmış"
-  },
-  {
-   "kurum": "Pazarama",
-   "baslik": "Pazarama'da Pluxee Yemek Kartıyla Alışveriş Fırsatı",
-   "neden": "servis yalnız anılmış"
-  },
-  {
-   "kurum": "Pazarama",
-   "baslik": "Pazarama Plus üyelerine özel binbin Scooter'da 150 TL İndirim",
-   "neden": "servis yok"
-  },
-  {
-   "kurum": "Pazarama",
-   "baslik": "Pluslılara Vizavis'te Vize Hazırlık Paketlerinde %40 İndirim",
    "neden": "servis yok"
   },
   {
@@ -10238,8 +10638,13 @@
   },
   {
    "kurum": "Pazarama",
+   "baslik": "Pluslılara Kahve Dünyası'nda Kahve Bizden",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Pazarama",
    "baslik": "Pluslılara Özel eSimBooking'te %40 İndirim",
-   "neden": "servis yalnız anılmış"
+   "neden": "servis yok"
   },
   {
    "kurum": "Pazarama",
@@ -10248,13 +10653,38 @@
   },
   {
    "kurum": "Pazarama",
-   "baslik": "Vodafone Pay ile Faturana Yansıt ödeme seçeneği ile yapılacak 500 TL ve üzeri harcamalara özel 150 TL indirim!",
-   "neden": "servis yalnız anılmış"
+   "baslik": "SELAM200 Kupon Kodu ile İlk Alışverişinde 500 TL ve üzeri alışverişe 200 TL İndirim Seni Bekliyor!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "PLUS200 Kupon Kodu ile Plus'lı İlk Siparişine Özel Alt Limitsiz 200 TL İndirim Seni Bekliyor!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Aylık BES Prime Emeklilik Planı yaptırın, 20.000 TL’ye kadar katkı payı kazanın!",
+   "neden": "servis yok"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Plus'a özel Kasko Sigortası'nda %15 Hediye Çeki",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Sağlık Sigortası'nda 15.000 TL'ye varan Hediye Çeki",
+   "neden": "başlık ilgisiz"
+  },
+  {
+   "kurum": "Pazarama",
+   "baslik": "Güvenceni Seç %10 Hediye Çekini Kap",
+   "neden": "servis yok"
   },
   {
    "kurum": "Pazarama",
    "baslik": "Pluxee ile Ödeme Ayrıcalığı Pazarama’da!",
-   "neden": "servis yalnız anılmış"
+   "neden": "servis yok"
   },
   {
    "kurum": "Chippin",
@@ -10396,7 +10826,7 @@
  "hatalar": [],
  "eski_veri": [],
  "okundular": {
-  "Papara": "2026-12-26T16:37:02",
+  "Papara": "2027-01-02T16:44:21",
   "Paycell": "2027-01-02T01:32:45",
   "Tami": "2027-01-02T01:32:45",
   "Uption": "2027-01-02T01:32:45",
@@ -10405,53 +10835,53 @@
   "Bonus": "2027-01-02T01:32:45",
   "Maximum": "2027-01-02T01:32:45",
   "World": "2027-01-02T01:32:45",
-  "Axess": "2026-12-26T16:37:02",
+  "Axess": "2027-01-02T16:44:21",
   "QNB": "2026-12-28T13:42:41",
   "VakıfBank": "2027-01-02T01:32:45",
   "Enpara": "2027-01-02T01:32:45",
   "Bankkart": "2027-01-02T01:32:45",
-  "Pep": "2026-12-28T13:42:41",
+  "Pep": "2027-01-02T16:44:21",
   "ON Dijital": "2027-01-02T01:32:45",
   "iyzico": "2027-01-02T01:32:45",
   "Pokus": "2027-01-02T01:32:45",
   "Hayat Finans": "2027-01-02T01:32:45",
   "TEB": "2027-01-02T01:32:45",
   "N Kolay": "2027-01-02T01:32:45",
-  "Hadi": "2026-12-26T16:37:02",
+  "Hadi": "2027-01-02T16:44:21",
   "Getirfinans": "2027-01-02T01:32:45",
-  "İstanbulkart": "2026-12-26T16:40:43",
-  "Paraf": "2026-12-26T16:40:43",
+  "İstanbulkart": "2027-01-02T16:44:21",
+  "Paraf": "2027-01-02T16:44:21",
   "DenizBank": "2027-01-02T01:32:45",
   "Turkcell": "2027-01-02T01:32:45",
   "Trendyol Plus": "2027-01-02T01:32:45",
   "Kuveyt Türk": "2027-01-02T01:32:45",
-  "Türkiye Finans": "2027-01-02T01:32:45",
+  "Türkiye Finans": "2027-01-02T16:44:21",
   "Albaraka Türk": "2027-01-02T01:32:45",
   "Vakıf Katılım": "2026-12-28T13:42:41",
-  "Ziraat Katılım": "2026-12-26T16:40:43",
+  "Ziraat Katılım": "2027-01-02T16:44:21",
   "Emlak Katılım": "2026-12-28T13:42:41",
   "Dünya Katılım": "2027-01-02T01:32:45",
   "Ziraat Dinamik": "2027-01-02T01:32:45",
   "HSBC": "2027-01-02T01:32:45",
   "Odeabank": "2027-01-02T01:32:45",
-  "Şekerbank": "2026-12-26T16:40:43",
+  "Şekerbank": "2027-01-02T16:44:21",
   "Anadolubank": "2027-01-02T01:32:45",
   "Alternatif Bank": "2026-12-28T13:42:41",
   "AHL Pay": "2027-01-02T01:32:45",
-  "Poca": "2027-01-02T01:32:45",
+  "Poca": "2027-01-02T16:44:21",
   "Türk Telekom": "2027-01-02T01:32:45",
   "Vodafone": "2027-01-02T01:32:45",
   "American Express": "2027-01-02T01:32:45",
   "Hopi": "2027-01-02T01:32:45",
   "Money Kart": "2027-01-02T01:32:45",
   "Zubizu": "2027-01-02T01:32:45",
-  "Opet": "2026-12-26T16:40:43",
+  "Opet": "2027-01-02T16:44:21",
   "Shell": "2027-01-02T01:32:45",
   "Petrol Ofisi": "2027-01-02T01:32:45",
   "Hayhay": "2027-01-02T01:32:45",
-  "Pazarama": "2026-12-26T16:40:43",
+  "Pazarama": "2027-01-02T16:44:21",
   "Chippin": "2027-01-02T01:32:45",
-  "Passo": "2027-01-02T01:32:45",
+  "Passo": "2027-01-02T16:44:21",
   "Rubikpara": "2027-01-02T01:32:45"
  }
 }
